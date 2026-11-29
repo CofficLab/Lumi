@@ -340,24 +340,57 @@ private final class RecordingProjectObserverHandle: ProjectProvidingObserverHand
 
 // MARK: - Localization
 
-/// 回归 #939：搜索面板的占位、索引中与无结果文案，en 条目曾被填成中文
-/// 原文并标记 `translated`，英文界面因此显示简体中文；搜索框还直接使用
-/// 中文字面量，绕过了插件 bundle 的本地化查找。
+/// Regression #939 + English-key migration: search panel and preview keys use
+/// English source keys, keep en == key, preserve zh-Hans/Hant/HK/TW translations,
+/// and remove legacy Chinese keys from Localizable.xcstrings.
 @Test func searchPanelStringsHaveEnglishTranslations() throws {
     let catalog = try loadQuickFileSearchCatalog()
-    let expectedEnglish: [String: String] = [
-        "搜索文件...": "Search files...",
-        "正在索引文件...": "Indexing files...",
-        "未找到匹配文件": "No matching files",
+    let requiredLanguages = ["en", "zh-Hans", "zh-Hant", "zh-HK", "zh-TW"]
+    let migratedKeys: [String: [String: String]] = [
+        "Search files...": [
+            "zh-Hans": "搜索文件...",
+            "zh-Hant": "搜尋檔案...",
+            "zh-HK": "搜尋文件...",
+            "zh-TW": "搜尋檔案...",
+        ],
+        "Indexing files...": [
+            "zh-Hans": "正在索引文件...",
+            "zh-Hant": "正在索引檔案...",
+            "zh-HK": "正在索引檔案...",
+            "zh-TW": "正在索引檔案...",
+        ],
+        "No matching files": [
+            "zh-Hans": "未找到匹配文件",
+            "zh-Hant": "未找到匹配檔案",
+            "zh-HK": "未找到匹配檔案",
+            "zh-TW": "未找到匹配檔案",
+        ],
+        "Content": [
+            "zh-Hans": "内容",
+            "zh-Hant": "內容",
+            "zh-HK": "內容",
+            "zh-TW": "內容",
+        ],
     ]
 
-    for (key, englishValue) in expectedEnglish {
-        let translations = try #require(catalog[key], "「\(key)」未进入本地化资源")
-        #expect(
-            translations["en"] == englishValue,
-            "英文界面下「\(key)」显示 \(translations["en"] ?? "nil")，而不是英文"
-        )
-        #expect(translations["zh-Hans"] == key, "简体中文界面下「\(key)」保持中文")
+    for (key, expectedTranslations) in migratedKeys {
+        let translations = try #require(catalog[key], "Missing catalog entry for '\(key)'")
+        #expect(translations["en"] == key, "en value for '\(key)' must equal the English key")
+        for language in requiredLanguages {
+            let value = translations[language] ?? ""
+            #expect(!value.isEmpty, "Missing \(language) translation for '\(key)'")
+        }
+        for (language, expectedValue) in expectedTranslations {
+            #expect(translations[language] == expectedValue, "Preserved \(language) mismatch for '\(key)'")
+        }
+        let resolved = pluginLocalization.string(key)
+        #expect(!resolved.isEmpty)
+        #expect(resolved == key)
+    }
+
+    let legacyChineseKeys = ["搜索文件...", "正在索引文件...", "未找到匹配文件"]
+    for legacyKey in legacyChineseKeys {
+        #expect(catalog[legacyKey] == nil, "Legacy Chinese key '\(legacyKey)' should be removed")
     }
 }
 
