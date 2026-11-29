@@ -56,7 +56,7 @@ struct TextActionsCatalogIntegrityTests {
             let actual = try #require(catalog[key]?.localizations["zh-Hans"], "「\(key)」应保留 zh-Hans 译文")
             #expect(actual == expected, "「\(key)」的 zh-Hans 译文被意外改动")
         }
-        #expect(catalog["Enable selected-text actions"]?.localizations["zh-Hant"] == "启用选中文本操作")
+        #expect(catalog["Enable selected-text actions"]?.localizations["zh-Hant"] == "啟用選取文字操作")
     }
 
     @Test("带占位符的 key 各语言占位符数量一致")

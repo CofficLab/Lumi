@@ -420,19 +420,19 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用选中文本操作"
+            "value" : "啟用選取文字操作"
           }
         },
         "zh-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用选中文本操作"
+            "value" : "啟用選取文字操作"
           }
         },
         "zh-TW" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用选中文本操作"
+            "value" : "啟用選取文字操作"
           }
         },
         "en" : {
