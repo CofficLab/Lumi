@@ -85,6 +85,7 @@ import PluginDeviceChat
 import PluginDeviceThermalSensors
 #endif
 import PluginDiskManager
+import PluginDiskInfo
 import PluginNetworkManager
 import PluginServerManager
 import PluginDocxRead
@@ -268,6 +269,8 @@ public struct DefaultPluginFactory: PluginFactory {
             SystemBenchmarkPlugin(),
             HostsManagerPlugin(),
             DiskManagerPlugin(),
+            // 磁盘信息（只读展示卷 / 硬件 / 实时 I/O，本地包 PluginDiskInfo）。
+            DiskInfoPlugin(),
             CacheManagerPlugin(),
             NetworkManagerPlugin(),
             ServerManagerPlugin(),
