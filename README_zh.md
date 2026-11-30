@@ -9,7 +9,7 @@ Lumi 是一款面向 macOS 的 AI 驱动个人桌面助理应用。它将 LLM �
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/CofficLab/Lumi?label=release&color=blue)](https://github.com/CofficLab/Lumi/releases)
 
-![Lumi 应用示意图](docs/readme-preview-zh.png)
+![Lumi 应用示意图](docs/readme-preview-zh.webp)
 
 ## 功能特性
 

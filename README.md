@@ -9,7 +9,7 @@ Lumi is an AI-powered personal desktop assistant for macOS. It combines LLM chat
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/CofficLab/Lumi?label=release&color=blue)](https://github.com/CofficLab/Lumi/releases)
 
-![Lumi Application](docs/readme-preview-en.png)
+![Lumi Application](docs/readme-preview-en.webp)
 
 ## Features
 
