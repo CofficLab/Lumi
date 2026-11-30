@@ -2,7 +2,128 @@
   "sourceLanguage" : "en",
   "strings" : {
     "%lld" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
     },
     "%lld files" : {
       "localizations" : {
@@ -36,11 +157,96 @@
             "value" : "%lld 個檔案"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 個のファイル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%lld개 파일" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "%lld archivos" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%lld fichiers" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "%lld Dateien" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ファイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 파일"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld fichiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld-Dateien"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld archivos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld file"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld arquivos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld файлов"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld من الملفات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld dosyaları"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld bestanden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld plików"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tập tin %lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ไฟล์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld file"
+          }
+        }
       }
     },
     "%lld items could not be moved" : {
@@ -75,11 +281,96 @@
             "value" : "%lld 個項目未能移動"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 件の項目を移動できませんでした" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목 %1$lld개를 이동할 수 없습니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudieron mover %1$lld elementos" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld éléments n'ont pas pu être déplacés" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld Elemente konnten nicht verschoben werden" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個のアイテムを移動できませんでした"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 항목을 이동할 수 없습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld éléments n'ont pas pu être déplacés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Elemente konnten nicht verschoben werden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld elementos no se pudieron mover"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile spostare gli elementi %lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld itens não puderam ser movidos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld элементов не удалось переместить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذر نقل %lld من العناصر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld öğeler taşınamadı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items konden niet worden verplaatst"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można przenieść %lld elementów"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể di chuyển %lld mục"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถย้าย %lld รายการได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld item tidak dapat dipindahkan"
+          }
+        }
       }
     },
     "Are you sure you want to delete \"%@\"?" : {
@@ -114,11 +405,96 @@
             "value" : "確定要刪除 \\\"%@\\\" 嗎？"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "「%@」を削除してもよろしいですか？" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "\"%1$@\"(을)를 삭제하시겠습니까?" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Seguro que quieres eliminar «%1$@»?" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voulez-vous vraiment supprimer « %1$@ » ?" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Möchtest du „%1$@“ wirklich löschen?" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "「%@」を削除してもよろしいですか?"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\\"%@\\\"을(를) 삭제하시겠습니까?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etes-vous sûr de vouloir supprimer \\\"%@\\\" ?"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sind Sie sicher, dass Sie „%@“ löschen möchten?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Está seguro de que desea eliminar \\\"%@\\\"?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sei sicuro di voler eliminare \\\"%@\\\"?"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tem certeza de que deseja excluir \\\"%@\\\"?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вы уверены, что хотите удалить \\\"%@\\\"?"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل أنت متأكد أنك تريد حذف \\\"%@\\\"؟"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\\\"%@\\\" silmek istediğinizden emin misiniz?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weet u zeker dat u \\\"%@\\\" wilt verwijderen?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czy na pewno chcesz usunąć \\\"%@\\\"?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bạn có chắc chắn muốn xóa \\\"%@\\\" không?"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Are you sure you want to delete \\\"%@\\\"?"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apakah Anda yakin ingin menghapus \\\"%@\\\"?"
+          }
+        }
       }
     },
     "Are you sure you want to delete %lld items?" : {
@@ -153,11 +529,96 @@
             "value" : "確定要刪除 %lld 個項目嗎？"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 件の項目を削除してもよろしいですか？" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목 %1$lld개를 삭제하시겠습니까?" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Seguro que quieres eliminar %1$lld elementos?" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voulez-vous vraiment supprimer %1$lld éléments ?" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Möchtest du wirklich %1$lld Elemente löschen?" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個のアイテムを削除してもよろしいですか?"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 항목을 삭제하시겠습니까?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Êtes-vous sûr de vouloir supprimer %lld éléments ?"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sind Sie sicher, dass Sie %lld Elemente löschen möchten?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Está seguro de que desea eliminar %lld elementos?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sei sicuro di voler eliminare gli elementi %lld?"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tem certeza de que deseja excluir %lld itens?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вы уверены, что хотите удалить элементы %lld?"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل أنت متأكد أنك تريد حذف %lld من العناصر؟"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld öğelerini silmek istediğinizden emin misiniz?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weet u zeker dat u %lld items wilt verwijderen?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czy na pewno chcesz usunąć %lld elementów?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bạn có chắc chắn muốn xóa các mục %lld không?"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Are you sure you want to delete %lld items?"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apakah Anda yakin ingin menghapus %lld item?"
+          }
+        }
       }
     },
     "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail." : {
@@ -192,11 +653,96 @@
             "value" : "在「資源管理器」欄中瀏覽專案檔案，支援 Git 狀態、拖放與檔案操作。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エクスプローラーレールで Git ステータス、ドラッグ＆ドロップ、ファイル操作を備えたプロジェクトファイルを閲覧します。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "탐색기 레일에서 Git 상태, 드래그 앤 드롭, 파일 작업과 함께 프로젝트 파일을 탐색합니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Explora los archivos del proyecto con estado de Git, arrastrar y soltar y operaciones de archivos en el rail del Explorador." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Parcourez les fichiers du projet avec l'état Git, le glisser-déposer et les opérations sur les fichiers dans le rail Explorateur." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Durchsuche Projektdateien mit Git-Status, Drag-and-Drop und Dateioperationen im Explorer-Rail." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git ステータスを使用してプロジェクト ファイルを参照し、エクスプローラー レールでドラッグ アンド ドロップやファイル操作を実行します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorer 레일에서 Git 상태, 드래그 앤 드롭 및 파일 작업을 통해 프로젝트 파일을 찾아보세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parcourez les fichiers de projet avec le statut Git, les opérations de glisser-déposer et de fichiers dans le rail Explorer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchsuchen Sie Projektdateien mit Git-Status, Drag-and-Drop und Dateioperationen in der Explorer-Leiste."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explore archivos de proyecto con estado de Git, arrastrar y soltar y operaciones de archivos en el carril del Explorador."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sfoglia i file di progetto con lo stato Git, il drag-and-drop e le operazioni sui file nella guida Explorer."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegue pelos arquivos do projeto com status Git, arraste e solte e operações de arquivo no painel do Explorer."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просматривайте файлы проекта с помощью статуса Git, перетаскивания и операций с файлами в проводнике."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصفح ملفات المشروع باستخدام حالة Git وعمليات السحب والإفلات والملفات في Explorer Rail."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorer rayında Git durumu, sürükle ve bırak ve dosya işlemleriyle proje dosyalarına göz atın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blader door projectbestanden met Git-status, slepen en neerzetten en bestandsbewerkingen in de Explorer-rail."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przeglądaj pliki projektu ze statusem Git, przeciągnij i upuść oraz operacjami na plikach w szynie Eksploratora."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duyệt các tệp dự án với trạng thái Git, thao tác kéo và thả và tệp trong thanh ray Explorer."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียกดูไฟล์โปรเจ็กต์ที่มีสถานะ Git การลากและวาง และการดำเนินการไฟล์ในราง Explorer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jelajahi file proyek dengan status Git, drag-and-drop, dan operasi file di rel Explorer."
+          }
+        }
       }
     },
     "Cancel" : {
@@ -231,11 +777,96 @@
             "value" : "取消"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "취소"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İptal"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuleer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anuluj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hủy bỏ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batalkan"
+          }
+        }
       }
     },
     "Conversation input is unavailable." : {
@@ -270,11 +901,96 @@
             "value" : "對話輸入不可用。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話の入力は利用できません。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화 입력을 사용할 수 없습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "La entrada de la conversación no está disponible." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La saisie de la conversation n'est pas disponible." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Eingabe der Unterhaltung ist nicht verfügbar." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話入力は利用できません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화 입력을 사용할 수 없습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La saisie de la conversation n'est pas disponible."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Konversationseingabe ist nicht verfügbar."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La entrada de conversación no está disponible."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'input della conversazione non è disponibile."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A entrada de conversa não está disponível."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ввод разговора недоступен."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إدخال المحادثة غير متاح."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konuşma girişi kullanılamıyor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespreksinvoer is niet beschikbaar."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wejście do konwersacji jest niedostępne."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đầu vào cuộc hội thoại không khả dụng."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การป้อนข้อมูลการสนทนาไม่พร้อมใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masukan percakapan tidak tersedia."
+          }
+        }
       }
     },
     "Copy Path" : {
@@ -309,11 +1025,96 @@
             "value" : "複製路徑"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パスをコピー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "경로 복사" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar ruta" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier le chemin" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Pfad kopieren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスのコピー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경로 복사"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier le chemin"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pfad kopieren"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar ruta"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia percorso"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar caminho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копировать путь"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ المسار"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yolu Kopyala"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieer pad"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skopiuj ścieżkę"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sao chép đường dẫn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกเส้นทาง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salin Jalur"
+          }
+        }
       }
     },
     "Could not create the file. The name may be invalid or a file with that name already exists." : {
@@ -348,11 +1149,96 @@
             "value" : "無法建立檔案。名稱可能無效，或同名檔案已存在。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルを作成できませんでした。名前が無効か、同じ名前のファイルが既に存在する可能性があります。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일을 만들 수 없습니다. 이름이 유효하지 않거나 같은 이름의 파일이 이미 있을 수 있습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo crear el archivo. El nombre puede no ser válido o ya existir un archivo con ese nombre." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de créer le fichier. Le nom est peut-être invalide ou un fichier de ce nom existe déjà." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Datei konnte nicht erstellt werden. Der Name ist möglicherweise ungültig oder es existiert bereits eine Datei mit diesem Namen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを作成できませんでした。名前が無効であるか、その名前のファイルがすでに存在している可能性があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일을 생성할 수 없습니다. 이름이 잘못되었거나 해당 이름의 파일이 이미 존재합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de créer le fichier. Le nom n'est peut-être pas valide ou un fichier portant ce nom existe déjà."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei konnte nicht erstellt werden. Der Name ist möglicherweise ungültig oder es existiert bereits eine Datei mit diesem Namen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear el archivo. Es posible que el nombre no sea válido o que ya exista un archivo con ese nombre."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile creare il file. Il nome potrebbe non essere valido oppure esiste già un file con quel nome."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível criar o arquivo. O nome pode ser inválido ou já existe um arquivo com esse nome."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось создать файл. Имя может быть недопустимым или файл с таким именем уже существует."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن إنشاء الملف. قد يكون الاسم غير صالح أو أن الملف بهذا الاسم موجود بالفعل."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosya oluşturulamadı. Ad geçersiz olabilir veya bu adda bir dosya zaten mevcut olabilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan het bestand niet maken. Mogelijk is de naam ongeldig of bestaat er al een bestand met die naam."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można utworzyć pliku. Nazwa może być nieprawidłowa lub plik o tej nazwie już istnieje."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể tạo tập tin. Tên có thể không hợp lệ hoặc tệp có tên đó đã tồn tại."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถสร้างไฟล์ได้ ชื่ออาจไม่ถูกต้องหรือมีไฟล์ชื่อนั้นอยู่แล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat membuat file. Namanya mungkin tidak valid atau file dengan nama tersebut sudah ada."
+          }
+        }
       }
     },
     "Could not create the folder. The name may be invalid or a folder with that name already exists." : {
@@ -387,11 +1273,96 @@
             "value" : "無法建立資料夾。名稱可能無效，或同名資料夾已存在。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フォルダを作成できませんでした。名前が無効か、同じ名前のフォルダが既に存在する可能性があります。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "폴더를 만들 수 없습니다. 이름이 유효하지 않거나 같은 이름의 폴더가 이미 있을 수 있습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo crear la carpeta. El nombre puede no ser válido o ya existir una carpeta con ese nombre." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de créer le dossier. Le nom est peut-être invalide ou un dossier de ce nom existe déjà." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Ordner konnte nicht erstellt werden. Der Name ist möglicherweise ungültig oder es existiert bereits ein Ordner mit diesem Namen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フォルダーを作成できませんでした。名前が無効であるか、その名前のフォルダーが既に存在する可能性があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "폴더를 생성할 수 없습니다. 이름이 잘못되었거나 해당 이름의 폴더가 이미 존재합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de créer le dossier. Le nom n'est peut-être pas valide ou un dossier portant ce nom existe déjà."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Ordner konnte nicht erstellt werden. Der Name ist möglicherweise ungültig oder es existiert bereits ein Ordner mit diesem Namen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo crear la carpeta. Es posible que el nombre no sea válido o que ya exista una carpeta con ese nombre."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile creare la cartella. Il nome potrebbe non essere valido oppure esiste già una cartella con quel nome."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível criar a pasta. O nome pode ser inválido ou já existe uma pasta com esse nome."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось создать папку. Имя может быть недопустимым или папка с таким именем уже существует."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذر إنشاء المجلد. قد يكون الاسم غير صالح أو أن هناك مجلدًا بهذا الاسم موجود بالفعل."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klasör oluşturulamadı. Ad geçersiz olabilir veya bu ada sahip bir klasör zaten mevcut olabilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan de map niet maken. De naam is mogelijk ongeldig of er bestaat al een map met die naam."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można utworzyć folderu. Nazwa może być nieprawidłowa lub folder o tej nazwie już istnieje."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể tạo thư mục. Tên có thể không hợp lệ hoặc thư mục có tên đó đã tồn tại."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถสร้างโฟลเดอร์ได้ ชื่ออาจไม่ถูกต้องหรือมีโฟลเดอร์ที่มีชื่อนั้นอยู่แล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat membuat folder. Namanya mungkin tidak valid atau folder dengan nama tersebut sudah ada."
+          }
+        }
       }
     },
     "Could not move the item to the Trash." : {
@@ -426,11 +1397,96 @@
             "value" : "無法將該項目移到垃圾桶。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "項目をゴミ箱に移動できませんでした。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목을 휴지통으로 이동할 수 없습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo mover el elemento a la papelera." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de déplacer l'élément vers la corbeille." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Element konnte nicht in den Papierkorb verschoben werden." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイテムをゴミ箱に移動できませんでした。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "항목을 휴지통으로 이동할 수 없습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de déplacer l'élément vers la corbeille."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Element konnte nicht in den Papierkorb verschoben werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo mover el elemento a la Papelera."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile spostare l'elemento nel Cestino."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível mover o item para a Lixeira."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось переместить объект в корзину."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذر نقل العنصر إلى سلة المهملات."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öğe Çöp Kutusu'na taşınamadı."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan het item niet naar de prullenbak verplaatsen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można przenieść elementu do Kosza."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể di chuyển mục vào Thùng rác."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถย้ายรายการไปที่ถังขยะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat memindahkan item ke Sampah."
+          }
+        }
       }
     },
     "Could not open in VS Code." : {
@@ -465,11 +1521,96 @@
             "value" : "無法在 VS Code 中開啟。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "VS Code で開けませんでした。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "VS Code에서 열 수 없습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo abrir en VS Code." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'ouvrir dans VS Code." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Konnte nicht in VS Code geöffnet werden." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Code で開けませんでした。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Code에서 열 수 없습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d'ouvrir dans VS Code."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konnte im VS-Code nicht geöffnet werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo abrir en VS Code."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile aprire in VS Code."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível abrir no VS Code."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось открыть в VS Code."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن فتحه في رمز VS."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Kodunda açılamadı."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kon niet openen in VS Code."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można otworzyć w kodzie VS."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể mở trong Mã VS."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถเปิดในรหัส VS"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat dibuka di VS Code."
+          }
+        }
       }
     },
     "Could not rename the item. The name may be invalid or an item with that name already exists." : {
@@ -504,11 +1645,96 @@
             "value" : "無法重新命名該項目。名稱可能無效，或同名項目已存在。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "項目の名前を変更できませんでした。名前が無効か、同じ名前の項目が既に存在する可能性があります。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목의 이름을 바꿀 수 없습니다. 이름이 유효하지 않거나 같은 이름의 항목이 이미 있을 수 있습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo cambiar el nombre del elemento. El nombre puede no ser válido o ya existir un elemento con ese nombre." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de renommer l'élément. Le nom est peut-être invalide ou un élément de ce nom existe déjà." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Element konnte nicht umbenannt werden. Der Name ist möglicherweise ungültig oder es existiert bereits ein Element mit diesem Namen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイテムの名前を変更できませんでした。名前が無効であるか、その名前のアイテムがすでに存在している可能性があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "항목의 이름을 바꿀 수 없습니다. 이름이 잘못되었거나 해당 이름을 가진 항목이 이미 존재합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de renommer l'élément. Le nom n'est peut-être pas valide ou un élément portant ce nom existe déjà."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Element konnte nicht umbenannt werden. Der Name ist möglicherweise ungültig oder es existiert bereits ein Element mit diesem Namen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo cambiar el nombre del artículo. Es posible que el nombre no sea válido o que ya exista un elemento con ese nombre."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile rinominare l'elemento. Il nome potrebbe non essere valido oppure esiste già un elemento con quel nome."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível renomear o item. O nome pode ser inválido ou já existe um item com esse nome."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось переименовать элемент. Имя может быть недопустимым или элемент с таким именем уже существует."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن إعادة تسمية العنصر. قد يكون الاسم غير صالح أو أن هناك عنصرًا بهذا الاسم موجود بالفعل."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öğe yeniden adlandırılamadı. Ad geçersiz olabilir veya bu ada sahip bir öğe zaten mevcut olabilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan de naam van het item niet wijzigen. De naam is mogelijk ongeldig of er bestaat al een item met die naam."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można zmienić nazwy elementu. Nazwa może być nieprawidłowa lub element o tej nazwie już istnieje."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể đổi tên mục. Tên có thể không hợp lệ hoặc mục có tên đó đã tồn tại."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถเปลี่ยนชื่อรายการได้ ชื่ออาจไม่ถูกต้องหรือมีรายการที่มีชื่อนั้นอยู่แล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat mengganti nama item. Nama tersebut mungkin tidak valid atau item dengan nama tersebut sudah ada."
+          }
+        }
       }
     },
     "Create" : {
@@ -543,11 +1769,96 @@
             "value" : "建立"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "作成" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "생성" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crear" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstellen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "만들기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "crear"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنشاء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oluştur"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creëer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utwórz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tạo"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้าง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buat"
+          }
+        }
       }
     },
     "Enter the name for the new file." : {
@@ -582,11 +1893,96 @@
             "value" : "請輸入新檔案的名稱。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいファイルの名前を入力します。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일의 이름을 입력하세요." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce el nombre del archivo nuevo." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez le nom du nouveau fichier." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib den Namen der neuen Datei ein." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいファイルの名前を入力します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 파일의 이름을 입력합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrez le nom du nouveau fichier."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie den Namen für die neue Datei ein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingrese el nombre del nuevo archivo."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immettere il nome per il nuovo file."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digite o nome do novo arquivo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите имя нового файла."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل اسم الملف الجديد."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni dosyanın adını girin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer de naam voor het nieuwe bestand in."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wprowadź nazwę nowego pliku."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập tên cho tập tin mới."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ป้อนชื่อสำหรับไฟล์ใหม่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masukkan nama untuk file baru."
+          }
+        }
       }
     },
     "Enter the name for the new folder." : {
@@ -621,11 +2017,96 @@
             "value" : "請輸入新資料夾的名稱。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいフォルダの名前を入力します。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 폴더의 이름을 입력하세요." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce el nombre de la carpeta nueva." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez le nom du nouveau dossier." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib den Namen des neuen Ordners ein." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいフォルダーの名前を入力します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 폴더의 이름을 입력합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrez le nom du nouveau dossier."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie den Namen für den neuen Ordner ein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingrese el nombre de la nueva carpeta."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immettere il nome per la nuova cartella."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digite o nome da nova pasta."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите имя новой папки."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل اسم المجلد الجديد."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni klasörün adını girin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer de naam voor de nieuwe map in."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wprowadź nazwę nowego folderu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập tên cho thư mục mới."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ป้อนชื่อสำหรับโฟลเดอร์ใหม่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masukkan nama untuk folder baru."
+          }
+        }
       }
     },
     "Enter the new name for this item." : {
@@ -660,11 +2141,96 @@
             "value" : "請輸入新的名稱。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この項目の新しい名前を入力します。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목의 새 이름을 입력하세요." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce el nuevo nombre de este elemento." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez le nouveau nom de cet élément." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib den neuen Namen für dieses Element ein." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この項目の新しい名前を入力します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 항목의 새 이름을 입력하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisissez le nouveau nom de cet élément."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie den neuen Namen für dieses Element ein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingrese el nuevo nombre para este artículo."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci il nuovo nome per questo elemento."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insira o novo nome para este item."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите новое имя для этого элемента."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل الاسم الجديد لهذا العنصر."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu öğenin yeni adını girin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer de nieuwe naam voor dit item in."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wprowadź nową nazwę tego elementu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập tên mới cho mục này."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ป้อนชื่อใหม่สำหรับรายการนี้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masukkan nama baru untuk item ini."
+          }
+        }
       }
     },
     "Explorer" : {
@@ -699,11 +2265,96 @@
             "value" : "資源管理器"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エクスプローラー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "탐색기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Explorador" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Explorateur" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Explorer" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エクスプローラー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "탐험가"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorateur"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entdecker"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorador"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esploratore"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorador"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Исследователь"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إكسبلورر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaşif"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontdekkingsreiziger"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odkrywca"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhà thám hiểm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นักสำรวจ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penjelajah"
+          }
+        }
       }
     },
     "Missing" : {
@@ -738,11 +2389,96 @@
             "value" : "缺少"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "見つかりません" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "없음" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Faltante" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manquant" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fehlt" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行方不明"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "누락"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manquant"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "desaparecido"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mancante"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desaparecido"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отсутствует"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مفقود"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eksik"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ontbreekt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thiếu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หายไป"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilang"
+          }
+        }
       }
     },
     "Move to Trash" : {
@@ -777,11 +2513,96 @@
             "value" : "移到垃圾桶"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ゴミ箱に移動" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "휴지통으로 이동" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mover a la papelera" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déplacer vers la corbeille" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "In den Papierkorb" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゴミ箱に移動"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "휴지통으로 이동"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer vers la corbeille"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In den Papierkorb verschieben"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover a la papelera"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sposta nel cestino"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover para a lixeira"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить в корзину"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الانتقال إلى سلة المهملات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çöp Kutusuna Taşı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verplaatsen naar prullenbak"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przenieś do Kosza"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuyển vào Thùng rác"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย้ายไปที่ถังขยะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pindah ke Sampah"
+          }
+        }
       }
     },
     "Moved to Trash" : {
@@ -816,11 +2637,96 @@
             "value" : "已移到垃圾桶"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ゴミ箱に移動しました" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "휴지통으로 이동됨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Movido a la papelera" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déplacé vers la corbeille" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "In den Papierkorb verschoben" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゴミ箱に移動しました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "휴지통으로 이동됨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacé vers la corbeille"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In den Papierkorb verschoben"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Movido a la papelera"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spostato nel cestino"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Movido para a Lixeira"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перемещено в корзину"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم النقل إلى سلة المهملات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çöp Kutusu'na taşındı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verplaatst naar prullenbak"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przeniesiono do Kosza"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã chuyển vào Thùng rác"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย้ายไปที่ถังขยะแล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dipindahkan ke Sampah"
+          }
+        }
       }
     },
     "name" : {
@@ -855,11 +2761,96 @@
             "value" : "名稱"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "name" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "name" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "nombre" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "nom" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Name" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이름"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nom"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Namen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nombre"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nome"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nome"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "имя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "isim"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "naam"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "imię"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tên"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nama"
+          }
+        }
       }
     },
     "New File" : {
@@ -894,11 +2885,96 @@
             "value" : "新增檔案"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規ファイル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivo nuevo" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau fichier" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neue Datei" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいファイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 파일"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveau fichier"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Datei"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuevo archivo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuovo fascicolo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Novo arquivo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новый файл"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملف جديد"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni Dosya"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuw bestand"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nowy plik"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tệp mới"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ใหม่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berkas Baru"
+          }
+        }
       }
     },
     "New Folder" : {
@@ -933,11 +3009,96 @@
             "value" : "新增資料夾"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいフォルダ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 폴더" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nueva carpeta" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau dossier" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neuer Ordner" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいフォルダー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 폴더"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveau dossier"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Ordner"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nueva carpeta"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuova cartella"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova pasta"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новая папка"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجلد جديد"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni Klasör"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieuwe map"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nowy folder"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thư mục mới"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โฟลเดอร์ใหม่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folder Baru"
+          }
+        }
       }
     },
     "No project" : {
@@ -972,11 +3133,96 @@
             "value" : "暫無專案"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトなし" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 없음" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin proyecto" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun projet" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kein Projekt" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトがありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 없음"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Projekt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ningún proyecto"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun progetto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenhum projeto"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет проекта"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يوجد مشروع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proje yok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen project"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak projektu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không có dự án"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีโครงการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak ada proyek"
+          }
+        }
       }
     },
     "Open in Terminal" : {
@@ -1011,11 +3257,96 @@
             "value" : "在終端機中開啟"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ターミナルで開く" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "터미널에서 열기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en Terminal" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans le Terminal" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Terminal öffnen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ターミナルで開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "터미널에서 열기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir dans le terminal"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Terminal öffnen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir en Terminal"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri nel terminale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir no Terminal"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть в терминале"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح في المحطة الطرفية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminalde Aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Openen in Terminal"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz w terminalu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở trong Terminal"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดในเทอร์มินัล"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka di Terminal"
+          }
+        }
       }
     },
     "Open in VS Code" : {
@@ -1050,11 +3381,96 @@
             "value" : "在 VS Code 中開啟"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "VS Code で開く" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "VS Code에서 열기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en VS Code" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans VS Code" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "In VS Code öffnen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS コードで開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Code에서 열기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir dans VS Code"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im VS-Code öffnen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir en código VS"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri in VS Code"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir no código VS"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть в VS Code"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح في رمز VS"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Code'da aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Openen in VS-code"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz w kodzie VS"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở bằng mã VS"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดในรหัส VS"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka di VS Code"
+          }
+        }
       }
     },
     "Package Dependencies" : {
@@ -1089,11 +3505,96 @@
             "value" : "軟體套件依賴"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージ依存関係" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "패키지 종속성" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Dependencias de paquetes" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dépendances des paquets" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Paketabhängigkeiten" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パッケージの依存関係"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "패키지 종속성"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dépendances du package"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paketabhängigkeiten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dependencias del paquete"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dipendenze dei pacchetti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dependências de pacote"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зависимости пакета"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبعيات الحزمة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paket Bağımlılıkları"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pakketafhankelijkheden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zależności pakietów"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phụ thuộc gói"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การพึ่งพาแพ็คเกจ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ketergantungan Paket"
+          }
+        }
       }
     },
     "Path copied to clipboard" : {
@@ -1128,11 +3629,96 @@
             "value" : "路徑已複製到剪貼簿"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パスをクリップボードにコピーしました" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "경로가 클립보드에 복사됨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruta copiada al portapapeles" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chemin copié dans le presse-papiers" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Pfad in die Zwischenablage kopiert" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パスがクリップボードにコピーされました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경로가 클립보드에 복사되었습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chemin copié dans le presse-papiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pfad in die Zwischenablage kopiert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruta copiada al portapapeles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Percorso copiato negli appunti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caminho copiado para a área de transferência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путь скопирован в буфер обмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم نسخ المسار إلى الحافظة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yol panoya kopyalandı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pad gekopieerd naar klembord"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ścieżka skopiowana do schowka"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã sao chép đường dẫn vào bảng nhớ tạm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกเส้นทางไปยังคลิปบอร์ดแล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jalur disalin ke papan klip"
+          }
+        }
       }
     },
     "Project File Tree" : {
@@ -1167,11 +3753,96 @@
             "value" : "项目文件树"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトファイルツリー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 파일 트리" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Árbol de archivos del proyecto" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arborescence des fichiers du projet" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektdateibaum" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトファイルツリー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 파일 트리"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arborescence des fichiers de projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektdateibaum"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Árbol de archivos del proyecto"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Albero dei file di progetto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Árvore de arquivos do projeto"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дерево файлов проекта"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شجرة ملفات المشروع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proje Dosya Ağacı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projectbestandsboom"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drzewo plików projektu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cây tệp dự án"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แผนผังไฟล์โครงการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pohon File Proyek"
+          }
+        }
       }
     },
     "Rename" : {
@@ -1206,11 +3877,96 @@
             "value" : "重命名"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前を変更" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 변경" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar nombre" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Umbenennen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名前の変更"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이름 바꾸기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renommer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umbenennen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar nombre"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rinominare"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renomear"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переименовать"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تسمية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeniden adlandır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hernoemen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zmień nazwę"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đổi tên"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปลี่ยนชื่อ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ganti nama"
+          }
+        }
       }
     },
     "Resolved" : {
@@ -1245,11 +4001,96 @@
             "value" : "已解析"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "解決済み" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "해결됨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resuelto" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Résolu" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufgelöst" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "解決済み"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "해결됨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Résolu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gelöst"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resuelto"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risolto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resolvido"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Решено"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الحل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çözüldü"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opgelost"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozwiązano"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã giải quyết"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แก้ไขแล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terselesaikan"
+          }
+        }
       }
     },
     "Reveal in Finder" : {
@@ -1284,11 +4125,96 @@
             "value" : "在 Finder 中顯示"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder に表示" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder에서 보기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar en Finder" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher dans le Finder" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Finder anzeigen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファインダーで表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finder에 공개"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Révéler dans le Finder"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Finder anzeigen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revelar en Finder"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rivela nel Finder"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revelar no Finder"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать в Finder"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كشف في الباحث"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finder'da Göster"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onthul in Finder"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż w Finderze"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiết lộ trong Finder"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดเผยใน Finder"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka di Finder"
+          }
+        }
       }
     },
     "Send to Conversation" : {
@@ -1323,11 +4249,96 @@
             "value" : "傳送至對話"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話に送信" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화로 보내기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviar a la conversación" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyer à la conversation" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "An Unterhaltung senden" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話に送信"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화로 보내기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer à une conversation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An Konversation senden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar a la conversación"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia a conversazione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar para conversa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить в беседу"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إرسال إلى المحادثة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konuşmaya Gönder"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verzenden naar gesprek"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyślij do rozmowy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi tới cuộc trò chuyện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไปที่การสนทนา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirim ke Percakapan"
+          }
+        }
       }
     },
     "Sent to Conversation" : {
@@ -1362,11 +4373,96 @@
             "value" : "已傳送至對話"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話に送信しました" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화로 전송됨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviado a la conversación" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyé à la conversation" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "An Unterhaltung gesendet" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話に送信されました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화로 전송됨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyé en conversation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zur Konversation gesendet"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviado a la conversación"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inviato alla conversazione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviado para conversa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправлено в беседу"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الإرسال إلى المحادثة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konuşmaya gönderildi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verzonden naar gesprek"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wysłano do rozmowy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã gửi tới cuộc trò chuyện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไปที่การสนทนา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dikirim ke Percakapan"
+          }
+        }
       }
     },
     "This item will be moved to the Trash." : {
@@ -1401,11 +4497,96 @@
             "value" : "該項目將被移到垃圾桶。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この項目はゴミ箱に移動されます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목은 휴지통으로 이동됩니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este elemento se moverá a la papelera." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cet élément sera déplacé vers la corbeille." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Element wird in den Papierkorb verschoben." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このアイテムはゴミ箱に移動されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 항목은 휴지통으로 이동됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cet élément sera déplacé vers la corbeille."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Element wird in den Papierkorb verschoben."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este elemento se moverá a la Papelera."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo elemento verrà spostato nel Cestino."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este item será movido para a Lixeira."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этот элемент будет перемещен в корзину."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سيتم نقل هذا العنصر إلى سلة المهملات."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu öğe Çöp Kutusu'na taşınacak."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dit item wordt naar de prullenbak verplaatst."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ten element zostanie przeniesiony do Kosza."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mục này sẽ được chuyển vào Thùng rác."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายการนี้จะถูกย้ายไปที่ถังขยะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Item ini akan dipindahkan ke Sampah."
+          }
+        }
       }
     },
     "These items will be moved to the Trash." : {
@@ -1440,11 +4621,96 @@
             "value" : "這些項目將被移到垃圾桶。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "これらの項目はゴミ箱に移動されます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목들은 휴지통으로 이동됩니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estos elementos se moverán a la papelera." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ces éléments seront déplacés vers la corbeille." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Diese Elemente werden in den Papierkorb verschoben." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "これらのアイテムはゴミ箱に移動されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "해당 항목은 휴지통으로 이동됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ces éléments seront déplacés vers la corbeille."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Elemente werden in den Papierkorb verschoben."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estos elementos se moverán a la Papelera."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questi elementi verranno spostati nel Cestino."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esses itens serão movidos para a Lixeira."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эти элементы будут перемещены в корзину."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سيتم نقل هذه العناصر إلى سلة المهملات."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu öğeler Çöp Kutusu'na taşınacak."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze items worden naar de prullenbak verplaatst."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te elementy zostaną przeniesione do Kosza."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Những mục này sẽ được chuyển vào Thùng rác."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายการเหล่านี้จะถูกย้ายไปที่ถังขยะ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Item ini akan dipindahkan ke Sampah."
+          }
+        }
       }
     },
     "Unresolved" : {
@@ -1479,11 +4745,96 @@
             "value" : "未解析"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "未解決" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미해결" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin resolver" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Non résolu" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ungelöst" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未解決"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "해결되지 않은"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non résolu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ungelöst"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin resolver"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Irrisolto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não resolvido"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "нерешенный"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم حلها"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çözülmemiş"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onopgelost"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nierozwiązany"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa được giải quyết"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้รับการแก้ไข"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belum terselesaikan"
+          }
+        }
       }
     }
   },

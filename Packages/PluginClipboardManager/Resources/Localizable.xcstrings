@@ -1,37 +1,250 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {},
-    "%lld items" : {
+    "" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld 個の項目"
+            "value" : ""
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "항목 %lld개"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld elementos"
+            "value" : ""
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld éléments"
+            "value" : ""
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld Elemente"
+            "value" : ""
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
+    "%lld items" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个项目"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個項目"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個項目"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個項目"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個のアイテム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 항목"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld articles"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Artikel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld artículos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld elementi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld itens"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld предметов"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld من العناصر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld öğeler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld items"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld elementów"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld mục"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld รายการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld item"
           }
         }
       }
@@ -80,12 +293,6 @@
             "value" : "100"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "100"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93,6 +300,72 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "100"
@@ -144,12 +417,6 @@
             "value" : "500"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "500"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -157,6 +424,72 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "500"
@@ -208,12 +541,6 @@
             "value" : "1000"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1000"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -221,6 +548,72 @@
           }
         },
         "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "1000"
@@ -263,31 +656,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "すべてのデータはローカルの SwiftData データベースに保存され、どのサーバーにもアップロードされません。"
+            "value" : "すべてのデータは SwiftData データベースにローカルに保存され、どのサーバーにもアップロードされません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "모든 데이터는 로컬 SwiftData 데이터베이스에 저장되며 어떤 서버에도 업로드되지 않습니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los datos se guardan localmente en la base de datos SwiftData y no se suben a ningún servidor."
+            "value" : "모든 데이터는 SwiftData 데이터베이스에 로컬로 저장되며 어떤 서버에도 업로드되지 않습니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toutes les données sont stockées localement dans la base de données SwiftData et ne sont jamais téléversées vers un serveur."
+            "value" : "Toutes les données sont stockées localement dans la base de données SwiftData et ne seront téléchargées sur aucun serveur."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alle Daten werden lokal in der SwiftData-Datenbank gespeichert und nicht auf einen Server hochgeladen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos los datos se almacenan localmente en la base de datos SwiftData y no se cargarán en ningún servidor."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutti i dati vengono archiviati localmente nel database SwiftData e non verranno caricati su nessun server."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos os dados são armazenados localmente no banco de dados SwiftData e não serão carregados em nenhum servidor."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все данные хранятся локально в базе данных SwiftData и не будут загружены на какой-либо сервер."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم تخزين جميع البيانات محليًا في قاعدة بيانات SwiftData ولن يتم تحميلها على أي خادم."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm veriler yerel olarak SwiftData veritabanında saklanır ve herhangi bir sunucuya yüklenmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle gegevens worden lokaal opgeslagen in de SwiftData-database en worden niet naar een server geüpload."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wszystkie dane przechowywane są lokalnie w bazie danych SwiftData i nie będą przesyłane na żaden serwer."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tất cả dữ liệu được lưu trữ cục bộ trong cơ sở dữ liệu SwiftData và sẽ không được tải lên bất kỳ máy chủ nào."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อมูลทั้งหมดจะถูกจัดเก็บไว้ในฐานข้อมูล SwiftData และจะไม่ถูกอัพโหลดไปยังเซิร์ฟเวอร์ใดๆ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semua data disimpan secara lokal di database SwiftData dan tidak akan diunggah ke server mana pun."
           }
         }
       }
@@ -324,11 +777,96 @@
             "value" : "基本操作"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本操作"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 작업"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opérations de base"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grundlegende Operationen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operaciones básicas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operazioni di base"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operações Básicas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные операции"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العمليات الأساسية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel İşlemler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basisbewerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe operacje"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoạt động cơ bản"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การดำเนินงานขั้นพื้นฐาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operasi Dasar"
+          }
+        }
       }
     },
     "Clear" : {
@@ -363,11 +901,96 @@
             "value" : "清除"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリア" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지우기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leeren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリア"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지우기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Effacer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klar"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiaro"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limpar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "واضح"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duidelijk"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jasne"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชัดเจน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jelas"
+          }
+        }
       }
     },
     "Clear All" : {
@@ -402,11 +1025,96 @@
             "value" : "清空全部"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべてクリア" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모두 지우기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar todo" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout effacer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alles leeren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてクリア"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모두 지우기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout effacer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles löschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar todo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancella tutto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limpar tudo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить все"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح الكل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tümünü Temizle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles wissen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyczyść wszystko"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa tất cả"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้างทั้งหมด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus Semua"
+          }
+        }
       }
     },
     "Clear All History" : {
@@ -444,19 +1152,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "履歴をすべて消去"
+            "value" : "すべての履歴をクリア"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "모든 기록 지우기"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Borrar todo el historial"
           }
         },
         "fr" : {
@@ -469,6 +1171,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gesamten Verlauf löschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar todo el historial"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancella tutta la cronologia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limpar todo o histórico"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить всю историю"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح كل التاريخ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm Geçmişi Temizle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wis alle geschiedenis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear All History"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa tất cả lịch sử"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้างประวัติทั้งหมด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus Semua Riwayat"
           }
         }
       }
@@ -508,7 +1276,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "履歴をすべて消去: 保存されたすべての記録を削除します。"
+            "value" : "すべての履歴をクリア: 保存されているすべてのレコードを削除します。"
           }
         },
         "ko" : {
@@ -517,22 +1285,82 @@
             "value" : "모든 기록 지우기: 저장된 모든 기록을 제거합니다."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Borrar todo el historial: elimina todos los registros guardados."
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Effacer tout l'historique : supprime tous les enregistrements stockés."
+            "value" : "Effacer tout l'historique : supprime tous les enregistrements stockés."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gesamten Verlauf löschen: entfernt alle gespeicherten Einträge."
+            "value" : "Gesamten Verlauf löschen: Entfernt alle gespeicherten Datensätze."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar todo el historial: elimina todos los registros almacenados."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancella tutta la cronologia: rimuove tutti i record memorizzati."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limpar todo o histórico: remove todos os registros armazenados."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить всю историю: удаляет все сохраненные записи."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح كل المحفوظات: يزيل كافة السجلات المخزنة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm Geçmişi Temizle: saklanan tüm kayıtları siler."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wis alle geschiedenis: verwijdert alle opgeslagen records."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyczyść całą historię: usuwa wszystkie zapisane rekordy."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear All History: xóa tất cả các bản ghi được lưu trữ."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้างประวัติทั้งหมด: ลบบันทึกที่เก็บไว้ทั้งหมด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus Semua Riwayat: menghapus semua catatan yang disimpan."
           }
         }
       }
@@ -569,11 +1397,96 @@
             "value" : "清除歷史"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "履歴をクリア" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기록 지우기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar historial" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer l'historique" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verlauf löschen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴をクリアする"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 지우기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Effacer l'historique"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlauf löschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar historial"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancella cronologia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limpar histórico"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить историю"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح التاريخ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmişi Temizle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschiedenis wissen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyczyść historię"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa lịch sử"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้างประวัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus Riwayat"
+          }
+        }
       }
     },
     "Click Delete to remove a single record, or Clear History in the toolbar to clear everything." : {
@@ -611,31 +1524,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1 件の記録を削除するには削除をクリックするか、ツールバーの履歴を消去ですべてを消去します。"
+            "value" : "[削除] をクリックして 1 つのレコードを削除するか、ツールバーの [履歴のクリア] をクリックしてすべてをクリアします。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "개별 기록을 제거하려면 삭제를 클릭하거나 도구 막대의 기록 지우기로 모두 지우세요."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Haz clic en Eliminar para quitar un único registro, o en Borrar historial en la barra de herramientas para borrarlo todo."
+            "value" : "단일 기록을 제거하려면 삭제를 클릭하고, 모든 것을 지우려면 도구 모음에서 기록 지우기를 클릭하세요."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cliquez sur Supprimer pour retirer un seul enregistrement, ou sur Effacer l'historique dans la barre d'outils pour tout effacer."
+            "value" : "Cliquez sur Supprimer pour supprimer un seul enregistrement ou sur Effacer l'historique dans la barre d'outils pour tout effacer."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Klicke auf „Löschen“, um einen einzelnen Eintrag zu entfernen, oder auf „Verlauf löschen“ in der Symbolleiste, um alles zu löschen."
+            "value" : "Klicken Sie auf „Löschen“, um einen einzelnen Datensatz zu entfernen, oder auf „Verlauf löschen“ in der Symbolleiste, um alles zu löschen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haga clic en Eliminar para eliminar un solo registro o en Borrar historial en la barra de herramientas para borrar todo."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fai clic su Elimina per rimuovere un singolo record o su Cancella cronologia nella barra degli strumenti per cancellare tutto."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clique em Excluir para remover um único registro ou em Limpar histórico na barra de ferramentas para limpar tudo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите «Удалить», чтобы удалить одну запись, или «Очистить историю» на панели инструментов, чтобы очистить все."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر فوق \"حذف\" لإزالة سجل واحد، أو انقر فوق \"مسح السجل\" في شريط الأدوات لمسح كل شيء."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tek bir kaydı kaldırmak için Sil'i veya her şeyi temizlemek için araç çubuğunda Geçmişi Temizle'yi tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik op Verwijderen om één record te verwijderen, of op Geschiedenis wissen in de werkbalk om alles te wissen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknij Usuń, aby usunąć pojedynczy rekord, lub Wyczyść historię na pasku narzędzi, aby wyczyścić wszystko."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấp vào Xóa để xóa một bản ghi hoặc Xóa lịch sử trên thanh công cụ để xóa mọi thứ."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิก ลบ เพื่อลบบันทึกเดียว หรือล้างประวัติในแถบเครื่องมือเพื่อล้างทุกอย่าง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik Hapus untuk menghapus satu catatan, atau Hapus Riwayat di toolbar untuk menghapus semuanya."
           }
         }
       }
@@ -684,12 +1657,6 @@
             "value" : "클립보드"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Portapapeles"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -700,6 +1667,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zwischenablage"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "portapapeles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appunti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Área de transferência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Буфер обмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحافظة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pano"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klembord"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schowek"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bảng nhớ tạm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิปบอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "papan klip"
           }
         }
       }
@@ -748,12 +1781,6 @@
             "value" : "클립보드 기록 관리자."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gestor del historial del portapapeles."
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -763,7 +1790,73 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verwaltung des Zwischenablageverlaufs."
+            "value" : "Manager für den Verlauf der Zwischenablage."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administrador de historial del portapapeles."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestore della cronologia degli appunti."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenciador de histórico da área de transferência."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Менеджер истории буфера обмена."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مدير تاريخ الحافظة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pano geçmişi yöneticisi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beheerder van klembordgeschiedenis."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menedżer historii schowka."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình quản lý lịch sử clipboard."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้จัดการประวัติคลิปบอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manajer riwayat papan klip."
           }
         }
       }
@@ -812,12 +1905,6 @@
             "value" : "클립보드 관리자"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gestor del portapapeles"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -828,6 +1915,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zwischenablage-Manager"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administrador del portapapeles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestore degli appunti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenciador de área de transferência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Менеджер буфера обмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مدير الحافظة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pano Yöneticisi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klembordbeheerder"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menedżer schowka"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình quản lý bảng nhớ tạm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้จัดการคลิปบอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manajer Papan Klip"
           }
         }
       }
@@ -864,11 +2017,96 @@
             "value" : "複製"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コピー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "복사" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kopieren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "복사"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopie"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копировать"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopyala"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiuj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sao chép"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salin"
+          }
+        }
       }
     },
     "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically." : {
@@ -906,31 +2144,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mac で何かをコピーすると、監視が有効な間は自動的にリストに記録されます。"
+            "value" : "Mac 上のあらゆるものをコピーします。モニタリングが有効になっている間は、自動的にリストに記録されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mac에서 무엇이든 복사하면 모니터링이 활성화된 동안 자동으로 목록에 기록됩니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia cualquier cosa en tu Mac; con la supervisión activada, se registra automáticamente en la lista."
+            "value" : "Mac에 있는 모든 것을 복사하세요. 모니터링이 활성화된 동안에는 자동으로 목록에 기록됩니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copiez n'importe quoi sur votre Mac ; tant que la surveillance est activée, l'élément est enregistré automatiquement dans la liste."
+            "value" : "Copiez n'importe quoi sur votre Mac ; lorsque la surveillance est activée, elle est automatiquement enregistrée dans la liste."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kopiere alles auf deinem Mac; solange die Überwachung aktiviert ist, wird es automatisch in der Liste aufgezeichnet."
+            "value" : "Kopieren Sie alles auf Ihren Mac. Während die Überwachung aktiviert ist, wird sie automatisch in der Liste aufgezeichnet."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie cualquier cosa en su Mac; mientras el monitoreo está habilitado, se registra en la lista automáticamente."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia qualsiasi cosa sul tuo Mac; mentre il monitoraggio è abilitato, viene registrato automaticamente nell'elenco."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie qualquer coisa no seu Mac; enquanto o monitoramento estiver habilitado, ele será registrado na lista automaticamente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопируйте что-нибудь на свой Mac; пока мониторинг включен, он записывается в список автоматически."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انسخ أي شيء على جهاز Mac الخاص بك؛ أثناء تمكين المراقبة، يتم تسجيلها في القائمة تلقائيًا."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac'inizdeki herhangi bir şeyi kopyalayın; izleme etkinleştirildiğinde listeye otomatik olarak kaydedilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieer alles op uw Mac; terwijl monitoring is ingeschakeld, wordt deze automatisch in de lijst opgenomen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skopiuj wszystko na komputerze Mac; gdy monitorowanie jest włączone, jest ono automatycznie rejestrowane na liście."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sao chép mọi thứ trên máy Mac của bạn; trong khi chức năng giám sát được bật, nó sẽ tự động được ghi vào danh sách."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกอะไรก็ได้บน Mac ของคุณ ขณะที่เปิดใช้งานการตรวจสอบ ระบบจะบันทึกลงในรายการโดยอัตโนมัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salin apa pun di Mac Anda; saat pemantauan diaktifkan, pemantauan dicatat dalam daftar secara otomatis."
           }
         }
       }
@@ -979,12 +2277,6 @@
             "value" : "데이터"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Datos"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -995,6 +2287,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Daten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dados"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Данные"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البيانات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veri"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gegevens"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dane"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dữ liệu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อมูล"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data"
           }
         }
       }
@@ -1031,11 +2389,96 @@
             "value" : "刪除"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "삭제"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijderen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus"
+          }
+        }
       }
     },
     "Enable Clipboard Monitoring" : {
@@ -1073,7 +2516,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "クリップボード監視を有効化"
+            "value" : "クリップボード監視を有効にする"
           }
         },
         "ko" : {
@@ -1082,22 +2525,82 @@
             "value" : "클립보드 모니터링 활성화"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activar supervisión del portapapeles"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activer la surveillance du presse-papiers"
+            "value" : "Activer la surveillance du Presse-papiers"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zwischenablage-Überwachung aktivieren"
+            "value" : "Aktivieren Sie die Überwachung der Zwischenablage"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilitar la supervisión del portapapeles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilita il monitoraggio degli appunti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilitar monitoramento da área de transferência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включить мониторинг буфера обмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمكين مراقبة الحافظة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pano İzlemeyi Etkinleştir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klembordbewaking inschakelen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włącz monitorowanie schowka"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật giám sát bảng nhớ tạm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดใช้งานการตรวจสอบคลิปบอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktifkan Pemantauan Papan Klip"
           }
         }
       }
@@ -1137,31 +2640,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "クリップボード監視を有効化: 自動記録のオン/オフを切り替えます。"
+            "value" : "クリップボード監視を有効にする: 自動録画をオンまたはオフにします。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "클립보드 모니터링 활성화: 자동 기록을 켜거나 끕니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activar supervisión del portapapeles: activa o desactiva el registro automático."
+            "value" : "클립보드 모니터링 활성화: 자동 녹음을 켜거나 끕니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activer la surveillance du presse-papiers : active ou désactive l'enregistrement automatique."
+            "value" : "Activer la surveillance du presse-papiers : active ou désactive l'enregistrement automatique."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zwischenablage-Überwachung aktivieren: schaltet die automatische Aufzeichnung ein oder aus."
+            "value" : "Zwischenablageüberwachung aktivieren: Schaltet die automatische Aufzeichnung ein oder aus."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilitar monitoreo del portapapeles: activa o desactiva la grabación automática."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilita monitoraggio degli appunti: attiva o disattiva la registrazione automatica."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ativar monitoramento da área de transferência: ativa ou desativa a gravação automática."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включить мониторинг буфера обмена: включает или выключает автоматическую запись."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمكين مراقبة الحافظة: تشغيل التسجيل التلقائي أو إيقاف تشغيله."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pano İzlemeyi Etkinleştir: otomatik kaydı açar veya kapatır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klembordbewaking inschakelen: schakelt automatische opname in of uit."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włącz monitorowanie schowka: włącza lub wyłącza automatyczne nagrywanie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật giám sát bảng nhớ tạm: bật hoặc tắt tính năng ghi tự động."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดใช้งานการตรวจสอบคลิปบอร์ด: เปิดหรือปิดการบันทึกอัตโนมัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktifkan Pemantauan Papan Klip: mengaktifkan atau menonaktifkan perekaman otomatis."
           }
         }
       }
@@ -1198,11 +2761,96 @@
             "value" : "圖 1 介面說明"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図 1: インターフェイスのレイアウト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그림 1: 인터페이스 레이아웃"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figure 1 : Disposition de l'interface"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbildung 1: Schnittstellenlayout"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: Diseño de la interfaz"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: layout dell'interfaccia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: Layout da interface"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рисунок 1: Схема интерфейса"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشكل 1: تخطيط الواجهة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şekil 1: Arayüz düzeni"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figuur 1: Interface-indeling"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rysunek 1: Układ interfejsu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hình 1: Bố cục giao diện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปที่ 1: รูปแบบอินเทอร์เฟซ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gambar 1: Tata letak antarmuka"
+          }
+        }
       }
     },
     "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want." : {
@@ -1240,31 +2888,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "必要な項目を見つけてコピーをクリックするとクリップボードに戻ります。その後、任意の場所に貼り付けてください。"
+            "value" : "必要な項目を見つけて「コピー」をクリックしてクリップボードに戻し、任意の場所に貼り付けます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "필요한 항목을 찾아 복사를 클릭하여 클립보드에 다시 올린 다음 원하는 곳에 붙여 넣으세요."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Encuentra el elemento que necesitas y haz clic en Copiar para devolverlo al portapapeles; luego pégalo donde quieras."
+            "value" : "필요한 항목을 찾아 복사를 클릭하여 다시 클립보드에 넣은 다음 원하는 위치에 붙여넣으세요."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trouvez l'élément voulu et cliquez sur Copier pour le remettre dans le presse-papiers, puis collez-le où vous voulez."
+            "value" : "Recherchez l'élément dont vous avez besoin et cliquez sur Copier pour le remettre dans le presse-papiers, puis collez-le où vous le souhaitez."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Finde das gewünschte Element und klicke auf „Kopieren“, um es zurück in die Zwischenablage zu legen, und füge es dann an der gewünschten Stelle ein."
+            "value" : "Suchen Sie das benötigte Element und klicken Sie auf „Kopieren“, um es wieder in die Zwischenablage zu kopieren. Fügen Sie es dann an der gewünschten Stelle ein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busque el elemento que necesita y haga clic en Copiar para volver a colocarlo en el portapapeles y luego péguelo donde desee."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trova l'elemento che ti serve e fai clic su Copia per rimetterlo negli appunti, quindi incollalo dove desideri."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encontre o item que você precisa e clique em Copiar para colocá-lo de volta na área de transferência e cole-o onde desejar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найдите нужный элемент и нажмите «Копировать», чтобы вернуть его в буфер обмена, а затем вставьте его в нужное место."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابحث عن العنصر الذي تحتاجه وانقر فوق \"نسخ\" لوضعه مرة أخرى في الحافظة، ثم قم بلصقه في المكان الذي تريده."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İhtiyacınız olan öğeyi bulun ve panoya geri koymak için Kopyala'yı tıklayın, ardından istediğiniz yere yapıştırın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoek het item dat u nodig heeft en klik op Kopiëren om het terug op het klembord te plaatsen en plak het vervolgens waar u maar wilt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Znajdź potrzebny element i kliknij Kopiuj, aby umieścić go z powrotem w schowku, a następnie wklej go w dowolnym miejscu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm mục bạn cần và nhấp vào Sao chép để đặt lại vào khay nhớ tạm, sau đó dán vào nơi bạn muốn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ค้นหารายการที่คุณต้องการแล้วคลิกคัดลอกเพื่อวางกลับบนคลิปบอร์ด จากนั้นวางในตำแหน่งที่คุณต้องการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temukan item yang Anda butuhkan dan klik Salin untuk mengembalikannya ke clipboard, lalu tempelkan di tempat yang Anda inginkan."
           }
         }
       }
@@ -1301,11 +3009,96 @@
             "value" : "一般"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一般" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "General" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Général" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Allgemein" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一般"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일반"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Général"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemein"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "generales"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geral"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Общий"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عام"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algemeen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generał"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "chung"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทั่วไป"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umum"
+          }
+        }
       }
     },
     "History is stored only on this device and is never uploaded." : {
@@ -1349,25 +3142,85 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "기록은 이 기기에만 저장되며 절대 업로드되지 않습니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El historial se guarda solo en este dispositivo y nunca se sube."
+            "value" : "기록은 이 기기에만 저장되며 업로드되지 않습니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'historique est stocké uniquement sur cet appareil et n'est jamais téléversé."
+            "value" : "L'historique est stocké uniquement sur cet appareil et n'est jamais téléchargé."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Der Verlauf wird nur auf diesem Gerät gespeichert und nie hochgeladen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El historial se almacena únicamente en este dispositivo y nunca se carga."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La cronologia viene archiviata solo su questo dispositivo e non viene mai caricata."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O histórico é armazenado apenas neste dispositivo e nunca é carregado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "История хранится только на этом устройстве и никогда не загружается."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم تخزين السجل على هذا الجهاز فقط ولا يتم تحميله مطلقًا."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş yalnızca bu cihazda saklanır ve hiçbir zaman yüklenmez."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De geschiedenis wordt alleen op dit apparaat opgeslagen en nooit geüpload."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Historia jest przechowywana tylko na tym urządzeniu i nigdy nie jest przesyłana."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lịch sử chỉ được lưu trữ trên thiết bị này và không bao giờ được tải lên."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ประวัติจะถูกจัดเก็บไว้ในอุปกรณ์นี้เท่านั้นและจะไม่มีการอัปโหลด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riwayat hanya disimpan di perangkat ini dan tidak pernah diunggah."
           }
         }
       }
@@ -1407,31 +3260,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "履歴リスト"
+            "value" : "履歴一覧"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "기록 목록"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lista del historial"
+            "value" : "역사 목록"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liste de l'historique"
+            "value" : "Liste historique"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verlaufsliste"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lista de historia"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elenco della cronologia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de histórico"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список истории"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قائمة التاريخ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş listesi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschiedenis lijst"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista historii"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danh sách lịch sử"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายการประวัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daftar sejarah"
           }
         }
       }
@@ -1471,31 +3384,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "履歴リスト: コピーした項目を新しい順に表示します。記録がない場合は、クリップボードの記録がありませんと表示します。"
+            "value" : "履歴リスト: コピーされたアイテムが最新のものから順に表示されます。レコードがない場合は、「クリップボード レコードがありません」と表示されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "기록 목록: 복사한 항목을 최신 순으로 표시합니다. 기록이 없으면 클립보드 기록이 없습니다라고 표시합니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lista del historial: muestra los elementos copiados, del más reciente al más antiguo. Cuando no hay registros, muestra No hay registros del portapapeles."
+            "value" : "기록 목록: 복사된 항목을 최신 항목부터 표시합니다. 기록이 없으면 클립보드 기록 없음으로 표시됩니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liste de l'historique : affiche les éléments copiés, du plus récent au plus ancien. Sans enregistrement, elle affiche Aucun enregistrement du presse-papiers."
+            "value" : "Liste d'historique : affiche les éléments copiés, en commençant par les plus récents. Lorsqu'il n'y a aucun enregistrement, l'écran affiche Aucun enregistrement dans le presse-papiers."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verlaufsliste: zeigt kopierte Elemente, neueste zuerst. Ohne Einträge wird „Keine Zwischenablage-Einträge“ angezeigt."
+            "value" : "Verlaufsliste: Zeigt kopierte Elemente an, neueste zuerst. Wenn keine Datensätze vorhanden sind, wird „Keine Zwischenablagedatensätze“ angezeigt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de historial: muestra los elementos copiados, los más nuevos primero. Cuando no hay registros, muestra No hay registros del portapapeles."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elenco cronologia: mostra gli elementi copiati, iniziando dal più recente. Quando non sono presenti record, viene visualizzato Nessun record negli appunti."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de histórico: mostra os itens copiados, os mais recentes primeiro. Quando não há registros, mostra Nenhum registro na área de transferência."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Список истории: показывает скопированные элементы, сначала самые новые. Если записей нет, отображается сообщение «Нет записей в буфере обмена»."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قائمة المحفوظات: تعرض العناصر المنسوخة، الأحدث أولاً. عندما لا تكون هناك سجلات، فإنه يظهر لا توجد سجلات للحافظة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş listesi: kopyalanan öğeleri en yenisi önde olacak şekilde gösterir. Hiçbir kayıt olmadığında, Pano kaydı yok gösterilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschiedenislijst: toont gekopieerde items, de nieuwste eerst. Als er geen records zijn, wordt Geen klembordrecords weergegeven."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista historii: pokazuje skopiowane elementy, najnowsze jako pierwsze. Jeśli nie ma żadnych rekordów, wyświetlana jest informacja Brak rekordów w schowku."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danh sách lịch sử: hiển thị các mục được sao chép, mới nhất trước. Khi không có bản ghi, nó hiển thị Không có bản ghi clipboard."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายการประวัติ: แสดงรายการที่คัดลอก ใหม่ล่าสุดก่อน เมื่อไม่มีเรกคอร์ด ก็แสดงว่าไม่มีเรกคอร์ดคลิปบอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daftar riwayat: menampilkan item yang disalin, yang terbaru terlebih dahulu. Jika tidak ada catatan, ini menunjukkan Tidak ada catatan papan klip."
           }
         }
       }
@@ -1544,12 +3517,6 @@
             "value" : "기록 크기"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamaño del historial"
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1560,6 +3527,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verlaufsgröße"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño del historial"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dimensione della storia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamanho do histórico"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Размер истории"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حجم التاريخ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş Boyutu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschiedenis Grootte"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozmiar historii"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kích thước lịch sử"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขนาดประวัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukuran Riwayat"
           }
         }
       }
@@ -1599,31 +3632,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "履歴サイズ: 保持する項目数を制限します — 100、500、1000、または無制限。"
+            "value" : "履歴サイズ: 保持するアイテムの数を 100、500、1000、または無制限に制限します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "기록 크기: 보관할 항목 수를 제한합니다 — 100, 500, 1000 또는 무제한."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamaño del historial: limita cuántos elementos se conservan: 100, 500, 1000 o Ilimitado."
+            "value" : "기록 크기: 보관되는 항목 수를 100, 500, 1000 또는 무제한으로 제한합니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Taille de l'historique : limite le nombre d'éléments conservés — 100, 500, 1000 ou Illimité."
+            "value" : "Taille de l'historique : limite le nombre d'éléments conservés : 100, 500, 1 000 ou illimité."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verlaufsgröße: begrenzt die Anzahl der aufbewahrten Elemente – 100, 500, 1000 oder Unbegrenzt."
+            "value" : "Verlaufsgröße: Begrenzt, wie viele Elemente aufbewahrt werden – 100, 500, 1000 oder unbegrenzt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño del historial: limita la cantidad de elementos que se conservan: 100, 500, 1000 o ilimitado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dimensione cronologia: limita il numero di elementi conservati: 100, 500, 1000 o Illimitato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamanho do histórico: limita quantos itens são mantidos — 100, 500, 1000 ou Ilimitado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Размер истории: ограничивает количество сохраняемых элементов — 100, 500, 1000 или неограниченно."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حجم السجل: يحدد عدد العناصر التي يتم الاحتفاظ بها — 100، أو 500، أو 1000، أو غير محدود."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçmiş Boyutu: kaç öğenin tutulacağını sınırlar - 100, 500, 1000 veya Sınırsız."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschiedenisgrootte: beperkt het aantal items dat wordt bewaard: 100, 500, 1000 of onbeperkt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rozmiar historii: ogranicza liczbę przechowywanych elementów — 100, 500, 1000 lub bez ograniczeń."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kích thước lịch sử: giới hạn số lượng mục được lưu giữ - 100, 500, 1000 hoặc Không giới hạn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขนาดประวัติ: จำกัดจำนวนรายการที่จะเก็บไว้ — 100, 500, 1,000 หรือไม่จำกัด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukuran Riwayat: membatasi jumlah item yang disimpan — 100, 500, 1000, atau Tidak Terbatas."
           }
         }
       }
@@ -1660,11 +3753,96 @@
             "value" : "介面說明"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インターフェース"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인터페이스"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnittstelle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaz"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaccia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интерфейс"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "واجهة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arayüz"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfejs"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giao diện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อินเทอร์เฟซ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antarmuka"
+          }
+        }
       }
     },
     "Item actions" : {
@@ -1702,31 +3880,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "項目の操作"
+            "value" : "アイテムアクション"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "항목 작업"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Acciones del elemento"
+            "value" : "아이템 액션"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Actions de l'élément"
+            "value" : "Actions sur les éléments"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elementaktionen"
+            "value" : "Artikelaktionen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acciones de elementos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azioni dell'oggetto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ações de itens"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Действия с объектом"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إجراءات العنصر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öğe eylemleri"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artikelacties"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Działania elementu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hành động mục"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การกระทำของรายการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tindakan barang"
           }
         }
       }
@@ -1766,31 +4004,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "項目の操作: 各項目にコピーと削除のボタンがあります。"
+            "value" : "アイテムのアクション: 各アイテムには [コピー] ボタンと [削除] ボタンがあります。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "항목 작업: 각 항목에 복사 및 삭제 버튼이 있습니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Acciones del elemento: cada elemento ofrece botones Copiar y Eliminar."
+            "value" : "항목 작업: 각 항목에는 복사 및 삭제 버튼이 제공됩니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Actions de l'élément : chaque élément propose les boutons Copier et Supprimer."
+            "value" : "Actions des éléments : chaque élément fournit des boutons Copier et Supprimer."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elementaktionen: Jedes Element bietet die Schaltflächen „Kopieren“ und „Löschen“."
+            "value" : "Elementaktionen: Jedes Element verfügt über Schaltflächen zum Kopieren und Löschen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acciones de elementos: cada elemento proporciona botones Copiar y Eliminar."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azioni elemento: ogni elemento fornisce i pulsanti Copia ed Elimina."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ações de item: cada item fornece botões Copiar e Excluir."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Действия с элементами: для каждого элемента предусмотрены кнопки «Копировать» и «Удалить»."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إجراءات العنصر: يوفر كل عنصر زري النسخ والحذف."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öğe eylemleri: her öğede Kopyala ve Sil düğmeleri bulunur."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Itemacties: elk item heeft knoppen voor kopiëren en verwijderen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Działania na elementach: każdy element zawiera przyciski Kopiuj i Usuń."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hành động của mục: mỗi mục cung cấp các nút Sao chép và Xóa."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การทำงานของรายการ: แต่ละรายการจะมีปุ่มคัดลอกและลบ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tindakan item: setiap item menyediakan tombol Salin dan Hapus."
           }
         }
       }
@@ -1830,31 +4128,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このデバイスでローカルにクリップボード履歴を監視します。"
+            "value" : "このデバイス上でローカルにクリップボード履歴を監視します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 기기에서 로컬로 클립보드 기록을 모니터링합니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Supervisa el historial del portapapeles localmente en este dispositivo."
+            "value" : "이 장치에서 로컬로 클립보드 기록을 모니터링하세요."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Surveillez l'historique du presse-papiers localement sur cet appareil."
+            "value" : "Surveillez l’historique du presse-papiers localement sur cet appareil."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Überwacht den Zwischenablageverlauf lokal auf diesem Gerät."
+            "value" : "Überwachen Sie den Verlauf der Zwischenablage lokal auf diesem Gerät."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supervise el historial del portapapeles localmente en este dispositivo."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitora la cronologia degli appunti localmente su questo dispositivo."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitore o histórico da área de transferência localmente neste dispositivo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отслеживайте историю буфера обмена локально на этом устройстве."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مراقبة سجل الحافظة محليا على هذا الجهاز."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu cihazda pano geçmişini yerel olarak izleyin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controleer de klembordgeschiedenis lokaal op dit apparaat."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitoruj historię schowka lokalnie na tym urządzeniu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theo dõi lịch sử clipboard cục bộ trên thiết bị này."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจสอบประวัติคลิปบอร์ดภายในอุปกรณ์นี้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pantau riwayat papan klip secara lokal di perangkat ini."
           }
         }
       }
@@ -1894,31 +4252,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "クリップボードの記録がありません"
+            "value" : "クリップボードに記録がありません"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "클립보드 기록이 없습니다"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No hay registros del portapapeles"
+            "value" : "클립보드 기록 없음"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aucun enregistrement du presse-papiers"
+            "value" : "Aucun enregistrement dans le presse-papiers"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keine Zwischenablage-Einträge"
+            "value" : "Keine Einträge in der Zwischenablage"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin registros del portapapeles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun record negli appunti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenhum registro da área de transferência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет записей в буфере обмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد سجلات الحافظة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pano kaydı yok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen klembordrecords"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak zapisów w schowku"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không có bản ghi clipboard"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีบันทึกคลิปบอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak ada catatan papan klip"
           }
         }
       }
@@ -1955,11 +4373,96 @@
             "value" : "注意事項"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "注意事項"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메모"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remarques"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notizen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Примечания"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opmerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notatki"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ghi chú"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หมายเหตุ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catatan"
+          }
+        }
       }
     },
     "Open the Clipboard tab in the sidebar." : {
@@ -1997,19 +4500,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "サイドバーのクリップボードタブを開きます。"
+            "value" : "サイドバーの「クリップボード」タブを開きます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "사이드바의 클립보드 탭을 엽니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abre la pestaña Portapapeles en la barra lateral."
+            "value" : "사이드바에서 클립보드 탭을 엽니다."
           }
         },
         "fr" : {
@@ -2021,7 +4518,73 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öffne den Tab „Zwischenablage“ in der Seitenleiste."
+            "value" : "Öffnen Sie die Registerkarte „Zwischenablage“ in der Seitenleiste."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra la pestaña Portapapeles en la barra lateral."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri la scheda Appunti nella barra laterale."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra a guia Área de transferência na barra lateral."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откройте вкладку «Буфер обмена» на боковой панели."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح علامة التبويب \"الحافظة\" في الشريط الجانبي."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kenar çubuğundaki Pano sekmesini açın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open het tabblad Klembord in de zijbalk."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz kartę Schowek na pasku bocznym."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở tab Clipboard trong thanh bên."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแถบคลิปบอร์ดในแถบด้านข้าง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka tab Clipboard di sidebar."
           }
         }
       }
@@ -2058,11 +4621,96 @@
             "value" : "概述"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概要"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersicht"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descripción general"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panoramica"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visão geral"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обзор"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نظرة عامة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel Bakış"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overzicht"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przegląd"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng quan"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพรวม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikhtisar"
+          }
+        }
       }
     },
     "Pin" : {
@@ -2097,11 +4745,96 @@
             "value" : "固定"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピン留め" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "고정" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Fijar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Épingler" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Anheften" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핀"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Épingle"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pin"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alfiler"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perno"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fixar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пин-код"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دبوس"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sabitle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vastzetten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przypnij"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ghim"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sematkan"
+          }
+        }
       }
     },
     "Search clipboard history..." : {
@@ -2149,12 +4882,6 @@
             "value" : "클립보드 기록 검색..."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buscar en el historial del portapapeles..."
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2164,7 +4891,73 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zwischenablageverlauf durchsuchen..."
+            "value" : "Verlauf der Zwischenablage durchsuchen..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar en el historial del portapapeles..."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca nella cronologia degli appunti..."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pesquisar histórico da área de transferência..."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поиск в истории буфера обмена..."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البحث في سجل الحافظة..."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pano geçmişini ara..."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klembordgeschiedenis doorzoeken..."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przeszukaj historię schowka..."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm kiếm lịch sử clipboard..."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ค้นหาประวัติคลิปบอร์ด..."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telusuri riwayat papan klip..."
           }
         }
       }
@@ -2201,11 +4994,96 @@
             "value" : "設定說明"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "설정" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impostazioni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurações"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإعدادات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instellingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ustawienia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cài đặt"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การตั้งค่า"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengaturan"
+          }
+        }
       }
     },
     "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content." : {
@@ -2243,31 +5121,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このマニュアルではクリップボードマネージャーのインターフェースと基本操作を説明します。コピーした内容を記録し、以前のクリップボード内容を閲覧・再利用できます。"
+            "value" : "このマニュアルでは、クリップボード マネージャーのインターフェイスと基本操作について説明します。クリップボード マネージャーでは、コピー内容が記録され、以前のクリップボード コンテンツを参照して再利用できます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 설명서에서는 클립보드 관리자의 인터페이스와 기본 작업을 설명합니다. 복사한 내용을 기록하고 이전 클립보드 콘텐츠를 둘러보고 재사용할 수 있습니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Este manual cubre la interfaz y las operaciones básicas del Gestor del portapapeles: registra lo que copias y te permite explorar y reutilizar contenido anterior del portapapeles."
+            "value" : "이 설명서는 클립보드 관리자의 인터페이스와 기본 작업을 다룹니다. 복사한 내용을 기록하고 이전 클립보드 내용을 찾아보고 재사용할 수 있습니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce manuel couvre l'interface et les opérations de base du Gestionnaire du presse-papiers : il enregistre ce que vous copiez et vous permet de parcourir et de réutiliser le contenu précédent."
+            "value" : "Ce manuel couvre l'interface et les opérations de base du Clipboard Manager : il enregistre ce que vous copiez et vous permet de parcourir et de réutiliser le contenu précédent du presse-papiers."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Zwischenablage-Managers: Er zeichnet auf, was du kopierst, und lässt dich frühere Inhalte durchsuchen und wiederverwenden."
+            "value" : "In diesem Handbuch werden die Benutzeroberfläche und die Grundfunktionen des Zwischenablage-Managers behandelt: Er zeichnet auf, was Sie kopieren, und ermöglicht Ihnen das Durchsuchen und Wiederverwenden früherer Zwischenablageinhalte."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Administrador del portapapeles: registra lo que copia y le permite explorar y reutilizar el contenido anterior del portapapeles."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo manuale copre l'interfaccia e le operazioni di base di Gestione Appunti: registra ciò che copi e ti consente di sfogliare e riutilizzare il contenuto precedente degli appunti."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cobre a interface e as operações básicas do Gerenciador da área de transferência: ele registra o que você copia e permite navegar e reutilizar o conteúdo anterior da área de transferência."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В этом руководстве описываются интерфейс и основные операции диспетчера буфера обмена: он записывает то, что вы копируете, и позволяет просматривать и повторно использовать предыдущее содержимое буфера обмена."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يغطي هذا الدليل الواجهة والعمليات الأساسية لمدير الحافظة: فهو يسجل ما تنسخه ويتيح لك تصفح محتوى الحافظة السابق وإعادة استخدامه."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu kılavuz, Pano Yöneticisinin arayüzünü ve temel işlemlerini kapsar: kopyaladığınız şeyleri kaydeder ve önceki pano içeriğine göz atmanızı ve yeniden kullanmanızı sağlar."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze handleiding behandelt de interface en basisbewerkingen van Klembordbeheer: het registreert wat u kopieert en laat u door eerdere klembordinhoud bladeren en deze opnieuw gebruiken."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera Schowka: rejestruje to, co kopiujesz oraz umożliwia przeglądanie i ponowne wykorzystanie poprzedniej zawartości schowka."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn này bao gồm giao diện và các thao tác cơ bản của Trình quản lý Clipboard: nó ghi lại những gì bạn sao chép và cho phép bạn duyệt và sử dụng lại nội dung clipboard trước đó."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือนี้ครอบคลุมถึงอินเทอร์เฟซและการทำงานพื้นฐานของ Clipboard Manager: โดยจะบันทึกสิ่งที่คุณคัดลอก และช่วยให้คุณสามารถเรียกดูและนำเนื้อหาคลิปบอร์ดก่อนหน้ากลับมาใช้ใหม่ได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan ini mencakup antarmuka dan pengoperasian dasar Manajer Clipboard: manual ini mencatat apa yang Anda salin dan memungkinkan Anda menelusuri dan menggunakan kembali konten clipboard sebelumnya."
           }
         }
       }
@@ -2304,11 +5242,96 @@
             "value" : "工具列"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ツールバー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "도구 막대" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra de herramientas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre d'outils" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Werkzeugleiste" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "툴바"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'outils"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbolleiste"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de herramientas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra degli strumenti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de ferramentas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Панель инструментов"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شريط الأدوات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Araç Çubuğu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkbalk"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasek narzędzi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thanh công cụ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แถบเครื่องมือ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilah Alat"
+          }
+        }
       }
     },
     "Toolbar: the Clear History button removes all records at once." : {
@@ -2346,31 +5369,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ツールバー: 履歴を消去ボタンですべての記録を一度に削除します。"
+            "value" : "ツールバー: [履歴をクリア] ボタンを使用すると、すべてのレコードが一度に削除されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "도구 막대: 기록 지우기 버튼으로 모든 기록을 한 번에 제거합니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Barra de herramientas: el botón Borrar historial elimina todos los registros de una vez."
+            "value" : "도구 모음: 기록 지우기 버튼은 모든 기록을 한 번에 제거합니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Barre d'outils : le bouton Effacer l'historique supprime tous les enregistrements en une fois."
+            "value" : "Barre d'outils : le bouton Effacer l'historique supprime tous les enregistrements en même temps."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Symbolleiste: Die Schaltfläche „Verlauf löschen“ entfernt alle Einträge auf einmal."
+            "value" : "Symbolleiste: Mit der Schaltfläche „Verlauf löschen“ werden alle Datensätze auf einmal entfernt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de herramientas: el botón Borrar historial elimina todos los registros a la vez."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra degli strumenti: il pulsante Cancella cronologia rimuove tutti i record contemporaneamente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de ferramentas: o botão Limpar histórico remove todos os registros de uma vez."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Панель инструментов: кнопка «Очистить историю» удаляет все записи сразу."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شريط الأدوات: يقوم زر مسح السجل بإزالة كافة السجلات مرة واحدة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Araç Çubuğu: Geçmişi Temizle düğmesi tüm kayıtları bir kerede kaldırır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkbalk: de knop Geschiedenis wissen verwijdert alle records in één keer."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasek narzędzi: przycisk Wyczyść historię usuwa wszystkie rekordy na raz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thanh công cụ: nút Xóa lịch sử sẽ xóa tất cả các bản ghi cùng một lúc."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แถบเครื่องมือ: ปุ่มล้างประวัติจะลบบันทึกทั้งหมดในครั้งเดียว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toolbar: tombol Hapus Riwayat menghapus semua catatan sekaligus."
           }
         }
       }
@@ -2407,11 +5490,96 @@
             "value" : "無限制"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "無制限" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "무제한" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ilimitado" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Illimité" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unbegrenzt" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無制限"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무제한"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Illimité"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbegrenzt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilimitado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Illimitato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilimitado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Безлимитный"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير محدود"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sınırsız"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onbeperkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieograniczony"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không giới hạn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่จำกัด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak terbatas"
+          }
+        }
       }
     },
     "Unpin" : {
@@ -2446,11 +5614,96 @@
             "value" : "取消固定"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピン留めを解除" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "고정 해제" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Dejar de fijar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Désépingler" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lösen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "固定を解除する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고정 해제"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désépingler"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desanclar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sblocca"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liberar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открепить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة التثبيت"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sabitlemeyi kaldır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Losmaken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odepnij"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bỏ ghim"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกปักหมุด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lepas sematan"
+          }
+        }
       }
     },
     "User Manual" : {
@@ -2485,11 +5738,96 @@
             "value" : "使用手冊"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザーマニュアル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용설명서"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuel d'utilisation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerhandbuch"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual de usuario"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuale dell'utente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual do usuário"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Руководство пользователя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دليل المستخدم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanım Kılavuzu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruikershandleiding"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrukcja obsługi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn sử dụng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือการใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan Pengguna"
+          }
+        }
       }
     }
   },

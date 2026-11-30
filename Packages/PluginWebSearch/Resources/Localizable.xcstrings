@@ -1,134 +1,254 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Search the web for real-time information. Use this tool to find current information, news, or specific data from the internet. Note: This tool is often required to be used alongside web_fetch or web_extractor by certain AI models (e.g., Qwen).": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Search the web for real-time information. Use this tool to find current information, news, or specific data from the internet. Note: This tool is often required to be used alongside web_fetch or web_extractor by certain AI models (e.g., Qwen)."
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Search the web for real-time information. Use this tool to find current information, news, or specific data from the internet. Note: This tool is often required to be used alongside web_fetch or web_extractor by certain AI models (e.g., Qwen)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search the web for real-time information. Use this tool to find current information, news, or specific data from the internet. Note: This tool is often required to be used alongside web_fetch or web_extractor by certain AI models (e.g., Qwen)."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "リアルタイム情報を Web で検索します。このツールを使用して、インターネットから最新情報、ニュース、特定のデータを検索します。注: 一部の AI モデル（Qwen など）では、このツールを web_fetch や web_extractor と併用する必要があることがよくあります。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウェブでリアルタイムの情報を検索します。このツールを使用して、インターネットから最新の情報、ニュース、または特定のデータを検索します。注: このツールは、多くの場合、特定の AI モデル (Qwen など) で web_fetch または web_extractor と一緒に使用する必要があります。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "실시간 정보를 웹에서 검색합니다. 이 도구를 사용하여 인터넷에서 최신 정보, 뉴스 또는 특정 데이터를 찾습니다. 참고: 일부 AI 모델(예: Qwen)에서는 이 도구를 web_fetch 또는 web_extractor와 함께 사용해야 하는 경우가 많습니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실시간 정보를 웹에서 검색해 보세요. 이 도구를 사용하여 인터넷에서 최신 정보, 뉴스 또는 특정 데이터를 찾으세요. 참고: 이 도구는 특정 AI 모델(예: Qwen)에서 web_fetch 또는 web_extractor와 함께 사용해야 하는 경우가 많습니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Busca información en tiempo real en la web. Usa esta herramienta para encontrar información actual, noticias o datos específicos de internet. Nota: algunos modelos de IA (p. ej., Qwen) suelen requerir usar esta herramienta junto con web_fetch o web_extractor."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherchez sur le Web des informations en temps réel. Utilisez cet outil pour rechercher des informations actuelles, des actualités ou des données spécifiques sur Internet. Remarque : Cet outil doit souvent être utilisé avec web_fetch ou web_extractor par certains modèles d'IA (par exemple, Qwen)."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recherchez des informations en temps réel sur le web. Utilisez cet outil pour trouver des informations actuelles, des actualités ou des données spécifiques sur Internet. Remarque : certains modèles d'IA (par ex. Qwen) exigent souvent l'utilisation de cet outil avec web_fetch ou web_extractor."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchsuchen Sie das Internet nach Echtzeitinformationen. Nutzen Sie dieses Tool, um aktuelle Informationen, Nachrichten oder spezifische Daten aus dem Internet zu finden. Hinweis: Dieses Tool muss häufig zusammen mit web_fetch oder web_extractor von bestimmten KI-Modellen (z. B. Qwen) verwendet werden."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suche im Web nach Echtzeitinformationen. Verwende dieses Tool, um aktuelle Informationen, Nachrichten oder bestimmte Daten aus dem Internet zu finden. Hinweis: Bei einigen KI-Modellen (z. B. Qwen) muss dieses Tool oft zusammen mit web_fetch oder web_extractor verwendet werden."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busque en la web información en tiempo real. Utilice esta herramienta para encontrar información actual, noticias o datos específicos de Internet. Nota: A menudo es necesario utilizar esta herramienta junto con web_fetch o web_extractor en ciertos modelos de IA (por ejemplo, Qwen)."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca sul Web informazioni in tempo reale. Utilizza questo strumento per trovare informazioni attuali, notizie o dati specifici da Internet. Nota: è spesso necessario utilizzare questo strumento insieme a web_fetch o web_extractor da alcuni modelli di intelligenza artificiale (ad esempio Qwen)."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pesquise na web informações em tempo real. Use esta ferramenta para encontrar informações atuais, notícias ou dados específicos da Internet. Nota: Esta ferramenta geralmente é necessária para ser usada junto com web_fetch ou web_extractor por certos modelos de IA (por exemplo, Qwen)."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ищите в Интернете информацию в режиме реального времени. Используйте этот инструмент для поиска текущей информации, новостей или конкретных данных в Интернете. Примечание. Некоторые модели искусственного интеллекта (например, Qwen) часто требуют использования этого инструмента вместе с web_fetch или web_extractor."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ابحث في الويب عن معلومات في الوقت الفعلي. استخدم هذه الأداة للعثور على المعلومات الحالية أو الأخبار أو البيانات المحددة من الإنترنت. ملاحظة: غالبًا ما تكون هذه الأداة مطلوبة لاستخدامها جنبًا إلى جنب مع web_fetch أو web_extractor بواسطة نماذج معينة من الذكاء الاصطناعي (على سبيل المثال، Qwen)."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerçek zamanlı bilgi için web'de arama yapın. İnternetten güncel bilgileri, haberleri veya belirli verileri bulmak için bu aracı kullanın. Not: Bu aracın genellikle belirli yapay zeka modelleri (ör. Qwen) tarafından web_fetch veya web_extractor ile birlikte kullanılması gerekir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoek op internet naar realtime informatie. Gebruik deze tool om actuele informatie, nieuws of specifieke gegevens van internet te vinden. Opmerking: deze tool moet vaak naast web_fetch of web_extractor worden gebruikt door bepaalde AI-modellen (bijvoorbeeld Qwen)."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przeszukuj Internet w celu uzyskania informacji w czasie rzeczywistym. Użyj tego narzędzia, aby znaleźć aktualne informacje, wiadomości lub określone dane w Internecie. Uwaga: w przypadku niektórych modeli sztucznej inteligencji (np. Qwen) to narzędzie często musi być używane razem z web_fetch lub web_extractor."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm kiếm trên web để biết thông tin theo thời gian thực. Sử dụng công cụ này để tìm thông tin hiện tại, tin tức hoặc dữ liệu cụ thể từ internet. Lưu ý: Một số mô hình AI nhất định (ví dụ: Qwen) thường yêu cầu công cụ này phải được sử dụng cùng với web_fetch hoặc web_extractor."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ค้นหาเว็บเพื่อดูข้อมูลแบบเรียลไทม์ ใช้เครื่องมือนี้เพื่อค้นหาข้อมูลปัจจุบัน ข่าวสาร หรือข้อมูลเฉพาะจากอินเทอร์เน็ต หมายเหตุ: เครื่องมือนี้มักจะต้องใช้ควบคู่ไปกับ web_fetch หรือ web_extractor โดยโมเดล AI บางรุ่น (เช่น Qwen)"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telusuri web untuk informasi waktu nyata. Gunakan alat ini untuk mencari informasi terkini, berita, atau data tertentu dari internet. Catatan: Alat ini sering kali diperlukan untuk digunakan bersama web_fetch atau web_extractor oleh model AI tertentu (misalnya, Qwen)."
           }
         }
       }
     },
-    "WebSearch": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebSearch"
+    "WebSearch" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebSearch"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页搜索"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页搜索"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页搜索"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页搜索"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页搜索"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页搜索"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页搜索"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页搜索"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebSearch"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウェブ検索"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebSearch"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "웹검색"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebSearch"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherche sur le Web"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebSearch"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebSuche"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebSearch"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Búsqueda web"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ricerca Web"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pesquisa na Web"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Веб-поиск"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بحث الويب"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Web Araması"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebZoeken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyszukiwarka internetowa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm kiếm trên web"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ค้นหาเว็บ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pencarian Web"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

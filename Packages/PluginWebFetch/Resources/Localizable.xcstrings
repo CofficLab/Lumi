@@ -1,70 +1,130 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "WebFetch": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebFetch"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "WebFetch" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页抓取"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页抓取"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页抓取"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页抓取"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页抓取"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页抓取"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "网页抓取"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "网页抓取"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebFetch"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ウェブフェッチ"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebFetch"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "웹 가져오기"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebFetch"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebFetch"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "WebFetch"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebRecupera"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebGetirme"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebFetch"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm nạp web"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เว็บดึงข้อมูล"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambil Web"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

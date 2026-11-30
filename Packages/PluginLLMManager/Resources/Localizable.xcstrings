@@ -33,11 +33,96 @@
             "value" : "详情"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "詳細" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "세부 정보" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detalles" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Détails" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Details" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세부정보"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Détails"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einzelheiten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detalles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dettagli"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detalhes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подробности"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التفاصيل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayrıntılar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Details"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szczegóły"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chi tiết"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายละเอียด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detail"
+          }
+        }
       }
     },
     "Enter an API Key here, then resend your message." : {
@@ -75,31 +160,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ここに API キーを入力してから、メッセージを再送信してください。"
+            "value" : "ここに API キーを入力して、メッセージを再送信してください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "여기에 API 키를 입력한 다음 메시지를 다시 보내세요."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Introduce una clave de API aquí y vuelve a enviar tu mensaje."
+            "value" : "여기에 API 키를 입력한 후 메시지를 다시 보내세요."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saisissez une clé API ici, puis renvoyez votre message."
+            "value" : "Entrez une clé API ici, puis renvoyez votre message."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gib hier einen API-Schlüssel ein und sende deine Nachricht erneut."
+            "value" : "Geben Sie hier einen API-Schlüssel ein und senden Sie dann Ihre Nachricht erneut."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ingrese una clave API aquí y luego vuelva a enviar su mensaje."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci qui una chiave API, quindi invia nuovamente il messaggio."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insira uma chave de API aqui e reenvie sua mensagem."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите здесь ключ API, а затем повторно отправьте сообщение."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل مفتاح API هنا، ثم أعد إرسال رسالتك."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buraya bir API Anahtarı girin ve mesajınızı tekrar gönderin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voer hier een API-sleutel in en verzend uw bericht opnieuw."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wprowadź tutaj klucz API, a następnie wyślij wiadomość ponownie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập Khóa API tại đây, sau đó gửi lại tin nhắn của bạn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ป้อนคีย์ API ที่นี่ จากนั้นส่งข้อความของคุณอีกครั้ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masukkan Kunci API di sini, lalu kirim ulang pesan Anda."
           }
         }
       }
@@ -140,19 +285,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "API キーを隠す"
+            "value" : "APIキーを隠す"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "API 키 숨기기"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ocultar clave de API"
           }
         },
         "fr" : {
@@ -165,6 +304,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "API-Schlüssel ausblenden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar clave API"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nascondi chiave API"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar chave de API"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть ключ API"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إخفاء مفتاح API"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API Anahtarını Gizle"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API-sleutel verbergen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukryj klucz API"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ẩn khóa API"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนคีย์ API"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sembunyikan Kunci API"
           }
         }
       }
@@ -204,31 +409,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lumi は保存された API キーをシステム Keychain から読み取れませんでした。キーは欠落として扱われませんでした。"
+            "value" : "Lumi は、システム キーチェーンから保存された API キーを読み取ることができませんでした。キーは紛失したものとして扱われませんでした。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lumi가 시스템 Keychain에서 저장된 API 키를 읽을 수 없었습니다. 키는 누락으로 처리되지 않았습니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lumi no pudo leer la clave de API guardada del llavero del sistema. La clave no se trató como ausente."
+            "value" : "Lumi가 시스템 키체인에 저장된 API 키를 읽을 수 없습니다. 키가 누락된 것으로 처리되지 않았습니다."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lumi n'a pas pu lire la clé API enregistrée depuis le trousseau système. La clé n'a pas été considérée comme manquante."
+            "value" : "Lumi n'a pas pu lire la clé API enregistrée à partir du trousseau du système. La clé n'a pas été considérée comme manquante."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lumi konnte den gespeicherten API-Schlüssel nicht aus dem Systemschlüsselbund lesen. Der Schlüssel wurde nicht als fehlend behandelt."
+            "value" : "Lumi konnte den gespeicherten API-Schlüssel nicht aus dem System-Schlüsselbund lesen. Der Schlüssel wurde nicht als fehlend behandelt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi no pudo leer la clave API guardada del llavero del sistema. La llave no se consideró perdida."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi non è riuscito a leggere la chiave API salvata dal portachiavi di sistema. La chiave non è stata considerata mancante."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi não conseguiu ler a chave API salva nas chaves do sistema. A chave não foi tratada como perdida."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Люми не смог прочитать сохраненный ключ API из системной связки ключей. Ключ не считался пропавшим."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتمكن Lumi من قراءة مفتاح API المحفوظ من Keychain الخاص بالنظام. لم يتم التعامل مع المفتاح على أنه مفقود."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi, kaydedilen API Anahtarını sistem Anahtarlığından okuyamadı. Anahtar kayıp olarak değerlendirilmedi."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi kon de opgeslagen API-sleutel van de systeemsleutelhanger niet lezen. De sleutel werd niet als vermist beschouwd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi nie mógł odczytać zapisanego klucza API z systemowego pęku kluczy. Klucz nie został potraktowany jako brakujący."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi không thể đọc API Key đã lưu từ Chuỗi khóa hệ thống. Chìa khóa không được coi là bị thiếu."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi ไม่สามารถอ่านคีย์ API ที่บันทึกไว้จากพวงกุญแจของระบบได้ คีย์ไม่ถือว่าสูญหาย"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi tidak dapat membaca Kunci API yang disimpan dari Rantai Kunci sistem. Kuncinya tidak dianggap hilang."
           }
         }
       }
@@ -268,13 +533,25 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "プロバイダのウェブサイトを開く"
+            "value" : "プロバイダーのWebサイトを開く"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "공급자 웹사이트 열기"
+            "value" : "제공업체 웹사이트 열기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Site Web du fournisseur ouvert"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie die Website des Anbieters"
           }
         },
         "es" : {
@@ -283,16 +560,64 @@
             "value" : "Abrir sitio web del proveedor"
           }
         },
-        "fr" : {
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvrir le site du fournisseur"
+            "value" : "Apri il sito web del fornitore"
           }
         },
-        "de" : {
+        "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anbieter-Website öffnen"
+            "value" : "Site do provedor aberto"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть сайт провайдера"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح موقع المزود"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağlayıcı web sitesini açın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Website van de aanbieder openen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz witrynę dostawcy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở trang web của nhà cung cấp"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดเว็บไซต์ผู้ให้บริการ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka situs web penyedia"
           }
         }
       }
@@ -332,31 +657,91 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "プロバイダはまだ登録されていません。設定を開いてこのキーを設定してください。"
+            "value" : "プロバイダーはまだ登録されていません。このキーを設定するには、「設定」を開いてください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "공급자가 아직 등록되지 않았습니다. 설정을 열어 이 키를 구성하세요."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El proveedor aún no está registrado. Abre Ajustes para configurar esta clave."
+            "value" : "공급자가 아직 등록되지 않았습니다. 이 키를 구성하려면 설정을 여세요."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le fournisseur n'est pas encore enregistré. Ouvrez Réglages pour configurer cette clé."
+            "value" : "Le fournisseur n'est pas encore enregistré. Ouvrez Paramètres pour configurer cette clé."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Anbieter ist noch nicht registriert. Öffne die Einstellungen, um diesen Schlüssel zu konfigurieren."
+            "value" : "Anbieter ist noch nicht registriert. Öffnen Sie die Einstellungen, um diesen Schlüssel zu konfigurieren."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El proveedor aún no está registrado. Abra Configuración para configurar esta clave."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il fornitore non è ancora registrato. Apri Impostazioni per configurare questa chiave."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O provedor ainda não está cadastrado. Abra Configurações para configurar esta chave."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Провайдер еще не зарегистрирован. Откройте «Настройки», чтобы настроить этот ключ."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم تسجيل المزود بعد. افتح الإعدادات لتكوين هذا المفتاح."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağlayıcı henüz kayıtlı değil. Bu anahtarı yapılandırmak için Ayarlar'ı açın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aanbieder is nog niet geregistreerd. Open Instellingen om deze sleutel te configureren."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dostawca nie jest jeszcze zarejestrowany. Otwórz Ustawienia, aby skonfigurować ten klucz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhà cung cấp chưa được đăng ký. Mở Cài đặt để định cấu hình khóa này."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้ให้บริการยังไม่ได้ลงทะเบียน เปิดการตั้งค่าเพื่อกำหนดค่าคีย์นี้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penyedia belum terdaftar. Buka Pengaturan untuk mengonfigurasi kunci ini."
           }
         }
       }
@@ -396,19 +781,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keychain を再確認"
+            "value" : "キーチェーンを再確認する"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keychain 다시 확인"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Revisar el llavero"
+            "value" : "키체인 다시 확인"
           }
         },
         "fr" : {
@@ -420,7 +799,73 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schlüsselbund erneut prüfen"
+            "value" : "Überprüfen Sie den Schlüsselbund noch einmal"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuelva a comprobar el llavero"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ricontrolla il portachiavi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifique novamente o chaveiro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перепроверьте брелок"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة فحص سلسلة المفاتيح"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anahtarlığı Yeniden Kontrol Edin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controleer de sleutelhanger opnieuw"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdź ponownie pęk kluczy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kiểm tra lại chuỗi khóa"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจสอบพวงกุญแจอีกครั้ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Periksa kembali Gantungan Kunci"
           }
         }
       }
@@ -460,19 +905,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "API キーを保存"
+            "value" : "APIキーの保存"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "API 키 저장"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Guardar clave de API"
           }
         },
         "fr" : {
@@ -484,7 +923,73 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "API-Schlüssel sichern"
+            "value" : "API-Schlüssel speichern"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar clave API"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva chiave API"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvar chave de API"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить ключ API"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حفظ مفتاح API"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API Anahtarını Kaydet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sla API-sleutel op"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapisz klucz API"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lưu khóa API"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกคีย์ API"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simpan Kunci API"
           }
         }
       }
@@ -521,11 +1026,96 @@
             "value" : "已保存"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存済み" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장됨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardado" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistré" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gespeichert" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存されました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저장됨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistré"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeichert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранено"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الحفظ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydedildi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opgeslagen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapisano"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã lưu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกแล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disimpan"
+          }
+        }
       }
     },
     "Show API Key" : {
@@ -564,19 +1154,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "API キーを表示"
+            "value" : "APIキーを表示"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "API 키 표시"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostrar clave de API"
           }
         },
         "fr" : {
@@ -590,11 +1174,107 @@
             "state" : "translated",
             "value" : "API-Schlüssel anzeigen"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar clave API"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra chiave API"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar chave de API"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать ключ API"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار مفتاح API"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API Anahtarını Göster"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toon API-sleutel"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż klucz API"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiển thị khóa API"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงคีย์ API"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tampilkan Kunci API"
+          }
         }
       }
     },
     "The API key could not be verified after saving." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The API key could not be verified after saving."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存后无法验证 API 密钥。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存後無法驗證 API 金鑰。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存後無法驗證 API 金鑰。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存後無法驗證 API 金鑰。"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -604,13 +1284,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "저장 후 API 키를 확인할 수 없었습니다."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se pudo verificar la clave de API después de guardarla."
+            "value" : "저장 후 API 키를 확인할 수 없습니다."
           }
         },
         "fr" : {
@@ -622,7 +1296,73 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der API-Schlüssel konnte nach dem Sichern nicht überprüft werden."
+            "value" : "Der API-Schlüssel konnte nach dem Speichern nicht überprüft werden."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo verificar la clave API después de guardarla."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile verificare la chiave API dopo il salvataggio."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A chave de API não pôde ser verificada após salvar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключ API не удалось проверить после сохранения."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن التحقق من مفتاح API بعد الحفظ."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API anahtarı kaydedildikten sonra doğrulanamadı."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De API-sleutel kan na het opslaan niet worden geverifieerd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po zapisaniu nie można zweryfikować klucza API."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể xác minh khóa API sau khi lưu."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถยืนยันคีย์ API ได้หลังจากบันทึก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kunci API tidak dapat diverifikasi setelah disimpan."
           }
         }
       }
@@ -662,7 +1402,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "API キーが再び読み取り可能になりました。続行するにはメッセージを再送信してください。"
+            "value" : "API キーが再び読み取り可能になります。続行するにはメッセージを再送信してください。"
           }
         },
         "ko" : {
@@ -671,22 +1411,82 @@
             "value" : "API 키를 다시 읽을 수 있습니다. 계속하려면 메시지를 다시 보내세요."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La clave de API vuelve a ser legible. Vuelve a enviar el mensaje para continuar."
-          }
-        },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La clé API est de nouveau lisible. Renvoyez le message pour continuer."
+            "value" : "La clé API est à nouveau lisible. Renvoyez le message pour continuer."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der API-Schlüssel ist wieder lesbar. Sende die Nachricht erneut, um fortzufahren."
+            "value" : "Der API Key ist wieder lesbar. Senden Sie die Nachricht erneut, um fortzufahren."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La clave API vuelve a ser legible. Reenviar el mensaje para continuar."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La chiave API è nuovamente leggibile. Invia nuovamente il messaggio per continuare."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A chave de API pode ser lida novamente. Reenvie a mensagem para continuar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключ API снова доступен для чтения. Отправьте сообщение еще раз, чтобы продолжить."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أصبح مفتاح API قابلاً للقراءة مرة أخرى. أعد إرسال الرسالة للمتابعة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API Anahtarı tekrar okunabilir. Devam etmek için mesajı tekrar gönderin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De API Key is weer leesbaar. Verstuur het bericht opnieuw om door te gaan."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klucz API jest ponownie czytelny. Aby kontynuować, wyślij wiadomość ponownie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khóa API có thể đọc lại được. Gửi lại tin nhắn để tiếp tục."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัส API สามารถอ่านได้อีกครั้ง ส่งข้อความอีกครั้งเพื่อดำเนินการต่อ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kunci API dapat dibaca kembali. Kirim ulang pesan untuk melanjutkan."
           }
         }
       }

@@ -1,198 +1,378 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Check for Updates...": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Check for Updates..."
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Check for Updates..." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for Updates..."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "检查更新…"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检查更新…"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "检查更新…"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检查更新…"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "检查更新…"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检查更新…"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "检查更新…"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "检查更新…"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アップデートを確認..."
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートを確認してください..."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "업데이트 확인..."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트 확인..."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Buscar actualizaciones..."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher les mises à jour..."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rechercher les mises à jour..."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Updates suchen..."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nach Updates suchen..."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar actualizaciones..."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controlla gli aggiornamenti..."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verifique se há atualizações..."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверьте наличие обновлений..."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التحقق من وجود تحديثات..."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güncellemeleri Kontrol Et..."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controleer op updates..."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdź aktualizacje..."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kiểm tra cập nhật..."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจสอบการอัปเดต..."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Periksa Pembaruan..."
           }
         }
       }
     },
-    "RootViewProviding not registered": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding not registered"
+    "RootViewProviding not registered" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding not registered"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding 未注册"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding 未注册"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding 未注册"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding 未注册"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding 未注册"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding 未注册"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding 未注册"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding 未注册"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding が登録されていません"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProvidingが登録されていません"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding이 등록되지 않았습니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootView제공이 등록되지 않았습니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding no registrado"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding non enregistré"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding non enregistré"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewbereitstellung nicht registriert"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "RootViewProviding nicht registriert"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding no registrado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding non registrato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding não registrado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding не зарегистрирован"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توفير RootView غير مسجل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding kayıtlı değil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding niet geregistreerd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding nie jest zarejestrowany"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewCung cấp chưa được đăng ký"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ได้ลงทะเบียน RootViewProviding"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RootViewProviding tidak terdaftar"
           }
         }
       }
     },
-    "SettingViewProviding not registered": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding not registered"
+    "SettingViewProviding not registered" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding not registered"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding 未注册"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding 未注册"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding 未注册"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding 未注册"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding 未注册"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding 未注册"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding 未注册"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding 未注册"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding が登録されていません"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定ビュー提供が登録されていません"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding이 등록되지 않았습니다"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정보기제공이 등록되지 않았습니다"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding no registrado"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding non enregistré"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding non enregistré"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingView Provisioning nicht registriert"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SettingViewProviding nicht registriert"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ConfiguraciónViewProviding no registrado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ImpostazioneViewProviding non registrato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding não registrado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "НастройкаПросмотрПровидинг не зарегистрирован"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض الإعداد غير مسجل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding kayıtlı değil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding niet geregistreerd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding nie jest zarejestrowany"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewCung cấp chưa được đăng ký"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การตั้งค่า ViewProviding ไม่ได้ลงทะเบียน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SettingViewProviding tidak terdaftar"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

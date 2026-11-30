@@ -3,16 +3,126 @@
   "strings" : {
     "Plain Text" : {
       "localizations" : {
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "Plain Text" } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "纯文本" } },
-        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "純文字" } },
-        "zh-HK" : { "stringUnit" : { "state" : "translated", "value" : "純文字" } },
-        "zh-TW" : { "stringUnit" : { "state" : "translated", "value" : "純文字" } },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プレーンテキスト" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반 텍스트" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Texto sin formato" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Texte brut" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Reiner Text" } }
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plain Text"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "纯文本"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "純文字"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "純文字"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "純文字"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレーンテキスト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일반 텍스트"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texte brut"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klartext"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texto sin formato"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Testo semplice"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texto Simples"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обычный текст"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نص عادي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Düz Metin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Platte tekst"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwykły tekst"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Văn bản thuần túy"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความธรรมดา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teks Biasa"
+          }
+        }
       }
     }
   },

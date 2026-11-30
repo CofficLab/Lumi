@@ -33,11 +33,96 @@
             "value" : "應用程式"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリケーション" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "애플리케이션" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aplicaciones" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Applications" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Programme" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリケーション"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "응용"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applications"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anwendungen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplicaciones"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applicazioni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplicativos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложения"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التطبيقات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uygulamalar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toepassingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplikacje"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ứng dụng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplikasi"
+          }
+        }
       }
     },
     "Ask AI" : {
@@ -72,11 +157,96 @@
             "value" : "詢問 AI"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "AI に質問" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "AI에게 질문" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Preguntar a la IA" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Demander à l'IA" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "KI fragen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AIに聞く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI에게 물어보세요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'IA"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fragen Sie die KI"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pregúntale a la IA"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiedi all'AI"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pergunte à IA"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спросите ИИ"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اسأل الذكاء الاصطناعي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yapay zekaya sor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vraag het AI"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapytaj AI"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hỏi AI"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถามเอไอ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tanya AI"
+          }
+        }
       }
     },
     "Could not open" : {
@@ -111,11 +281,96 @@
             "value" : "無法開啟"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開けませんでした" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "열 수 없습니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo abrir" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'ouvrir" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Konnte nicht geöffnet werden" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開けませんでした"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "열 수 없습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d'ouvrir"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konnte nicht geöffnet werden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo abrir"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile aprire"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível abrir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось открыть"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن فتحه"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Açılamadı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kon niet openen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można otworzyć"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể mở"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถเปิดได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat membuka"
+          }
+        }
       }
     },
     "Could not run this item" : {
@@ -150,11 +405,96 @@
             "value" : "無法執行此項"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この項目を実行できませんでした" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목을 실행할 수 없습니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo ejecutar este elemento" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'exécuter cet élément" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Element konnte nicht ausgeführt werden" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この項目を実行できませんでした"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 항목을 실행할 수 없습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d'exécuter cet élément"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Element konnte nicht ausgeführt werden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo ejecutar este elemento"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile eseguire questo elemento"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não foi possível executar este item"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось запустить этот элемент"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن تشغيل هذا العنصر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu öğe çalıştırılamadı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan dit item niet uitvoeren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można uruchomić tego elementu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thể chạy mục này"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถเรียกใช้รายการนี้ได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak dapat menjalankan item ini"
+          }
+        }
       }
     },
     "Cancel" : {
@@ -189,11 +529,96 @@
             "value" : "取消"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "취소"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İptal"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuleer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anuluj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hủy bỏ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batalkan"
+          }
+        }
       }
     },
     "Close" : {
@@ -228,11 +653,96 @@
             "value" : "關閉"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "閉じる" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "닫기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schließen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "閉じる"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "닫기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiudi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fechar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрыть"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إغلاق"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kapat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluiten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknij"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đóng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutup"
+          }
+        }
       }
     },
     "Close the launcher" : {
@@ -267,11 +777,96 @@
             "value" : "關閉啟動器"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ランチャーを閉じる" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "런처 닫기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar el lanzador" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer le lanceur" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Launcher schließen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチャーを閉じます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "런처를 닫으세요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermez le lanceur"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen Sie den Launcher"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cierra el lanzador"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiudi il programma di avvio"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feche o iniciador"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закройте лаунчер"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أغلق المشغل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlatıcıyı kapat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sluit het opstartprogramma"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamknij program uruchamiający"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đóng trình khởi chạy"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดตัวเรียกใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutup peluncur"
+          }
+        }
       }
     },
     "Commands" : {
@@ -306,11 +901,96 @@
             "value" : "命令"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コマンド" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "명령" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Comandos" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Commandes" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Befehle" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コマンド"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "명령"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commandes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Befehle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comandos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comandi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comandos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Команды"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الأوامر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komutlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commando's"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Polecenia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lệnh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำสั่ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perintah"
+          }
+        }
       }
     },
     "Files" : {
@@ -345,11 +1025,96 @@
             "value" : "檔案"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fichiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateien"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arquivos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файлы"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملفات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosyalar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestanden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pliki"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tập tin"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File"
+          }
+        }
       }
     },
     "Files (Spotlight)" : {
@@ -384,11 +1149,96 @@
             "value" : "檔案（Spotlight）"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル（Spotlight）" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일(Spotlight)" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos (Spotlight)" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers (Spotlight)" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien (Spotlight)" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイル (スポットライト)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일(스포트라이트)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fichiers (Pleins feux)"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateien (Spotlight)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivos (enfoque)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File (In evidenza)"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arquivos (destaque)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файлы (В центре внимания)"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملفات (تسليط الضوء)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosyalar (Önemli)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestanden (Spotlight)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pliki (w centrum uwagi)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tập tin (Tiêu điểm)"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ (สปอตไลท์)"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File (Sorotan)"
+          }
+        }
       }
     },
     "Global Hotkey" : {
@@ -423,11 +1273,96 @@
             "value" : "全域快捷鍵"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "グローバルホットキー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "전역 단축키" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Atajo global" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Raccourci global" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Globaler Hotkey" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グローバルホットキー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "글로벌 단축키"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raccourci global"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globaler Hotkey"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tecla de acceso rápido global"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tasto di scelta rapida globale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tecla de atalho global"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Глобальная горячая клавиша"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مفتاح التشغيل السريع العالمي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel Kısayol Tuşu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globale sneltoets"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globalny klawisz skrótu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phím nóng toàn cầu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ฮอตคีย์สากล"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tombol Pintas Global"
+          }
+        }
       }
     },
     "How to Use" : {
@@ -462,11 +1397,96 @@
             "value" : "使用方法"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 방법" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo usar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisation" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bedienung" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用方法"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용방법"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comment utiliser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwendung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo utilizar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come usare"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como usar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как использовать"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيفية الاستخدام"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasıl Kullanılır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe te gebruiken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak używać"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cách sử dụng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วิธีใช้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cara Menggunakan"
+          }
+        }
       }
     },
     "Navigate results" : {
@@ -501,11 +1521,96 @@
             "value" : "切換結果"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "結果を移動" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "결과 탐색" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Navegar por los resultados" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Parcourir les résultats" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ergebnisse durchblättern" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "結果をナビゲートする"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "결과 탐색"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naviguer dans les résultats"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigieren Sie durch die Ergebnisse"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegar por los resultados"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esplora i risultati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegue pelos resultados"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Навигация по результатам"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التنقل في النتائج"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonuçlara göz atın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigeer door resultaten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nawiguj po wynikach"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Điều hướng kết quả"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นำทางผลลัพธ์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigasi hasil"
+          }
+        }
       }
     },
     "No matching results" : {
@@ -540,11 +1645,96 @@
             "value" : "未找到符合結果"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一致する結果はありません" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일치하는 결과가 없습니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay resultados coincidentes" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun résultat correspondant" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine passenden Ergebnisse" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一致する結果はありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일치하는 결과가 없습니다"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun résultat correspondant"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine passenden Ergebnisse"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay resultados coincidentes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun risultato corrispondente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nenhum resultado correspondente"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет соответствующих результатов"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد نتائج مطابقة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eşleşen sonuç yok"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geen overeenkomende resultaten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak pasujących wyników"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không có kết quả phù hợp"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีผลลัพธ์ที่ตรงกัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak ada hasil yang cocok"
+          }
+        }
       }
     },
     "Open / execute selected result" : {
@@ -579,11 +1769,96 @@
             "value" : "開啟 / 執行所選結果"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択した結果を開く / 実行" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택한 결과 열기 / 실행" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir / ejecutar el resultado seleccionado" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir / exécuter le résultat sélectionné" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausgewähltes Ergebnis öffnen / ausführen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した結果を開く/実行する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 결과 열기/실행"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir/exécuter le résultat sélectionné"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgewähltes Ergebnis öffnen/ausführen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir/ejecutar resultado seleccionado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri/esegui il risultato selezionato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir/executar o resultado selecionado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть/выполнить выбранный результат"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح / تنفيذ النتيجة المحددة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seçilen sonucu aç / yürüt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geselecteerd resultaat openen / uitvoeren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz / wykonaj wybrany wynik"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở/thực thi kết quả đã chọn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด / ดำเนินการผลลัพธ์ที่เลือก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka / jalankan hasil yang dipilih"
+          }
+        }
       }
     },
     "Open the launcher anywhere" : {
@@ -618,11 +1893,96 @@
             "value" : "在任何位置開啟啟動器"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "どこからでもランチャーを開く" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "어디서나 런처 열기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir el lanzador en cualquier lugar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir le lanceur n'importe où" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Launcher überall öffnen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "どこでもランチャーを開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "어디서나 런처 열기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez le lanceur n'importe où"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie den Launcher an einer beliebigen Stelle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre el lanzador en cualquier lugar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri il launcher ovunque"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra o iniciador em qualquer lugar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откройте лаунчер где угодно"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح المشغل في أي مكان"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlatıcıyı herhangi bir yerde açın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open het opstartprogramma waar dan ook"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz program uruchamiający w dowolnym miejscu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở launcher ở bất cứ đâu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดตัวเรียกใช้งานได้ทุกที่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka peluncur di mana saja"
+          }
+        }
       }
     },
     "Prefix with ? to ask Lumi directly" : {
@@ -657,11 +2017,96 @@
             "value" : "以 ? 開頭可直接詢問 Lumi"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "? を先頭に付けて Lumi に直接質問" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "?로 시작하여 Lumi에 직접 질문" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Antepón ? para preguntar directamente a Lumi" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Préfixez avec ? pour demander directement à Lumi" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mit ? davor Lumi direkt fragen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先頭に ? を付けます。ルミさんに直接聞いてみる"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "접두사? 루미에게 직접 물어보세요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Préfixe avec ? demander directement à Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Präfix mit ? um Lumi direkt zu fragen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prefijo con? preguntarle a Lumi directamente"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prefisso con ? chiedere direttamente a Lumi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prefixo com? perguntar diretamente a Lumi"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Префикс с ? спросить Люми напрямую"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البادئة بـ ؟ لسؤال لومي مباشرة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önek ? doğrudan Lumi'ye sormak"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voorvoegsel met ? om Lumi rechtstreeks te vragen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przedrostek z? aby zapytać bezpośrednio Lumi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiền tố với ? hỏi trực tiếp Lumi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นำหน้าด้วย ? เพื่อถาม Lumi โดยตรง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Awalan dengan ? untuk bertanya langsung pada Lumi"
+          }
+        }
       }
     },
     "Press Return to ask Lumi" : {
@@ -696,11 +2141,96 @@
             "value" : "按 Return 詢問 Lumi"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Return を押して Lumi に質問" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Return 키를 눌러 Lumi에 질문" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pulsa Return para preguntar a Lumi" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Appuyez sur Retour pour demander à Lumi" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Return drücken, um Lumi zu fragen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Returnを押してLumiに質問してください"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "루미에게 물어보려면 Return 키를 누르세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appuyez sur Retour pour demander à Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drücken Sie die Eingabetaste, um Lumi zu fragen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pulsa Retorno para preguntarle a Lumi."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Premi Invio per chiedere a Lumi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pressione Return para perguntar a Lumi"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите «Возврат», чтобы задать вопрос Люми."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط على \"رجوع\" لطرح سؤال لومي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi'ye sormak için Geri Dön'e basın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Druk op Return om Lumi te vragen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naciśnij Return, aby zapytać Lumi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấn Return để hỏi Lumi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กด Return เพื่อถาม Lumi"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekan Kembali untuk bertanya pada Lumi"
+          }
+        }
       }
     },
     "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃." : {
@@ -735,11 +2265,96 @@
             "value" : "在任何畫面按快捷鍵即可開啟啟動器。點擊「錄製」後按下包含 ⌘/⌥/⌃ 的組合鍵。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "どこでもホットキーを押してランチャーを開きます。記録をクリックして、⌘/⌥/⌃ を含むキーの組み合わせを押してください。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "어디서나 단축키를 눌러 런처를 엽니다. 기록을 클릭한 뒤 ⌘/⌥/⌃가 포함된 키 조합을 누르세요." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pulsa el atajo en cualquier lugar para abrir el lanzador. Haz clic en Grabar y pulsa una combinación con ⌘/⌥/⌃." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Appuyez sur le raccourci n'importe où pour ouvrir le lanceur. Cliquez sur Enregistrer, puis appuyez sur une combinaison avec ⌘/⌥/⌃." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Drücke den Hotkey überall, um den Launcher zu öffnen. Klicke auf Aufzeichnen und drücke eine Tastenkombination mit ⌘/⌥/⌃." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意の場所のホットキーを押してランチャーを開きます。 [録音] をクリックし、⌘/⌥/⌃ のキーの組み合わせを押します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "런처를 열려면 아무 곳에서나 단축키를 누르세요. 녹음을 클릭한 다음 ⌘/⌥/⌃ 키 조합을 누르세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appuyez sur la touche de raccourci n'importe où pour ouvrir le lanceur. Cliquez sur Enregistrer, puis appuyez sur une combinaison de touches avec ⌘/⌥/⌃."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drücken Sie den Hotkey an einer beliebigen Stelle, um den Launcher zu öffnen. Klicken Sie auf „Aufzeichnen“ und drücken Sie dann eine Tastenkombination mit ⌘/⌥/⌃."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presione la tecla de acceso rápido en cualquier lugar para abrir el iniciador. Haga clic en Grabar, luego presione una combinación de teclas con ⌘/⌥/⌃."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Premi il tasto di scelta rapida ovunque per aprire il launcher. Fai clic su Registra, quindi premi una combinazione di tasti con ⌘/⌥/⌃."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pressione a tecla de atalho em qualquer lugar para abrir o inicializador. Clique em Gravar e pressione uma combinação de teclas com ⌘/⌥/⌃."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите горячую клавишу в любом месте, чтобы открыть панель запуска. Нажмите «Запись», затем нажмите комбинацию клавиш ⌘/⌥/⌃."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط على مفتاح التشغيل السريع في أي مكان لفتح المشغل. انقر على \"تسجيل\"، ثم اضغط على مجموعة المفاتيح باستخدام ⌘/⌥/⌃."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlatıcıyı açmak için herhangi bir yerde kısayol tuşuna basın. Kaydet'e tıklayın ve ardından ⌘/⌥/⌃ ile bir tuş birleşimine basın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Druk ergens op de sneltoets om het opstartprogramma te openen. Klik op Opnemen en druk vervolgens op een toetscombinatie met ⌘/⌥/⌃."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naciśnij klawisz skrótu w dowolnym miejscu, aby otworzyć program uruchamiający. Kliknij opcję Nagraj, a następnie naciśnij kombinację klawiszy za pomocą ⌘/⌥/⌃."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấn phím nóng ở bất cứ đâu để mở launcher. Nhấp vào Ghi, sau đó nhấn tổ hợp phím với ⌘/⌥/⌃."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กดปุ่มลัดที่ใดก็ได้เพื่อเปิดตัวเรียกใช้งาน คลิกบันทึก จากนั้นกดคีย์ผสมด้วย ⌘/⌥/⌃"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekan tombol pintas di mana saja untuk membuka peluncur. Klik Rekam, lalu tekan kombinasi tombol dengan ⌘/⌥/⌃."
+          }
+        }
       }
     },
     "Quick Launcher" : {
@@ -774,11 +2389,96 @@
             "value" : "快速啟動器"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クイックランチャー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빠른 런처" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lanzador rápido" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lanceur rapide" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnellstarter" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クイックランチャー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빠른 실행기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanceur rapide"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnellstarter"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanzador rápido"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avvio rapido"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lançador rápido"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрый запуск"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قاذفة سريعة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı Başlatıcı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snelstartprogramma"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szybki program uruchamiający"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình khởi chạy nhanh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดด่วน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peluncur Cepat"
+          }
+        }
       }
     },
     "Raycast-style global launcher" : {
@@ -814,11 +2514,96 @@
             "value" : "Raycast 式全域啟動器"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Raycast スタイルのグローバルランチャー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Raycast 스타일 전역 런처" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lanzador global estilo Raycast" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lanceur global de style Raycast" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Globaler Launcher im Raycast-Stil" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raycast スタイルのグローバル ランチャー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raycast 스타일 글로벌 런처"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanceur global de style Raycast"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globaler Launcher im Raycast-Stil"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanzador global estilo Raycast"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launcher globale in stile Raycast"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lançador global estilo Raycast"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Глобальный лаунчер в стиле Raycast"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قاذفة عالمية على غرار Raycast"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raycast tarzı küresel başlatıcı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wereldwijde draagraket in Raycast-stijl"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Globalny launcher w stylu Raycast"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình khởi chạy toàn cầu theo phong cách Raycast"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวเรียกใช้ทั่วโลกสไตล์ Raycast"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peluncur global bergaya Raycast"
+          }
+        }
       }
     },
     "Record" : {
@@ -853,11 +2638,96 @@
             "value" : "錄製"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "記録" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기록" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Grabar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufzeichnen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "記録"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufnahme"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registra"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gravar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запись"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سجل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnemen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nagraj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ghi lại"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rekam"
+          }
+        }
       }
     },
     "Reset" : {
@@ -892,11 +2762,96 @@
             "value" : "重設"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リセット" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "재설정" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restablecer" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réinitialiser" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zurücksetzen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リセット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재설정"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurücksetzen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reiniciar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redefinir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сброс"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تعيين"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sıfırla"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnieuw instellen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zresetuj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt lại"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีเซ็ต"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setel ulang"
+          }
+        }
       }
     },
     "Search apps, files, commands, or type ? to ask AI..." : {
@@ -931,11 +2886,96 @@
             "value" : "搜尋應用程式、檔案、命令，或輸入 ? 詢問 AI..."
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリ、ファイル、コマンドを検索、または ? を入力して AI に質問..." } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱, 파일, 명령 검색 또는 ? 입력하여 AI에게 질문..." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Busca apps, archivos, comandos o escribe ? para preguntar a la IA..." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherchez des applications, fichiers, commandes ou tapez ? pour demander à l'IA..." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Apps, Dateien, Befehle suchen oder ? tippen, um die KI zu fragen..." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ、ファイル、コマンドを検索するか、「?」と入力します。 AIに聞いてみると…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱, 파일, 명령을 검색하거나 ? AI한테 물어보니..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherchez des applications, des fichiers, des commandes ou tapez ? demander à l'IA..."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suchen Sie nach Apps, Dateien, Befehlen oder geben Sie ? ein. KI fragen..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Buscar aplicaciones, archivos, comandos o escribir? para preguntarle a la IA..."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca app, file, comandi o digita ? chiedere all'AI..."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pesquise aplicativos, arquivos, comandos ou digite ? perguntar à IA..."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Искать приложения, файлы, команды или тип? спросить у ИИ..."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البحث في التطبيقات أو الملفات أو الأوامر أو الكتابة؟ لسؤال الذكاء الاصطناعي..."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uygulamaları, dosyaları, komutları arayın veya yazın? AI'a sormak için..."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoeken in apps, bestanden, opdrachten of typen? om AI te vragen..."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyszukaj aplikacje, pliki, polecenia lub wpisz ? zapytać AI..."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tìm kiếm ứng dụng, tệp, lệnh hoặc loại ? để hỏi AI..."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ค้นหาแอพ ไฟล์ คำสั่ง หรือพิมพ์ ? ที่จะถามเอไอ..."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cari aplikasi, file, perintah, atau ketik? untuk bertanya pada AI..."
+          }
+        }
       }
     },
     "Search Sources" : {
@@ -970,11 +3010,96 @@
             "value" : "搜尋內容來源"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "検索ソース" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 소스" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Fuentes de búsqueda" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sources de recherche" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suchquellen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソースの検索"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소스 검색"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sources de recherche"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quellen durchsuchen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fuentes de búsqueda"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca fonti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fontes de pesquisa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Источники поиска"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مصادر البحث"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaynakları Ara"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoek bronnen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyszukaj źródła"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nguồn tìm kiếm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แหล่งค้นหา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sumber Pencarian"
+          }
+        }
       }
     },
     "Toggle Launcher" : {
@@ -1009,11 +3134,96 @@
             "value" : "啟動器開關"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ランチャーの切り替え" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "런처 전환" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Alternar lanzador" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Basculer le lanceur" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Launcher umschalten" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ランチャーの切り替え"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "토글 런처"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basculer le lanceur"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launcher umschalten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alternar lanzador"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attiva/disattiva il programma di avvio"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alternar iniciador"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переключить панель запуска"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبديل قاذفة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlatıcıyı Değiştir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schakel Launcher in"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przełącz program uruchamiający"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuyển đổi trình khởi chạy"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับตัวเรียกใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alihkan Peluncur"
+          }
+        }
       }
     },
     "Type to search apps, files and commands" : {
@@ -1048,11 +3258,96 @@
             "value" : "輸入以搜尋應用程式、檔案和命令"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "入力してアプリ、ファイル、コマンドを検索" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "입력하여 앱, 파일, 명령 검색" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Escribe para buscar apps, archivos y comandos" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tapez pour rechercher des applications, fichiers et commandes" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tippen, um Apps, Dateien und Befehle zu suchen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力してアプリ、ファイル、コマンドを検索します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱, 파일, 명령을 검색하려면 입력하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tapez pour rechercher des applications, des fichiers et des commandes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie ein, um nach Apps, Dateien und Befehlen zu suchen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escribe para buscar aplicaciones, archivos y comandos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digita per cercare app, file e comandi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Digite para pesquisar aplicativos, arquivos e comandos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите текст для поиска приложений, файлов и команд."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتب للبحث في التطبيقات والملفات والأوامر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uygulamaları, dosyaları ve komutları aramak için yazın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typ om naar apps, bestanden en opdrachten te zoeken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wpisz, aby wyszukać aplikacje, pliki i polecenia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhập để tìm kiếm ứng dụng, tập tin và lệnh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์เพื่อค้นหาแอพ ไฟล์ และคำสั่ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ketik untuk mencari aplikasi, file, dan perintah"
+          }
+        }
       }
     },
     "Hotkey registration failed. The combination may be in use by another app." : {
@@ -1087,11 +3382,96 @@
             "value" : "熱鍵註冊失敗，該組合可能已被其它應用佔用。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホットキーの登録に失敗しました。この組み合わせは別のアプリで使用中の可能性があります。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "단축키 등록에 실패했습니다. 이 조합은 다른 앱에서 사용 중일 수 있습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo registrar el atajo. La combinación puede estar en uso por otra app." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'enregistrement du raccourci a échoué. La combinaison est peut-être utilisée par une autre application." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hotkey-Registrierung fehlgeschlagen. Die Kombination wird möglicherweise von einer anderen App verwendet." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホットキーの登録に失敗しました。この組み合わせは別のアプリで使用されている可能性があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "단축키 등록에 실패했습니다. 다른 앱에서 해당 조합을 사용 중일 수 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'enregistrement du raccourci clavier a échoué. La combinaison peut être utilisée par une autre application."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hotkey-Registrierung fehlgeschlagen. Die Kombination wird möglicherweise von einer anderen App verwendet."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error en el registro de teclas de acceso rápido. Es posible que otra aplicación esté utilizando la combinación."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La registrazione dei tasti di scelta rapida non è riuscita. La combinazione potrebbe essere utilizzata da un'altra app."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falha no registro da tecla de atalho. A combinação pode estar sendo usada por outro aplicativo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Регистрация горячих клавиш не удалась. Комбинация может использоваться другим приложением."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل تسجيل مفتاح التشغيل السريع. قد تكون المجموعة قيد الاستخدام بواسطة تطبيق آخر."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kısayol tuşu kaydı başarısız oldu. Kombinasyon başka bir uygulama tarafından kullanılıyor olabilir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sneltoetsregistratie mislukt. Mogelijk wordt de combinatie door een andere app gebruikt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rejestracja skrótu nie powiodła się. Kombinacja może być używana przez inną aplikację."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký phím nóng không thành công. Sự kết hợp này có thể được sử dụng bởi một ứng dụng khác."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การลงทะเบียนปุ่มลัดล้มเหลว ชุดค่าผสมนี้อาจใช้งานโดยแอปอื่น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registrasi hotkey gagal. Kombinasi tersebut mungkin digunakan oleh aplikasi lain."
+          }
+        }
       }
     }
   },

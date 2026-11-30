@@ -2,10 +2,252 @@
   "sourceLanguage" : "en",
   "strings" : {
     "" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
     },
     "%lld%%" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%ld%%"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        }
+      }
     },
     "Auto-stop after 15 / 30 / 60 minutes with a countdown." : {
       "localizations" : {
@@ -39,11 +281,96 @@
             "value" : "15 / 30 / 60 分鐘後自動停止,帶倒計時。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "15 / 30 / 60 分後にカウントダウン付きで自動停止します。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "15 / 30 / 60분 후 카운트다운과 함께 자동 중지됩니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Parada automática tras 15 / 30 / 60 minutos con cuenta atrás." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêt automatique après 15 / 30 / 60 minutes avec compte à rebours." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Automatisches Stoppen nach 15 / 30 / 60 Minuten mit Countdown." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15/30/60分後にカウントダウンとともに自動停止します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15/30/60분 후 카운트다운으로 자동 정지됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêt automatique après 15/30/60 minutes avec compte à rebours."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatischer Stopp nach 15/30/60 Minuten mit Countdown."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parada automática después de 15/30/60 minutos con cuenta atrás."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arresto automatico dopo 15/30/60 minuti con conto alla rovescia."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parada automática após 15/30/60 minutos com contagem regressiva."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автостоп через 15/30/60 минут с обратным отсчетом."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توقف تلقائي بعد 15 / 30 / 60 دقيقة مع العد التنازلي."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15/30/60 dakika sonra geri sayımla otomatik durdurma."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatische stop na 15 / 30 / 60 minuten met aftelling."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatyczne zatrzymanie po 15/30/60 minutach z odliczaniem."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tự động dừng sau 15/30/60 phút với đồng hồ đếm ngược."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หยุดอัตโนมัติหลังจาก 15 / 30 / 60 นาทีพร้อมการนับถอยหลัง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berhenti otomatis setelah 15/30/60 menit dengan hitungan mundur."
+          }
+        }
       }
     },
     "Basic Operations" : {
@@ -78,11 +405,96 @@
             "value" : "基本操作"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本操作"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 작업"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opérations de base"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grundlegende Operationen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operaciones básicas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operazioni di base"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operações Básicas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные операции"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العمليات الأساسية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel İşlemler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basisbewerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe operacje"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoạt động cơ bản"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การดำเนินงานขั้นพื้นฐาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operasi Dasar"
+          }
+        }
       }
     },
     "Brown Noise" : {
@@ -117,11 +529,96 @@
             "value" : "棕噪音"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブラウンノイズ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "브라운 노이즈" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido marrón" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit brun" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Braunes Rauschen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブラウンノイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "브라운 노이즈"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bruit brun"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braunes Rauschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruido Marrón"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rumore marrone"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruído Marrom"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коричневый шум"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الضوضاء البنية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kahverengi Gürültü"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bruine ruis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brązowy hałas"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếng ồn màu nâu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียงสีน้ำตาล"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kebisingan Coklat"
+          }
+        }
       }
     },
     "Core Capabilities" : {
@@ -156,11 +653,96 @@
             "value" : "核心能力"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "主な機能" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핵심 기능" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Capacidades principales" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Capacités principales" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kernfunktionen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コア機能"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 역량"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacités de base"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kernkompetenzen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principales"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacità fondamentali"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principais"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные возможности"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القدرات الأساسية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel Yetenekler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerncapaciteiten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe możliwości"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Năng lực cốt lõi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความสามารถหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kemampuan Inti"
+          }
+        }
       }
     },
     "Enable the plugin" : {
@@ -195,11 +777,96 @@
             "value" : "啟用外掛"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグインを有効化" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인 활성화" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activar el plugin" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activer le plug-in" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Plugin aktivieren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラグインを有効にする"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "플러그인 활성화"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer le plug-in"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivieren Sie das Plugin"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilitar el complemento"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilita il plugin"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilite o plug-in"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включить плагин"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمكين البرنامج المساعد"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eklentiyi etkinleştir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schakel de plug-in in"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włącz wtyczkę"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kích hoạt plugin"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดใช้งานปลั๊กอิน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktifkan pluginnya"
+          }
+        }
       }
     },
     "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless." : {
@@ -234,11 +901,96 @@
             "value" : "基於 AVAudioEngine 逐幀生成,無音訊檔案、真正無縫循環。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "AVAudioEngine によるフレーム単位の生成。音声ファイルなし、真にシームレス。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "AVAudioEngine을 통한 프레임별 생성. 오디오 파일 없이 진정한 심리스." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Generación fotograma a fotograma mediante AVAudioEngine, sin archivos de audio, totalmente continua." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Génération image par image via AVAudioEngine, sans fichiers audio, parfaitement continue." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildweise Erzeugung über AVAudioEngine, keine Audiodateien, wirklich nahtlos." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AVAudioEngine によるフレームごとの生成、オーディオ ファイルなし、真にシームレスです。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AVAudioEngine을 통한 프레임별 생성, 오디오 파일 없음, 정말 원활함."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Génération image par image via AVAudioEngine, sans fichiers audio, vraiment transparente."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild-für-Bild-Generierung über AVAudioEngine, keine Audiodateien, wirklich nahtlos."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generación cuadro por cuadro a través de AVAudioEngine, sin archivos de audio, realmente fluido."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generazione fotogramma per fotogramma tramite AVAudioEngine, senza file audio, davvero senza soluzione di continuità."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geração quadro a quadro via AVAudioEngine, sem arquivos de áudio, verdadeiramente perfeita."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Покадровая генерация с помощью AVAudioEngine, без аудиофайлов, по-настоящему бесшовно."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم إنشاء إطار بإطار عبر AVAudioEngine، بدون ملفات صوتية، وبسلاسة حقيقية."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AVAudioEngine aracılığıyla kare kare oluşturma, ses dosyası yok, gerçekten kusursuz."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frame-voor-frame generatie via AVAudioEngine, geen audiobestanden, echt naadloos."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generowanie klatka po klatce za pomocą AVAudioEngine, bez plików audio, naprawdę płynnie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tạo từng khung hình thông qua AVAudioEngine, không có tệp âm thanh, thực sự liền mạch."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การสร้างทีละเฟรมผ่าน AVAudioEngine ไม่มีไฟล์เสียง ไร้รอยต่ออย่างแท้จริง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pembuatan bingkai demi bingkai melalui AVAudioEngine, tanpa file audio, benar-benar mulus."
+          }
+        }
       }
     },
     "How It Works" : {
@@ -273,11 +1025,96 @@
             "value" : "運作原理"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작동 방식" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo funciona" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fonctionnement" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "So funktioniert es" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仕組み"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작동 방식"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comment ça marche"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie es funktioniert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo funciona"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come funziona"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como funciona"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как это работает"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيف يعمل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasıl Çalışır?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe het werkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to działa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nó hoạt động như thế nào"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มันทำงานอย่างไร"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cara Kerjanya"
+          }
+        }
       }
     },
     "independent volumes" : {
@@ -312,11 +1149,96 @@
             "value" : "獨立音量"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "独立した音量" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "독립 볼륨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "volúmenes independientes" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "volumes indépendants" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "unabhängige Lautstärken" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "独立したボリューム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "독립 볼륨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "volumes indépendants"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unabhängige Bände"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "volúmenes independientes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "volumi indipendenti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "volumes independentes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "независимые тома"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجلدات مستقلة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bağımsız hacimler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "onafhankelijke volumes"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "niezależne tomy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "khối lượng độc lập"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปริมาณอิสระ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "volume independen"
+          }
+        }
       }
     },
     "Interface" : {
@@ -351,11 +1273,96 @@
             "value" : "界面"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インターフェース"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인터페이스"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnittstelle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaz"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaccia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интерфейс"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "واجهة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arayüz"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfejs"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giao diện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อินเทอร์เฟซ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antarmuka"
+          }
+        }
       }
     },
     "Master Volume" : {
@@ -390,11 +1397,96 @@
             "value" : "主音量"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "マスター音量" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마스터 볼륨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Volumen maestro" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Volume général" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hauptlautstärke" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マスターボリューム"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마스터 볼륨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume principal"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Master-Volume"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumen maestro"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume principale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume mestre"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основной объем"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الحجم الرئيسي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ana Cilt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoofdvolume"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Głośność główna"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khối lượng chính"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เล่มหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jilid Utama"
+          }
+        }
       }
     },
     "Mix" : {
@@ -429,11 +1521,96 @@
             "value" : "混音"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ミックス" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "믹스" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mezcla" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mixage" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mix" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミックス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "믹스"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mélanger"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mischen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mezclar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mescolare"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Misturar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Микс"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مزيج"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karıştır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wymieszaj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trộn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผสม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campur"
+          }
+        }
       }
     },
     "Mix your noise" : {
@@ -468,11 +1645,96 @@
             "value" : "混合噪聲"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ノイズをミックス" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "노이즈 믹스" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mezcla tu ruido" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mixez votre bruit" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rauschen mixen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノイズをミックスする"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소음을 섞으세요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mélangez votre bruit"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mischen Sie Ihren Lärm"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mezcla tu ruido"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mescola il tuo rumore"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Misture seu barulho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смешайте свой шум"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "امزج ضجيجك"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gürültüyü karıştırın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mix je geluid"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miksuj swój hałas"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trộn tiếng ồn của bạn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผสมเสียงของคุณ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Campur kebisingan Anda"
+          }
+        }
       }
     },
     "Mixes with other apps' audio without interrupting your music." : {
@@ -507,11 +1769,96 @@
             "value" : "以混音模式運行,不打斷你正在聽的音樂。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "他のアプリの音声とミックスされ、音楽を中断しません。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다른 앱의 오디오와 믹스되어 음악을 방해하지 않습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se mezcla con el audio de otras apps sin interrumpir tu música." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Se mixe avec l'audio d'autres applications sans interrompre votre musique." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mischt sich mit dem Audio anderer Apps, ohne deine Musik zu unterbrechen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "音楽を中断することなく、他のアプリのオーディオとミックスします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "음악을 중단하지 않고 다른 앱의 오디오와 믹싱합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se mélange avec l'audio d'autres applications sans interrompre votre musique."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mischt sich mit dem Audio anderer Apps, ohne Ihre Musik zu unterbrechen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se mezcla con el audio de otras aplicaciones sin interrumpir tu música."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si mescola con l'audio di altre app senza interrompere la musica."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mistura com áudio de outros aplicativos sem interromper sua música."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Микшируется со звуком других приложений, не прерывая музыку."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يمتزج مع صوت التطبيقات الأخرى دون مقاطعة الموسيقى الخاصة بك."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Müziğinizi kesintiye uğratmadan diğer uygulamaların sesleriyle karışır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mixt met de audio van andere apps zonder je muziek te onderbreken."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miksuje się z dźwiękiem innych aplikacji, nie zakłócając odtwarzania muzyki."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trộn với âm thanh của ứng dụng khác mà không làm gián đoạn âm nhạc của bạn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มิกซ์กับเสียงของแอพอื่นโดยไม่รบกวนเพลงของคุณ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bercampur dengan audio aplikasi lain tanpa mengganggu musik Anda."
+          }
+        }
       }
     },
     "noise tracks" : {
@@ -546,11 +1893,96 @@
             "value" : "噪聲音軌"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ノイズトラック" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "노이즈 트랙" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "pistas de ruido" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "pistes de bruit" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rauschspuren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノイズトラック"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소음 트랙"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pistes de bruit"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lärmspuren"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pistas de ruido"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tracce di rumore"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "faixas de ruído"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "шумовые треки"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسارات الضوضاء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "gürültü izleri"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "geluidssporen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ślady hałasu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vết ồn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แทร็กเสียง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "trek kebisingan"
+          }
+        }
       }
     },
     "Notes" : {
@@ -585,11 +2017,96 @@
             "value" : "说明"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "注意事項"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메모"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remarques"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notizen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Примечания"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opmerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notatki"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ghi chú"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หมายเหตุ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catatan"
+          }
+        }
       }
     },
     "Open the sidebar view" : {
@@ -624,11 +2141,96 @@
             "value" : "打開側邊欄視圖"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイドバービューを開く" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사이드바 보기 열기" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir la vista de la barra lateral" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir la vue de la barre latérale" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Seitenleistenansicht öffnen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバービューを開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바 보기 열기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir la vue de la barre latérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie die Seitenleistenansicht"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir la vista de la barra lateral"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri la vista della barra laterale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra a visualização da barra lateral"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть вид боковой панели"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح عرض الشريط الجانبي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kenar çubuğu görünümünü aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open de zijbalkweergave"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz widok paska bocznego"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở chế độ xem thanh bên"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดมุมมองแถบด้านข้าง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka tampilan bilah sisi"
+          }
+        }
       }
     },
     "Overview" : {
@@ -663,11 +2265,96 @@
             "value" : "概览"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概要"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersicht"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descripción general"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panoramica"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visão geral"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обзор"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نظرة عامة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel Bakış"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overzicht"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przegląd"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng quan"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพรวม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikhtisar"
+          }
+        }
       }
     },
     "Paused" : {
@@ -702,11 +2389,96 @@
             "value" : "已暂停"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一時停止中" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일시 중지됨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "En pausa" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En pause" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Pausiert" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一時停止中"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일시중지됨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En pause"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angehalten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En pausa"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In pausa"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приостановлено"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متوقف مؤقتًا"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duraklatıldı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gepauzeerd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wstrzymano"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã tạm dừng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หยุดชั่วคราว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dijeda"
+          }
+        }
       }
     },
     "Pink Noise" : {
@@ -741,11 +2513,96 @@
             "value" : "粉噪音"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピンクノイズ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핑크 노이즈" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido rosa" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit rose" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rosa Rauschen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピンクノイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핑크 노이즈"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bruit rose"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rosa Rauschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruido Rosa"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rumore rosa"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruído Rosa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Розовый шум"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الضوضاء الوردية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pembe Gürültü"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roze ruis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Różowy szum"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếng ồn màu hồng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียงสีชมพู"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kebisingan Merah Muda"
+          }
+        }
       }
     },
     "Playing" : {
@@ -780,11 +2637,96 @@
             "value" : "播放中"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再生中" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "재생 중" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reproduciendo" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En lecture" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird abgespielt" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "遊ぶ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재생"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jouer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spielen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "jugando"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giocare"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jogando"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Играя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اللعب"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oynanıyor"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spelen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gra"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang chơi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเล่น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bermain"
+          }
+        }
       }
     },
     "Plays Along Your Music" : {
@@ -819,11 +2761,96 @@
             "value" : "與其它音訊共存"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "音楽と一緒に再生" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "음악과 함께 재생" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se reproduce junto con tu música" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Joue avec votre musique" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spielt zusammen mit deiner Musik" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "あなたの音楽に合わせて演奏します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "음악에 맞춰 재생"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joue avec votre musique"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spielt Ihre Musik mit"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproduce tu música"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suona insieme alla tua musica"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca junto com sua música"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Играет под вашу музыку"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يلعب على طول الموسيقى الخاصة بك"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Müziğinize Eşlik Eder"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speelt mee met uw muziek"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odtwarza Twoją muzykę"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chơi theo âm nhạc của bạn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เล่นตามเพลงของคุณ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dimainkan Seiring Musik Anda"
+          }
+        }
       }
     },
     "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks." : {
@@ -858,11 +2885,96 @@
             "value" : "即時生成白噪音、粉噪音、棕噪音,助力專注與助眠:無音訊檔案、真正無縫循環、多軌自由混音。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "集中と睡眠のためのリアルタイム生成のホワイト、ピンク、ブラウンノイズ。音声ファイルなし、シームレスループ、ミックス可能なトラック。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "집중과 수면을 위한 실시간 생성 화이트, 핑크, 브라운 노이즈. 오디오 파일 없이 심리스 루프, 믹스 가능한 트랙." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido blanco, rosa y marrón generado en tiempo real para concentración y sueño: sin archivos de audio, bucles perfectos y pistas mezclables." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit blanc, rose et brun généré en temps réel pour la concentration et le sommeil — sans fichiers audio, boucles parfaites, pistes mixables." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "In Echtzeit erzeugtes weißes, rosa und braunes Rauschen für Fokus und Schlaf – keine Audiodateien, nahtlose Schleifen, mischbare Spuren." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "集中力と睡眠のためにリアルタイムで生成されるホワイト、ピンク、ブラウンのノイズ - オーディオ ファイルなし、シームレスなループ、ミックス可能なトラック。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "집중과 수면을 위해 실시간으로 생성된 흰색, 분홍색, 갈색 소음 — 오디오 파일 없음, 원활한 루프, 혼합 가능한 트랙."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bruit blanc, rose et marron généré en temps réel pour la concentration et le sommeil : pas de fichiers audio, de boucles harmonieuses, de pistes mixables."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Echtzeit erzeugtes weißes, rosa und braunes Rauschen für Konzentration und Schlaf – keine Audiodateien, nahtlose Loops, mischbare Tracks."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruido blanco, rosa y marrón generado en tiempo real para concentrarse y dormir: sin archivos de audio, bucles continuos ni pistas mezclables."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rumore bianco, rosa e marrone generato in tempo reale per la concentrazione e il sonno: nessun file audio, loop continui, tracce mixabili."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruído branco, rosa e marrom gerado em tempo real para foco e sono - sem arquivos de áudio, loops contínuos, faixas misturáveis."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В режиме реального времени генерируется белый, розовый и коричневый шум для концентрации внимания и сна — никаких аудиофайлов, плавных циклов, смешиваемых треков."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم إنشاء ضوضاء باللون الأبيض والوردي والبني في الوقت الفعلي للتركيز والنوم - لا توجد ملفات صوتية، وحلقات سلسة، ومسارات قابلة للمزج."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odaklanma ve uyku için gerçek zamanlı olarak üretilen beyaz, pembe ve kahverengi gürültü; ses dosyası yok, kusursuz döngüler, karıştırılabilir parçalar yok."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Realtime gegenereerde witte, roze en bruine ruis voor focus en slaap - geen audiobestanden, naadloze loops, mixbare nummers."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generowany w czasie rzeczywistym biały, różowy i brązowy szum dla skupienia i snu — bez plików audio, płynnych pętli i miksowanych ścieżek."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếng ồn trắng, hồng và nâu được tạo theo thời gian thực để tập trung và ngủ - không có tệp âm thanh, vòng lặp liền mạch, các bản nhạc có thể trộn lẫn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียงสีขาว ชมพู และน้ำตาลที่สร้างตามเวลาจริงเพื่อการโฟกัสและการนอนหลับ — ไม่มีไฟล์เสียง ลูปไร้รอยต่อ แทร็กที่ผสมได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kebisingan putih, merah muda, dan coklat yang dihasilkan secara real-time untuk fokus dan tidur — tanpa file audio, loop mulus, trek yang dapat dicampur."
+          }
+        }
       }
     },
     "Real-time Synthesis" : {
@@ -897,11 +3009,96 @@
             "value" : "即時演算法生成"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リアルタイム合成" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실시간 합성" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Síntesis en tiempo real" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Synthèse en temps réel" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Echtzeit-Synthese" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リアルタイム合成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실시간 합성"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synthèse en temps réel"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Echtzeitsynthese"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Síntesis en tiempo real"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sintesi in tempo reale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Síntese em Tempo Real"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синтез в реальном времени"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التوليف في الوقت الحقيقي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerçek Zamanlı Sentez"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Realtime synthese"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synteza w czasie rzeczywistym"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng hợp thời gian thực"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การสังเคราะห์แบบเรียลไทม์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sintesis Waktu Nyata"
+          }
+        }
       }
     },
     "sleep timer" : {
@@ -936,11 +3133,96 @@
             "value" : "睡眠定時"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スリープタイマー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수면 타이머" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "temporizador de sueño" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "minuteur de sommeil" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einschlaftimer" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スリープタイマー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수면 타이머"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "minuterie de sommeil"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep-Timer"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "temporizador de apagado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "timer di spegnimento"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "temporizador"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "таймер сна"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توقيت النوم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "uyku zamanlayıcısı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "slaaptimer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wyłącznik czasowy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hẹn giờ ngủ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวตั้งเวลาปิดเครื่อง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pengatur waktu tidur"
+          }
+        }
       }
     },
     "Sleep Timer" : {
@@ -975,11 +3257,96 @@
             "value" : "睡眠定時"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スリープタイマー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수면 타이머" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Temporizador de sueño" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Minuteur de sommeil" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einschlaftimer" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スリープタイマー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수면 타이머"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuterie de mise en veille"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep-Timer"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporizador de apagado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporizzatore di spegnimento"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporizador"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Таймер сна"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مؤقت النوم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uyku Zamanlayıcısı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slaaptimer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zegar uśpienia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hẹn giờ ngủ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งเวลาปิดเครื่อง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengatur Waktu Tidur"
+          }
+        }
       }
     },
     "The White Noise container appears in the ActivityBar." : {
@@ -1014,11 +3381,96 @@
             "value" : "側邊欄 ActivityBar 出現白噪音容器。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "White Noise コンテナは ActivityBar に表示されます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "White Noise 컨테이너가 ActivityBar에 표시됩니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "El contenedor White Noise aparece en la ActivityBar." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le conteneur White Noise apparaît dans l'ActivityBar." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der White Noise-Container erscheint in der ActivityBar." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホワイト ノイズ コンテナがアクティビティバーに表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "백색 소음 컨테이너가 ActivityBar에 나타납니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le conteneur White Noise apparaît dans l'ActivityBar."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Container „Weißes Rauschen“ wird in der Aktivitätsleiste angezeigt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El contenedor White Noise aparece en la barra de actividades."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il contenitore Rumore bianco viene visualizzato nella ActivityBar."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O contêiner White Noise aparece na ActivityBar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Контейнер белого шума появится в ActivityBar."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تظهر حاوية الضوضاء البيضاء في شريط الأنشطة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beyaz Gürültü kabı ActivityBar'da görünür."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De container Witte ruis verschijnt in de Activiteitenbalk."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontener Białego szumu pojawi się na pasku aktywności."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vùng chứa Tiếng ồn Trắng xuất hiện trong Thanh hoạt động."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คอนเทนเนอร์ White Noise ปรากฏใน ActivityBar"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wadah White Noise muncul di ActivityBar."
+          }
+        }
       }
     },
     "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer." : {
@@ -1053,11 +3505,96 @@
             "value" : "本手册介绍白噪声的界面与基本操作：播放噪声音轨、调节音量以及设置睡眠定时器。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは、White Noise のインターフェイスと基本操作（ノイズトラックの再生、音量調整、スリープタイマーの設定）について説明します。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 매뉴얼은 White Noise의 인터페이스와 기본 작업(노이즈 트랙 재생, 볼륨 조정, 수면 타이머 설정)을 다룹니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas de White Noise: reproducir pistas de ruido, ajustar volúmenes y configurar el temporizador de sueño." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base de White Noise : lire des pistes de bruit, ajuster les volumes et régler le minuteur de sommeil." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge von White Noise: Rauschspuren abspielen, Lautstärken anpassen und den Einschlaftimer einstellen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは、White Noise のインターフェイスと基本操作 (ノイズ トラックの再生、音量の調整、スリープ タイマーの設定) について説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "본 매뉴얼은 White Noise의 인터페이스와 기본 동작(노이즈 트랙 재생, 볼륨 조절, 취침 타이머 설정)을 다루고 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base de White Noise : lecture de pistes de bruit, réglage des volumes et réglage de la minuterie de mise en veille."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In diesem Handbuch werden die Benutzeroberfläche und die Grundfunktionen von White Noise behandelt: Wiedergabe von Geräuschtiteln, Anpassen der Lautstärke und Einstellen des Sleep-Timers."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas de White Noise: reproducir pistas de ruido, ajustar volúmenes y configurar el temporizador de apagado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo manuale copre l'interfaccia e le operazioni di base di White Noise: riproduzione di tracce di rumore, regolazione dei volumi e impostazione del timer di spegnimento."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cobre a interface e as operações básicas do White Noise: reproduzir faixas de ruído, ajustar volumes e configurar o temporizador."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В данном руководстве описаны интерфейс и основные операции White Noise: воспроизведение шумовых треков, регулировка громкости и установка таймера сна."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يغطي هذا الدليل الواجهة والعمليات الأساسية لـ White Noise: تشغيل مسارات الضوضاء، وضبط مستويات الصوت، وضبط مؤقت النوم."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu kılavuz, Beyaz Gürültünün arayüzünü ve temel işlemlerini kapsar: gürültü parçalarını çalmak, ses seviyesini ayarlamak ve uyku zamanlayıcısını ayarlamak."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze handleiding behandelt de interface en basisbewerkingen van White Noise: het afspelen van noise-tracks, het aanpassen van het volume en het instellen van de slaaptimer."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niniejsza instrukcja opisuje interfejs i podstawowe operacje White Noise: odtwarzanie ścieżek dźwiękowych, regulację głośności i ustawianie wyłącznika czasowego."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn này bao gồm giao diện và các thao tác cơ bản của Tiếng ồn trắng: phát các bản nhạc tiếng ồn, điều chỉnh âm lượng và đặt bộ hẹn giờ ngủ."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือนี้ครอบคลุมถึงอินเทอร์เฟซและการทำงานพื้นฐานของ White Noise: การเล่นแทร็กเสียง การปรับระดับเสียง และการตั้งเวลาปิดเครื่อง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan ini mencakup antarmuka dan pengoperasian dasar White Noise: memutar trek noise, menyesuaikan volume, dan mengatur pengatur waktu tidur."
+          }
+        }
       }
     },
     "Three-track Mixer" : {
@@ -1092,11 +3629,96 @@
             "value" : "三軌混音"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "3 トラックミキサー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "3트랙 믹서" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mezclador de tres pistas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mixeur à trois pistes" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Drei-Spur-Mixer" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3トラックミキサー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3트랙 믹서"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Table de mixage trois pistes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dreispur-Mixer"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mezclador de tres pistas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mixer a tre tracce"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mixer de três pistas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трехдорожечный микшер"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خلاط ثلاثي المسارات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Üç kanallı Mikser"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Driesporenmixer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mikser trzyścieżkowy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy trộn ba rãnh"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มิกเซอร์สามแทร็ก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mixer tiga jalur"
+          }
+        }
       }
     },
     "Toggle tracks, tweak volumes and set a sleep timer." : {
@@ -1131,11 +3753,96 @@
             "value" : "開關音軌、調節音量、按需設定睡眠定時。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "トラックのオン/オフ、音量の調整、スリープタイマーの設定を行います。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "트랙을 켜고 끄고, 볼륨을 조정하고, 수면 타이머를 설정합니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activa o desactiva pistas, ajusta volúmenes y configura un temporizador de sueño." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activez ou désactivez des pistes, ajustez les volumes et réglez un minuteur de sommeil." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spuren umschalten, Lautstärken anpassen und einen Einschlaftimer einstellen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "トラックを切り替え、音量を調整し、スリープタイマーを設定します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "트랙을 전환하고, 볼륨을 조정하고, 수면 타이머를 설정하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changez de piste, ajustez les volumes et réglez une minuterie de mise en veille."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schalten Sie Titel um, passen Sie die Lautstärke an und stellen Sie einen Sleep-Timer ein."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alterna pistas, modifica volúmenes y configura un temporizador de apagado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambia traccia, regola il volume e imposta il timer di spegnimento."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alterne faixas, ajuste volumes e defina um temporizador."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переключайте треки, настраивайте громкость и устанавливайте таймер сна."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبديل المسارات وتعديل وحدات التخزين وضبط مؤقت النوم."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parçaları değiştirin, ses düzeylerini değiştirin ve bir uyku zamanlayıcısı ayarlayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schakel tussen nummers, pas volumes aan en stel een slaaptimer in."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przełączaj utwory, dostosowuj głośność i ustawiaj wyłącznik czasowy."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuyển đổi bản nhạc, điều chỉnh âm lượng và đặt hẹn giờ ngủ."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับแทร็ก ปรับระดับเสียง และตั้งเวลาปิดเครื่อง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alihkan trek, sesuaikan volume, dan atur pengatur waktu tidur."
+          }
+        }
       }
     },
     "Toggle white, pink and brown noise independently and blend with per-track volume." : {
@@ -1170,11 +3877,96 @@
             "value" : "白 / 粉 / 棕噪聲獨立開關、各自調節音量,混合輸出。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホワイト、ピンク、ブラウンノイズを個別に切り替え、トラックごとの音量でブレンドします。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화이트, 핑크, 브라운 노이즈를 개별적으로 전환하고 트랙별 볼륨으로 블렌드합니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activa o desactiva independientemente el ruido blanco, rosa y marrón y mézclalos con el volumen de cada pista." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activez ou désactivez indépendamment le bruit blanc, rose et brun et mélangez-les avec le volume par piste." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schalte weißes, rosa und braunes Rauschen unabhängig um und mische sie mit Lautstärke pro Spur." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホワイト、ピンク、ブラウン ノイズを個別に切り替え、トラックごとのボリュームとブレンドします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "흰색, 분홍색, 갈색 노이즈를 독립적으로 전환하고 트랙별 볼륨과 혼합합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basculez indépendamment le bruit blanc, rose et marron et mélangez-le avec le volume par piste."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schalten Sie weißes, rosafarbenes und braunes Rauschen unabhängig voneinander um und mischen Sie es mit der Lautstärke pro Spur."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alterna el ruido blanco, rosa y marrón de forma independiente y combínalo con el volumen por pista."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attiva/disattiva il rumore bianco, rosa e marrone in modo indipendente e sfumalo con il volume della traccia."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alterne o ruído branco, rosa e marrom de forma independente e misture com o volume por faixa."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переключайте белый, розовый и коричневый шум независимо и смешивайте их с громкостью каждой дорожки."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قم بتبديل الضوضاء البيضاء والوردية والبنية بشكل مستقل وامزجها مع مستوى الصوت لكل مسار."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beyaz, pembe ve kahverengi gürültüyü bağımsız olarak değiştirin ve parça başına ses düzeyiyle karıştırın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schakel witte, roze en bruine ruis onafhankelijk van elkaar in en vermeng je met het volume per track."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niezależnie przełączaj szum biały, różowy i brązowy i mieszaj go z głośnością poszczególnych ścieżek."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuyển đổi tiếng ồn trắng, hồng và nâu một cách độc lập và hòa trộn với âm lượng trên mỗi bản nhạc."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับเสียงสีขาว สีชมพู และสีน้ำตาลอย่างอิสระ และผสมผสานกับระดับเสียงต่อแทร็ก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alihkan noise putih, merah muda, dan coklat secara terpisah dan padukan dengan volume per track."
+          }
+        }
       }
     },
     "Turn it on in Plugin Manager (off by default)." : {
@@ -1209,11 +4001,96 @@
             "value" : "預設關閉,在外掛管理中啟用。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグインマネージャーでオンにします（デフォルトではオフ）。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인 관리자에서 켜세요(기본적으로 꺼짐)." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actívalo en el Gestor de plugins (desactivado de forma predeterminada)." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activez-le dans le Gestionnaire de plug-ins (désactivé par défaut)." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktiviere es im Plugin-Manager (standardmäßig aus)." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラグインマネージャーでオンにします（デフォルトではオフ）。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "플러그인 관리자에서 이 기능을 켜세요(기본적으로 꺼져 있음)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activez-le dans Plugin Manager (désactivé par défaut)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schalten Sie es im Plugin-Manager ein (standardmäßig deaktiviert)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actívelo en el Administrador de complementos (desactivado de forma predeterminada)."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attivalo in Plugin Manager (disattivato per impostazione predefinita)."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ative-o no Plugin Manager (desativado por padrão)."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включите его в диспетчере плагинов (по умолчанию отключено)."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قم بتشغيله في Plugin Manager (إيقاف تشغيله افتراضيًا)."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eklenti Yöneticisi'nde açın (varsayılan olarak kapalıdır)."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schakel het in Plugin Manager in (standaard uitgeschakeld)."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włącz tę opcję w Menedżerze wtyczek (domyślnie wyłączona)."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật nó trong Trình quản lý plugin (tắt theo mặc định)."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดใช้งานในตัวจัดการปลั๊กอิน (ปิดโดยค่าเริ่มต้น)"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktifkan di Plugin Manager (dinonaktifkan secara default)."
+          }
+        }
       }
     },
     "User Manual" : {
@@ -1249,11 +4126,96 @@
             "value" : "使用手册"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザーマニュアル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용설명서"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuel d'utilisation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerhandbuch"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual de usuario"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuale dell'utente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual do usuário"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Руководство пользователя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دليل المستخدم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanım Kılavuzu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruikershandleiding"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrukcja obsługi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn sử dụng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือการใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan Pengguna"
+          }
+        }
       }
     },
     "White Noise" : {
@@ -1288,11 +4250,96 @@
             "value" : "白噪音"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホワイトノイズ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화이트 노이즈" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido blanco" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit blanc" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Weißes Rauschen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ホワイトノイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "백색소음"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bruit blanc"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weißes Rauschen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruido Blanco"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rumore bianco"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruído Branco"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Белый шум"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الضوضاء البيضاء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beyaz Gürültü"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Witte ruis"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biały szum"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếng ồn trắng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียงสีขาว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kebisingan Putih"
+          }
+        }
       }
     }
   },

@@ -1,134 +1,254 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Docx Read": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Docx Read"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Docx Read" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docx Read"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX 读取"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DOCX 读取"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX 讀取"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DOCX 讀取"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX 讀取"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DOCX 讀取"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX 讀取"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DOCX 讀取"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX 読み取り"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドキュメントの読み取り"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX 읽기"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docx 읽기"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lectura de DOCX"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire Docx"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lecture DOCX"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docx lesen"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX lesen"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leer Docx"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docx Leggi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leitura do documento"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Документ читать"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قراءة دوكإكس"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doküman Okuması"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docx lezen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przeczytaj dokument"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đọc tài liệu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "docx อ่าน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baca Dokumen"
           }
         }
       }
     },
-    "Extract text from a DOCX file and return its content.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+    "Extract text from a DOCX file and return its content." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extract text from a DOCX file and return its content."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提取 DOCX 文件正文并返回其内容。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提取 DOCX 文件正文并返回其内容。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提取 DOCX 檔案正文並返回其內容。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提取 DOCX 檔案正文並返回其內容。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提取 DOCX 檔案正文並返回其內容。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提取 DOCX 檔案正文並返回其內容。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "提取 DOCX 檔案正文並返回其內容。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "提取 DOCX 檔案正文並返回其內容。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX ファイルからテキストを抽出して内容を返します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DOCX ファイルからテキストを抽出し、その内容を返します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "DOCX 파일에서 텍스트를 추출하여 내용을 반환합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DOCX 파일에서 텍스트를 추출하고 해당 내용을 반환합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Extrae texto de un archivo DOCX y devuelve su contenido."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extrayez le texte d'un fichier DOCX et renvoyez son contenu."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Extrayez le texte d'un fichier DOCX et renvoyez son contenu."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extrahieren Sie Text aus einer DOCX-Datei und geben Sie deren Inhalt zurück."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Extrahiert Text aus einer DOCX-Datei und gibt den Inhalt zurück."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extraiga texto de un archivo DOCX y devuelva su contenido."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estrai il testo da un file DOCX e restituisci il suo contenuto."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extraia texto de um arquivo DOCX e retorne seu conteúdo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Извлеките текст из файла DOCX и верните его содержимое."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استخراج النص من ملف DOCX وإرجاع محتواه."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DOCX dosyasından metni çıkarın ve içeriğini döndürün."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extraheer tekst uit een DOCX-bestand en retourneer de inhoud ervan."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyodrębnij tekst z pliku DOCX i zwróć jego zawartość."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trích xuất văn bản từ tệp DOCX và trả lại nội dung của nó."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แยกข้อความจากไฟล์ DOCX และส่งคืนเนื้อหา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekstrak teks dari file DOCX dan kembalikan isinya."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

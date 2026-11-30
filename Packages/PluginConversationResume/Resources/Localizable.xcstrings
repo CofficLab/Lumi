@@ -33,11 +33,96 @@
             "value" : "繼續"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "続ける" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "계속" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Continuar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Continuer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fortfahren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "続ける"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "계속"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continua"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Продолжить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "متابعة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devam et"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ga door"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontynuuj"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp tục"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดำเนินการต่อ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanjutkan"
+          }
+        }
       }
     },
     "The previous run was interrupted. You can continue." : {
@@ -72,11 +157,96 @@
             "value" : "上一輪執行被中斷，可以繼續"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "前回の実行は中断されました。続行できます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이전 실행이 중단되었습니다. 계속할 수 있습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "La ejecución anterior se interrumpió. Puedes continuar." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'exécution précédente a été interrompue. Vous pouvez continuer." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der vorherige Lauf wurde unterbrochen. Du kannst fortfahren." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前回の実行が中断されました。続行できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이전 실행이 중단되었습니다. 계속할 수 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La course précédente a été interrompue. Vous pouvez continuer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der vorherige Lauf wurde unterbrochen. Sie können fortfahren."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La carrera anterior fue interrumpida. Puedes continuar."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La corsa precedente è stata interrotta. Puoi continuare."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A corrida anterior foi interrompida. Você pode continuar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предыдущий запуск был прерван. Вы можете продолжить."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت مقاطعة التشغيل السابق. يمكنك الاستمرار."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önceki çalıştırma kesintiye uğradı. Devam edebilirsiniz."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De vorige run werd onderbroken. Je kunt doorgaan."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poprzedni bieg został przerwany. Możesz kontynuować."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lần chạy trước đó đã bị gián đoạn. Bạn có thể tiếp tục."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การวิ่งครั้งก่อนถูกขัดจังหวะ คุณสามารถดำเนินการต่อได้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proses sebelumnya terhenti. Anda dapat melanjutkan."
+          }
+        }
       }
     }
   },

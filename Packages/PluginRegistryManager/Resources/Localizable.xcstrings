@@ -2,7 +2,128 @@
   "sourceLanguage" : "en",
   "strings" : {
     "%lld" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
     },
     "A switched registry takes effect for new installations." : {
       "localizations" : {
@@ -36,11 +157,96 @@
             "value" : "切換註冊表後,新安裝的相依套件才會使用新來源。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切り替えたレジストリは新しいインストールに反映されます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "전환한 레지스트리는 새 설치부터 적용됩니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Un registro cambiado surte efecto para las nuevas instalaciones." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Un registre changé prend effet pour les nouvelles installations." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Eine umgestellte Registry gilt für neue Installationen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "切り替えられたレジストリは、新規インストールに対して有効になります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "전환된 레지스트리는 새로 설치하는 경우 적용됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un registre commuté prend effet pour les nouvelles installations."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei Neuinstallationen greift eine umgeschaltete Registry."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un registro cambiado entra en vigor para nuevas instalaciones."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un registro cambiato diventa effettivo per le nuove installazioni."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um registro comutado entra em vigor para novas instalações."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переключенный реестр вступает в силу для новых установок."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يسري التسجيل المُبدل على عمليات التثبيت الجديدة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Değiştirilen kayıt defteri, yeni yüklemeler için geçerli olur."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voor nieuwe installaties wordt een geschakeld register van kracht."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przełączony rejestr obowiązuje w przypadku nowych instalacji."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sổ đăng ký đã chuyển đổi sẽ có hiệu lực đối với các cài đặt mới."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีจิสทรีที่ถูกสลับจะมีผลกับการติดตั้งใหม่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registri yang dialihkan berlaku untuk instalasi baru."
+          }
+        }
       }
     },
     "After switching the Docker registry, restart Docker Desktop." : {
@@ -75,11 +281,96 @@
             "value" : "切換 Docker 註冊表後,需要重新啟動 Docker Desktop。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Docker レジストリを切り替えた後、Docker Desktop を再起動してください。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Docker 레지스트리를 전환한 후 Docker Desktop을 다시 시작하세요." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tras cambiar el registro de Docker, reinicia Docker Desktop." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Après avoir changé le registre Docker, redémarrez Docker Desktop." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Starte nach dem Umstellen der Docker-Registry Docker Desktop neu." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker レジストリを切り替えた後、Docker Desktop を再起動します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker 레지스트리를 전환한 후 Docker Desktop을 다시 시작합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Après avoir changé le registre Docker, redémarrez Docker Desktop."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starten Sie Docker Desktop neu, nachdem Sie die Docker-Registrierung geändert haben."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Después de cambiar el registro de Docker, reinicie Docker Desktop."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dopo aver cambiato il registro Docker, riavvia Docker Desktop."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depois de mudar o registro do Docker, reinicie o Docker Desktop."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "После переключения реестра Docker перезапустите Docker Desktop."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بعد تبديل سجل Docker، أعد تشغيل Docker Desktop."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker kayıt defterini değiştirdikten sonra Docker Masaüstünü yeniden başlatın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nadat u het Docker-register hebt gewijzigd, start u Docker Desktop opnieuw op."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Po przełączeniu rejestru Dockera uruchom ponownie Docker Desktop."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sau khi chuyển đổi sổ đăng ký Docker, hãy khởi động lại Docker Desktop."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หลังจากสลับรีจิสทรี Docker แล้ว ให้รีสตาร์ท Docker Desktop"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setelah mengganti registri Docker, mulai ulang Docker Desktop."
+          }
+        }
       }
     },
     "Basic Operations" : {
@@ -114,11 +405,96 @@
             "value" : "基本操作"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "基本操作"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 작업"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opérations de base"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grundlegende Operationen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operaciones básicas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operazioni di base"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operações Básicas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные операции"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "العمليات الأساسية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel İşlemler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basisbewerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe operacje"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoạt động cơ bản"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การดำเนินงานขั้นพื้นฐาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operasi Dasar"
+          }
+        }
       }
     },
     "Caches package metadata for faster access" : {
@@ -153,11 +529,96 @@
             "value" : "快取套件中繼資料以加快存取"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージメタデータをキャッシュして高速アクセス" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빠른 액세스를 위해 패키지 메타데이터 캐시" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Almacena en caché los metadatos de paquetes para un acceso más rápido" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Met en cache les métadonnées des paquets pour un accès plus rapide" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zwischenspeichert Paketmetadaten für schnelleren Zugriff" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パッケージのメタデータをキャッシュしてアクセスを高速化します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "더 빠른 액세스를 위해 패키지 메타데이터를 캐시합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Met en cache les métadonnées du package pour un accès plus rapide"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cachet Paketmetadaten für einen schnelleren Zugriff"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metadatos del paquete en caché para un acceso más rápido"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memorizza nella cache i metadati del pacchetto per un accesso più rapido"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Armazena metadados de pacotes em cache para acesso mais rápido"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэширует метаданные пакета для более быстрого доступа."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم بتخزين بيانات تعريف الحزمة مؤقتًا للوصول بشكل أسرع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daha hızlı erişim için paket meta verilerini önbelleğe alır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caches pakketmetagegevens voor snellere toegang"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buforuje metadane pakietu w celu szybszego dostępu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bộ nhớ đệm siêu dữ liệu gói để truy cập nhanh hơn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แคชข้อมูลเมตาของแพ็คเกจเพื่อการเข้าถึงที่รวดเร็วยิ่งขึ้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menyimpan metadata paket untuk akses lebih cepat"
+          }
+        }
       }
     },
     "Card Grid" : {
@@ -192,11 +653,96 @@
             "value" : "卡片格狀排列"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードグリッド" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드 그리드" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cuadrícula de tarjetas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Grille de cartes" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kartenraster" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カードグリッド"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "카드 그리드"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grille de cartes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartengitter"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuadrícula de tarjetas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Griglia di carte"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grade de cartões"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карточная сетка"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شبكة البطاقة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kart Izgarası"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaartraster"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siatka kart"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lưới thẻ"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตารางการ์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kotak Kartu"
+          }
+        }
       }
     },
     "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy." : {
@@ -231,11 +777,96 @@
             "value" : "「卡片格狀排列」:每種註冊表類型一張卡片,如 NPM、Yarn、PNPM、Docker、Pip 和 Go Proxy。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードグリッド: NPM、Yarn、PNPM、Docker、Pip、Go Proxy など、レジストリタイプごとに 1 枚のカード。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드 그리드: NPM, Yarn, PNPM, Docker, Pip, Go Proxy 등 레지스트리 유형마다 하나의 카드." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cuadrícula de tarjetas: una tarjeta por tipo de registro, como NPM, Yarn, PNPM, Docker, Pip y Go Proxy." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Grille de cartes : une carte par type de registre, comme NPM, Yarn, PNPM, Docker, Pip et Go Proxy." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kartenraster: eine Karte pro Registry-Typ wie NPM, Yarn, PNPM, Docker, Pip und Go Proxy." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カード グリッド: NPM、Yarn、PNPM、Docker、Pip、Go Proxy などのレジストリ タイプごとに 1 枚のカード。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "카드 그리드: NPM, Yarn, PNPM, Docker, Pip 및 Go Proxy와 같은 레지스트리 유형당 하나의 카드입니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grille de cartes : une carte par type de registre, tel que NPM, Yarn, PNPM, Docker, Pip et Go Proxy."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartenraster: eine Karte pro Registrierungstyp, z. B. NPM, Yarn, PNPM, Docker, Pip und Go Proxy."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuadrícula de tarjetas: una tarjeta por tipo de registro, como NPM, Yarn, PNPM, Docker, Pip y Go Proxy."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Griglia delle carte: una carta per tipo di registro, come NPM, Yarn, PNPM, Docker, Pip e Go Proxy."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grade de cartões: um cartão por tipo de registro, como NPM, Yarn, PNPM, Docker, Pip e Go Proxy."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сетка карточек: по одной карточке на каждый тип реестра, например NPM, Yarn, PNPM, Docker, Pip и Go Proxy."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شبكة البطاقات: بطاقة واحدة لكل نوع سجل، مثل NPM وYarn وPNPM وDocker وPip وGo Proxy."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kart ızgarası: NPM, Yarn, PNPM, Docker, Pip ve Go Proxy gibi kayıt türü başına bir kart."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaartraster: één kaart per registertype, zoals NPM, Yarn, PNPM, Docker, Pip en Go Proxy."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siatka kart: jedna karta na każdy typ rejestru, taki jak NPM, Yarn, PNPM, Docker, Pip i Go Proxy."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lưới thẻ: một thẻ cho mỗi loại đăng ký, chẳng hạn như NPM, Yarn, PNPM, Docker, Pip và Go Proxy."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตารางการ์ด: หนึ่งการ์ดต่อประเภทรีจิสทรี เช่น NPM, Yarn, PNPM, Docker, Pip และ Go Proxy"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kisi kartu: satu kartu per jenis registri, seperti NPM, Yarn, PNPM, Docker, Pip, dan Go Proxy."
+          }
+        }
       }
     },
     "Card header: the registry icon and name, with a refresh button on the right." : {
@@ -270,11 +901,96 @@
             "value" : "卡片頭部:註冊表圖示和名稱,右側為重新整理按鈕。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードヘッダー: レジストリアイコンと名前、右側に更新ボタン。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드 헤더: 레지스트리 아이콘과 이름, 오른쪽에 새로 고침 버튼." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Encabezado de tarjeta: el icono y el nombre del registro, con un botón de actualizar a la derecha." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En-tête de carte : l'icône et le nom du registre, avec un bouton d'actualisation à droite." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kartenkopf: Symbol und Name der Registry mit einer Aktualisieren-Schaltfläche rechts." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カード ヘッダー: レジストリ アイコンと名前、右側に更新ボタンがあります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "카드 헤더: 레지스트리 아이콘과 이름, 오른쪽에 새로 고침 버튼이 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En-tête de la carte : l'icône et le nom du registre, avec un bouton d'actualisation à droite."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartenkopf: das Registrierungssymbol und der Name, mit einer Aktualisierungsschaltfläche auf der rechten Seite."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encabezado de la tarjeta: el icono y el nombre del registro, con un botón de actualización a la derecha."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intestazione della carta: l'icona e il nome del registro, con un pulsante di aggiornamento sulla destra."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cabeçalho do cartão: o ícone e o nome do registro, com um botão de atualização à direita."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заголовок карты: значок и имя реестра с кнопкой обновления справа."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رأس البطاقة: رمز التسجيل والاسم، مع وجود زر تحديث على اليمين."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kart başlığı: kayıt defteri simgesi ve adı, sağ tarafta yenileme düğmesi bulunur."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaartkop: het registerpictogram en de naam, met aan de rechterkant een vernieuwingsknop."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nagłówek karty: ikona i nazwa rejestru oraz przycisk odświeżania po prawej stronie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiêu đề thẻ: biểu tượng và tên đăng ký, có nút làm mới ở bên phải."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่วนหัวของการ์ด: ไอคอนและชื่อรีจิสทรี พร้อมด้วยปุ่มรีเฟรชทางด้านขวา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Header kartu: ikon dan nama registri, dengan tombol segarkan di sebelah kanan."
+          }
+        }
       }
     },
     "Choose a mirror from the Switch Source menu to switch the registry." : {
@@ -309,11 +1025,96 @@
             "value" : "從「切換來源」選單中選擇鏡像,即可切換註冊表。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ソースを切り替えメニューからミラーを選択してレジストリを切り替えます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소스 전환 메뉴에서 미러를 선택하여 레지스트리를 전환합니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elige un espejo en el menú Cambiar fuente para cambiar el registro." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez un miroir dans le menu Changer de source pour changer de registre." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle im Menü „Quelle wechseln“ einen Mirror, um die Registry umzustellen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "[ソースの切り替え] メニューからミラーを選択して、レジストリを切り替えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레지스트리를 전환하려면 소스 전환 메뉴에서 미러를 선택하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez un miroir dans le menu Changer de source pour changer de registre."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen Sie im Menü „Quelle wechseln“ einen Spiegel aus, um die Registrierung zu wechseln."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elija un espejo en el menú Cambiar fuente para cambiar el registro."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli un mirror dal menu Cambia origine per cambiare il registro."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escolha um espelho no menu Alternar fonte para alternar o registro."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите зеркало в меню «Переключить источник», чтобы переключить реестр."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر نسخة متطابقة من قائمة تبديل المصدر لتبديل السجل."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıt defterini değiştirmek için Kaynağı Değiştir menüsünden bir yansıma seçin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies een spiegelserver in het menu Bron wisselen om van register te wisselen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybierz kopię lustrzaną z menu Przełącz źródło, aby przełączyć rejestr."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn một máy nhân bản từ menu Chuyển nguồn để chuyển đổi sổ đăng ký."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกมิเรอร์จากเมนู Switch Source เพื่อสลับรีจิสทรี"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilih mirror dari menu Switch Source untuk mengganti registri."
+          }
+        }
       }
     },
     "Click the Current Registry address to copy it; a toast confirms the copy." : {
@@ -348,11 +1149,96 @@
             "value" : "點擊「目前註冊表」位址即可複製,彈出提示確認已複製。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のレジストリアドレスをクリックしてコピーします。トーストでコピーが確認されます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 레지스트리 주소를 클릭하여 복사합니다. 토스트로 복사가 확인됩니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en la dirección del registro actual para copiarla; un aviso confirma la copia." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur l'adresse du registre actuel pour la copier ; une notification confirme la copie." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf die Adresse der aktuellen Registry, um sie zu kopieren; ein Hinweis bestätigt das Kopieren." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のレジストリ アドレスをクリックしてコピーします。トーストでコピーが確認されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 레지스트리 주소를 클릭하여 복사하세요. 토스트가 사본을 확인합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur l'adresse du registre actuel pour la copier ; un toast confirme la copie."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken Sie auf die aktuelle Registrierungsadresse, um sie zu kopieren. ein Toast bestätigt die Kopie."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haga clic en la dirección del Registro actual para copiarla; un brindis confirma la copia."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare clic sull'indirizzo del registro corrente per copiarlo; un brindisi conferma la copia."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clique no endereço do Registro Atual para copiá-lo; um brinde confirma a cópia."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите адрес текущего реестра, чтобы скопировать его; тост подтверждает копию."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر فوق عنوان التسجيل الحالي لنسخه؛ نخب يؤكد النسخة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopyalamak için Geçerli Kayıt Defteri adresini tıklayın; bir kadeh kaldırma kopyayı doğrular."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik op het huidige registeradres om het te kopiëren; een toast bevestigt de kopie."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknij adres bieżącego rejestru, aby go skopiować; toast potwierdza kopię."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bấm vào địa chỉ Đăng ký hiện tại để sao chép nó; nâng ly chúc mừng xác nhận bản sao."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิกที่อยู่รีจิสทรีปัจจุบันเพื่อคัดลอก ขนมปังปิ้งยืนยันสำเนา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik alamat Registri Saat Ini untuk menyalinnya; bersulang mengkonfirmasi salinannya."
+          }
+        }
       }
     },
     "Click the refresh button on a card to re-read that registry." : {
@@ -387,11 +1273,96 @@
             "value" : "點擊卡片上的重新整理按鈕,重新讀取該註冊表。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードの更新ボタンをクリックして、そのレジストリを再読み込みします。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드의 새로 고침 버튼을 클릭하여 해당 레지스트리를 다시 읽습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en el botón de actualizar de una tarjeta para volver a leer ese registro." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur le bouton d'actualisation d'une carte pour relire ce registre." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf die Aktualisieren-Schaltfläche einer Karte, um die Registry neu einzulesen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カードの更新ボタンをクリックして、そのレジストリを再読み込みします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "해당 레지스트리를 다시 읽으려면 카드의 새로 고침 버튼을 클릭하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur le bouton d'actualisation d'une carte pour relire ce registre."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken Sie auf einer Karte auf die Schaltfläche „Aktualisieren“, um die Registrierung erneut zu lesen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haga clic en el botón Actualizar en una tarjeta para volver a leer ese registro."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fare clic sul pulsante di aggiornamento su una scheda per rileggere il registro."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clique no botão atualizar em um cartão para reler esse registro."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите кнопку обновления на карте, чтобы перечитать этот реестр."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "انقر فوق زر التحديث الموجود على البطاقة لإعادة قراءة هذا السجل."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydı yeniden okumak için karttaki yenile düğmesini tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik op de vernieuwingsknop op een kaart om dat register opnieuw te lezen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kliknij przycisk odświeżania na karcie, aby ponownie odczytać ten rejestr."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấp vào nút làm mới trên thẻ để đọc lại sổ đăng ký đó."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิกปุ่มรีเฟรชบนการ์ดเพื่ออ่านรีจิสทรีนั้นอีกครั้ง"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klik tombol segarkan pada kartu untuk membaca ulang registri tersebut."
+          }
+        }
       }
     },
     "Configure authentication for private registries" : {
@@ -426,11 +1397,96 @@
             "value" : "為私有註冊表設定驗證"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プライベートレジストリの認証を設定" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "비공개 레지스트리 인증 구성" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura la autenticación para registros privados" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configurez l'authentification pour les registres privés" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Authentifizierung für private Registries konfigurieren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プライベートレジストリの認証を構成する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개인 레지스트리에 대한 인증 구성"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurer l'authentification pour les registres privés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigurieren Sie die Authentifizierung für private Registrierungen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurar la autenticación para registros privados"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurare l'autenticazione per i registri privati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurar autenticação para registros privados"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройка аутентификации для частных реестров"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكوين المصادقة للسجلات الخاصة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Özel kayıtlar için kimlik doğrulamayı yapılandırma"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configureer authenticatie voor privéregisters"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skonfiguruj uwierzytelnianie dla rejestrów prywatnych"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Định cấu hình xác thực cho đăng ký riêng tư"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำหนดค่าการรับรองความถูกต้องสำหรับการลงทะเบียนส่วนตัว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigurasikan autentikasi untuk registri pribadi"
+          }
+        }
       }
     },
     "Configure registry mirrors for better performance" : {
@@ -465,11 +1521,96 @@
             "value" : "設定註冊表鏡像以提升效能"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パフォーマンス向上のためレジストリミラーを設定" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "더 나은 성능을 위해 레지스트리 미러 구성" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura espejos de registro para un mejor rendimiento" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configurez des miroirs de registre pour de meilleures performances" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Registry-Mirrors für bessere Leistung konfigurieren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パフォーマンスを向上させるためにレジストリ ミラーを構成する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "더 나은 성능을 위해 레지스트리 미러 구성"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurer les miroirs de registre pour de meilleures performances"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigurieren Sie Registrierungsspiegel für eine bessere Leistung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configure espejos de registro para un mejor rendimiento"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configura i mirror del registro per prestazioni migliori"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configure espelhos de registro para melhor desempenho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройте зеркала реестра для повышения производительности"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكوين مرايا التسجيل للحصول على أداء أفضل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daha iyi performans için kayıt defteri yansıtmalarını yapılandırın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configureer registerspiegelservers voor betere prestaties"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skonfiguruj kopie lustrzane rejestru, aby uzyskać lepszą wydajność"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Định cấu hình máy nhân bản đăng ký để có hiệu suất tốt hơn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำหนดค่ามิเรอร์รีจิสทรีเพื่อประสิทธิภาพที่ดีขึ้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigurasikan cermin registri untuk kinerja yang lebih baik"
+          }
+        }
       }
     },
     "Configures mirrors based on your region and preferences" : {
@@ -504,11 +1645,96 @@
             "value" : "根據你的地區和偏好設定鏡像"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "地域と設定に基づいてミラーを構成します" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지역과 환경 설정에 따라 미러를 구성합니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura espejos según tu región y preferencias" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configure des miroirs selon votre région et vos préférences" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Konfiguriert Mirrors nach Region und Einstellungen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地域と設定に基づいてミラーを構成します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지역 및 기본 설정에 따라 미러를 구성합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configure les miroirs en fonction de votre région et de vos préférences"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguriert Spiegel basierend auf Ihrer Region und Ihren Präferenzen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configura espejos según su región y preferencias"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configura i mirror in base alla tua regione e alle tue preferenze"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configura espelhos com base na sua região e preferências"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настраивает зеркала в зависимости от вашего региона и предпочтений."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكوين المرايا بناءً على منطقتك وتفضيلاتك"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aynaları bölgenize ve tercihlerinize göre yapılandırır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configureert mirrors op basis van uw regio en voorkeuren"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguruje serwery lustrzane w oparciu o Twój region i preferencje"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Định cấu hình gương dựa trên khu vực và tùy chọn của bạn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำหนดค่ามิเรอร์ตามภูมิภาคและความชอบของคุณ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengonfigurasi cermin berdasarkan wilayah dan preferensi Anda"
+          }
+        }
       }
     },
     "Connects to package registries for dependency resolution" : {
@@ -543,11 +1769,96 @@
             "value" : "連接套件註冊表以解析相依性"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "依存関係の解決のためにパッケージレジストリに接続します" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "종속성 해결을 위해 패키지 레지스트리에 연결합니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se conecta a los registros de paquetes para resolver dependencias" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Se connecte aux registres de paquets pour résoudre les dépendances" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbindet sich zur Auflösung von Abhängigkeiten mit Paket-Registries" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "依存関係を解決するためにパッケージ レジストリに接続します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "종속성 해결을 위해 패키지 레지스트리에 연결합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se connecte aux registres de packages pour la résolution des dépendances"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellt eine Verbindung zu Paketregistrierungen zur Abhängigkeitsauflösung her"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se conecta a registros de paquetes para resolución de dependencias"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si connette ai registri dei pacchetti per la risoluzione delle dipendenze"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conecta-se a registros de pacotes para resolução de dependências"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключается к реестрам пакетов для разрешения зависимостей."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتصل بتسجيلات الحزمة لحل التبعية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bağımlılık çözümü için paket kayıtlarına bağlanır"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maakt verbinding met pakketregisters voor het oplossen van afhankelijkheid"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Łączy się z rejestrami pakietów w celu rozwiązania zależności"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kết nối với các cơ quan đăng ký gói để giải quyết sự phụ thuộc"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อมต่อกับรีจิสทรีแพ็คเกจเพื่อการแก้ปัญหาการขึ้นต่อกัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terhubung ke registri paket untuk resolusi ketergantungan"
+          }
+        }
       }
     },
     "Copied to clipboard" : {
@@ -583,11 +1894,96 @@
             "value" : "已复制到剪贴板"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリップボードにコピーしました" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "클립보드에 복사됨" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiado al portapapeles" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copié dans le presse-papiers" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "In die Zwischenablage kopiert" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボードにコピーされました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드에 복사됨"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copié dans le presse-papiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In die Zwischenablage kopiert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiado al portapapeles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiato negli appunti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiado para a área de transferência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скопировано в буфер обмена"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم النسخ إلى الحافظة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panoya kopyalandı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gekopieerd naar klembord"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skopiowano do schowka"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã sao chép vào bảng nhớ tạm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกไปยังคลิปบอร์ดแล้ว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disalin ke papan klip"
+          }
+        }
       }
     },
     "Current Registry" : {
@@ -622,11 +2018,96 @@
             "value" : "当前注册表"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のレジストリ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 레지스트리" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registro actual" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre actuel" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuelle Registry" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のレジストリ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 레지스트리"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registre actuel"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelles Register"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro actual"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro attuale"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro Atual"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущий реестр"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التسجيل الحالي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güncel Kayıt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huidig ​​register"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualny rejestr"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sổ đăng ký hiện tại"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทะเบียนปัจจุบัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registri Saat Ini"
+          }
+        }
       }
     },
     "Current Registry: the registry address in use; click it to copy the address to the clipboard." : {
@@ -661,11 +2142,96 @@
             "value" : "「目前註冊表」:正在使用的註冊表位址,點擊可將位址複製到剪貼簿。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のレジストリ: 使用中のレジストリアドレス。クリックするとアドレスがクリップボードにコピーされます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 레지스트리: 사용 중인 레지스트리 주소. 클릭하면 주소가 클립보드에 복사됩니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registro actual: la dirección del registro en uso; haz clic para copiar la dirección al portapapeles." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre actuel : l'adresse du registre utilisée ; cliquez pour copier l'adresse dans le presse-papiers." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuelle Registry: die verwendete Registry-Adresse; klicke darauf, um sie in die Zwischenablage zu kopieren." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のレジストリ: 使用中のレジストリ アドレス。クリックしてアドレスをクリップボードにコピーします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 레지스트리: 사용 중인 레지스트리 주소입니다. 클릭하면 주소가 클립보드에 복사됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registre actuel : l'adresse du registre utilisée ; cliquez dessus pour copier l'adresse dans le presse-papiers."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelle Registrierung: die verwendete Registrierungsadresse; Klicken Sie darauf, um die Adresse in die Zwischenablage zu kopieren."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro Actual: la dirección de registro en uso; haga clic en él para copiar la dirección al portapapeles."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro Attuale: l'indirizzo del registro in uso; fare clic per copiare l'indirizzo negli appunti."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cadastro Atual: endereço de cadastro em uso; clique nele para copiar o endereço para a área de transferência."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущий реестр: используемый адрес реестра; щелкните по нему, чтобы скопировать адрес в буфер обмена."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السجل الحالي: عنوان التسجيل المستخدم؛ انقر فوقه لنسخ العنوان إلى الحافظة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli Kayıt Defteri: kullanımdaki kayıt adresi; Adresi panoya kopyalamak için tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huidig register: het gebruikte registeradres; klik erop om het adres naar het klembord te kopiëren."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bieżący rejestr: używany adres rejestru; kliknij, aby skopiować adres do schowka."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sổ đăng ký hiện tại: địa chỉ đăng ký đang sử dụng; nhấp vào nó để sao chép địa chỉ vào clipboard."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีจิสทรีปัจจุบัน: ที่อยู่รีจิสทรีที่ใช้งานอยู่ คลิกเพื่อคัดลอกที่อยู่ไปยังคลิปบอร์ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registri Saat Ini: alamat registri yang digunakan; klik untuk menyalin alamat ke clipboard."
+          }
+        }
       }
     },
     "Docker registry updated. Please restart Docker Desktop." : {
@@ -700,11 +2266,96 @@
             "value" : "Docker 倉庫已更新。請重啟 Docker Desktop。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Docker レジストリを更新しました。Docker Desktop を再起動してください。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Docker 레지스트리가 업데이트되었습니다. Docker Desktop을 다시 시작하세요." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registro de Docker actualizado. Reinicia Docker Desktop." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre Docker mis à jour. Veuillez redémarrer Docker Desktop." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Docker-Registry aktualisiert. Bitte starte Docker Desktop neu." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker レジストリが更新されました。 Docker デスクトップを再起動してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker 레지스트리가 업데이트되었습니다. Docker Desktop을 다시 시작하십시오."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registre Docker mis à jour. Veuillez redémarrer Docker Desktop."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker-Registrierung aktualisiert. Bitte starten Sie Docker Desktop neu."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro de Docker actualizado. Reinicie Docker Desktop."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro Docker aggiornato. Riavviare Docker Desktop."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro do Docker atualizado. Reinicie o Docker Desktop."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реестр Docker обновлен. Пожалуйста, перезапустите Docker Desktop."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم تحديث سجل عامل الميناء. الرجاء إعادة تشغيل Docker Desktop."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker kayıt defteri güncellendi. Lütfen Docker Desktop'ı yeniden başlatın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Docker-register bijgewerkt. Please restart Docker Desktop."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zaktualizowano rejestr Dockera. Uruchom ponownie Docker Desktop."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã cập nhật sổ đăng ký Docker. Vui lòng khởi động lại Docker Desktop."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อัปเดตรีจิสทรีนักเทียบท่าแล้ว โปรดรีสตาร์ท Docker Desktop"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registri Docker diperbarui. Silakan mulai ulang Docker Desktop."
+          }
+        }
       }
     },
     "Ensure secure connections to package registries" : {
@@ -739,11 +2390,96 @@
             "value" : "確保與套件註冊表的安全連線"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージレジストリへの安全な接続を確保" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "패키지 레지스트리에 대한 보안 연결 보장" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Garantiza conexiones seguras a los registros de paquetes" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Garantissez des connexions sécurisées aux registres de paquets" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stelle sichere Verbindungen zu Paket-Registries sicher" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パッケージ レジストリへの安全な接続を確保する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "패키지 레지스트리에 대한 보안 연결 보장"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assurer des connexions sécurisées aux registres de packages"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stellen Sie sichere Verbindungen zu Paketregistern sicher"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garantice conexiones seguras a los registros de paquetes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garantire connessioni sicure ai registri dei pacchetti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Garanta conexões seguras com registros de pacotes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обеспечьте безопасные соединения с реестрами пакетов."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ضمان اتصالات آمنة لسجلات الحزمة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paket kayıtlarına güvenli bağlantılar sağlayın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zorg voor veilige verbindingen met pakketregisters"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapewnij bezpieczne połączenia z rejestrami pakietów"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đảm bảo kết nối an toàn đến cơ quan đăng ký gói"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจสอบให้แน่ใจว่ามีการเชื่อมต่อที่ปลอดภัยกับการลงทะเบียนแพ็คเกจ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pastikan koneksi aman ke registri paket"
+          }
+        }
       }
     },
     "Failed to set {type}: {error}" : {
@@ -778,11 +2514,96 @@
             "value" : "設定 {type} 失敗：{error}"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{type} の設定に失敗しました: {error}" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{type} 설정 실패: {error}" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo configurar {type}: {error}" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de définir {type} : {error}" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "{type} konnte nicht festgelegt werden: {error}" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{type} を設定できませんでした: {error}"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{type} 설정 실패: {error}"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Échec de la définition de {type} : {erreur}"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{Typ} konnte nicht festgelegt werden: {Fehler}"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo configurar {tipo}: {error}"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile impostare {tipo}: {errore}"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falha ao definir {type}: {error}"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось установить {тип}: {ошибка}"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل تعيين {النوع}: {خطأ}"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{type} ayarlanamadı: {error}"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kan {type} niet instellen: {error}"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się ustawić {type}: {błąd}"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không đặt được {type}: {error}"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สามารถตั้งค่า {type}: {error}"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gagal menyetel {type}: {error}"
+          }
+        }
       }
     },
     "Failed: {error}" : {
@@ -817,11 +2638,96 @@
             "value" : "失敗：{error}"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "失敗しました: {error}" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실패: {error}" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error: {error}" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec : {error}" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fehlgeschlagen: {error}" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗: {エラー}"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실패: {오류}"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Échec : {erreur}"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlgeschlagen: {Fehler}"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error: {error}"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non riuscito: {errore}"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falha: {erro}"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось: {ошибка}"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فشل: {خطأ}"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başarısız oldu: {error}"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mislukt: {fout}"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się: {błąd}"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không thành công: {error}"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้มเหลว: {ข้อผิดพลาด}"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gagal: {kesalahan}"
+          }
+        }
       }
     },
     "Figure 1: Interface layout" : {
@@ -856,11 +2762,96 @@
             "value" : "圖 1 介面說明"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図 1: インターフェイスのレイアウト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그림 1: 인터페이스 레이아웃"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figure 1 : Disposition de l'interface"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbildung 1: Schnittstellenlayout"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: Diseño de la interfaz"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: layout dell'interfaccia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 1: Layout da interface"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рисунок 1: Схема интерфейса"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشكل 1: تخطيط الواجهة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şekil 1: Arayüz düzeni"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figuur 1: Interface-indeling"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rysunek 1: Układ interfejsu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hình 1: Bố cục giao diện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปที่ 1: รูปแบบอินเทอร์เฟซ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gambar 1: Tata letak antarmuka"
+          }
+        }
       }
     },
     "How It Works" : {
@@ -895,11 +2886,96 @@
             "value" : "工作原理"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작동 방식" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo funciona" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fonctionnement" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "So funktioniert es" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仕組み"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작동 방식"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comment ça marche"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie es funktioniert"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo funciona"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Come funziona"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Como funciona"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как это работает"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كيف يعمل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasıl Çalışır?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoe het werkt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jak to działa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nó hoạt động như thế nào"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มันทำงานอย่างไร"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cara Kerjanya"
+          }
+        }
       }
     },
     "Interface" : {
@@ -934,11 +3010,96 @@
             "value" : "介面說明"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インターフェース"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인터페이스"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnittstelle"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaz"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfaccia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интерфейс"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "واجهة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arayüz"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interface"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interfejs"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giao diện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อินเทอร์เฟซ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antarmuka"
+          }
+        }
       }
     },
     "Manage all your package registries in one place" : {
@@ -973,11 +3134,96 @@
             "value" : "在一個地方管理所有包倉庫"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべてのパッケージレジストリを一か所で管理" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모든 패키지 레지스트리를 한곳에서 관리" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestiona todos tus registros de paquetes en un solo lugar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gérez tous vos registres de paquets au même endroit" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle Paket-Registries an einem Ort verwalten" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのパッケージ レジストリを 1 か所で管理"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 패키지 레지스트리를 한 곳에서 관리하세요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gérez tous vos registres de colis en un seul endroit"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwalten Sie alle Ihre Paketregister an einem Ort"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administre todos sus registros de paquetes en un solo lugar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestisci tutti i registri dei tuoi pacchetti in un unico posto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerencie todos os seus registros de pacotes em um só lugar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Управляйте всеми своими реестрами пакетов в одном месте"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إدارة كافة سجلات الحزمة الخاصة بك في مكان واحد"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm paket kayıtlarınızı tek yerden yönetin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beheer al uw pakketregisters op één plek"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zarządzaj wszystkimi rejestrami pakietów w jednym miejscu"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quản lý tất cả các đăng ký gói của bạn ở một nơi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จัดการการลงทะเบียนแพ็คเกจทั้งหมดของคุณได้ในที่เดียว"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kelola semua registrasi paket Anda di satu tempat"
+          }
+        }
       }
     },
     "Manage and configure Lumi registries for package management" : {
@@ -1012,11 +3258,96 @@
             "value" : "管理和設定 Lumi 註冊表以進行套件管理"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージ管理用の Lumi レジストリを管理・設定" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "패키지 관리를 위한 Lumi 레지스트리 관리 및 구성" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestiona y configura los registros de Lumi para la gestión de paquetes" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gérez et configurez les registres Lumi pour la gestion des paquets" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi-Registries für die Paketverwaltung verwalten und konfigurieren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パッケージ管理用に Lumi レジストリを管理および構成する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "패키지 관리를 위한 Lumi 레지스트리 관리 및 구성"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gérer et configurer les registres Lumi pour la gestion des packages"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwalten und konfigurieren Sie Lumi-Register für die Paketverwaltung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administre y configure registros Lumi para la administración de paquetes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestisci e configura i registri Lumi per la gestione dei pacchetti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenciar e configurar registros Lumi para gerenciamento de pacotes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Управление и настройка реестров Lumi для управления пакетами."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إدارة وتكوين سجلات Lumi لإدارة الحزم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paket yönetimi için Lumi kayıtlarını yönetin ve yapılandırın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beheer en configureer Lumi-registers voor pakketbeheer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zarządzaj i konfiguruj rejestry Lumi do zarządzania pakietami"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quản lý và cấu hình sổ đăng ký Lumi để quản lý gói"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จัดการและกำหนดค่ารีจิสทรี Lumi สำหรับการจัดการแพ็คเกจ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kelola dan konfigurasikan registri Lumi untuk manajemen paket"
+          }
+        }
       }
     },
     "Mirror Configuration" : {
@@ -1051,11 +3382,96 @@
             "value" : "鏡像設定"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ミラー設定" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미러 구성" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configuración de espejos" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configuration des miroirs" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mirror-Konfiguration" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミラー構成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미러 구성"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuration du miroir"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spiegelkonfiguration"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración de espejo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurazione dello specchio"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuração de espelho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Конфигурация зеркала"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكوين المرآة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayna Yapılandırması"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spiegelconfiguratie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguracja lustrzana"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cấu hình gương"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การกำหนดค่ามิเรอร์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfigurasi Cermin"
+          }
+        }
       }
     },
     "Notes" : {
@@ -1090,11 +3506,96 @@
             "value" : "注意事項"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "注意事項"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메모"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remarques"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notizen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Примечания"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظات"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opmerkingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notatki"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ghi chú"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หมายเหตุ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catatan"
+          }
+        }
       }
     },
     "Open the Registry Manager tab; the current registry of each type is read automatically." : {
@@ -1129,11 +3630,96 @@
             "value" : "開啟註冊表管理器標籤頁,各類型的目前註冊表會自動讀取。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリマネージャータブを開きます。各タイプの現在のレジストリは自動的に読み取られます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리자 탭을 여세요. 각 유형의 현재 레지스트리는 자동으로 읽힙니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abre la pestaña Gestor de registros; el registro actual de cada tipo se lee automáticamente." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrez l'onglet Gestionnaire de registres ; le registre actuel de chaque type est lu automatiquement." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Öffne den Tab „Registry-Manager“; die aktuelle Registry jedes Typs wird automatisch gelesen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "[レジストリ マネージャー] タブを開きます。各タイプの現在のレジストリが自動的に読み取られます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레지스트리 관리자 탭을 엽니다. 각 유형의 현재 레지스트리를 자동으로 읽습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet Gestionnaire de registre ; le registre actuel de chaque type est lu automatiquement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie die Registerkarte Registrierungsmanager. Die aktuelle Registrierung jedes Typs wird automatisch gelesen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra la pestaña Administrador de registro; el registro actual de cada tipo se lee automáticamente."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri la scheda Gestione Registro; il registro corrente di ciascun tipo viene letto automaticamente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra a aba Gerenciador de Registro; o registro atual de cada tipo é lido automaticamente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откройте вкладку «Диспетчер реестра»; текущий реестр каждого типа считывается автоматически."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح علامة التبويب مدير التسجيل؛ تتم قراءة السجل الحالي لكل نوع تلقائيًا."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıt Defteri Yöneticisi sekmesini açın; her türün geçerli kaydı otomatik olarak okunur."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open het tabblad Registerbeheer; het huidige register van elk type wordt automatisch gelezen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz zakładkę Menedżer rejestru; bieżący rejestr każdego typu jest odczytywany automatycznie."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở tab Trình quản lý sổ đăng ký; sổ đăng ký hiện tại của từng loại được đọc tự động."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแท็บตัวจัดการรีจิสทรี รีจิสตรีปัจจุบันของแต่ละประเภทจะถูกอ่านโดยอัตโนมัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka tab Manajer Registri; registri saat ini dari setiap jenis dibaca secara otomatis."
+          }
+        }
       }
     },
     "Optimize package download speeds with regional mirrors" : {
@@ -1168,11 +3754,96 @@
             "value" : "透過區域鏡像最佳化套件下載速度"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "地域ミラーでパッケージのダウンロード速度を最適化" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지역 미러로 패키지 다운로드 속도 최적화" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimiza la velocidad de descarga de paquetes con espejos regionales" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimisez la vitesse de téléchargement des paquets avec des miroirs régionaux" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Optimiere Paket-Downloadgeschwindigkeiten mit regionalen Mirrors" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地域ミラーを使用してパッケージのダウンロード速度を最適化する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지역 미러로 패키지 다운로드 속도 최적화"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimisez les vitesses de téléchargement des packages avec des miroirs régionaux"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimieren Sie die Download-Geschwindigkeit von Paketen mit regionalen Spiegeln"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimice las velocidades de descarga de paquetes con réplicas regionales"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ottimizza la velocità di download dei pacchetti con i mirror regionali"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otimize as velocidades de download de pacotes com espelhos regionais"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оптимизируйте скорость загрузки пакетов с помощью региональных зеркал."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحسين سرعات تنزيل الحزمة باستخدام المرايا الإقليمية"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölgesel aynalarla paket indirme hızlarını optimize edin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimaliseer de downloadsnelheid van pakketten met regionale spiegelservers"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoptymalizuj prędkość pobierania pakietów za pomocą regionalnych serwerów lustrzanych"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tối ưu hóa tốc độ tải xuống gói với các bản sao khu vực"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปรับความเร็วในการดาวน์โหลดแพ็คเกจให้เหมาะสมด้วยมิเรอร์ภูมิภาค"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimalkan kecepatan pengunduhan paket dengan mirror regional"
+          }
+        }
       }
     },
     "Overview" : {
@@ -1207,11 +3878,96 @@
             "value" : "概述"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概要"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개요"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersicht"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descripción general"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panoramica"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visão geral"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обзор"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نظرة عامة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel Bakış"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overzicht"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przegląd"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng quan"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพรวม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikhtisar"
+          }
+        }
       }
     },
     "Performance Optimization" : {
@@ -1246,11 +4002,96 @@
             "value" : "效能最佳化"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パフォーマンス最適化" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "성능 최적화" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimización del rendimiento" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimisation des performances" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leistungsoptimierung" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "パフォーマンスの最適化"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "성능 최적화"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimisation des performances"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leistungsoptimierung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimización del rendimiento"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ottimizzazione delle prestazioni"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otimização de desempenho"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оптимизация производительности"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحسين الأداء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Performans Optimizasyonu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prestatie-optimalisatie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optymalizacja wydajności"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tối ưu hóa hiệu suất"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเพิ่มประสิทธิภาพการทำงาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optimasi Kinerja"
+          }
+        }
       }
     },
     "Provides a unified interface for registry management" : {
@@ -1285,11 +4126,96 @@
             "value" : "提供統一的註冊表管理介面"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリ管理のための統合インターフェイスを提供" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리를 위한 통합 인터페이스 제공" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Proporciona una interfaz unificada para la gestión de registros" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fournit une interface unifiée pour la gestion des registres" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bietet eine einheitliche Oberfläche für die Registry-Verwaltung" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レジストリ管理のための統合インターフェイスを提供します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레지스트리 관리를 위한 통합 인터페이스 제공"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fournit une interface unifiée pour la gestion du registre"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bietet eine einheitliche Schnittstelle für die Registrierungsverwaltung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proporciona una interfaz unificada para la gestión de registros."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornisce un'interfaccia unificata per la gestione del registro"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fornece uma interface unificada para gerenciamento de registro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Предоставляет унифицированный интерфейс для управления реестром."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يوفر واجهة موحدة لإدارة التسجيل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıt defteri yönetimi için birleşik bir arayüz sağlar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biedt een uniforme interface voor registerbeheer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapewnia ujednolicony interfejs do zarządzania rejestrami"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cung cấp một giao diện thống nhất để quản lý đăng ký"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จัดเตรียมอินเทอร์เฟซแบบรวมสำหรับการจัดการรีจิสทรี"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menyediakan antarmuka terpadu untuk manajemen registri"
+          }
+        }
       }
     },
     "Refresh" : {
@@ -1324,11 +4250,96 @@
             "value" : "重新整理"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リフレッシュ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새로고침"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualiser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiorna"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atualizar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обновить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحديث"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yenile"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vernieuwen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odśwież"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Làm mới"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีเฟรช"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segarkan"
+          }
+        }
       }
     },
     "Registry Management" : {
@@ -1363,11 +4374,96 @@
             "value" : "註冊表管理"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリ管理" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestión de registros" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gestion des registres" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Registry-Verwaltung" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レジストリ管理"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레지스트리 관리"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestion du registre"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registrierungsverwaltung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestión de Registro"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestione del registro"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenciamento de Registro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Управление реестром"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إدارة التسجيل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıt Defteri Yönetimi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registerbeheer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zarządzanie rejestrami"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quản lý đăng ký"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การจัดการรีจิสทรี"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manajemen Registri"
+          }
+        }
       }
     },
     "Registry Manager" : {
@@ -1402,11 +4498,96 @@
             "value" : "注册表管理器"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリマネージャー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리자" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestor de registros" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gestionnaire de registres" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Registry-Manager" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レジストリマネージャー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레지스트리 관리자"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestionnaire de registre"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registrierungsmanager"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Administrador de Registro"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Responsabile del registro"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenciador de registro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Менеджер реестра"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مدير التسجيل"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıt Defteri Yöneticisi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registerbeheerder"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menedżer rejestru"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình quản lý sổ đăng ký"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผู้จัดการฝ่ายทะเบียน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manajer Registri"
+          }
+        }
       }
     },
     "Regularly update registry cache for latest packages" : {
@@ -1441,11 +4622,96 @@
             "value" : "定期更新註冊表快取以取得最新套件"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最新パッケージのためにレジストリキャッシュを定期的に更新" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최신 패키지를 위해 레지스트리 캐시를 정기적으로 업데이트" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualiza regularmente la caché del registro para tener los paquetes más recientes" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mettez régulièrement à jour le cache du registre pour les derniers paquets" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisiere den Registry-Cache regelmäßig für die neuesten Pakete" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最新パッケージのレジストリ キャッシュを定期的に更新する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최신 패키지에 대한 레지스트리 캐시를 정기적으로 업데이트합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mettre régulièrement à jour le cache du registre pour les derniers packages"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren Sie den Registrierungscache regelmäßig für die neuesten Pakete"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualice periódicamente la caché del registro para obtener los paquetes más recientes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiorna regolarmente la cache del registro per i pacchetti più recenti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atualize regularmente o cache do registro para os pacotes mais recentes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Регулярно обновляйте кеш реестра для получения последних пакетов."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قم بتحديث ذاكرة التخزين المؤقت للتسجيل بانتظام للحصول على أحدث الحزم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En son paketler için kayıt defteri önbelleğini düzenli olarak güncelleyin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update de registercache regelmatig voor de nieuwste pakketten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regularnie aktualizuj pamięć podręczną rejestru, aby uzyskać najnowsze pakiety"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thường xuyên cập nhật bộ đệm đăng ký cho các gói mới nhất"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อัปเดตแคชรีจิสทรีเป็นประจำสำหรับแพ็คเกจล่าสุด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perbarui cache registri secara teratur untuk paket terbaru"
+          }
+        }
       }
     },
     "Secure Connections" : {
@@ -1480,11 +4746,96 @@
             "value" : "安全連線"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "安全な接続" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "보안 연결" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conexiones seguras" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Connexions sécurisées" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sichere Verbindungen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安全な接続"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보안 연결"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connexions sécurisées"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sichere Verbindungen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conexiones seguras"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connessioni sicure"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conexões seguras"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Безопасные соединения"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اتصالات آمنة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Güvenli Bağlantılar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veilige verbindingen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezpieczne połączenia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kết nối an toàn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเชื่อมต่อที่ปลอดภัย"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koneksi Aman"
+          }
+        }
       }
     },
     "Switch Source" : {
@@ -1519,11 +4870,96 @@
             "value" : "切换来源"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ソースを切り替え" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소스 전환" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar fuente" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Changer de source" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Quelle wechseln" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソースの切り替え"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소스 전환"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changer de source"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelle wechseln"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar fuente"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambia sorgente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mudar fonte"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переключить источник"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبديل المصدر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaynağı Değiştir"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Van bron wisselen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przełącz źródło"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuyển nguồn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับแหล่งที่มา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ganti Sumber"
+          }
+        }
       }
     },
     "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark." : {
@@ -1558,11 +4994,96 @@
             "value" : "「切換來源」:預設鏡像選單,正在使用的鏡像帶有勾選標記。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ソースを切り替え: プリセットミラーのメニュー。使用中のものにはチェックマークが付きます。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소스 전환: 사전 설정된 미러 메뉴. 사용 중인 미러에는 체크 표시가 있습니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar fuente: un menú de espejos predefinidos; el que está en uso se marca con una marca de verificación." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Changer de source : un menu de miroirs prédéfinis ; celui utilisé est marqué d'une coche." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Quelle wechseln: ein Menü mit voreingestellten Mirrors; der verwendete ist mit einem Häkchen markiert." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ソースの切り替え: プリセットミラーのメニュー。使用中のものにはチェックマークが付いています。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소스 전환: 사전 설정된 미러 메뉴; 사용 중인 것은 체크 표시가 되어 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Source : un menu de miroirs prédéfinis ; celui utilisé est marqué d’une coche."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelle wechseln: ein Menü mit voreingestellten Spiegeln; Die verwendete Version ist mit einem Häkchen gekennzeichnet."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar fuente: un menú de espejos preestablecidos; el que está en uso está marcado con una marca de verificación."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Source: un menu di specchi preimpostati; quello in uso è contrassegnato da un segno di spunta."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Source: um menu de espelhos predefinidos; aquele em uso está marcado com uma marca de seleção."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Source: меню предустановленных зеркал; тот, который используется, отмечен галочкой."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تبديل المصدر: قائمة من المرايا المعدة مسبقًا؛ يتم وضع علامة على الجهاز المستخدم بعلامة اختيار."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaynağı Değiştir: önceden ayarlanmış aynalardan oluşan bir menü; kullanımda olan bir onay işaretiyle işaretlenmiştir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bron wisselen: een menu met vooraf ingestelde spiegels; degene die in gebruik is, is gemarkeerd met een vinkje."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przełącz źródło: menu gotowych kopii lustrzanych; używany jest oznaczony znacznikiem wyboru."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Source: menu gồm các gương cài sẵn; cái đang sử dụng được đánh dấu bằng dấu kiểm."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แหล่งที่มาของสวิตช์: เมนูของมิเรอร์ที่ตั้งไว้ล่วงหน้า; อันที่ใช้งานอยู่จะมีเครื่องหมายถูกกำกับไว้"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch Source: menu cermin preset; yang sedang digunakan ditandai dengan tanda centang."
+          }
+        }
       }
     },
     "Switched {type} registry to {name}" : {
@@ -1597,11 +5118,96 @@
             "value" : "已切換 {type} 倉庫到 {name}"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{type} レジストリを {name} に切り替えました" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{type} 레지스트리를 {name}(으)로 전환했습니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se cambió el registro de {type} a {name}" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre {type} basculé vers {name}" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "{type}-Registry auf {name} umgestellt" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{type} レジストリを {name} に切り替えました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{type} 레지스트리를 {name}(으)로 전환했습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remplacement du registre {type} par {name}"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registrierung von {type} auf {name} umgestellt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se cambió el registro de {tipo} a {nombre}"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ho cambiato il registro {type} in {name}"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registro {type} alterado para {name}"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реестр {type} переключен на {name}."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم تحويل سجل {type} إلى {name}"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{type} kayıt defteri {name} olarak değiştirildi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Register van {type} gewijzigd in {name}"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zmieniono rejestr {type} na {name}"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã chuyển sổ đăng ký {type} sang {name}"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปลี่ยนรีจิสทรี {type} เป็น {name}"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengalihkan registri {type} ke {name}"
+          }
+        }
       }
     },
     "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror." : {
@@ -1636,11 +5242,96 @@
             "value" : "本手冊介紹註冊表管理器的介面與基本操作:檢視各套件管理器的目前鏡像來源,並切換到預設鏡像來源。"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは、レジストリマネージャーのインターフェイスと基本操作（各パッケージマネージャーの現在のレジストリの表示とプリセットミラーへの切り替え）について説明します。" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 매뉴얼은 레지스트리 관리자의 인터페이스와 기본 작업(각 패키지 관리자의 현재 레지스트리 확인 및 사전 설정 미러로 전환)을 다룹니다." } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas del Gestor de registros: ver el registro actual de cada gestor de paquetes y cambiarlo a un espejo predefinido." } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du Gestionnaire de registres : afficher le registre actuel de chaque gestionnaire de paquets et le basculer vers un miroir prédéfini." } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Registry-Managers: die aktuelle Registry jedes Paketmanagers anzeigen und sie auf einen voreingestellten Mirror umstellen." } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは、レジストリ マネージャのインターフェイスと基本操作、つまり各パッケージ マネージャの現在のレジストリの表示と、プリセット ミラーへの切り替えについて説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 매뉴얼은 레지스트리 관리자의 인터페이스와 기본 작업, 즉 각 패키지 관리자의 현재 레지스트리를 보고 미리 설정된 미러로 전환하는 방법을 다룹니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du gestionnaire de registre : afficher le registre actuel de chaque gestionnaire de packages et le basculer vers un miroir prédéfini."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Benutzeroberfläche und die Grundfunktionen des Registrierungsmanagers: Anzeigen der aktuellen Registrierung jedes Paketmanagers und Umschalten auf einen voreingestellten Spiegel."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Administrador de Registro: ver el registro actual de cada administrador de paquetes y cambiarlo a un espejo preestablecido."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo manuale copre l'interfaccia e le operazioni di base del Gestore del registro: visualizzazione del registro corrente di ciascun gestore di pacchetti e passaggio a un mirror preimpostato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cobre a interface e as operações básicas do Gerenciador de Registro: visualizar o registro atual de cada gerenciador de pacotes e alterná-lo para um espelho predefinido."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В этом руководстве описаны интерфейс и основные операции менеджера реестра: просмотр текущего реестра каждого менеджера пакетов и переключение его на предустановленное зеркало."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يغطي هذا الدليل الواجهة والعمليات الأساسية لمدير التسجيل: عرض السجل الحالي لكل مدير حزمة وتحويله إلى مرآة محددة مسبقًا."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu kılavuz, Kayıt Defteri Yöneticisinin arayüzünü ve temel işlemlerini kapsar: her paket yöneticisinin geçerli kayıt defterini görüntülemek ve bunu önceden ayarlanmış bir aynaya geçirmek."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deze handleiding behandelt de interface en basisbewerkingen van Registerbeheer: het bekijken van het huidige register van elke pakketbeheerder en het overschakelen naar een vooraf ingestelde spiegel."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera rejestru: przeglądanie bieżącego rejestru każdego menedżera pakietów i przełączanie go na wstępnie ustawione lustro."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn này bao gồm giao diện và các hoạt động cơ bản của Trình quản lý sổ đăng ký: xem sổ đăng ký hiện tại của từng trình quản lý gói và chuyển nó sang một bản sao cài sẵn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือนี้ครอบคลุมถึงอินเทอร์เฟซและการทำงานพื้นฐานของ Registry Manager: การดูรีจิสทรีปัจจุบันของตัวจัดการแพ็คเกจแต่ละตัว และสลับไปยังมิเรอร์ที่ตั้งไว้ล่วงหน้า"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan ini mencakup antarmuka dan operasi dasar Manajer Registri: melihat registri terkini dari setiap manajer paket dan mengalihkannya ke cermin yang telah ditetapkan sebelumnya."
+          }
+        }
       }
     },
     "Tips" : {
@@ -1675,11 +5366,96 @@
             "value" : "使用技巧"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヒント" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "팁" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Consejos" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Astuces" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tipps" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヒント"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "팁"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conseils"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipps"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consejos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggerimenti"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dicas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Советы"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نصائح"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İpuçları"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tips"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wskazówki"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mẹo"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เคล็ดลับ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kiat"
+          }
+        }
       }
     },
     "Use regional mirrors for faster downloads" : {
@@ -1714,11 +5490,96 @@
             "value" : "使用區域鏡像加快下載"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "地域ミラーでダウンロードを高速化" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지역 미러로 다운로드 속도 향상" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Usa espejos regionales para descargas más rápidas" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisez des miroirs régionaux pour des téléchargements plus rapides" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Regionale Mirrors für schnellere Downloads nutzen" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "地域ミラーを使用してダウンロードを高速化する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "더 빠른 다운로드를 위해 지역 미러를 사용하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez des miroirs régionaux pour des téléchargements plus rapides"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwenden Sie regionale Spiegel für schnellere Downloads"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilice espejos regionales para descargas más rápidas"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilizza i mirror regionali per download più veloci"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use espelhos regionais para downloads mais rápidos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Используйте региональные зеркала для более быстрой загрузки."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استخدم المرايا الإقليمية للتنزيلات بشكل أسرع"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daha hızlı indirmeler için bölgesel aynaları kullanın"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruik regionale mirrors voor snellere downloads"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Użyj regionalnych serwerów lustrzanych, aby przyspieszyć pobieranie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sử dụng các bản sao khu vực để tải xuống nhanh hơn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้มิเรอร์ภูมิภาคเพื่อการดาวน์โหลดที่รวดเร็วยิ่งขึ้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use regional mirrors for faster downloads"
+          }
+        }
       }
     },
     "User Manual" : {
@@ -1753,11 +5614,96 @@
             "value" : "使用手冊"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザーマニュアル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용설명서"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuel d'utilisation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerhandbuch"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual de usuario"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuale dell'utente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual do usuário"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Руководство пользователя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دليل المستخدم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanım Kılavuzu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruikershandleiding"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrukcja obsługi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn sử dụng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือการใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan Pengguna"
+          }
+        }
       }
     }
   },

@@ -33,11 +33,96 @@
             "value" : "根视图"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ルートビュー" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "루트 뷰" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista raíz" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue racine" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Root-Ansicht" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルートビュー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "루트 뷰"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vue racine"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Root-Ansicht"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vista raíz"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vista radice"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualização raiz"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Корневой вид"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض الجذر"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kök Görünümü"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wortelweergave"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widok korzenia"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chế độ xem gốc"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มุมมองราก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tampilan Akar"
+          }
+        }
       }
     },
     "Select an item from the ActivityBar to get started" : {
@@ -73,11 +158,96 @@
             "value" : "从活动栏选择一项以开始"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アクティビティバーから項目を選んで始めましょう" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "활동 표시줄에서 항목을 선택해 시작하세요" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona un elemento de la barra de actividades para empezar" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez un élément dans la barre d'activité pour commencer" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle ein Element in der Aktivitätsleiste aus, um zu starten" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクティビティバーから項目を選択して開始します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작하려면 ActivityBar에서 항목을 선택하세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez un élément dans l'ActivityBar pour commencer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen Sie ein Element aus der Aktivitätsleiste aus, um zu beginnen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccione un elemento de la barra de actividades para comenzar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleziona un elemento dalla barra delle attività per iniziare"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecione um item da ActivityBar para começar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите элемент на панели активности, чтобы начать"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حدد عنصرًا من شريط الأنشطة للبدء"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlamak için ActivityBar'dan bir öğe seçin"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer een item in de Activiteitenbalk om aan de slag te gaan"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aby rozpocząć, wybierz element z paska aktywności"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn một mục từ Thanh hoạt động để bắt đầu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกรายการจาก ActivityBar เพื่อเริ่มต้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilih item dari ActivityBar untuk memulai"
+          }
+        }
       }
     },
     "Welcome to Lumi" : {
@@ -113,11 +283,96 @@
             "value" : "欢迎使用 Lumi"
           }
         },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi へようこそ" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi에 오신 것을 환영합니다" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "Bienvenido a Lumi" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bienvenue dans Lumi" } },
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "Willkommen bei Lumi" } }
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルミへようこそ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "루미에 오신 것을 환영합니다"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenue chez Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Willkommen bei Lumi"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenido a Lumi"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benvenuti a Lumi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bem-vindo à Lumi"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добро пожаловать в Люми"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرحبا بكم في لومي"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi'ye hoş geldiniz"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welkom bij Lumi"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Witamy w Lumi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chào mừng đến với Lumi"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Lumi"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selamat datang di Lumi"
+          }
+        }
       }
     }
   },

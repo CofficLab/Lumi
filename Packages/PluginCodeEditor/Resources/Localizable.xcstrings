@@ -1,1926 +1,3726 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "Behavior": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Behavior"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Behavior" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Behavior"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行为"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行为"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行為"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行為"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行為"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行為"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行為"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行為"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "動作"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行動"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "동작"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "행동"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comportamiento"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportement"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comportement"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verhalten"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verhalten"
-          }
-        }
-      }
-    },
-    "Browse projects and edit source files in a VS Code-style workspace.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportamiento"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在类似 VS Code 的工作区中浏览项目并编辑源文件。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportamento"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在類似 VS Code 的工作區中瀏覽專案並編輯原始檔案。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportamento"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在類似 VS Code 的工作區中瀏覽專案並編輯原始檔案。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поведение"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在類似 VS Code 的工作區中瀏覽專案並編輯原始檔案。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السلوك"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VS Code スタイルのワークスペースでプロジェクトを閲覧し、ソースファイルを編集します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Davranış"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "VS Code 스타일 작업 공간에서 프로젝트를 둘러보고 소스 파일을 편집합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gedrag"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Explora proyectos y edita archivos fuente en un espacio de trabajo estilo VS Code."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zachowanie"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Parcourez les projets et modifiez les fichiers source dans un espace de travail de type VS Code."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hành vi"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Durchstöbere Projekte und bearbeite Quelldateien in einem Arbeitsbereich im VS-Code-Stil."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พฤติกรรม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perilaku"
           }
         }
       }
     },
-    "Code Editor": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Code Editor"
+    "Browse projects and edit source files in a VS Code-style workspace." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Browse projects and edit source files in a VS Code-style workspace."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "代码编辑器"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在类似 VS Code 的工作区中浏览项目并编辑源文件。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程式碼編輯器"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在類似 VS Code 的工作區中瀏覽專案並編輯原始檔案。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程式碼編輯器"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在類似 VS Code 的工作區中瀏覽專案並編輯原始檔案。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程式碼編輯器"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在類似 VS Code 的工作區中瀏覽專案並編輯原始檔案。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コードエディタ"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Code スタイルのワークスペースでプロジェクトを参照し、ソース ファイルを編集します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "코드 편집기"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Code 스타일 작업 공간에서 프로젝트를 찾아보고 소스 파일을 편집하세요."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Editor de código"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parcourez les projets et modifiez les fichiers sources dans un espace de travail de style VS Code."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Éditeur de code"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchsuchen Sie Projekte und bearbeiten Sie Quelldateien in einem Arbeitsbereich im VS-Code-Stil."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Code-Editor"
-          }
-        }
-      }
-    },
-    "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explore proyectos y edite archivos fuente en un espacio de trabajo estilo VS Code."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "代码编辑器显示项目资源管理器中当前选中的文件。资源管理器负责浏览文件；本插件提供主要的编辑界面。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sfoglia progetti e modifica file sorgente in un'area di lavoro in stile VS Code."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程式碼編輯器顯示專案資源管理器中目前選取的檔案。資源管理器負責瀏覽檔案；本插件提供主要的編輯介面。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegue por projetos e edite arquivos de origem em um espaço de trabalho estilo VS Code."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程式碼編輯器顯示專案資源管理器中目前選取的檔案。資源管理器負責瀏覽檔案；本插件提供主要的編輯介面。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Просматривайте проекты и редактируйте исходные файлы в рабочей области в стиле VS Code."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "程式碼編輯器顯示專案資源管理器中目前選取的檔案。資源管理器負責瀏覽檔案；本插件提供主要的編輯介面。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تصفح المشاريع وقم بتحرير الملفات المصدرية في مساحة عمل بنمط VS Code."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "コードエディタはプロジェクトエクスプローラーで現在選択されているファイルを表示します。ファイルの閲覧はエクスプローラーが担い、このプラグインはメインの編集領域を提供します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VS Code tarzı bir çalışma alanında projelere göz atın ve kaynak dosyaları düzenleyin."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "코드 편집기는 프로젝트 탐색기에서 현재 선택된 파일을 표시합니다. 파일 탐색은 탐색기가 담당하며, 이 플러그인은 기본 편집 영역을 제공합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blader door projecten en bewerk bronbestanden in een werkruimte in VS Code-stijl."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El Editor de código muestra el archivo actualmente seleccionado en el Explorador del proyecto. El Explorador sigue encargándose de explorar archivos; este complemento proporciona la superficie principal de edición."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przeglądaj projekty i edytuj pliki źródłowe w przestrzeni roboczej w stylu VS Code."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L'Éditeur de code affiche le fichier actuellement sélectionné dans l'Explorateur du projet. L'Explorateur reste chargé du parcours des fichiers ; cette extension fournit la surface d'édition principale."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duyệt qua các dự án và chỉnh sửa các tệp nguồn trong không gian làm việc kiểu VS Code."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Code-Editor zeigt die im Projekt-Explorer aktuell ausgewählte Datei. Der Explorer bleibt für das Durchsuchen der Dateien zuständig; dieses Plugin stellt die Hauptbearbeitungsfläche bereit."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียกดูโปรเจ็กต์และแก้ไขไฟล์ต้นฉบับในพื้นที่ทำงานสไตล์ VS Code"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jelajahi proyek dan edit file sumber di ruang kerja bergaya VS Code."
           }
         }
       }
     },
-    "Core Capabilities": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Core Capabilities"
+    "Code Editor" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Editor"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心能力"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "代码编辑器"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心功能"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程式碼編輯器"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心功能"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程式碼編輯器"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "核心功能"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程式碼編輯器"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主な機能"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コードエディタ"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "핵심 기능"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "코드 편집기"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Capacidades principales"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Éditeur de code"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Capacités principales"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code-Editor"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kernfunktionen"
-          }
-        }
-      }
-    },
-    "Current File": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Current File"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor de código"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "当前文件"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editore di codice"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前檔案"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor de código"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前檔案"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редактор кода"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前檔案"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "محرر الكود"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "現在のファイル"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kod Düzenleyici"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "현재 파일"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code-editor"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Archivo actual"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytor kodu"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fichier actuel"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình chỉnh sửa mã"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aktuelle Datei"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โปรแกรมแก้ไขโค้ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor Kode"
           }
         }
       }
     },
-    "Display and edit the file currently selected in the project Explorer.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+    "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "显示并编辑项目资源管理器中当前选中的文件。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "代码编辑器显示项目资源管理器中当前选中的文件。资源管理器负责浏览文件；本插件提供主要的编辑界面。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示並編輯專案資源管理器中目前選取的檔案。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程式碼編輯器顯示專案資源管理器中目前選取的檔案。資源管理器負責瀏覽檔案；本插件提供主要的編輯介面。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示並編輯專案資源管理器中目前選取的檔案。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程式碼編輯器顯示專案資源管理器中目前選取的檔案。資源管理器負責瀏覽檔案；本插件提供主要的編輯介面。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "顯示並編輯專案資源管理器中目前選取的檔案。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "程式碼編輯器顯示專案資源管理器中目前選取的檔案。資源管理器負責瀏覽檔案；本插件提供主要的編輯介面。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "プロジェクトエクスプローラーで現在選択されているファイルを表示・編集します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コード エディターには、プロジェクト エクスプローラーで現在選択されているファイルが表示されます。 Explorer は引き続きファイルの参照を担当します。このプラグインはメインの編集画面を提供します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "프로젝트 탐색기에서 현재 선택된 파일을 표시하고 편집합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "코드 편집기는 프로젝트 탐색기에서 현재 선택된 파일을 표시합니다. Explorer는 파일 검색을 담당합니다. 이 플러그인은 주요 편집 화면을 제공합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Muestra y edita el archivo seleccionado actualmente en el Explorador del proyecto."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'éditeur de code affiche le fichier actuellement sélectionné dans l'explorateur de projet. L'Explorateur reste responsable de la navigation dans les fichiers ; ce plugin fournit la surface d'édition principale."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Affiche et modifie le fichier actuellement sélectionné dans l'Explorateur du projet."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Code-Editor zeigt die aktuell im Projekt-Explorer ausgewählte Datei an. Der Explorer bleibt für das Durchsuchen von Dateien verantwortlich; Dieses Plugin stellt die Hauptbearbeitungsoberfläche bereit."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeigt die im Projekt-Explorer ausgewählte Datei an und bearbeitet sie."
-          }
-        }
-      }
-    },
-    "Edit and Save": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edit and Save"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Editor muestra el archivo seleccionado actualmente en el Explorador del proyecto. El Explorador sigue siendo responsable de explorar los archivos; este complemento proporciona la superficie de edición principal."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "编辑和保存"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'editor del codice visualizza il file attualmente selezionato nell'Esplora progetto. L'Explorer rimane responsabile della navigazione dei file; questo plugin fornisce la superficie di modifica principale."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯與儲存"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor de código exibe o arquivo atualmente selecionado no Explorer do projeto. O Explorer continua responsável pela navegação dos arquivos; este plugin fornece a superfície de edição principal."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯與儲存"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редактор кода отображает файл, выбранный в данный момент в проводнике проекта. Проводник остается ответственным за просмотр файлов; этот плагин обеспечивает основную поверхность редактирования."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯與儲存"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعرض Code Editor الملف المحدد حاليًا في مستكشف المشروع. ويظل المستكشف مسؤولاً عن تصفح الملفات؛ يوفر هذا البرنامج المساعد سطح التحرير الرئيسي."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編集して保存"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kod Düzenleyici, proje Gezgini'nde seçili olan dosyayı görüntüler. Explorer, dosyalara göz atmaktan sorumlu olmaya devam eder; bu eklenti ana düzenleme yüzeyini sağlar."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "편집 및 저장"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Editor geeft het bestand weer dat momenteel is geselecteerd in de projectverkenner. De Explorer blijft verantwoordelijk voor het bladeren door bestanden; deze plug-in biedt het belangrijkste bewerkingsoppervlak."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Editar y guardar"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytor kodu wyświetla aktualnie wybrany plik w Eksploratorze projektu. Eksplorator pozostaje odpowiedzialny za przeglądanie plików; ta wtyczka zapewnia główną powierzchnię edycyjną."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Modifier et enregistrer"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Editor hiển thị tệp hiện được chọn trong dự án Explorer. Explorer vẫn chịu trách nhiệm duyệt các tập tin; plugin này cung cấp bề mặt chỉnh sửa chính."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bearbeiten und sichern"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Editor จะแสดงไฟล์ที่เลือกในปัจจุบันใน Project Explorer Explorer ยังคงรับผิดชอบในการเรียกดูไฟล์ ปลั๊กอินนี้มีพื้นผิวการแก้ไขหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor Kode menampilkan file yang sedang dipilih di proyek Explorer. Explorer tetap bertanggung jawab untuk menelusuri file; plugin ini menyediakan permukaan pengeditan utama."
           }
         }
       }
     },
-    "Edit the file directly in the main editor area.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+    "Core Capabilities" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core Capabilities"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在主编辑区域中编辑文件。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心能力"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在主要編輯區域中編輯檔案。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心功能"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在主要編輯區域中編輯檔案。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心功能"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在主要編輯區域中編輯檔案。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "核心功能"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "メインの編集領域でファイルを直接編集します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コア機能"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "기본 편집 영역에서 파일을 직접 편집합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 역량"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edita el archivo directamente en el área principal del editor."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacités de base"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Modifiez le fichier directement dans la zone d'édition principale."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kernkompetenzen"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bearbeite die Datei direkt im Haupteditorbereich."
-          }
-        }
-      }
-    },
-    "Edit text directly in the editor and save changes with Cmd+S.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principales"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在编辑器中修改文本，并使用 Cmd+S 保存更改。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacità fondamentali"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在編輯器中修改文字，並使用 Cmd+S 儲存變更。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capacidades principais"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在編輯器中修改文字，並使用 Cmd+S 儲存變更。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основные возможности"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "直接在編輯器中修改文字，並使用 Cmd+S 儲存變更。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "القدرات الأساسية"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "エディタでテキストを直接編集し、Cmd+S で変更を保存します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temel Yetenekler"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "편집기에서 텍스트를 직접 편집하고 Cmd+S로 변경 사항을 저장합니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kerncapaciteiten"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edita el texto directamente en el editor y guarda los cambios con Cmd+S."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podstawowe możliwości"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Modifiez le texte directement dans l'éditeur et enregistrez avec Cmd+S."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Năng lực cốt lõi"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bearbeite Text direkt im Editor und speichere Änderungen mit Cmd+S."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความสามารถหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kemampuan Inti"
           }
         }
       }
     },
-    "Editing": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Editing"
+    "Current File" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current File"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "编辑"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当前文件"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前檔案"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前檔案"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前檔案"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編集中"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のファイル"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "편집 중"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 파일"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Editando"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fichier actuel"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Modification en cours"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelle Datei"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bearbeitung"
-          }
-        }
-      }
-    },
-    "Enable Code Editor from the plugin settings if it is disabled.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivo actual"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果代码编辑器已禁用，请先在插件设置中启用它。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File corrente"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果程式碼編輯器已停用，請先在插件設定中啟用它。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arquivo atual"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果程式碼編輯器已停用，請先在插件設定中啟用它。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущий файл"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果程式碼編輯器已停用，請先在插件設定中啟用它。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملف الحالي"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "無効になっている場合はプラグイン設定からコードエディタを有効にしてください。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli Dosya"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "비활성화된 경우 플러그인 설정에서 코드 편집기를 활성화하세요."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Huidig bestand"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Activa el Editor de código en los ajustes del complemento si está desactivado."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bieżący plik"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Activez l'Éditeur de code dans les réglages de l'extension s'il est désactivé."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tệp hiện tại"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aktiviere den Code-Editor in den Plugin-Einstellungen, wenn er deaktiviert ist."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current File"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berkas Saat Ini"
           }
         }
       }
     },
-    "Experience": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Experience"
+    "Display and edit the file currently selected in the project Explorer." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Display and edit the file currently selected in the project Explorer."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用体验"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "显示并编辑项目资源管理器中当前选中的文件。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用體驗"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示並編輯專案資源管理器中目前選取的檔案。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用體驗"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示並編輯專案資源管理器中目前選取的檔案。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用體驗"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "顯示並編輯專案資源管理器中目前選取的檔案。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "エクスペリエンス"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクト エクスプローラーで現在選択されているファイルを表示および編集します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "환경"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 탐색기에서 현재 선택된 파일을 표시하고 편집합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Experiencia"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher et modifier le fichier actuellement sélectionné dans l'explorateur de projet."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Expérience"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigen Sie die aktuell im Projekt-Explorer ausgewählte Datei an und bearbeiten Sie sie."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erlebnis"
-          }
-        }
-      }
-    },
-    "If the selected item is not a text file, the editor shows a non-editable state.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muestra y edita el archivo seleccionado actualmente en el Explorador del proyecto."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果选中的项目不是文本文件，编辑器会显示不可编辑状态。"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visualizza e modifica il file attualmente selezionato nell'Esplora progetto."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果選取的項目不是文字檔案，編輯器會顯示不可編輯狀態。"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exiba e edite o arquivo atualmente selecionado no Explorer do projeto."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果選取的項目不是文字檔案，編輯器會顯示不可編輯狀態。"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отобразите и отредактируйте файл, выбранный в данный момент в проводнике проекта."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "如果選取的項目不是文字檔案，編輯器會顯示不可編輯狀態。"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض وتحرير الملف المحدد حاليًا في مستكشف المشروع."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択項目がテキストファイルでない場合、エディタは編集不可の状態を表示します。"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proje Gezgini'nde seçili olan dosyayı görüntüleyin ve düzenleyin."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "선택한 항목이 텍스트 파일이 아니면 편집기에 편집 불가 상태가 표시됩니다."
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geef het momenteel geselecteerde bestand weer en bewerk het in de projectverkenner."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Si el elemento seleccionado no es un archivo de texto, el editor muestra un estado no editable."
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyświetl i edytuj aktualnie wybrany plik w Eksploratorze projektu."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Si l'élément sélectionné n'est pas un fichier texte, l'éditeur affiche un état non modifiable."
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiển thị và chỉnh sửa tệp hiện được chọn trong dự án Explorer."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wenn das ausgewählte Element keine Textdatei ist, zeigt der Editor einen nicht bearbeitbaren Zustand an."
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงและแก้ไขไฟล์ที่เลือกในปัจจุบันใน Project Explorer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tampilkan dan edit file yang saat ini dipilih di proyek Explorer."
           }
         }
       }
     },
-    "Line range": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Line range"
+    "Edit and Save" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit and Save"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行号范围"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "编辑和保存"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行號範圍"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯與儲存"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行號範圍"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯與儲存"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行號範圍"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯與儲存"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "行範囲"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編集して保存"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "줄 범위"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집 및 저장"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rango de líneas"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier et enregistrer"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Plage de lignes"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten und speichern"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeilenbereich"
-          }
-        }
-      }
-    },
-    "Open a File": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open a File"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar y guardar"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "打开文件"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica e salva"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開啟檔案"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editar e salvar"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開啟檔案"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редактировать и сохранить"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開啟檔案"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحرير وحفظ"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ファイルを開く"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Düzenle ve Kaydet"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "파일 열기"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewerken en opslaan"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abrir un archivo"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytuj i zapisz"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ouvrir un fichier"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉnh sửa và lưu"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Datei öffnen"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แก้ไขและบันทึก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit dan Simpan"
           }
         }
       }
     },
-    "Open the Explorer rail and select a source file.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+    "Edit the file directly in the main editor area." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit the file directly in the main editor area."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "打开资源管理器侧栏并选择源文件。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在主编辑区域中编辑文件。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開啟資源管理器側欄並選取原始檔案。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在主要編輯區域中編輯檔案。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開啟資源管理器側欄並選取原始檔案。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在主要編輯區域中編輯檔案。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "開啟資源管理器側欄並選取原始檔案。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在主要編輯區域中編輯檔案。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "エクスプローラーのレールを開き、ソースファイルを選択します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メインエディタ領域でファイルを直接編集します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "탐색기 레일을 열고 소스 파일을 선택하세요."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 편집기 영역에서 파일을 직접 편집합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abre la barra del Explorador y selecciona un archivo fuente."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifiez le fichier directement dans la zone de l'éditeur principal."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ouvrez la barre de l'Explorateur et sélectionnez un fichier source."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten Sie die Datei direkt im Haupteditorbereich."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Öffne die Explorer-Leiste und wähle eine Quelldatei aus."
-          }
-        }
-      }
-    },
-    "Overview": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Overview"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edite el archivo directamente en el área del editor principal."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "概览"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica il file direttamente nell'area dell'editor principale."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "概覽"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edite o arquivo diretamente na área principal do editor."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "概覽"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отредактируйте файл непосредственно в основной области редактора."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "概覽"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قم بتحرير الملف مباشرة في منطقة المحرر الرئيسية."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "概要"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosyayı doğrudan ana düzenleyici alanında düzenleyin."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "개요"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewerk het bestand rechtstreeks in het hoofdeditorgebied."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resumen"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytuj plik bezpośrednio w głównym obszarze edytora."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vue d'ensemble"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉnh sửa tập tin trực tiếp trong khu vực soạn thảo chính."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Übersicht"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แก้ไขไฟล์โดยตรงในพื้นที่ตัวแก้ไขหลัก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit file langsung di area editor utama."
           }
         }
       }
     },
-    "Press Cmd+S to save the current file.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+    "Edit text directly in the editor and save changes with Cmd+S." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit text directly in the editor and save changes with Cmd+S."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按下 Cmd+S 保存当前文件。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在编辑器中修改文本，并使用 Cmd+S 保存更改。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按下 Cmd+S 儲存目前檔案。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在編輯器中修改文字，並使用 Cmd+S 儲存變更。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按下 Cmd+S 儲存目前檔案。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在編輯器中修改文字，並使用 Cmd+S 儲存變更。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按下 Cmd+S 儲存目前檔案。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "直接在編輯器中修改文字，並使用 Cmd+S 儲存變更。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cmd+S を押して現在のファイルを保存します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディターでテキストを直接編集し、Cmd+S で変更を保存します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cmd+S를 눌러 현재 파일을 저장하세요."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집기에서 직접 텍스트를 편집하고 Cmd+S를 눌러 변경 사항을 저장하세요."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pulsa Cmd+S para guardar el archivo actual."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifiez le texte directement dans l'éditeur et enregistrez les modifications avec Cmd+S."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Appuyez sur Cmd+S pour enregistrer le fichier actuel."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten Sie Texte direkt im Editor und speichern Sie Änderungen mit Cmd+S."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Drücke Cmd+S, um die aktuelle Datei zu speichern."
-          }
-        }
-      }
-    },
-    "Save": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Save"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edite el texto directamente en el editor y guarde los cambios con Cmd+S."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica il testo direttamente nell'editor e salva le modifiche con Cmd+S."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edite o texto diretamente no editor e salve as alterações com Cmd+S."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редактируйте текст прямо в редакторе и сохраняйте изменения с помощью Cmd+S."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "儲存"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قم بتحرير النص مباشرةً في المحرر واحفظ التغييرات باستخدام Cmd+S."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "保存"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni doğrudan düzenleyicide düzenleyin ve değişiklikleri Cmd+S ile kaydedin."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "저장"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewerk tekst rechtstreeks in de editor en sla wijzigingen op met Cmd+S."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guardar"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytuj tekst bezpośrednio w edytorze i zapisuj zmiany za pomocą Cmd+S."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enregistrer"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉnh sửa văn bản trực tiếp trong trình chỉnh sửa và lưu các thay đổi bằng Cmd+S."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Speichern"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แก้ไขข้อความในตัวแก้ไขโดยตรงและบันทึกการเปลี่ยนแปลงด้วย Cmd+S"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit teks langsung di editor dan simpan perubahan dengan Cmd+S."
           }
         }
       }
     },
-    "Select Code Editor in the Activity Bar.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+    "Editing" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editing"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在活动栏中选择代码编辑器。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "编辑"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在活動列中選取程式碼編輯器。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在活動列中選取程式碼編輯器。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在活動列中選取程式碼編輯器。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アクティビティバーでコードエディタを選択します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編集"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "활동 표시줄에서 코드 편집기를 선택하세요."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Selecciona Editor de código en la barra de actividad."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Édition"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sélectionnez Éditeur de code dans la barre d'activité."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wähle den Code-Editor in der Aktivitätsleiste."
-          }
-        }
-      }
-    },
-    "Selected code": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Selected code"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edición"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "选中的代码"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifica"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選取的程式碼"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edição"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選取的程式碼"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редактирование"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選取的程式碼"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التحرير"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択したコード"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Düzenleme"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "선택한 코드"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewerken"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Código seleccionado"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytowanie"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Code sélectionné"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉnh sửa"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ausgewählter Code"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแก้ไข"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengedit"
           }
         }
       }
     },
-    "Send to Conversation": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Send to Conversation"
+    "Enable Code Editor from the plugin settings if it is disabled." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enable Code Editor from the plugin settings if it is disabled."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "发送到对话"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果代码编辑器已禁用，请先在插件设置中启用它。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "傳送至對話"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果程式碼編輯器已停用，請先在插件設定中啟用它。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "傳送至對話"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果程式碼編輯器已停用，請先在插件設定中啟用它。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "傳送至對話"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果程式碼編輯器已停用，請先在插件設定中啟用它。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "会話に送信"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コード エディターが無効になっている場合は、プラグイン設定からコード エディターを有効にします。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "대화로 보내기"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "비활성화된 경우 플러그인 설정에서 코드 편집기를 활성화하십시오."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enviar a la conversación"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activez l'éditeur de code à partir des paramètres du plugin s'il est désactivé."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Envoyer à la conversation"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivieren Sie den Code-Editor in den Plugin-Einstellungen, wenn er deaktiviert ist."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "An Unterhaltung senden"
-          }
-        }
-      }
-    },
-    "Syntax Highlighting": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Syntax Highlighting"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilite el Editor de código desde la configuración del complemento si está deshabilitado."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "语法高亮"
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilita l'editor di codice dalle impostazioni del plugin se è disabilitato."
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "語法高亮"
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Habilite o Editor de Código nas configurações do plugin, se estiver desabilitado."
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "語法高亮"
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включите редактор кода в настройках плагина, если он отключен."
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "語法高亮"
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قم بتمكين Code Editor من إعدادات البرنامج المساعد إذا كان معطلاً."
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "構文ハイライト"
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devre dışı bırakılmışsa eklenti ayarlarından Kod Düzenleyiciyi etkinleştirin."
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "구문 강조"
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schakel Code Editor in via de plug-ininstellingen als deze is uitgeschakeld."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resaltado de sintaxis"
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włącz Edytor kodu w ustawieniach wtyczki, jeśli jest wyłączony."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Coloration syntaxique"
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật Code Editor từ cài đặt plugin nếu nó bị tắt."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Syntaxhervorhebung"
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดใช้งานตัวแก้ไขโค้ดจากการตั้งค่าปลั๊กอินหากปิดใช้งานอยู่"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktifkan Editor Kode dari pengaturan plugin jika dinonaktifkan."
           }
         }
       }
     },
-    "Syntax highlighting is provided by the shared Editor Host.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+    "Experience" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experience"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "语法高亮由共享编辑器宿主提供。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用体验"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "語法高亮由共用編輯器主機提供。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用體驗"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "語法高亮由共用編輯器主機提供。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用體驗"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "語法高亮由共用編輯器主機提供。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用體驗"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "構文ハイライトは共有のエディタホストが提供します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "経験"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "구문 강조는 공유 편집기 호스트가 제공합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "경험"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El resaltado de sintaxis lo proporciona el Editor Host compartido."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expérience"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La coloration syntaxique est fournie par l'Editor Host partagé."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erfahrung"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Syntaxhervorhebung wird vom gemeinsamen Editor-Host bereitgestellt."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experiencia"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esperienza"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experiência"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Опыт"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الخبرة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deneyim"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ervaring"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doświadczenie"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kinh nghiệm"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ประสบการณ์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pengalaman"
           }
         }
       }
     },
-    "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+    "If the selected item is not a text file, the editor shows a non-editable state." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If the selected item is not a text file, the editor shows a non-editable state."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "当前文件来自 ProjectProviding。当其他插件更改当前文件时，代码编辑器会接收更改并自动刷新内容。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果选中的项目不是文本文件，编辑器会显示不可编辑状态。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前檔案來自 ProjectProviding。當其他插件變更目前檔案時，程式碼編輯器會接收變更並自動重新整理內容。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果選取的項目不是文字檔案，編輯器會顯示不可編輯狀態。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前檔案來自 ProjectProviding。當其他插件變更目前檔案時，程式碼編輯器會接收變更並自動重新整理內容。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果選取的項目不是文字檔案，編輯器會顯示不可編輯狀態。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "目前檔案來自 ProjectProviding。當其他插件變更目前檔案時，程式碼編輯器會接收變更並自動重新整理內容。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "如果選取的項目不是文字檔案，編輯器會顯示不可編輯狀態。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "現在のファイルは ProjectProviding から取得されます。別のプラグインが現在のファイルを変更すると、コードエディタはその変更を受け取り、内容を自動的に更新します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択した項目がテキスト ファイルではない場合、エディタには編集できない状態が表示されます。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "현재 파일은 ProjectProviding에서 제공됩니다. 다른 플러그인이 현재 파일을 변경하면 코드 편집기가 변경을 받아 내용을 자동으로 새로 고칩니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 항목이 텍스트 파일이 아닌 경우 편집기에는 편집할 수 없는 상태가 표시됩니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El archivo actual proviene de ProjectProviding. Cuando otro complemento cambia el archivo actual, el Editor de código recibe el cambio y actualiza su contenido automáticamente."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si l'élément sélectionné n'est pas un fichier texte, l'éditeur affiche un état non modifiable."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le fichier actuel provient de ProjectProviding. Lorsqu'une autre extension change le fichier actuel, l'Éditeur de code reçoit le changement et actualise son contenu automatiquement."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn es sich bei dem ausgewählten Element nicht um eine Textdatei handelt, zeigt der Editor einen nicht bearbeitbaren Status an."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die aktuelle Datei stammt von ProjectProviding. Wenn ein anderes Plugin die aktuelle Datei ändert, erhält der Code-Editor die Änderung und aktualisiert seinen Inhalt automatisch."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si el elemento seleccionado no es un archivo de texto, el editor muestra un estado no editable."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se l'elemento selezionato non è un file di testo, l'editor mostra uno stato non modificabile."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se o item selecionado não for um arquivo de texto, o editor mostrará um estado não editável."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Если выбранный элемент не является текстовым файлом, редактор отображает нередактируемое состояние."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إذا لم يكن العنصر المحدد ملفًا نصيًا، فسيعرض المحرر حالة غير قابلة للتحرير."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seçilen öğe bir metin dosyası değilse düzenleyici düzenlenemeyen bir durum gösterir."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als het geselecteerde item geen tekstbestand is, toont de editor een niet-bewerkbare status."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeśli wybrany element nie jest plikiem tekstowym, edytor pokaże stan nieedytowalny."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nếu mục đã chọn không phải là tệp văn bản, trình chỉnh sửa sẽ hiển thị trạng thái không thể chỉnh sửa."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If the selected item is not a text file, the editor shows a non-editable state."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jika item yang dipilih bukan file teks, editor menampilkan status yang tidak dapat diedit."
           }
         }
       }
     },
-    "The editor automatically loads and displays the selected file.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+    "Line range" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Line range"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "编辑器会自动加载并显示选中的文件。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行号范围"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯器會自動載入並顯示選取的檔案。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行號範圍"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯器會自動載入並顯示選取的檔案。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行號範圍"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯器會自動載入並顯示選取的檔案。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行號範圍"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "エディタは選択したファイルを自動的に読み込んで表示します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ライン範囲"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "편집기는 선택한 파일을 자동으로 로드하고 표시합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "라인 범위"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El editor carga y muestra automáticamente el archivo seleccionado."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plage de lignes"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L'éditeur charge et affiche automatiquement le fichier sélectionné."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Linienbereich"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Editor lädt und zeigt die ausgewählte Datei automatisch an."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "rango de línea"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gamma di linee"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faixa de linha"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Линейный диапазон"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نطاق الخط"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hat aralığı"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lijn bereik"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zasięg linii"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phạm vi dòng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วงเส้น"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rentang garis"
           }
         }
       }
     },
-    "The editor follows the file selected in the project Explorer.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+    "Open a File" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a File"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "编辑器会跟随项目资源管理器中选中的文件。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开文件"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯器會跟隨專案資源管理器中選取的檔案。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟檔案"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯器會跟隨專案資源管理器中選取的檔案。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟檔案"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "編輯器會跟隨專案資源管理器中選取的檔案。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟檔案"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "エディタはプロジェクトエクスプローラーで選択されたファイルに追従します。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ファイルを開く"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "편집기는 프로젝트 탐색기에서 선택한 파일을 따라갑니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일 열기"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El editor sigue el archivo seleccionado en el Explorador del proyecto."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un fichier"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L'éditeur suit le fichier sélectionné dans l'Explorateur du projet."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie eine Datei"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Editor folgt der im Projekt-Explorer ausgewählten Datei."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir un archivo"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri un file"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra um arquivo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть файл"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح ملفًا"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir Dosya Aç"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open een bestand"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz plik"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở một tập tin"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดไฟล์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka File"
           }
         }
       }
     },
-    "The shared editor surface detects the file language and highlights source code.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+    "Open the Explorer rail and select a source file." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open the Explorer rail and select a source file."
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共享编辑器表面会识别文件语言并为源代码添加高亮。"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开资源管理器侧栏并选择源文件。"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共用編輯器表面會識別檔案語言並為原始碼加上高亮。"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟資源管理器側欄並選取原始檔案。"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共用編輯器表面會識別檔案語言並為原始碼加上高亮。"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟資源管理器側欄並選取原始檔案。"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共用編輯器表面會識別檔案語言並為原始碼加上高亮。"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟資源管理器側欄並選取原始檔案。"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "共有エディタ領域はファイル言語を検出し、ソースコードをハイライトします。"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorer レールを開き、ソース ファイルを選択します。"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "공유 편집기 영역은 파일 언어를 감지하고 소스 코드를 강조 표시합니다."
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "탐색기 레일을 열고 소스 파일을 선택합니다."
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La superficie de edición compartida detecta el lenguaje del archivo y resalta el código fuente."
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez le rail Explorer et sélectionnez un fichier source."
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La surface d'édition partagée détecte le langage du fichier et met en évidence le code source."
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie die Explorer-Leiste und wählen Sie eine Quelldatei aus."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die gemeinsame Bearbeitungsfläche erkennt die Dateisprache und hebt den Quellcode hervor."
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra el carril del Explorador y seleccione un archivo fuente."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri la guida Explorer e seleziona un file sorgente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra o painel do Explorer e selecione um arquivo de origem."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откройте панель Проводника и выберите исходный файл."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح Explorer Rail وحدد الملف المصدر."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorer rayını açın ve bir kaynak dosya seçin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open de Explorer-rail en selecteer een bronbestand."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz szynę Eksploratora i wybierz plik źródłowy."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mở đường ray Explorer và chọn tệp nguồn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดราง Explorer และเลือกไฟล์ต้นฉบับ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buka rel Explorer dan pilih file sumber."
           }
         }
       }
     },
-    "User Manual": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "User Manual"
+    "Overview" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overview"
           }
         },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "用户手册"
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概览"
           }
         },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用手冊"
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概覽"
           }
         },
-        "zh-HK": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用手冊"
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概覽"
           }
         },
-        "zh-TW": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "使用手冊"
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概覽"
           }
         },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ユーザーマニュアル"
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "概要"
           }
         },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "사용 설명서"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개요"
           }
         },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Manual de usuario"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Manuel d'utilisation"
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersicht"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Benutzerhandbuch"
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descripción general"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panoramica"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visão geral"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обзор"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نظرة عامة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel Bakış"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overzicht"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przegląd"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng quan"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพรวม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikhtisar"
+          }
+        }
+      }
+    },
+    "Press Cmd+S to save the current file." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press Cmd+S to save the current file."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按下 Cmd+S 保存当前文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按下 Cmd+S 儲存目前檔案。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按下 Cmd+S 儲存目前檔案。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按下 Cmd+S 儲存目前檔案。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cmd+S を押して現在のファイルを保存します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 파일을 저장하려면 Cmd+S를 누르세요."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appuyez sur Cmd+S pour enregistrer le fichier actuel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drücken Sie Cmd+S, um die aktuelle Datei zu speichern."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presione Cmd+S para guardar el archivo actual."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Premi Cmd+S per salvare il file corrente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pressione Cmd+S para salvar o arquivo atual."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите Cmd+S, чтобы сохранить текущий файл."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط على Cmd+S لحفظ الملف الحالي."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli dosyayı kaydetmek için Cmd+S tuşlarına basın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Druk op Cmd+S om het huidige bestand op te slaan."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naciśnij Cmd+S, aby zapisać bieżący plik."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nhấn Cmd+S để lưu tệp hiện tại."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กด Cmd+S เพื่อบันทึกไฟล์ปัจจุบัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekan Cmd+S untuk menyimpan file saat ini."
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "儲存"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保存"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저장"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichern"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حفظ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opslaan"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapisz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lưu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simpan"
+          }
+        }
+      }
+    },
+    "Select Code Editor in the Activity Bar." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Code Editor in the Activity Bar."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在活动栏中选择代码编辑器。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在活動列中選取程式碼編輯器。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在活動列中選取程式碼編輯器。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在活動列中選取程式碼編輯器。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクティビティ バーでコード エディターを選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "활동 표시줄에서 코드 편집기를 선택합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez Éditeur de code dans la barre d'activité."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen Sie in der Aktivitätsleiste Code-Editor aus."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccione Editor de código en la barra de actividades."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleziona Editor di codice nella barra delle attività."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecione Editor de código na barra de atividades."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите «Редактор кода» на панели действий."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حدد محرر التعليمات البرمجية في شريط الأنشطة."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etkinlik Çubuğu'nda Kod Düzenleyici'yi seçin."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecteer Code-editor op de activiteitenbalk."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybierz opcję Edytor kodu na pasku aktywności."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn Trình chỉnh sửa mã trong Thanh hoạt động."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกตัวแก้ไขโค้ดในแถบกิจกรรม"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pilih Editor Kode di Bilah Aktivitas."
+          }
+        }
+      }
+    },
+    "Selected code" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected code"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选中的代码"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選取的程式碼"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選取的程式碼"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選取的程式碼"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択されたコード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 코드"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code sélectionné"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgewählter Code"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Código seleccionado"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codice selezionato"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Código selecionado"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбранный код"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الرمز المحدد"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seçilen kod"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geselecteerde code"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybrany kod"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mã đã chọn"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสที่เลือก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kode yang dipilih"
+          }
+        }
+      }
+    },
+    "Send to Conversation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send to Conversation"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发送到对话"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "傳送至對話"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "傳送至對話"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "傳送至對話"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話に送信"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화로 보내기"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer à une conversation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An Konversation senden"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar a la conversación"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia a conversazione"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar para conversa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить в беседу"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إرسال إلى المحادثة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konuşmaya Gönder"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verzenden naar gesprek"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyślij do rozmowy"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi tới cuộc trò chuyện"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไปที่การสนทนา"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirim ke Percakapan"
+          }
+        }
+      }
+    },
+    "Syntax Highlighting" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syntax Highlighting"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语法高亮"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "語法高亮"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "語法高亮"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "語法高亮"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "構文の強調表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구문 강조"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mise en évidence de la syntaxe"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syntaxhervorhebung"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resaltado de sintaxis"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidenziazione della sintassi"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Destaque de sintaxe"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсветка синтаксиса"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تسليط الضوء على بناء الجملة"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sözdizimi Vurgulama"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syntaxisaccentuering"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podświetlanie składni"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đánh dấu cú pháp"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเน้นไวยากรณ์"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penyorotan Sintaks"
+          }
+        }
+      }
+    },
+    "Syntax highlighting is provided by the shared Editor Host." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syntax highlighting is provided by the shared Editor Host."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语法高亮由共享编辑器宿主提供。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "語法高亮由共用編輯器主機提供。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "語法高亮由共用編輯器主機提供。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "語法高亮由共用編輯器主機提供。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "構文の強調表示は、共有エディター ホストによって提供されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구문 강조 표시는 공유 편집기 호스트에서 제공됩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La mise en évidence de la syntaxe est fournie par l'hôte de l'éditeur partagé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Syntaxhervorhebung wird vom gemeinsam genutzten Editor-Host bereitgestellt."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El resaltado de sintaxis lo proporciona el editor host compartido."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'evidenziazione della sintassi è fornita dall'editor host condiviso."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O realce de sintaxe é fornecido pelo Editor Host compartilhado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсветка синтаксиса обеспечивается общим хостом редактора."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتم توفير تمييز بناء الجملة بواسطة مضيف المحرر المشترك."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Söz dizimi vurgulaması, paylaşılan Düzenleyici Ana Bilgisayarı tarafından sağlanır."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syntaxisaccentuering wordt verzorgd door de gedeelde Editor Host."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podświetlanie składni jest zapewniane przez współdzielony host edytora."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Việc làm nổi bật cú pháp được cung cấp bởi Máy chủ biên tập được chia sẻ."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเน้นไวยากรณ์จัดทำโดย Editor Host ที่ใช้ร่วมกัน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Penyorotan sintaksis disediakan oleh Host Editor bersama."
+          }
+        }
+      }
+    },
+    "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当前文件来自 ProjectProviding。当其他插件更改当前文件时，代码编辑器会接收更改并自动刷新内容。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前檔案來自 ProjectProviding。當其他插件變更目前檔案時，程式碼編輯器會接收變更並自動重新整理內容。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前檔案來自 ProjectProviding。當其他插件變更目前檔案時，程式碼編輯器會接收變更並自動重新整理內容。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前檔案來自 ProjectProviding。當其他插件變更目前檔案時，程式碼編輯器會接收變更並自動重新整理內容。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のファイルは ProjectProviding から取得されます。別のプラグインが現在のファイルを変更すると、コード エディターは変更を受け取り、その内容を自動的に更新します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 파일은 ProjectProviding에서 가져온 것입니다. 다른 플러그인이 현재 파일을 변경하면 코드 편집기는 변경 사항을 수신하고 해당 내용을 자동으로 새로 고칩니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le fichier actuel provient de ProjectProviding. Lorsqu'un autre plugin modifie le fichier actuel, Code Editor reçoit la modification et actualise automatiquement son contenu."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die aktuelle Datei stammt von Project Provisioning. Wenn ein anderes Plugin die aktuelle Datei ändert, empfängt der Code-Editor die Änderung und aktualisiert seinen Inhalt automatisch."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El archivo actual proviene de ProjectProviding. Cuando otro complemento cambia el archivo actual, Code Editor recibe el cambio y actualiza su contenido automáticamente."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il file corrente proviene da ProjectProviding. Quando un altro plugin modifica il file corrente, Code Editor riceve la modifica e ne aggiorna automaticamente il contenuto."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O arquivo atual vem de ProjectProviding. Quando outro plugin altera o arquivo atual, o Code Editor recebe a alteração e atualiza seu conteúdo automaticamente."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущий файл взят из ProjectProviding. Когда другой плагин изменяет текущий файл, редактор кода получает изменение и автоматически обновляет его содержимое."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملف الحالي يأتي من ProjectProviding. عندما يقوم مكون إضافي آخر بتغيير الملف الحالي، يتلقى Code Editor التغيير ويقوم بتحديث محتواه تلقائيًا."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli dosya ProjectProviding'den geliyor. Başka bir eklenti mevcut dosyayı değiştirdiğinde Code Editor değişikliği alır ve içeriğini otomatik olarak yeniler."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het huidige bestand is afkomstig van ProjectProviding. Wanneer een andere plug-in het huidige bestand wijzigt, ontvangt Code Editor de wijziging en vernieuwt de inhoud automatisch."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bieżący plik pochodzi z ProjectProviding. Kiedy inna wtyczka zmienia bieżący plik, Code Editor otrzymuje zmianę i automatycznie odświeża jego zawartość."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tệp hiện tại đến từ ProjectProvideing. Khi một plugin khác thay đổi tệp hiện tại, Code Editor sẽ nhận được thay đổi và tự động làm mới nội dung của nó."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ปัจจุบันมาจาก ProjectProviding เมื่อปลั๊กอินอื่นเปลี่ยนแปลงไฟล์ปัจจุบัน Code Editor จะได้รับการเปลี่ยนแปลงและรีเฟรชเนื้อหาโดยอัตโนมัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File saat ini berasal dari ProjectProviding. Ketika plugin lain mengubah file saat ini, Editor Kode menerima perubahan tersebut dan menyegarkan kontennya secara otomatis."
+          }
+        }
+      }
+    },
+    "The editor automatically loads and displays the selected file." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The editor automatically loads and displays the selected file."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "编辑器会自动加载并显示选中的文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯器會自動載入並顯示選取的檔案。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯器會自動載入並顯示選取的檔案。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯器會自動載入並顯示選取的檔案。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディターは選択したファイルを自動的にロードして表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집기는 선택한 파일을 자동으로 로드하고 표시합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'éditeur charge et affiche automatiquement le fichier sélectionné."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Editor lädt die ausgewählte Datei automatisch und zeigt sie an."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El editor carga y muestra automáticamente el archivo seleccionado."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'editor carica e visualizza automaticamente il file selezionato."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O editor carrega e exibe automaticamente o arquivo selecionado."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редактор автоматически загружает и отображает выбранный файл."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يقوم المحرر تلقائيًا بتحميل الملف المحدد وعرضه."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Düzenleyici seçilen dosyayı otomatik olarak yükler ve görüntüler."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De editor laadt automatisch het geselecteerde bestand en geeft het weer."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytor automatycznie ładuje i wyświetla wybrany plik."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình chỉnh sửa tự động tải và hiển thị tệp đã chọn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โปรแกรมแก้ไขจะโหลดและแสดงไฟล์ที่เลือกโดยอัตโนมัติ"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor secara otomatis memuat dan menampilkan file yang dipilih."
+          }
+        }
+      }
+    },
+    "The editor follows the file selected in the project Explorer." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The editor follows the file selected in the project Explorer."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "编辑器会跟随项目资源管理器中选中的文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯器會跟隨專案資源管理器中選取的檔案。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯器會跟隨專案資源管理器中選取的檔案。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "編輯器會跟隨專案資源管理器中選取的檔案。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディターは、プロジェクト エクスプローラーで選択されたファイルに従います。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집기는 프로젝트 탐색기에서 선택한 파일을 따릅니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'éditeur suit le fichier sélectionné dans l'Explorateur du projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Editor folgt der im Projektexplorer ausgewählten Datei."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El editor sigue el archivo seleccionado en el Explorador del proyecto."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'editor segue il file selezionato nell'Explorer del progetto."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O editor segue o arquivo selecionado no Explorer do projeto."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Редактор следует за файлом, выбранным в проводнике проекта."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتبع المحرر الملف المحدد في مستكشف المشروع."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editör, proje Gezgini'nde seçilen dosyayı takip eder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De editor volgt het bestand dat is geselecteerd in de projectverkenner."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytor podąża za plikiem wybranym w Eksploratorze projektu."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trình chỉnh sửa tuân theo tệp được chọn trong dự án Explorer."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวแก้ไขติดตามไฟล์ที่เลือกในโปรเจ็กต์ Explorer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor mengikuti file yang dipilih di proyek Explorer."
+          }
+        }
+      }
+    },
+    "The shared editor surface detects the file language and highlights source code." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The shared editor surface detects the file language and highlights source code."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共享编辑器表面会识别文件语言并为源代码添加高亮。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共用編輯器表面會識別檔案語言並為原始碼加上高亮。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共用編輯器表面會識別檔案語言並為原始碼加上高亮。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共用編輯器表面會識別檔案語言並為原始碼加上高亮。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有エディター画面はファイル言語を検出し、ソース コードを強調表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공유 편집기 화면은 파일 언어를 감지하고 소스 코드를 강조 표시합니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La surface de l'éditeur partagé détecte la langue du fichier et met en évidence le code source."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die gemeinsame Editoroberfläche erkennt die Dateisprache und hebt den Quellcode hervor."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La superficie del editor compartido detecta el idioma del archivo y resalta el código fuente."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La superficie dell'editor condiviso rileva la lingua del file ed evidenzia il codice sorgente."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A superfície do editor compartilhado detecta o idioma do arquivo e destaca o código-fonte."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Общая поверхность редактора определяет язык файла и выделяет исходный код."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يكتشف سطح المحرر المشترك لغة الملف ويسلط الضوء على كود المصدر."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paylaşılan düzenleyici yüzeyi dosya dilini algılar ve kaynak kodunu vurgular."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Het gedeelde editoroppervlak detecteert de bestandstaal en markeert de broncode."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Udostępniona powierzchnia edytora wykrywa język pliku i podświetla kod źródłowy."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bề mặt soạn thảo được chia sẻ sẽ phát hiện ngôn ngữ của tệp và đánh dấu mã nguồn."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พื้นผิวตัวแก้ไขที่ใช้ร่วมกันจะตรวจจับภาษาของไฟล์และไฮไลต์ซอร์สโค้ด"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permukaan editor bersama mendeteksi bahasa file dan menyoroti kode sumber."
+          }
+        }
+      }
+    },
+    "User Manual" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "User Manual"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用户手册"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用手冊"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用手冊"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用手冊"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーザーマニュアル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용설명서"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuel d'utilisation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerhandbuch"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual de usuario"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuale dell'utente"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual do usuário"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Руководство пользователя"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دليل المستخدم"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanım Kılavuzu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebruikershandleiding"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrukcja obsługi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hướng dẫn sử dụng"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คู่มือการใช้งาน"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panduan Pengguna"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
