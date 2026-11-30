@@ -386,7 +386,7 @@ private final class RecordingProjectObserverHandle: ProjectProvidingObserverHand
         let resolved = pluginLocalization.string(key, locale: Locale(identifier: "en"))
         #expect(!resolved.isEmpty)
         #expect(resolved == key)
-        // 显式 zh-Hans 查询应与目录译文一致（不依赖机器语言）。
+        // An explicit zh-Hans lookup must match the catalog translation (independent of the machine language).
         let hansValue = try #require(translations["zh-Hans"], "Missing zh-Hans for '\(key)'")
         let resolvedHans = pluginLocalization.string(key, locale: Locale(identifier: "zh-Hans"))
         #expect(resolvedHans == hansValue)
