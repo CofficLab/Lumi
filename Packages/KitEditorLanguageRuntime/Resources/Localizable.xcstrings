@@ -7,7 +7,12 @@
         "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "纯文本" } },
         "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "純文字" } },
         "zh-HK" : { "stringUnit" : { "state" : "translated", "value" : "純文字" } },
-        "zh-TW" : { "stringUnit" : { "state" : "translated", "value" : "純文字" } }
+        "zh-TW" : { "stringUnit" : { "state" : "translated", "value" : "純文字" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プレーンテキスト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반 텍스트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Texto sin formato" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Texte brut" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Reiner Text" } }
       }
     }
   },

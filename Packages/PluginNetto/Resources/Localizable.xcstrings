@@ -38,7 +38,12 @@
             "state" : "translated",
             "value" : "允许"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "許可" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "허용" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permitir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Autoriser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zulassen" } }
       }
     },
     "Any" : {
@@ -267,7 +272,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Block" : {
@@ -301,7 +311,12 @@
             "state" : "translated",
             "value" : "阻止"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブロック" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "블록" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Bloque" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bloc" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Block" } }
       }
     },
     "Blocks or allows traffic according to permissions" : {
@@ -530,7 +545,12 @@
             "state" : "translated",
             "value" : "圖 1 介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "Header" : {
@@ -642,7 +662,12 @@
             "state" : "translated",
             "value" : "工作原理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작동 방식" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo funciona" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fonctionnement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "So funktioniert es" } }
       }
     },
     "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it." : {
@@ -754,7 +779,12 @@
             "state" : "translated",
             "value" : "介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "Logs network activity for review" : {
@@ -1061,7 +1091,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "Outgoing" : {
@@ -1134,7 +1169,12 @@
             "state" : "translated",
             "value" : "概述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Permission changes take effect immediately while the firewall is running." : {
@@ -1441,7 +1481,12 @@
             "state" : "translated",
             "value" : "開始"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開始" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Starten" } }
       }
     },
     "Start with a permissive profile and tighten rules gradually" : {
@@ -1514,7 +1559,12 @@
             "state" : "translated",
             "value" : "停止"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "停止" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "중지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detener" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stoppen" } }
       }
     },
     "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events." : {
@@ -1665,7 +1715,12 @@
             "state" : "translated",
             "value" : "未知"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "不明" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "알 수 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Desconocido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Inconnu" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unbekannt" } }
       }
     },
     "Use profiles for different network environments" : {
@@ -1738,7 +1793,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "When the firewall is stopped, the per-app rules are not enforced." : {

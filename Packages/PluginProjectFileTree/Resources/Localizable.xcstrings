@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : "%lld 個檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 個のファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%lld개 파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%lld archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%lld fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%lld Dateien" } }
       }
     },
     "%lld items could not be moved" : {
@@ -225,7 +230,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Conversation input is unavailable." : {
@@ -298,7 +308,12 @@
             "state" : "translated",
             "value" : "複製路徑"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パスをコピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "경로 복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar ruta" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier le chemin" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Pfad kopieren" } }
       }
     },
     "Could not create the file. The name may be invalid or a file with that name already exists." : {
@@ -527,7 +542,12 @@
             "state" : "translated",
             "value" : "建立"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "作成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "생성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crear" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstellen" } }
       }
     },
     "Enter the name for the new file." : {
@@ -717,7 +737,12 @@
             "state" : "translated",
             "value" : "缺少"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Faltante" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manquant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fehlt" } }
       }
     },
     "Move to Trash" : {
@@ -907,7 +932,12 @@
             "state" : "translated",
             "value" : "新增資料夾"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいフォルダ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 폴더" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nueva carpeta" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau dossier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neuer Ordner" } }
       }
     },
     "No project" : {
@@ -980,7 +1010,12 @@
             "state" : "translated",
             "value" : "在終端機中開啟"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ターミナルで開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "터미널에서 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en Terminal" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans le Terminal" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Terminal öffnen" } }
       }
     },
     "Open in VS Code" : {
@@ -1014,7 +1049,12 @@
             "state" : "translated",
             "value" : "在 VS Code 中開啟"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "VS Code で開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "VS Code에서 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en VS Code" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans VS Code" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In VS Code öffnen" } }
       }
     },
     "Package Dependencies" : {
@@ -1165,7 +1205,12 @@
             "state" : "translated",
             "value" : "重命名"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前を変更" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 변경" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Umbenennen" } }
       }
     },
     "Resolved" : {
@@ -1238,7 +1283,12 @@
             "state" : "translated",
             "value" : "在 Finder 中顯示"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder に表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder에서 보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar en Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher dans le Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Finder anzeigen" } }
       }
     },
     "Send to Conversation" : {

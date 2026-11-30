@@ -285,7 +285,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Clear" : {
@@ -301,7 +306,12 @@
             "state" : "translated",
             "value" : "清空"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリア" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leeren" } }
       }
     },
     "Click Probe to fetch system status over SSH." : {
@@ -410,7 +420,12 @@
             "state" : "translated",
             "value" : "确认"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "確認" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "확인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirmar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Confirmer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bestätigen" } }
       }
     },
     "Confirm Container Action" : {
@@ -610,7 +625,12 @@
             "state" : "translated",
             "value" : "CPU"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } }
       }
     },
     "Disk" : {
@@ -626,7 +646,12 @@
             "state" : "translated",
             "value" : "磁盘"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Festplatte" } }
       }
     },
     "Force Kill (SIGKILL)" : {
@@ -688,7 +713,12 @@
             "state" : "translated",
             "value" : "分组"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "グループ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그룹" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Grupo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Groupe" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gruppe" } }
       }
     },
     "High risk command" : {
@@ -750,7 +780,12 @@
             "state" : "translated",
             "value" : "主机"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホスト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "호스트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Host" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Hôte" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Host" } }
       }
     },
     "Hostname" : {
@@ -1031,7 +1066,12 @@
             "state" : "translated",
             "value" : "加载中…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み込んでいます…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "불러오는 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chargement…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird geladen…" } }
       }
     },
     "Manage remote servers over SSH." : {
@@ -1277,7 +1317,12 @@
             "state" : "translated",
             "value" : "内存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Memoria" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mémoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Arbeitsspeicher" } }
       }
     },
     "Name" : {
@@ -1293,7 +1338,12 @@
             "state" : "translated",
             "value" : "名称"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nom" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Name" } }
       }
     },
     "No containers found." : {
@@ -1540,7 +1590,12 @@
             "state" : "translated",
             "value" : "好"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "OK" } }
       }
     },
     "OS" : {
@@ -1556,7 +1611,12 @@
             "state" : "translated",
             "value" : "系统"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "OS" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "OS" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "SO" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "OS" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "OS" } }
       }
     },
     "Overview" : {
@@ -1572,7 +1632,12 @@
             "state" : "translated",
             "value" : "概览"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "PID %lld · %@" : {
@@ -1628,7 +1693,12 @@
             "state" : "translated",
             "value" : "端口"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ポート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "포트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Puerto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Port" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Port" } }
       }
     },
     "Probe" : {
@@ -1831,7 +1901,12 @@
             "state" : "translated",
             "value" : "刷新"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
       }
     },
     "Remove" : {
@@ -1847,7 +1922,12 @@
             "state" : "translated",
             "value" : "移除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제거" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Retirer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entfernen" } }
       }
     },
     "Remove Server" : {
@@ -1955,7 +2035,12 @@
             "state" : "translated",
             "value" : "执行"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "実行" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실행" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ejecutar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Exécuter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausführen" } }
       }
     },
     "Run a command on this server…" : {
@@ -2063,7 +2148,12 @@
             "state" : "translated",
             "value" : "保存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speichern" } }
       }
     },
     "Select a server to see its status." : {
@@ -2257,7 +2347,12 @@
             "state" : "translated",
             "value" : "启动"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開始" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Starten" } }
       }
     },
     "Stop" : {
@@ -2273,7 +2368,12 @@
             "state" : "translated",
             "value" : "停止"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "停止" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "중지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detener" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stoppen" } }
       }
     },
     "Terminate (SIGTERM)" : {

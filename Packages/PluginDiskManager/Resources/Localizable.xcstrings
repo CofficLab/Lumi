@@ -456,7 +456,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Browser Cache" : {
@@ -646,7 +651,12 @@
             "state" : "translated",
             "value" : "快取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Caché" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cache" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cache" } }
       }
     },
     "Cache and Build Cleanup" : {
@@ -719,7 +729,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Categories" : {
@@ -831,7 +846,12 @@
             "state" : "translated",
             "value" : "清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereinigen" } }
       }
     },
     "Clean Now" : {
@@ -1724,7 +1744,12 @@
             "state" : "translated",
             "value" : "核心能力"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "主な機能" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핵심 기능" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Capacidades principales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Capacités principales" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kernfunktionen" } }
       }
     },
     "Delete" : {
@@ -1758,7 +1783,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Delete File" : {
@@ -2299,7 +2329,12 @@
             "state" : "translated",
             "value" : "圖 1 介面佈局"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "Find large files sorted by size for easy cleanup." : {
@@ -2528,7 +2563,12 @@
             "state" : "translated",
             "value" : "介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "Intermediate files and indices from the build process, safe to delete." : {
@@ -2679,7 +2719,12 @@
             "state" : "translated",
             "value" : "个项目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "件" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "elementos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "éléments" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Elemente" } }
       }
     },
     "Large File Ranking" : {
@@ -2908,7 +2953,12 @@
             "state" : "translated",
             "value" : "日誌"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ログ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "로그" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registros" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Journaux" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Protokolle" } }
       }
     },
     "Macintosh HD" : {
@@ -3332,7 +3382,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "OK" : {
@@ -3366,7 +3421,12 @@
             "state" : "translated",
             "value" : "好的"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "OK" } }
       }
     },
     "Old simulator logs and debug records." : {
@@ -3478,7 +3538,12 @@
             "state" : "translated",
             "value" : "打開系統設定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定を開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 설정 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir Ajustes del Sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir les Réglages Système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systemeinstellungen öffnen" } }
       }
     },
     "Overview" : {
@@ -3512,7 +3577,12 @@
             "state" : "translated",
             "value" : "概述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Project Cleanup" : {
@@ -3702,7 +3772,12 @@
             "state" : "translated",
             "value" : "重新掃描"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再スキャン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다시 검사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Volver a escanear" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rescanner" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neu scannen" } }
       }
     },
     "Reveal in Finder" : {
@@ -3736,7 +3811,12 @@
             "state" : "translated",
             "value" : "在 Finder 中顯示"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder に表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder에서 보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar en Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher dans le Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Finder anzeigen" } }
       }
     },
     "Review the results list and check the items you want to clean." : {
@@ -3887,7 +3967,12 @@
             "state" : "translated",
             "value" : "安全"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "安全" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "안전" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seguro" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sûr" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sicher" } }
       }
     },
     "Safely clean Xcode DerivedData, simulators, archives and build artifacts." : {
@@ -5364,7 +5449,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "View folder usage breakdown with an interactive tree view." : {

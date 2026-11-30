@@ -113,7 +113,12 @@
             "state" : "translated",
             "value" : "檢查更新"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アップデートを確認" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "업데이트 확인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar actualizaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher les mises à jour" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nach Updates suchen" } }
       }
     },
     "Copy Technical Details" : {
@@ -588,7 +593,12 @@
             "state" : "translated",
             "value" : "退出"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "終了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "종료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Salir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Quitter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beenden" } }
       }
     },
     "Quit Lumi" : {
@@ -703,7 +713,12 @@
             "state" : "translated",
             "value" : "設置"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "설정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen" } }
       }
     },
     "Technical Details" : {

@@ -679,7 +679,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Browse all installed macOS applications with detailed information" : {
@@ -1033,7 +1038,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Click on an app to view detailed information" : {
@@ -1387,7 +1397,12 @@
             "state" : "translated",
             "value" : "圖 1 介面佈局"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "How It Works" : {
@@ -1421,7 +1436,12 @@
             "state" : "translated",
             "value" : "工作原理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작동 방식" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo funciona" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fonctionnement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "So funktioniert es" } }
       }
     },
     "Interface" : {
@@ -1455,7 +1475,12 @@
             "state" : "translated",
             "value" : "介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "No applications found" : {
@@ -1553,7 +1578,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "Open" : {
@@ -1587,7 +1617,12 @@
             "state" : "translated",
             "value" : "打開"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Öffnen" } }
       }
     },
     "Open the Apps tab in the sidebar." : {
@@ -1685,7 +1720,12 @@
             "state" : "translated",
             "value" : "概述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Provides options to clean app cache" : {
@@ -1784,7 +1824,12 @@
             "state" : "translated",
             "value" : "刷新"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
       }
     },
     "Removing related files also removes the application's data; review the list before uninstalling." : {
@@ -1947,7 +1992,12 @@
             "state" : "translated",
             "value" : "重试"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再試行" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다시 시도" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reintentar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réessayer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wiederholen" } }
       }
     },
     "Review the application's information, related files, and cache in the detail pane." : {
@@ -2558,7 +2608,12 @@
             "state" : "translated",
             "value" : "在 Finder 中顯示"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder に表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder에서 보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar en Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher dans le Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Finder anzeigen" } }
       }
     },
     "This manual covers the interface and basic operations of the App Manager: browsing installed applications, viewing app details, and uninstalling applications." : {
@@ -2848,7 +2903,12 @@
             "state" : "translated",
             "value" : "解除安裝"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アンインストール" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제거" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Desinstalar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Désinstaller" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Deinstallieren" } }
       }
     },
     "Uninstall Button" : {
@@ -3331,7 +3391,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "View app size, version, and related files for each application" : {

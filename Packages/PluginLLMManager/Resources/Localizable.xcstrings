@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "详情"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "詳細" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "세부 정보" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detalles" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Détails" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Details" } }
       }
     },
     "Enter an API Key here, then resend your message." : {
@@ -515,7 +520,12 @@
             "state" : "translated",
             "value" : "已保存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存済み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistré" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gespeichert" } }
       }
     },
     "Show API Key" : {

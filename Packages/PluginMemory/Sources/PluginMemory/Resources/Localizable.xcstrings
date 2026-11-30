@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Delete" : {
@@ -68,7 +73,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Delete Memory" : {
@@ -183,7 +193,12 @@
             "state" : "translated",
             "value" : "加載中..."
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み込んでいます..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "불러오는 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chargement..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird geladen..." } }
       }
     },
     "Memories" : {

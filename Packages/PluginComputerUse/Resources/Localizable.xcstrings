@@ -738,7 +738,12 @@
             "state" : "translated",
             "value" : "拒絕"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "拒否" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "거부" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Denegar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Refuser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ablehnen" } }
       }
     },
     "Failed to create the Computer Use authorization request." : {
@@ -1125,7 +1130,12 @@
             "state" : "translated",
             "value" : "暫不允許"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "後で" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "나중에" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ahora no" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pas maintenant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nicht jetzt" } }
       }
     },
     "Open Lumi Settings" : {
@@ -1198,7 +1208,12 @@
             "state" : "translated",
             "value" : "開啟系統設定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定を開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 설정 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir Ajustes del Sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir les Réglages Système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systemeinstellungen öffnen" } }
       }
     },
     "Operate Application Control" : {

@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "分支"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブランチ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "브랜치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rama" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Branche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Branch" } }
       }
     },
     "Detached HEAD" : {
@@ -148,7 +153,12 @@
             "state" : "translated",
             "value" : "暫無分支"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブランチはありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "브랜치 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay ramas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune branche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Branches" } }
       }
     },
     "This repository has no branches yet." : {
@@ -223,7 +233,12 @@
             "state" : "translated",
             "value" : "新增分支"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいブランチ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 브랜치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nueva rama" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouvelle branche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neuer Branch" } }
       }
     },
     "Create" : {
@@ -258,7 +273,12 @@
             "state" : "translated",
             "value" : "建立"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "作成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "생성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crear" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstellen" } }
       }
     },
     "Cancel" : {
@@ -293,7 +313,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Dismiss" : {
@@ -328,7 +353,12 @@
             "state" : "translated",
             "value" : "關閉"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "閉じる" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "닫기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Descartar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schließen" } }
       }
     }
   },

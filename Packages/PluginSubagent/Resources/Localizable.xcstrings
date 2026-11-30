@@ -79,7 +79,12 @@
             "state" : "translated",
             "value" : "已完成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Completado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Terminé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abgeschlossen" } }
       }
     },
     "Duration" : {
@@ -114,7 +119,12 @@
             "state" : "translated",
             "value" : "耗時"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "期間" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기간" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Duración" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Durée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dauer" } }
       }
     },
     "Failed" : {
@@ -149,7 +159,12 @@
             "state" : "translated",
             "value" : "失败"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "失敗" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Fallido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fehlgeschlagen" } }
       }
     },
     "Finished" : {
@@ -264,7 +279,12 @@
             "state" : "translated",
             "value" : "等待執行"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "待機中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대기 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En cola" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En file d'attente" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In Warteschlange" } }
       }
     },
     "Running" : {
@@ -299,7 +319,12 @@
             "state" : "translated",
             "value" : "執行中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "実行中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실행 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En ejecución" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En cours d'exécution" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Läuft" } }
       }
     },
     "Stopping" : {

@@ -438,7 +438,12 @@
             "state" : "translated",
             "value" : "發件人"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "差出人" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "보낸사람" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "De" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "De" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Von" } }
       }
     },
     "IMAP 服务器" : {
@@ -1190,7 +1195,12 @@
             "state" : "translated",
             "value" : "收件人"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "宛先" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "받는사람" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Para" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "À" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "An" } }
       }
     },
     "收件人" : {

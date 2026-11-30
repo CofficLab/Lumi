@@ -693,7 +693,12 @@
             "state" : "translated",
             "value" : "確定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "OK" } }
       }
     },
     "Pick an example, or type your question below." : {
@@ -766,7 +771,12 @@
             "state" : "translated",
             "value" : "專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekt" } }
       }
     },
     "This project" : {

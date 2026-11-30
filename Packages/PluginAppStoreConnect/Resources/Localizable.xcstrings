@@ -1296,7 +1296,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Branch or Tag" : {
@@ -1408,7 +1413,12 @@
             "state" : "translated",
             "value" : "構建"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビルド" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빌드" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Compilar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Compiler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstellen" } }
       }
     },
     "Build #%d" : {
@@ -1520,7 +1530,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Choose a version from the selector above." : {
@@ -2062,7 +2077,12 @@
             "state" : "translated",
             "value" : "複製"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kopieren" } }
       }
     },
     "Copy Config" : {
@@ -2174,7 +2194,12 @@
             "state" : "translated",
             "value" : "創建"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "作成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "생성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crear" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstellen" } }
       }
     },
     "Create a new App Store version for the selected app." : {
@@ -2637,7 +2662,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Delete %@ from App Store Connect? This cannot be undone." : {
@@ -2866,7 +2896,12 @@
             "state" : "translated",
             "value" : "描述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "説明" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "설명" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Descripción" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Description" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beschreibung" } }
       }
     },
     "Developer Rejected" : {
@@ -3017,7 +3052,12 @@
             "state" : "translated",
             "value" : "斷開連接"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切断" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "연결 해제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Desconectar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déconnecter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Trennen" } }
       }
     },
     "Distribution" : {
@@ -3208,7 +3248,12 @@
             "state" : "translated",
             "value" : "下載失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ダウンロードに失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다운로드 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error de descarga" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du téléchargement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Download fehlgeschlagen" } }
       }
     },
     "Download the .p8 private key" : {
@@ -3554,7 +3599,12 @@
             "state" : "translated",
             "value" : "圖 1：界面佈局"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "Global API Key" : {
@@ -3861,7 +3911,12 @@
             "state" : "translated",
             "value" : "界面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "Invalid upload operation range for screenshot upload." : {
@@ -4540,7 +4595,12 @@
             "state" : "translated",
             "value" : "加載產品"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "製品を読み込む" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제품 불러오기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargar productos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Charger les produits" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Produkte laden" } }
       }
     },
     "Load products from App Store Connect to inspect workflows and start builds." : {
@@ -4652,7 +4712,12 @@
             "state" : "translated",
             "value" : "加載中…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み込んでいます..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "불러오는 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chargement..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird geladen..." } }
       }
     },
     "Locale" : {
@@ -4902,7 +4967,12 @@
             "state" : "translated",
             "value" : "元數據"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メタデータ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메타데이터" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Metadatos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Métadonnées" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Metadaten" } }
       }
     },
     "minOS %@" : {
@@ -5092,7 +5162,12 @@
             "state" : "translated",
             "value" : "否"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "いいえ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아니요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Non" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nein" } }
       }
     },
     "No App Selected" : {
@@ -5947,7 +6022,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "OK" : {
@@ -5981,7 +6061,12 @@
             "state" : "translated",
             "value" : "好"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "OK" } }
       }
     },
     "On App Store Connect" : {
@@ -6366,7 +6451,12 @@
             "state" : "translated",
             "value" : "概覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Page Content" : {
@@ -6517,7 +6607,12 @@
             "state" : "translated",
             "value" : "平台"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラットフォーム" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플랫폼" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plataforma" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Plateforme" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Plattform" } }
       }
     },
     "Preparation" : {
@@ -6941,7 +7036,12 @@
             "state" : "translated",
             "value" : "就緒"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "準備完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "준비됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Listo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prêt" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereit" } }
       }
     },
     "Ready for Sale" : {
@@ -7053,7 +7153,12 @@
             "state" : "translated",
             "value" : "刷新"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
       }
     },
     "Refresh build runs or start a build for this workflow." : {
@@ -7360,7 +7465,12 @@
             "state" : "translated",
             "value" : "重新加載"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再読み込み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Recargar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recharger" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neu laden" } }
       }
     },
     "Removed from Sale" : {
@@ -8057,7 +8167,12 @@
             "state" : "translated",
             "value" : "側邊欄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイドバー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사이드바" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra lateral" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre latérale" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Seitenleiste" } }
       }
     },
     "Sidebar: lists your apps and their versions, with New Version and Refresh buttons on top; each version shows its state, such as Ready or Prepare." : {
@@ -8481,7 +8596,12 @@
             "state" : "translated",
             "value" : "測試連接"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "接続をテスト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "연결 테스트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Probar conexión" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tester la connexion" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbindung testen" } }
       }
     },
     "The App Store Connect app identifier (see id field from list-apps)." : {
@@ -9419,7 +9539,12 @@
             "state" : "translated",
             "value" : "有未保存的更改"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "未保存の変更" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장되지 않은 변경 사항" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambios sin guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Modifications non enregistrées" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nicht gespeicherte Änderungen" } }
       }
     },
     "Untitled" : {
@@ -9453,7 +9578,12 @@
             "state" : "translated",
             "value" : "未命名"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "無題" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제목 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin título" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sans titre" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ohne Titel" } }
       }
     },
     "Update editable attributes of an App Store version such as copyright, releaseType, downloadable, or earliestReleaseDate. Only the fields you provide are changed; omitted fields keep their current values." : {
@@ -9760,7 +9890,12 @@
             "state" : "translated",
             "value" : "上傳中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アップロード中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "업로드 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Subiendo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Téléversement en cours" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird hochgeladen" } }
       }
     },
     "Use the least privileged App Store Connect role that still allows the workflow you need." : {
@@ -9833,7 +9968,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "Uses non-exempt encryption" : {
@@ -9945,7 +10085,12 @@
             "state" : "translated",
             "value" : "版本"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "バージョン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "버전" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Versión" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Version" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Version" } }
       }
     },
     "Version %@" : {
@@ -10687,7 +10832,12 @@
             "state" : "translated",
             "value" : "是"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "はい" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "예" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sí" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Oui" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ja" } }
       }
     }
   },

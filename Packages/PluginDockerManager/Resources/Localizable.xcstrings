@@ -228,7 +228,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "CMD: " : {
@@ -390,7 +395,12 @@
             "state" : "translated",
             "value" : "確認"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "確認" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "확인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirmar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Confirmer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bestätigen" } }
       }
     },
     "Confirm Delete" : {
@@ -552,7 +562,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Descending" : {
@@ -650,7 +665,12 @@
             "state" : "translated",
             "value" : "關閉"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "閉じる" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "닫기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Descartar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schließen" } }
       }
     },
     "Docker" : {
@@ -1325,7 +1345,12 @@
             "state" : "translated",
             "value" : "镜像"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画像" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이미지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Imagen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Image" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bild" } }
       }
     },
     "images" : {
@@ -1423,7 +1448,12 @@
             "state" : "translated",
             "value" : "导入"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み込み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "가져오기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Importar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Importer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Importieren" } }
       }
     },
     "Import failed" : {
@@ -1585,7 +1615,12 @@
             "state" : "translated",
             "value" : "名稱"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nom" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Name" } }
       }
     },
     "New Tag" : {
@@ -1875,7 +1910,12 @@
             "state" : "translated",
             "value" : "重新整理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
       }
     },
     "Scan" : {
@@ -2165,7 +2205,12 @@
             "state" : "translated",
             "value" : "大小"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "크기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tamaño" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Taille" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Größe" } }
       }
     },
     "Sort" : {
@@ -2199,7 +2244,12 @@
             "state" : "translated",
             "value" : "排序"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "並べ替え" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정렬" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ordenar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Trier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sortieren" } }
       }
     },
     "Source:" : {

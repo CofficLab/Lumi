@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : " 個游標"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : " カーソル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : " 커서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : " cursores" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : " curseurs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : " Cursor" } }
       }
     },
     "%lld%%" : {
@@ -69,7 +74,12 @@
             "state" : "translated",
             "value" : "加入下一個符合項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "次の出現箇所を追加" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다음 항목 추가" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añadir la siguiente aparición" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajouter l'occurrence suivante" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nächstes Vorkommen hinzufügen" } }
       }
     },
     "Cancel" : {
@@ -103,7 +113,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Clear Additional Cursors" : {
@@ -137,7 +152,12 @@
             "state" : "translated",
             "value" : "清除額外游標"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "追加カーソルをクリア" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "추가 커서 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar cursores adicionales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer les curseurs supplémentaires" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zusätzliche Cursor entfernen" } }
       }
     },
     "Code Folding" : {
@@ -171,7 +191,12 @@
             "state" : "translated",
             "value" : "代码折叠"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コードの折りたたみ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "코드 접기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plegado de código" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Repli de code" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Code-Faltung" } }
       }
     },
     "Command Palette" : {
@@ -205,7 +230,12 @@
             "state" : "translated",
             "value" : "命令面板"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コマンドパレット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "명령 팔레트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Paleta de comandos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Palette de commandes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Befehlspalette" } }
       }
     },
     "Copy Line Down" : {
@@ -239,7 +269,12 @@
             "state" : "translated",
             "value" : "向下複製列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行を下にコピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아래로 줄 복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar línea abajo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier la ligne vers le bas" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeile nach unten kopieren" } }
       }
     },
     "Copy Line Up" : {
@@ -273,7 +308,12 @@
             "state" : "translated",
             "value" : "向上複製列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行を上にコピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "위로 줄 복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar línea arriba" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier la ligne vers le haut" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeile nach oben kopieren" } }
       }
     },
     "Cursor Document End" : {
@@ -307,7 +347,12 @@
             "state" : "translated",
             "value" : "游標移至文件結尾"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルを文書の末尾へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 문서 끝으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor al final del documento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur à la fin du document" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor an das Dokumentende" } }
       }
     },
     "Cursor Document Start" : {
@@ -341,7 +386,12 @@
             "state" : "translated",
             "value" : "游標移至文件開頭"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルを文書の先頭へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 문서 시작으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor al inicio del documento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur au début du document" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor an den Dokumentanfang" } }
       }
     },
     "Cursor Line End" : {
@@ -375,7 +425,12 @@
             "state" : "translated",
             "value" : "游標移至列尾"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルを行末へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 줄 끝으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor al final de la línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur à la fin de la ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor an das Zeilenende" } }
       }
     },
     "Cursor Line End Select" : {
@@ -409,7 +464,12 @@
             "state" : "translated",
             "value" : "游標移至列尾並選取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行末まで選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 끝까지 선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionar hasta el final de la línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionner jusqu'à la fin de la ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bis zum Zeilenende auswählen" } }
       }
     },
     "Cursor Paragraph Backward" : {
@@ -443,7 +503,12 @@
             "state" : "translated",
             "value" : "游標移至上一段"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルを前の段落へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 이전 단락으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor al párrafo anterior" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur au paragraphe précédent" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor zum vorherigen Absatz" } }
       }
     },
     "Cursor Paragraph Forward" : {
@@ -477,7 +542,12 @@
             "state" : "translated",
             "value" : "游標移至下一段"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルを次の段落へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 다음 단락으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor al párrafo siguiente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur au paragraphe suivant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor zum nächsten Absatz" } }
       }
     },
     "Cursor Smart Home" : {
@@ -511,7 +581,12 @@
             "state" : "translated",
             "value" : "游標智慧移至列首"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルをスマート行頭へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 스마트 줄 시작으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor al inicio inteligente de línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur au début intelligent de ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor an den intelligenten Zeilenanfang" } }
       }
     },
     "Cursor Smart Home Select" : {
@@ -545,7 +620,12 @@
             "state" : "translated",
             "value" : "游標智慧移至列首並選取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スマート行頭まで選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "스마트 줄 시작까지 선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionar hasta el inicio inteligente de línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionner jusqu'au début intelligent de ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bis zum intelligenten Zeilenanfang auswählen" } }
       }
     },
     "Cursor Word Left" : {
@@ -579,7 +659,12 @@
             "state" : "translated",
             "value" : "游標左移一個字詞"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルを 1 語左へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 한 단어 왼쪽으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor una palabra a la izquierda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur d'un mot vers la gauche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor ein Wort nach links" } }
       }
     },
     "Cursor Word Left Select" : {
@@ -613,7 +698,12 @@
             "state" : "translated",
             "value" : "游標左移並選取字詞"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "1 語左まで選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "한 단어 왼쪽까지 선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionar una palabra a la izquierda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionner d'un mot vers la gauche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ein Wort nach links auswählen" } }
       }
     },
     "Cursor Word Right" : {
@@ -647,7 +737,12 @@
             "state" : "translated",
             "value" : "游標右移一個字詞"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カーソルを 1 語右へ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커서를 한 단어 오른쪽으로" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cursor una palabra a la derecha" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Curseur d'un mot vers la droite" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cursor ein Wort nach rechts" } }
       }
     },
     "Cursor Word Right Select" : {
@@ -681,7 +776,12 @@
             "state" : "translated",
             "value" : "游標右移並選取字詞"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "1 語右まで選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "한 단어 오른쪽까지 선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionar una palabra a la derecha" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionner d'un mot vers la droite" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ein Wort nach rechts auswählen" } }
       }
     },
     "Delete Line" : {
@@ -715,7 +815,12 @@
             "state" : "translated",
             "value" : "刪除列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行を削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer la ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeile löschen" } }
       }
     },
     "Delete Word Left" : {
@@ -749,7 +854,12 @@
             "state" : "translated",
             "value" : "刪除左側字詞"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "左の語を削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "왼쪽 단어 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar la palabra a la izquierda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le mot à gauche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wort links löschen" } }
       }
     },
     "Delete Word Right" : {
@@ -783,7 +893,12 @@
             "state" : "translated",
             "value" : "刪除右側字詞"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "右の語を削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "오른쪽 단어 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar la palabra a la derecha" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le mot à droite" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wort rechts löschen" } }
       }
     },
     "Editing..." : {
@@ -817,7 +932,12 @@
             "state" : "translated",
             "value" : "編輯中…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "編集中..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "편집 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Editando..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Modification..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird bearbeitet..." } }
       }
     },
     "Enter a new symbol name:" : {
@@ -851,7 +971,12 @@
             "state" : "translated",
             "value" : "輸入新的符號名稱："
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいシンボル名を入力:" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 심볼 이름 입력:" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce un nombre de símbolo nuevo:" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez un nouveau nom de symbole :" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib einen neuen Symbolnamen ein:" } }
       }
     },
     "File too large. Preview is truncated." : {
@@ -885,7 +1010,12 @@
             "state" : "translated",
             "value" : "文件過大，預覽已截斷。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルが大きすぎるため、プレビューは切り詰められています。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일이 너무 커서 미리보기가 잘렸습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El archivo es demasiado grande. La vista previa está truncada." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le fichier est trop volumineux. L'aperçu est tronqué." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Datei ist zu groß. Die Vorschau ist gekürzt." } }
       }
     },
     "Find" : {
@@ -919,7 +1049,12 @@
             "state" : "translated",
             "value" : "搜尋"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "찾기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suchen" } }
       }
     },
     "Find All References" : {
@@ -953,7 +1088,12 @@
             "state" : "translated",
             "value" : "搜尋所有引用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべての参照を検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모든 참조 찾기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar todas las referencias" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher toutes les références" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle Verweise suchen" } }
       }
     },
     "Find Next" : {
@@ -987,7 +1127,12 @@
             "state" : "translated",
             "value" : "搜尋下一個"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "次を検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다음 찾기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar siguiente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher suivant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Weitersuchen" } }
       }
     },
     "Find Previous" : {
@@ -1021,7 +1166,12 @@
             "state" : "translated",
             "value" : "搜尋上一個"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "前を検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이전 찾기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar anterior" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher précédent" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rückwärts suchen" } }
       }
     },
     "Finding declaration..." : {
@@ -1055,7 +1205,12 @@
             "state" : "translated",
             "value" : "正在搜尋宣告…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "宣言を検索しています..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선언을 찾는 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando declaración..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherche de la déclaration..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Deklaration wird gesucht..." } }
       }
     },
     "Finding definition..." : {
@@ -1089,7 +1244,12 @@
             "state" : "translated",
             "value" : "正在搜尋定義…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "定義を検索しています..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정의를 찾는 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando definición..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherche de la définition..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Definition wird gesucht..." } }
       }
     },
     "Finding implementation..." : {
@@ -1123,7 +1283,12 @@
             "state" : "translated",
             "value" : "正在搜尋實作…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "実装を検索しています..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "구현을 찾는 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando implementación..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherche de l'implémentation..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Implementierung wird gesucht..." } }
       }
     },
     "Finding type definition..." : {
@@ -1157,7 +1322,12 @@
             "state" : "translated",
             "value" : "正在搜尋型別定義…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "型定義を検索しています..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "유형 정의를 찾는 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando definición de tipo..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherche de la définition de type..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Typdefinition wird gesucht..." } }
       }
     },
     "Fix All On Save" : {
@@ -1191,7 +1361,12 @@
             "state" : "translated",
             "value" : "保存时修复全部"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存時にすべて修正" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장 시 모두 수정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Corregir todo al guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout corriger à l'enregistrement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle beim Speichern beheben" } }
       }
     },
     "Fold All" : {
@@ -1225,7 +1400,12 @@
             "state" : "translated",
             "value" : "全部摺疊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべて折りたたむ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모두 접기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plegar todo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout replier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alles falten" } }
       }
     },
     "Fold Current Block" : {
@@ -1259,7 +1439,12 @@
             "state" : "translated",
             "value" : "摺疊目前區塊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のブロックを折りたたむ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 블록 접기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plegar el bloque actual" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Replier le bloc actuel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuellen Block falten" } }
       }
     },
     "Fold Level 1" : {
@@ -1293,7 +1478,12 @@
             "state" : "translated",
             "value" : "摺疊層級 1"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レベル 1 を折りたたむ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수준 1 접기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plegar nivel 1" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Replier le niveau 1" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ebene 1 falten" } }
       }
     },
     "Fold Level 2" : {
@@ -1327,7 +1517,12 @@
             "state" : "translated",
             "value" : "摺疊層級 2"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レベル 2 を折りたたむ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수준 2 접기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plegar nivel 2" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Replier le niveau 2" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ebene 2 falten" } }
       }
     },
     "Format Document" : {
@@ -1361,7 +1556,12 @@
             "state" : "translated",
             "value" : "格式化文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "文書をフォーマット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "문서 서식 지정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Formatear documento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Formater le document" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dokument formatieren" } }
       }
     },
     "Format On Save" : {
@@ -1395,7 +1595,12 @@
             "state" : "translated",
             "value" : "保存时格式化"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存時にフォーマット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장 시 서식 지정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Formatear al guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Formater à l'enregistrement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beim Speichern formatieren" } }
       }
     },
     "Go to Symbol in Workspace" : {
@@ -1429,7 +1634,12 @@
             "state" : "translated",
             "value" : "在工作區中移至符號"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ワークスペース内のシンボルへ移動" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 공간의 심볼로 이동" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ir al símbolo en el espacio de trabajo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aller au symbole dans l'espace de travail" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zum Symbol im Arbeitsbereich springen" } }
       }
     },
     "Insert Final Newline" : {
@@ -1463,7 +1673,12 @@
             "state" : "translated",
             "value" : "插入末尾换行"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最後の改行を挿入" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마지막 줄바꿈 삽입" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Insertar salto de línea final" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Insérer un saut de ligne final" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letzte neue Zeile einfügen" } }
       }
     },
     "Insert Line Above" : {
@@ -1497,7 +1712,12 @@
             "state" : "translated",
             "value" : "在上方插入列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "上に行を挿入" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "위에 줄 삽입" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Insertar línea arriba" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Insérer une ligne au-dessus" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeile darüber einfügen" } }
       }
     },
     "Insert Line Below" : {
@@ -1531,7 +1751,12 @@
             "state" : "translated",
             "value" : "在下方插入列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "下に行を挿入" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아래에 줄 삽입" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Insertar línea abajo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Insérer une ligne en dessous" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeile darunter einfügen" } }
       }
     },
     "Insert Spaces" : {
@@ -1565,7 +1790,12 @@
             "state" : "translated",
             "value" : "插入空格"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スペースを挿入" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "공백 삽입" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Insertar espacios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Insérer des espaces" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leerzeichen einfügen" } }
       }
     },
     "Line Numbers" : {
@@ -1599,7 +1829,12 @@
             "state" : "translated",
             "value" : "行号"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行番号" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 번호" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Números de línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Numéros de ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeilennummern" } }
       }
     },
     "Minimap" : {
@@ -1633,7 +1868,12 @@
             "state" : "translated",
             "value" : "缩略图"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ミニマップ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미니맵" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Minimapa" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mini-carte" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Minikarte" } }
       }
     },
     "Move Line Down" : {
@@ -1667,7 +1907,12 @@
             "state" : "translated",
             "value" : "向下移動列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行を下へ移動" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 아래로 이동" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mover línea abajo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déplacer la ligne vers le bas" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeile nach unten verschieben" } }
       }
     },
     "Move Line Up" : {
@@ -1701,7 +1946,12 @@
             "state" : "translated",
             "value" : "向上移動列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行を上へ移動" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 위로 이동" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mover línea arriba" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déplacer la ligne vers le haut" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeile nach oben verschieben" } }
       }
     },
     "New name" : {
@@ -1735,7 +1985,12 @@
             "state" : "translated",
             "value" : "新名稱"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しい名前" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 이름" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nuevo nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau nom" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neuer Name" } }
       }
     },
     "No Changes" : {
@@ -1769,7 +2024,12 @@
             "state" : "translated",
             "value" : "無變更"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "変更はありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "변경 사항 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin cambios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune modification" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Änderungen" } }
       }
     },
     "No declaration found" : {
@@ -1803,7 +2063,12 @@
             "state" : "translated",
             "value" : "找不到宣告"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "宣言が見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선언을 찾을 수 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontró ninguna declaración" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune déclaration trouvée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Deklaration gefunden" } }
       }
     },
     "No definition found" : {
@@ -1837,7 +2102,12 @@
             "state" : "translated",
             "value" : "找不到定義"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "定義が見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정의를 찾을 수 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontró ninguna definición" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune définition trouvée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Definition gefunden" } }
       }
     },
     "No implementation found" : {
@@ -1871,7 +2141,12 @@
             "state" : "translated",
             "value" : "找不到實作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "実装が見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "구현을 찾을 수 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontró ninguna implementación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune implémentation trouvée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Implementierung gefunden" } }
       }
     },
     "No type definition found" : {
@@ -1905,7 +2180,12 @@
             "state" : "translated",
             "value" : "找不到型別定義"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "型定義が見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "유형 정의를 찾을 수 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontró ninguna definición de tipo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune définition de type trouvée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Typdefinition gefunden" } }
       }
     },
     "OK" : {
@@ -1939,7 +2219,12 @@
             "state" : "translated",
             "value" : "確定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "OK" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "OK" } }
       }
     },
     "Open Editors" : {
@@ -1973,7 +2258,12 @@
             "state" : "translated",
             "value" : "已開啟的編輯器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開いているエディタ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "열린 편집기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Editores abiertos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Éditeurs ouverts" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Geöffnete Editoren" } }
       }
     },
     "Open Search Editor" : {
@@ -2007,7 +2297,12 @@
             "state" : "translated",
             "value" : "開啟搜尋編輯器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "検索エディタを開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 편집기 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir editor de búsqueda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir l'éditeur de recherche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sucheditor öffnen" } }
       }
     },
     "Organize Imports On Save" : {
@@ -2041,7 +2336,12 @@
             "state" : "translated",
             "value" : "保存时整理导入"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存時にインポートを整理" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장 시 가져오기 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Organizar importaciones al guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Organiser les imports à l'enregistrement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Importe beim Speichern organisieren" } }
       }
     },
     "Outline" : {
@@ -2075,7 +2375,12 @@
             "state" : "translated",
             "value" : "大綱"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アウトライン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Esquema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Plan" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gliederung" } }
       }
     },
     "Peek Definition" : {
@@ -2109,7 +2414,12 @@
             "state" : "translated",
             "value" : "檢視定義"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "定義をのぞく" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정의 미리 보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ver definición" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu de la définition" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Definition einblenden" } }
       }
     },
     "Peek References" : {
@@ -2143,7 +2453,12 @@
             "state" : "translated",
             "value" : "檢視引用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "参照をのぞく" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "참조 미리 보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ver referencias" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu des références" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verweise einblenden" } }
       }
     },
     "Quick Fix" : {
@@ -2177,7 +2492,12 @@
             "state" : "translated",
             "value" : "快速修正"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クイックフィックス" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빠른 수정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Corrección rápida" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Correction rapide" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnellkorrektur" } }
       }
     },
     "Redo" : {
@@ -2211,7 +2531,12 @@
             "state" : "translated",
             "value" : "重做"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "やり直す" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다시 실행" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rehacer" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rétablir" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wiederholen" } }
       }
     },
     "Remove Last Occurrence" : {
@@ -2245,7 +2570,12 @@
             "state" : "translated",
             "value" : "移除最後一個符合項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最後の出現箇所を削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마지막 항목 제거" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Quitar la última aparición" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Retirer la dernière occurrence" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letztes Vorkommen entfernen" } }
       }
     },
     "Remove Last Occurrence Selection" : {
@@ -2279,7 +2609,12 @@
             "state" : "translated",
             "value" : "移除最後一個符合項目選取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最後の出現箇所の選択を解除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마지막 항목 선택 제거" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Quitar la selección de la última aparición" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Retirer la sélection de la dernière occurrence" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Auswahl des letzten Vorkommens entfernen" } }
       }
     },
     "Rename" : {
@@ -2313,7 +2648,12 @@
             "state" : "translated",
             "value" : "重新命名"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前を変更" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 변경" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Umbenennen" } }
       }
     },
     "Rename cancelled" : {
@@ -2347,7 +2687,12 @@
             "state" : "translated",
             "value" : "重新命名已取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前の変更をキャンセルしました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 변경 취소됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambio de nombre cancelado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommage annulé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Umbenennung abgebrochen" } }
       }
     },
     "Rename completed, updated files:" : {
@@ -2381,7 +2726,12 @@
             "state" : "translated",
             "value" : "重新命名完成，已更新文件："
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前の変更が完了しました。更新したファイル:" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 변경 완료, 업데이트된 파일:" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambio de nombre completado, archivos actualizados:" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommage terminé, fichiers mis à jour :" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Umbenennung abgeschlossen, aktualisierte Dateien:" } }
       }
     },
     "Rename failed" : {
@@ -2415,7 +2765,12 @@
             "state" : "translated",
             "value" : "重新命名失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前の変更に失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 변경 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error al cambiar el nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du renommage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Umbenennung fehlgeschlagen" } }
       }
     },
     "Rename not applied" : {
@@ -2449,7 +2804,12 @@
             "state" : "translated",
             "value" : "未套用重新命名"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前の変更は適用されていません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 변경이 적용되지 않음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se aplicó el cambio de nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommage non appliqué" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Umbenennung nicht angewendet" } }
       }
     },
     "Rename Symbol" : {
@@ -2483,7 +2843,12 @@
             "state" : "translated",
             "value" : "重新命名符號"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "シンボルの名前を変更" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "심볼 이름 변경" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar nombre del símbolo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommer le symbole" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Symbol umbenennen" } }
       }
     },
     "Renaming symbol..." : {
@@ -2517,7 +2882,12 @@
             "state" : "translated",
             "value" : "正在重新命名符號…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "シンボルの名前を変更しています..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "심볼 이름 변경 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiando el nombre del símbolo..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Renommage du symbole..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Symbol wird umbenannt..." } }
       }
     },
     "Render Whitespace" : {
@@ -2551,7 +2921,12 @@
             "state" : "translated",
             "value" : "显示空白字符"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "空白文字を表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "공백 표시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar espacios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher les espaces" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leerraum anzeigen" } }
       }
     },
     "Replace" : {
@@ -2585,7 +2960,12 @@
             "state" : "translated",
             "value" : "取代"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "置換" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "바꾸기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reemplazar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Remplacer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ersetzen" } }
       }
     },
     "Replace All" : {
@@ -2619,7 +2999,12 @@
             "state" : "translated",
             "value" : "全部取代"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべて置換" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모두 바꾸기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reemplazar todo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout remplacer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle ersetzen" } }
       }
     },
     "Save" : {
@@ -2653,7 +3038,12 @@
             "state" : "translated",
             "value" : "儲存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speichern" } }
       }
     },
     "Saved" : {
@@ -2687,7 +3077,12 @@
             "state" : "translated",
             "value" : "已儲存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存済み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistré" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gespeichert" } }
       }
     },
     "Saving..." : {
@@ -2721,7 +3116,12 @@
             "state" : "translated",
             "value" : "正在儲存…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存しています..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardando..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrement..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird gespeichert..." } }
       }
     },
     "Search in Files" : {
@@ -2755,7 +3155,12 @@
             "state" : "translated",
             "value" : "在文件中搜尋"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル内を検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일에서 검색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar en archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher dans les fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In Dateien suchen" } }
       }
     },
     "Select All Occurrences" : {
@@ -2789,7 +3194,12 @@
             "state" : "translated",
             "value" : "選取所有符合項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべての出現箇所を選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모든 항목 선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionar todas las apariciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionner toutes les occurrences" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle Vorkommen auswählen" } }
       }
     },
     "Show Call Hierarchy" : {
@@ -2823,7 +3233,12 @@
             "state" : "translated",
             "value" : "顯示呼叫階層"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "呼び出し階層を表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "호출 계층 표시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar jerarquía de llamadas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher la hiérarchie des appels" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufrufhierarchie anzeigen" } }
       }
     },
     "Sort Lines Ascending" : {
@@ -2857,7 +3272,12 @@
             "state" : "translated",
             "value" : "列遞增排序"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行を昇順に並べ替え" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 오름차순 정렬" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ordenar líneas de forma ascendente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Trier les lignes par ordre croissant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeilen aufsteigend sortieren" } }
       }
     },
     "Sort Lines Descending" : {
@@ -2891,7 +3311,12 @@
             "state" : "translated",
             "value" : "列遞減排序"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行を降順に並べ替え" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 내림차순 정렬" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ordenar líneas de forma descendente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Trier les lignes par ordre décroissant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeilen absteigend sortieren" } }
       }
     },
     "Tab Size" : {
@@ -2925,7 +3350,12 @@
             "state" : "translated",
             "value" : "制表符宽度"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タブサイズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "탭 크기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tamaño de tabulación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Taille de tabulation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tabulatorgröße" } }
       }
     },
     "Toggle Line Comment" : {
@@ -2959,7 +3389,12 @@
             "state" : "translated",
             "value" : "切換列註解"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行コメントを切り替え" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 주석 전환" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Alternar comentario de línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Commenter/décommenter la ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeilenkommentar umschalten" } }
       }
     },
     "Transpose Characters" : {
@@ -2993,7 +3428,12 @@
             "state" : "translated",
             "value" : "交換字元"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "文字を入れ替え" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "문자 전치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Transponer caracteres" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Transposer les caractères" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeichen vertauschen" } }
       }
     },
     "Trigger Completion" : {
@@ -3027,7 +3467,12 @@
             "state" : "translated",
             "value" : "觸發自動完成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "補完を表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "완성 표시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar sugerencias de autocompletado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déclencher la complétion" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Autovervollständigung auslösen" } }
       }
     },
     "Trigger Parameter Hints" : {
@@ -3061,7 +3506,12 @@
             "state" : "translated",
             "value" : "觸發參數提示"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パラメータヒントを表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "매개변수 힌트 표시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar sugerencias de parámetros" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher les indications de paramètres" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Parameterhinweise einblenden" } }
       }
     },
     "Trim Trailing Whitespace" : {
@@ -3095,7 +3545,12 @@
             "state" : "translated",
             "value" : "移除行尾空格"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "行末の空白を削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "후행 공백 제거" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar espacios finales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer les espaces de fin" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leerzeichen am Zeilenende entfernen" } }
       }
     },
     "Undo" : {
@@ -3129,7 +3584,12 @@
             "state" : "translated",
             "value" : "復原"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "取り消す" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실행 취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Deshacer" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rückgängig" } }
       }
     },
     "Unfold All" : {
@@ -3163,7 +3623,12 @@
             "state" : "translated",
             "value" : "全部展開"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべて展開" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모두 펼치기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Desplegar todo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout déplier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alles entfalten" } }
       }
     },
     "Unfold Current Block" : {
@@ -3197,7 +3662,12 @@
             "state" : "translated",
             "value" : "展開目前區塊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のブロックを展開" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 블록 펼치기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Desplegar el bloque actual" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déplier le bloc actuel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuellen Block entfalten" } }
       }
     },
     "Word Wrap" : {
@@ -3231,7 +3701,12 @@
             "state" : "translated",
             "value" : "自动换行"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "折り返し" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "줄 바꿈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajuste de línea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Retour à la ligne" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeilenumbruch" } }
       }
     }
   },

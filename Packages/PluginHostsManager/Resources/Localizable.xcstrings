@@ -101,7 +101,12 @@
             "state" : "translated",
             "value" : "新增"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "追加" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "추가" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añadir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajouter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hinzufügen" } }
       }
     },
     "Add Host Entry" : {
@@ -199,7 +204,12 @@
             "state" : "translated",
             "value" : "全部"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべて" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "전체" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Todo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle" } }
       }
     },
     "Cancel" : {
@@ -233,7 +243,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Comment" : {
@@ -459,7 +474,12 @@
             "state" : "translated",
             "value" : "匯出失敗：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き出しに失敗しました: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "내보내기 실패: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error al exportar: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec de l'exportation : %@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Export fehlgeschlagen: %@" } }
       }
     },
     "Group" : {
@@ -493,7 +513,12 @@
             "state" : "translated",
             "value" : "分组"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "グループ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그룹" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Grupo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Groupe" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gruppe" } }
       }
     },
     "Hosts Manager" : {
@@ -655,7 +680,12 @@
             "state" : "translated",
             "value" : "匯入失敗：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み込みに失敗しました: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "가져오기 실패: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error al importar: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec de l'importation : %@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Import fehlgeschlagen: %@" } }
       }
     },
     "Invalid domain format" : {
@@ -1009,7 +1039,12 @@
             "state" : "translated",
             "value" : "更多"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "多い" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "많음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Más" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Plus" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mehr" } }
       }
     },
     "Optional" : {
@@ -1044,7 +1079,12 @@
             "state" : "translated",
             "value" : "可选"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "任意" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택 사항" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Opcional" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Facultatif" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Optional" } }
       }
     },
     "Refresh" : {
@@ -1078,7 +1118,12 @@
             "state" : "translated",
             "value" : "重新整理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
       }
     },
     "Retry" : {
@@ -1112,7 +1157,12 @@
             "state" : "translated",
             "value" : "重試"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再試行" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다시 시도" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reintentar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réessayer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wiederholen" } }
       }
     },
     "Save" : {
@@ -1146,7 +1196,12 @@
             "state" : "translated",
             "value" : "儲存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speichern" } }
       }
     },
     "Search Host" : {

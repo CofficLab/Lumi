@@ -128,7 +128,12 @@
             "state" : "translated",
             "value" : "新增"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "追加" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "추가" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añadir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajouter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hinzufügen" } }
       }
     },
     "Add New Template" : {
@@ -240,7 +245,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Cancel" : {
@@ -274,7 +284,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Click Open System Settings and enable the app's Finder extension." : {
@@ -464,7 +479,12 @@
             "state" : "translated",
             "value" : "拷貝路徑"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パスをコピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "경로 복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar ruta" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier le chemin" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Pfad kopieren" } }
       }
     },
     "Core Capabilities" : {
@@ -498,7 +518,12 @@
             "state" : "translated",
             "value" : "核心能力"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "主な機能" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핵심 기능" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Capacidades principales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Capacités principales" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kernfunktionen" } }
       }
     },
     "Couldn't save the template. Check that Lumi can write its configuration, then try again." : {
@@ -1078,7 +1103,12 @@
             "state" : "translated",
             "value" : "圖 1 介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "Finder" : {
@@ -1463,7 +1493,12 @@
             "state" : "translated",
             "value" : "介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "Live Preview" : {
@@ -1497,7 +1532,12 @@
             "state" : "translated",
             "value" : "即時預覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ライブプレビュー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실시간 미리보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista previa en vivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu en direct" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Live-Vorschau" } }
       }
     },
     "Menu" : {
@@ -1765,7 +1805,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "Open in Lumi" : {
@@ -1838,7 +1883,12 @@
             "state" : "translated",
             "value" : "在終端中打开"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ターミナルで開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "터미널에서 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en Terminal" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans le Terminal" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Terminal öffnen" } }
       }
     },
     "Open in VS Code" : {
@@ -1872,7 +1922,12 @@
             "state" : "translated",
             "value" : "在 VS Code 中打开"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "VS Code で開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "VS Code에서 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en VS Code" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans VS Code" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In VS Code öffnen" } }
       }
     },
     "Open System Settings" : {
@@ -1906,7 +1961,12 @@
             "state" : "translated",
             "value" : "打开系統設定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定を開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 설정 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir Ajustes del Sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir les Réglages Système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systemeinstellungen öffnen" } }
       }
     },
     "Open the Preview tab in the rail to check the resulting menu." : {
@@ -1979,7 +2039,12 @@
             "state" : "translated",
             "value" : "概述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Preview" : {
@@ -2013,7 +2078,12 @@
             "state" : "translated",
             "value" : "預覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プレビュー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미리보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista previa" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorschau" } }
       }
     },
     "Preview tab in the rail: a live preview of the Finder right-click menu." : {
@@ -2125,7 +2195,12 @@
             "state" : "translated",
             "value" : "重置"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リセット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "재설정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restablecer" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réinitialiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zurücksetzen" } }
       }
     },
     "Reset card: restores the default configuration." : {
@@ -2549,7 +2624,12 @@
             "state" : "translated",
             "value" : "範本"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テンプレート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "템플릿" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plantillas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Modèles" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorlagen" } }
       }
     },
     "The right-click menu functionality requires the Finder extension to be enabled in System Settings." : {
@@ -2778,7 +2858,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "Where to Find It" : {

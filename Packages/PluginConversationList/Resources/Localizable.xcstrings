@@ -154,7 +154,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Chats" : {
@@ -509,7 +514,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Delete conversations older than %lld days" : {
@@ -744,7 +754,12 @@
             "state" : "translated",
             "value" : "固定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピン留め" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "고정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Fijar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Épingler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Anheften" } }
       }
     },
     "Project conversations (%@)" : {
@@ -819,7 +834,12 @@
             "state" : "translated",
             "value" : "專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Proyectos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Projets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekte" } }
       }
     },
     "Retry" : {
@@ -854,7 +874,12 @@
             "state" : "translated",
             "value" : "重試"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再試行" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다시 시도" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reintentar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réessayer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wiederholen" } }
       }
     },
     "Stop current conversation" : {
@@ -929,7 +954,12 @@
             "state" : "translated",
             "value" : "取消固定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピン留めを解除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "고정 해제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Dejar de fijar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Désépingler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lösen" } }
       }
     },
     "View conversation statistics" : {

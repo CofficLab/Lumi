@@ -113,7 +113,12 @@
             "state" : "translated",
             "value" : "在 Finder 中開啟"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder で開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder에서 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans le Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Finder öffnen" } }
       }
     },
     "Folder" : {
@@ -147,7 +152,12 @@
             "state" : "translated",
             "value" : "資料夾"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フォルダ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "폴더" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Carpeta" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dossier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ordner" } }
       }
     },
     "Folder does not exist" : {

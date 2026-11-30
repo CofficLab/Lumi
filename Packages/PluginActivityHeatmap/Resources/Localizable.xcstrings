@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "活動"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アクティビティ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "활동" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actividad" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activité" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktivität" } }
       }
     },
     "Relative activity strength" : {
@@ -400,7 +405,12 @@
             "state" : "translated",
             "value" : "活躍天數"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アクティブな日数" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "활동 일수" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Días activos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Jours actifs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktive Tage" } }
       }
     },
     "Activity context" : {
@@ -690,7 +700,12 @@
             "state" : "translated",
             "value" : "提交活動"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コミットアクティビティ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커밋 활동" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actividad de confirmaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activité de validation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Commit-Aktivität" } }
       }
     },
     "Commits in the last year" : {
@@ -1365,7 +1380,12 @@
             "state" : "translated",
             "value" : "少"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "少ない" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "적게" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Menos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Moins" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Weniger" } }
       }
     },
     "Loading commit activity…" : {
@@ -1591,7 +1611,12 @@
             "state" : "translated",
             "value" : "多"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "多い" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "많음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Más" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Plus" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mehr" } }
       }
     },
     "No Git commit activity available" : {

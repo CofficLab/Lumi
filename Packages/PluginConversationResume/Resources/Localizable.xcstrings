@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "繼續"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "続ける" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "계속" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Continuar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Continuer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fortfahren" } }
       }
     },
     "The previous run was interrupted. You can continue." : {

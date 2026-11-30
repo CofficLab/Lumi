@@ -77,7 +77,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Brown Noise" : {
@@ -150,7 +155,12 @@
             "state" : "translated",
             "value" : "核心能力"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "主な機能" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핵심 기능" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Capacidades principales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Capacités principales" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kernfunktionen" } }
       }
     },
     "Enable the plugin" : {
@@ -262,7 +272,12 @@
             "state" : "translated",
             "value" : "運作原理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작동 방식" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo funciona" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fonctionnement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "So funktioniert es" } }
       }
     },
     "independent volumes" : {
@@ -335,7 +350,12 @@
             "state" : "translated",
             "value" : "界面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "Master Volume" : {
@@ -564,7 +584,12 @@
             "state" : "translated",
             "value" : "说明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "Open the sidebar view" : {
@@ -637,7 +662,12 @@
             "state" : "translated",
             "value" : "概览"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Paused" : {
@@ -671,7 +701,12 @@
             "state" : "translated",
             "value" : "已暂停"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一時停止中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일시 중지됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En pausa" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En pause" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Pausiert" } }
       }
     },
     "Pink Noise" : {
@@ -744,7 +779,12 @@
             "state" : "translated",
             "value" : "播放中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再生中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "재생 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reproduciendo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En lecture" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird abgespielt" } }
       }
     },
     "Plays Along Your Music" : {
@@ -1208,7 +1248,12 @@
             "state" : "translated",
             "value" : "使用手册"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "White Noise" : {

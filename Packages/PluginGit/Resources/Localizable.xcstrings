@@ -67,7 +67,12 @@
             "state" : "translated",
             "value" : ".gitignore"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : ".gitignore" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : ".gitignore" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : ".gitignore" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : ".gitignore" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : ".gitignore" } }
       }
     },
     ".gitignore: view and edit the ignore rules of the repository." : {
@@ -329,7 +334,12 @@
             "state" : "translated",
             "value" : "自動推送"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "自動プッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "자동 푸시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviar automáticamente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Publication automatique" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Automatisch pushen" } }
       }
     },
     "Auto Push: push commits automatically after committing." : {
@@ -427,7 +437,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Branch Management" : {
@@ -717,7 +732,12 @@
             "state" : "translated",
             "value" : "提交"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コミット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커밋" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirmar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Valider" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Commit" } }
       }
     },
     "Commit History" : {
@@ -1007,7 +1027,12 @@
             "state" : "translated",
             "value" : "核心能力"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "主な機能" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핵심 기능" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Capacidades principales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Capacités principales" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kernfunktionen" } }
       }
     },
     "Create, switch and manage branches." : {
@@ -1233,7 +1258,12 @@
             "state" : "translated",
             "value" : "差異"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "差分" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "차이" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Diferencias" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Diff" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Diff" } }
       }
     },
     "Diff Review" : {
@@ -1459,7 +1489,12 @@
             "state" : "translated",
             "value" : "圖 1 介面佈局"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "files" : {
@@ -1493,7 +1528,12 @@
             "state" : "translated",
             "value" : "個檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개 파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien" } }
       }
     },
     "Git" : {
@@ -1527,7 +1567,12 @@
             "state" : "translated",
             "value" : "Git"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Git" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Git" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Git" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Git" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Git" } }
       }
     },
     "Git history panel in the sidebar" : {
@@ -1625,7 +1670,12 @@
             "state" : "translated",
             "value" : "Git LFS"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Git LFS" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Git LFS" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Git LFS" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Git LFS" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Git LFS" } }
       }
     },
     "Git tools" : {
@@ -1723,7 +1773,12 @@
             "state" : "translated",
             "value" : "歷史"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "履歴" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기록" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Historial" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Historique" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verlauf" } }
       }
     },
     "History sidebar" : {
@@ -1949,7 +2004,12 @@
             "state" : "translated",
             "value" : "介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "LFS: manage the large file storage of the repository." : {
@@ -2111,7 +2171,12 @@
             "state" : "translated",
             "value" : "不是 Git 儲存庫"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Git リポジトリではありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Git 저장소가 아닙니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No es un repositorio Git" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "N'est pas un dépôt Git" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kein Git-Repository" } }
       }
     },
     "Notes" : {
@@ -2145,7 +2210,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "Overview" : {
@@ -2179,7 +2249,12 @@
             "state" : "translated",
             "value" : "概述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Push commits automatically after committing." : {
@@ -2469,7 +2544,12 @@
             "state" : "translated",
             "value" : "暫存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スタッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "스태시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardar temporalmente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Remiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stashen" } }
       }
     },
     "Stash, .gitignore and LFS status bar tiles" : {
@@ -2695,7 +2775,12 @@
             "state" : "translated",
             "value" : "子模組"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サブモジュール" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "서브모듈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Submódulos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sous-modules" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Submodule" } }
       }
     },
     "The AI button requires a configured language model." : {
@@ -3113,7 +3198,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "View and edit the ignore rules of the repository." : {

@@ -73,7 +73,12 @@
             "state" : "translated",
             "value" : "關閉"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "閉じる" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "닫기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schließen" } }
       }
     },
     "Loading…" : {
@@ -108,7 +113,12 @@
             "state" : "translated",
             "value" : "加載中…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み込んでいます…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "불러오는 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chargement…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird geladen…" } }
       }
     }
   },

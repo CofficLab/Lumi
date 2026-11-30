@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : "分支"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブランチ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "브랜치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rama" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Branche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Branch" } }
       }
     },
     "Changes" : {
@@ -69,7 +74,12 @@
             "state" : "translated",
             "value" : "變更"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "変更" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "변경 사항" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Modifications" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Änderungen" } }
       }
     },
     "Choose a project to view its Git history and working tree." : {
@@ -337,7 +347,12 @@
             "state" : "translated",
             "value" : "無"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "なし" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ninguno" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine" } }
       }
     },
     "Recent Commits" : {
@@ -410,7 +425,12 @@
             "state" : "translated",
             "value" : "重新整理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
       }
     },
     "Remote" : {
@@ -444,7 +464,12 @@
             "state" : "translated",
             "value" : "遠端"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リモート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "원격" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Remoto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Distant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Remote" } }
       }
     },
     "Repository Status" : {
@@ -478,7 +503,12 @@
             "state" : "translated",
             "value" : "儲存庫狀態"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リポジトリの状態" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "저장소 상태" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estado del repositorio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "État du dépôt" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Repository-Status" } }
       }
     },
     "Select a Project" : {
@@ -512,7 +542,12 @@
             "state" : "translated",
             "value" : "選擇一個專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトを選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona un proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez un projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekt auswählen" } }
       }
     },
     "Staged" : {
@@ -546,7 +581,12 @@
             "state" : "translated",
             "value" : "暫存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ステージ済み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "스테이지됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Preparado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Indexé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorgemerkt" } }
       }
     },
     "Unable to Load Git" : {

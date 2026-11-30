@@ -34,7 +34,12 @@
             "state" : "translated",
             "value" : "新增"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "追加" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "추가" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añadir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajouter" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hinzufügen" } }
       }
     },
     "Add Server" : {
@@ -456,7 +461,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Command" : {
@@ -490,7 +500,12 @@
             "state" : "translated",
             "value" : "命令"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コマンド" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "명령" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Comando" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Commande" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Befehl" } }
       }
     },
     "Command is required." : {
@@ -976,7 +991,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Disabled servers never spawn or register tools." : {
@@ -1268,7 +1288,12 @@
             "state" : "translated",
             "value" : "編輯"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "編集" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "편집" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Editar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Modifier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bearbeiten" } }
       }
     },
     "Enable MCP" : {
@@ -1496,7 +1521,12 @@
             "state" : "translated",
             "value" : "錯誤"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エラー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "오류" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Erreur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fehler" } }
       }
     },
     "Failed to save MCP configuration: %@" : {
@@ -1595,7 +1625,12 @@
             "state" : "translated",
             "value" : "一般"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一般" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "General" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Général" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Allgemein" } }
       }
     },
     "Global switches for all MCP servers." : {
@@ -1794,7 +1829,12 @@
             "state" : "translated",
             "value" : "低風險"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "低" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "낮음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Bajo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Faible" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Niedrig" } }
       }
     },
     "MCP Servers" : {
@@ -1991,7 +2031,12 @@
             "state" : "translated",
             "value" : "名稱"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nom" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Name" } }
       }
     },
     "Name is required." : {
@@ -2284,7 +2329,12 @@
             "state" : "translated",
             "value" : "執行中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "実行中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실행 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En ejecución" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En cours d'exécution" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Läuft" } }
       }
     },
     "Safe" : {
@@ -2319,7 +2369,12 @@
             "state" : "translated",
             "value" : "安全"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "安全" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "안전" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seguro" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sûr" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sicher" } }
       }
     },
     "Save & Connect" : {
@@ -2809,7 +2864,12 @@
             "state" : "translated",
             "value" : "傳輸方式"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "転送" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "전송" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Transporte" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Transport" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Transport" } }
       }
     },
     "Unknown tool risk" : {

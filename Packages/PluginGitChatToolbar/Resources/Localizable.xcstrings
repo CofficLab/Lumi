@@ -76,7 +76,12 @@
             "state" : "translated",
             "value" : "變更"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "変更" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "변경 사항" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Modifications" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Änderungen" } }
       }
     },
     "Commits" : {
@@ -111,7 +116,12 @@
             "state" : "translated",
             "value" : "提交"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コミット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커밋" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirmaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Validations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Commits" } }
       }
     },
     "files" : {
@@ -146,7 +156,12 @@
             "state" : "translated",
             "value" : "個檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개 파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien" } }
       }
     },
     "Git Changes" : {
@@ -246,7 +261,12 @@
             "state" : "translated",
             "value" : "無變更"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "変更はありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "변경 사항 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin cambios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune modification" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Änderungen" } }
       }
     },
     "No Commits" : {
@@ -281,7 +301,12 @@
             "state" : "translated",
             "value" : "無提交"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コミットはありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커밋 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin confirmaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune validation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Commits" } }
       }
     },
     "Quick commit list and working tree changes in the chat toolbar." : {
@@ -381,7 +406,12 @@
             "state" : "translated",
             "value" : "重新整理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 고침" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actualiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisieren" } }
       }
     },
     "S" : {
@@ -515,7 +545,12 @@
             "state" : "translated",
             "value" : "儲存庫尚無提交。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このリポジトリにはまだコミットがありません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 저장소에는 아직 커밋이 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este repositorio aún no tiene confirmaciones." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce dépôt n'a pas encore de validation." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Repository hat noch keine Commits." } }
       }
     }
   },

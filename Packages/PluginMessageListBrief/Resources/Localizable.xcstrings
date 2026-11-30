@@ -706,7 +706,12 @@
             "state" : "translated",
             "value" : "正在處理…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "処理中…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "처리 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Procesando…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Traitement…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird verarbeitet…" } }
       }
     },
     "Running" : {
@@ -740,7 +745,12 @@
             "state" : "translated",
             "value" : "執行中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "実行中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실행 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En ejecución" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En cours d'exécution" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Läuft" } }
       }
     },
     "Completed after %lld steps" : {

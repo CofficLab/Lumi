@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "插件已啟用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグイン有効" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인 활성화됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Complemento activado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Plugin activé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Plugin aktiviert" } }
       }
     },
     "is now enabled." : {
@@ -67,7 +72,12 @@
             "state" : "translated",
             "value" : "已啟用。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "が有効になりました。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이(가) 활성화되었습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "ahora está activado." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "est maintenant activé." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "ist jetzt aktiviert." } }
       }
     },
     "Failed to Send Message" : {

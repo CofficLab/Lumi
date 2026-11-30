@@ -452,7 +452,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Bilateral" : {
@@ -1191,7 +1196,12 @@
             "state" : "translated",
             "value" : "核心能力"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "主な機能" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핵심 기능" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Capacidades principales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Capacités principales" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kernfunktionen" } }
       }
     },
     "Create a mind map from a topic in the conversation." : {
@@ -1547,7 +1557,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Delete current mind map" : {
@@ -2094,7 +2109,12 @@
             "state" : "translated",
             "value" : "圖 1 界面佈局"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "Import & Export" : {
@@ -2384,7 +2404,12 @@
             "state" : "translated",
             "value" : "界面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "JSON" : {
@@ -2400,7 +2425,12 @@
             "state" : "translated",
             "value" : "JSON"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "JSON" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "JSON" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "JSON" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "JSON" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "JSON" } }
       }
     },
     "MAP" : {
@@ -3276,7 +3306,12 @@
             "state" : "translated",
             "value" : "新建"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새로 만들기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nuevo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neu" } }
       }
     },
     "New Branch" : {
@@ -3310,7 +3345,12 @@
             "state" : "translated",
             "value" : "新分支"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいブランチ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 브랜치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nueva rama" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouvelle branche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neuer Branch" } }
       }
     },
     "New Mind Map" : {
@@ -3730,7 +3770,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "Open a project to enable project-local storage." : {
@@ -3892,7 +3937,12 @@
             "state" : "translated",
             "value" : "概述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Project" : {
@@ -3926,7 +3976,12 @@
             "state" : "translated",
             "value" : "項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekt" } }
       }
     },
     "Project Storage" : {
@@ -5505,7 +5560,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     },
     "What to Ask the AI" : {
@@ -5733,7 +5793,12 @@
             "state" : "translated",
             "value" : "放大"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "拡大" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "확대" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acercar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Zoom avant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vergrößern" } }
       }
     },
     "Zoom Out" : {
@@ -5768,7 +5833,12 @@
             "state" : "translated",
             "value" : "縮小"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "縮小" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "축소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Alejar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Zoom arrière" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verkleinern" } }
       }
     }
   },

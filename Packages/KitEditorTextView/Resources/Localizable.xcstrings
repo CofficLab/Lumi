@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "剪下"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切り取り" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "잘라내기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cortar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Couper" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausschneiden" } }
       }
     },
     "Copy" : {
@@ -68,7 +73,12 @@
             "state" : "translated",
             "value" : "拷貝"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kopieren" } }
       }
     },
     "Paste" : {
@@ -103,7 +113,12 @@
             "state" : "translated",
             "value" : "貼上"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ペースト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "붙여넣기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pegar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Coller" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einfügen" } }
       }
     }
   },

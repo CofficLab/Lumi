@@ -188,7 +188,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Close" : {
@@ -222,7 +227,12 @@
             "state" : "translated",
             "value" : "關閉"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "閉じる" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "닫기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schließen" } }
       }
     },
     "Close the launcher" : {
@@ -334,7 +344,12 @@
             "state" : "translated",
             "value" : "檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien" } }
       }
     },
     "Files (Spotlight)" : {
@@ -876,7 +891,12 @@
             "state" : "translated",
             "value" : "重設"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リセット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "재설정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restablecer" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réinitialiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zurücksetzen" } }
       }
     },
     "Search apps, files, commands, or type ? to ask AI..." : {

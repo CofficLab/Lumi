@@ -323,7 +323,12 @@
             "state" : "translated",
             "value" : "基本操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "基本操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones básicas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations de base" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Grundlegende Bedienung" } }
       }
     },
     "Clear" : {
@@ -357,7 +362,12 @@
             "state" : "translated",
             "value" : "清除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリア" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leeren" } }
       }
     },
     "Clear All" : {
@@ -391,7 +401,12 @@
             "state" : "translated",
             "value" : "清空全部"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべてクリア" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모두 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar todo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout effacer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alles leeren" } }
       }
     },
     "Clear All History" : {
@@ -553,7 +568,12 @@
             "state" : "translated",
             "value" : "清除歷史"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "履歴をクリア" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기록 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borrar historial" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer l'historique" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verlauf löschen" } }
       }
     },
     "Click Delete to remove a single record, or Clear History in the toolbar to clear everything." : {
@@ -843,7 +863,12 @@
             "state" : "translated",
             "value" : "複製"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kopieren" } }
       }
     },
     "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically." : {
@@ -1005,7 +1030,12 @@
             "state" : "translated",
             "value" : "刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Löschen" } }
       }
     },
     "Enable Clipboard Monitoring" : {
@@ -1167,7 +1197,12 @@
             "state" : "translated",
             "value" : "圖 1 介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 1: 画面レイアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 1: 인터페이스 레이아웃" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 1: diseño de la interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 1 : disposition de l'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 1: Oberflächenlayout" } }
       }
     },
     "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want." : {
@@ -1265,7 +1300,12 @@
             "state" : "translated",
             "value" : "一般"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一般" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "General" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Général" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Allgemein" } }
       }
     },
     "History is stored only on this device and is never uploaded." : {
@@ -1619,7 +1659,12 @@
             "state" : "translated",
             "value" : "介面說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インターフェース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인터페이스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Oberfläche" } }
       }
     },
     "Item actions" : {
@@ -1909,7 +1954,12 @@
             "state" : "translated",
             "value" : "注意事項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Notas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Notes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Notizen" } }
       }
     },
     "Open the Clipboard tab in the sidebar." : {
@@ -2007,7 +2057,12 @@
             "state" : "translated",
             "value" : "概述"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vue d'ensemble" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übersicht" } }
       }
     },
     "Pin" : {
@@ -2041,7 +2096,12 @@
             "state" : "translated",
             "value" : "固定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピン留め" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "고정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Fijar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Épingler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Anheften" } }
       }
     },
     "Search clipboard history..." : {
@@ -2140,7 +2200,12 @@
             "state" : "translated",
             "value" : "設定說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "설정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen" } }
       }
     },
     "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content." : {
@@ -2238,7 +2303,12 @@
             "state" : "translated",
             "value" : "工具列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ツールバー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "도구 막대" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra de herramientas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre d'outils" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Werkzeugleiste" } }
       }
     },
     "Toolbar: the Clear History button removes all records at once." : {
@@ -2336,7 +2406,12 @@
             "state" : "translated",
             "value" : "無限制"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "無制限" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "무제한" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ilimitado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Illimité" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unbegrenzt" } }
       }
     },
     "Unpin" : {
@@ -2370,7 +2445,12 @@
             "state" : "translated",
             "value" : "取消固定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピン留めを解除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "고정 해제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Dejar de fijar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Désépingler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lösen" } }
       }
     },
     "User Manual" : {
@@ -2404,7 +2484,12 @@
             "state" : "translated",
             "value" : "使用手冊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーマニュアル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 설명서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Manual de usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Manuel d'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerhandbuch" } }
       }
     }
   },

@@ -266,7 +266,12 @@
             "state" : "translated",
             "value" : "取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } }
       }
     },
     "Copy" : {
@@ -301,7 +306,12 @@
             "state" : "translated",
             "value" : "複製"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kopieren" } }
       }
     },
     "CPU" : {
@@ -317,7 +327,12 @@
             "state" : "translated",
             "value" : "CPU"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "CPU" } }
       }
     },
     "CPU compute" : {
@@ -429,7 +444,12 @@
             "state" : "translated",
             "value" : "磁盤"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Festplatte" } }
       }
     },
     "Disk throughput" : {
@@ -817,7 +837,12 @@
             "state" : "translated",
             "value" : "內存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Memoria" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mémoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Arbeitsspeicher" } }
       }
     },
     "Memory bandwidth" : {
@@ -1087,7 +1112,12 @@
             "state" : "translated",
             "value" : "準備中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "準備中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "준비 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Preparando" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Préparation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorbereitung" } }
       }
     },
     "Read" : {
@@ -1161,7 +1191,12 @@
             "state" : "translated",
             "value" : "就緒"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "準備完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "준비됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Listo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prêt" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereit" } }
       }
     },
     "Ready to test" : {
@@ -1312,7 +1347,12 @@
             "state" : "translated",
             "value" : "運行中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "実行中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실행 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En ejecución" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En cours d'exécution" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Läuft" } }
       }
     },
     "Sequential I/O against a temporary file; the file is removed afterwards." : {
