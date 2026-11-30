@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : "关闭搜索"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "検索を閉じる" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 닫기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar búsqueda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer la recherche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suche schließen" } }
       }
     },
     "Current Status" : {
@@ -69,7 +74,12 @@
             "state" : "translated",
             "value" : "當前狀態"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在の状態" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 상태" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estado actual" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "État actuel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktueller Status" } }
       }
     },
     "Esc" : {
@@ -103,7 +113,12 @@
             "state" : "translated",
             "value" : "Esc"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Esc" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Esc" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Esc" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échap" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Esc" } }
       }
     },
     "Fast file search with Cmd+P" : {
@@ -138,7 +153,12 @@
             "state" : "translated",
             "value" : "使用 Cmd+P 快速搜索檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "⌘P で高速ファイル検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Cmd+P로 빠른 파일 검색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Búsqueda rápida de archivos con Cmd+P" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherche rapide de fichiers avec Cmd+P" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnelle Dateisuche mit Cmd+P" } }
       }
     },
     "File indexing is automatic when switching projects" : {
@@ -172,7 +192,12 @@
             "state" : "translated",
             "value" : "切換項目時自動進行檔案索引"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクト切り替え時にファイルを自動インデックス" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 전환 시 파일 자동 인덱싱" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La indexación de archivos es automática al cambiar de proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'indexation des fichiers est automatique lors du changement de projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateiindizierung erfolgt automatisch beim Projektwechsel" } }
       }
     },
     "How to Use" : {
@@ -206,7 +231,12 @@
             "state" : "translated",
             "value" : "使用方法"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 방법" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo usar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bedienung" } }
       }
     },
     "Navigate results" : {
@@ -240,7 +270,12 @@
             "state" : "translated",
             "value" : "浏览结果"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "結果を移動" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "결과 탐색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Navegar por los resultados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Parcourir les résultats" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ergebnisse durchblättern" } }
       }
     },
     "No project selected" : {
@@ -274,7 +309,12 @@
             "state" : "translated",
             "value" : "未選擇項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトが選択されていません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트가 선택되지 않음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ningún proyecto seleccionado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun projet sélectionné" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kein Projekt ausgewählt" } }
       }
     },
     "Open file search" : {
@@ -308,7 +348,12 @@
             "state" : "translated",
             "value" : "打开文件搜索"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル検索を開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 검색 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir búsqueda de archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir la recherche de fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateisuche öffnen" } }
       }
     },
     "Please select a project to enable file search" : {
@@ -342,7 +387,12 @@
             "state" : "translated",
             "value" : "請選擇一個項目以啟用檔案搜索"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル検索を有効にするにはプロジェクトを選択してください" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 검색을 사용하려면 프로젝트를 선택하세요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona un proyecto para habilitar la búsqueda de archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionnez un projet pour activer la recherche de fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle ein Projekt, um die Dateisuche zu aktivieren" } }
       }
     },
     "Project indexed" : {
@@ -376,7 +426,12 @@
             "state" : "translated",
             "value" : "項目已索引"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトはインデックス済み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 인덱싱됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Proyecto indexado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Projet indexé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekt indiziert" } }
       }
     },
     "Quick File Search" : {
@@ -410,7 +465,12 @@
             "state" : "translated",
             "value" : "快速文件搜索"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クイックファイル検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빠른 파일 검색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Búsqueda rápida de archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherche rapide de fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnelle Dateisuche" } }
       }
     },
     "Select file" : {
@@ -444,7 +504,12 @@
             "state" : "translated",
             "value" : "选择文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルを選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionar archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionner un fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datei auswählen" } }
       }
     },
     "搜索文件..." : {
@@ -478,7 +543,12 @@
             "state" : "translated",
             "value" : "搜尋檔案..."
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルを検索..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 검색..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar archivos..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher des fichiers..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien suchen..." } }
       }
     },
     "无法打开所选文件" : {
@@ -512,7 +582,12 @@
             "state" : "translated",
             "value" : "無法開啟所選檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択したファイルを開けません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택한 파일을 열 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se puede abrir el archivo seleccionado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'ouvrir le fichier sélectionné" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die ausgewählte Datei kann nicht geöffnet werden" } }
       }
     },
     "未找到匹配文件" : {
@@ -546,7 +621,12 @@
             "state" : "translated",
             "value" : "未找到匹配檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一致するファイルが見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일치하는 파일을 찾을 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontraron archivos coincidentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun fichier correspondant trouvé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine passenden Dateien gefunden" } }
       }
     },
     "正在索引文件..." : {
@@ -580,7 +660,12 @@
             "state" : "translated",
             "value" : "正在索引檔案..."
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルをインデックス中..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 인덱싱 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Indexando archivos..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Indexation des fichiers..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien werden indiziert..." } }
       }
     }
   },

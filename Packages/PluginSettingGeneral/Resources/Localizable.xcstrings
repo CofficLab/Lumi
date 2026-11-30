@@ -1,9 +1,7 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "%lld more items will be processed after confirmation." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -35,6 +33,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還有 %lld 項，將在確認後一起處理。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確認後、さらに %lld 件の項目が処理されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확인 후 항목 %1$lld개가 더 처리됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se procesarán %1$lld elementos más tras la confirmación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld éléments supplémentaires seront traités après confirmation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach der Bestätigung werden %1$lld weitere Elemente verarbeitet."
           }
         }
       }
@@ -109,9 +137,7 @@
         }
       }
     },
-    "Bundle ID" : {
-
-    },
+    "Bundle ID" : {},
     "Check for Updates" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -148,7 +174,38 @@
       }
     },
     "Check whether a newer version of Lumi is available." : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi の新しいバージョンが利用可能か確認します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi의 최신 버전이 있는지 확인합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprueba si hay una versión más reciente de Lumi disponible."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérifiez si une version plus récente de Lumi est disponible."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfen, ob eine neuere Version von Lumi verfügbar ist."
+          }
+        }
+      }
     },
     "Check..." : {
       "localizations" : {
@@ -285,6 +342,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "徹底卸載 Lumi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi を完全にアンインストール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 완전히 제거"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desinstalar Lumi por completo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désinstaller complètement Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi vollständig deinstallieren"
           }
         }
       }
@@ -426,6 +513,36 @@
             "state" : "translated",
             "value" : "安裝 lumi 命令，即可在終端機中開啟目錄。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ターミナルからディレクトリを開くための lumi コマンドをインストールします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "터미널에서 디렉터리를 열기 위한 lumi 명령을 설치합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instala el comando lumi para abrir directorios desde la terminal."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installez la commande lumi pour ouvrir des répertoires depuis le terminal."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installiere den Befehl lumi, um Verzeichnisse vom Terminal aus zu öffnen."
+          }
         }
       }
     },
@@ -531,14 +648,106 @@
             "state" : "translated",
             "value" : "Lumi"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
         }
       }
     },
     "Lumi 已从你的 Mac 移除，应用已移到废纸篓。" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi は Mac から削除され、アプリはゴミ箱に移動しました。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi가 Mac에서 제거되었으며 앱이 휴지통으로 이동되었습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi se eliminó de tu Mac y la app se movió a la papelera."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi a été retiré de votre Mac et l'application a été déplacée vers la corbeille."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi wurde von deinem Mac entfernt und die App in den Papierkorb verschoben."
+          }
+        }
+      }
     },
     "Lumi 数据已清除，应用即将退出。" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi のデータを消去しました。アプリはまもなく終了します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 데이터가 삭제되었습니다. 앱이 곧 종료됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los datos de Lumi se borraron; la app se cerrará en breve."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les données de Lumi ont été effacées ; l'application va se fermer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Lumi-Daten wurden gelöscht; die App wird in Kürze beendet."
+          }
+        }
+      }
     },
     "Manuals" : {
       "extractionState" : "manual",
@@ -641,6 +850,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暫時還沒有說明書。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能なマニュアルはまだありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아직 사용 가능한 매뉴얼이 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay manuales disponibles."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore de manuels disponibles."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Handbücher verfügbar."
           }
         }
       }
@@ -747,6 +986,36 @@
             "state" : "translated",
             "value" : "在設定中註冊「一般」入口，包含應用程式資訊、網站與更新。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ情報、Web サイト、更新情報を含む一般設定エントリを登録します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 정보, 웹 사이트, 업데이트가 포함된 일반 설정 항목을 등록합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registra la entrada de Ajustes generales con información de la app, sitio web y actualizaciones."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistre l'entrée des réglages Général avec les informations de l'application, le site web et les mises à jour."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registriert den Eintrag „Allgemein“ mit App-Infos, Website und Updates."
+          }
         }
       }
     },
@@ -782,6 +1051,36 @@
             "state" : "translated",
             "value" : "正在清除插件數據、偏好設置、擴展數據和憑據。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラグインデータ、環境設定、拡張データ、認証情報を削除しています。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "플러그인 데이터, 환경 설정, 확장 데이터, 자격 증명을 제거하는 중."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminando datos de plugins, preferencias, datos de extensiones y credenciales."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suppression des données de plug-ins, des préférences, des données d'extension et des identifiants."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plugin-Daten, Einstellungen, Erweiterungsdaten und Anmeldedaten werden entfernt."
+          }
         }
       }
     },
@@ -816,6 +1115,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "秒後自動退出"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動終了までの秒数"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동 종료까지 남은 초"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Segundos para el cierre automático"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Secondes avant fermeture automatique"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sekunden bis zum automatischen Beenden"
           }
         }
       }
@@ -887,6 +1216,36 @@
             "state" : "translated",
             "value" : "部分數據未能清除，應用未移除。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一部のデータを削除できませんでした。アプリは削除されていません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "일부 데이터를 제거하지 못했습니다. 앱은 삭제되지 않았습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudieron eliminar algunos datos. La app no se eliminó."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Certaines données n'ont pas pu être supprimées. L'application n'a pas été effacée."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einige Daten konnten nicht entfernt werden. Die App wurde nicht gelöscht."
+          }
         }
       }
     },
@@ -921,6 +1280,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "穩定版"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "安定版"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안정 버전"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estable"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stable"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stabil"
           }
         }
       }
@@ -957,6 +1346,36 @@
             "state" : "translated",
             "value" : "當前選項不會刪除任何項目。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在の選択ではどのプロジェクトも削除されません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 선택 항목으로는 어떤 프로젝트도 삭제되지 않습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La selección actual no eliminará ningún proyecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La sélection actuelle ne supprimera aucun projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die aktuelle Auswahl löscht keine Projekte."
+          }
         }
       }
     },
@@ -992,6 +1411,36 @@
             "state" : "translated",
             "value" : "lumi 命令已就緒。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lumi コマンドを使用する準備ができました。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lumi 명령을 사용할 준비가 되었습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El comando lumi está listo para usarse."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La commande lumi est prête à être utilisée."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Befehl lumi kann verwendet werden."
+          }
         }
       }
     },
@@ -1026,6 +1475,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "此操作會永久刪除 Lumi 自己保存的數據。用戶項目、源碼和導出的文件不會被刪除。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 自体が保存したデータを完全に削除します。プロジェクト、ソースコード、書き出したファイルは削除されません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 자체가 저장한 데이터를 영구적으로 제거합니다. 프로젝트, 소스 코드, 내보낸 파일은 삭제되지 않습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esto elimina permanentemente los datos guardados por Lumi. Tus proyectos, código fuente y archivos exportados no se eliminarán."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cela supprime définitivement les données enregistrées par Lumi lui-même. Vos projets, votre code source et vos fichiers exportés ne seront pas supprimés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dies entfernt dauerhaft die von Lumi selbst gespeicherten Daten. Deine Projekte, dein Quellcode und deine exportierten Dateien werden nicht gelöscht."
           }
         }
       }
@@ -1097,6 +1576,36 @@
             "state" : "translated",
             "value" : "卸載完成"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アンインストール完了"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제거 완료"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desinstalación completada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désinstallation terminée"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deinstallation abgeschlossen"
+          }
         }
       }
     },
@@ -1131,6 +1640,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "卸載未完成"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アンインストール未完了"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제거 미완료"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desinstalación incompleta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désinstallation incomplète"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deinstallation unvollständig"
           }
         }
       }
@@ -1167,6 +1706,36 @@
             "state" : "translated",
             "value" : "正在卸載 Lumi…"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi をアンインストール中…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 제거 중…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desinstalando Lumi…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désinstallation de Lumi…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi wird deinstalliert…"
+          }
         }
       }
     },
@@ -1201,6 +1770,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "更新通道"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アップデートチャネル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "업데이트 채널"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canal de actualizaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canal de mise à jour"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update-Kanal"
           }
         }
       }
@@ -1276,19 +1875,174 @@
       }
     },
     "占用空间" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用容量"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 공간"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espacio utilizado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Espace utilisé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belegter Speicher"
+          }
+        }
+      }
     },
     "各功能的使用指南。" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各機能の使用ガイド。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "각 기능 사용 가이드."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guías de uso de cada función."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guides d'utilisation de chaque fonction."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anleitungen zur Verwendung der einzelnen Funktionen."
+          }
+        }
+      }
     },
     "同时删除 Keychain 中的 API Key、密码和凭据" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キーチェーン内の API キー、パスワード、認証情報も削除する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keychain의 API 키, 비밀번호, 자격 증명도 삭제"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar también las claves de API, contraseñas y credenciales del llavero"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer aussi les clés d'API, mots de passe et identifiants du trousseau"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auch API-Schlüssel, Passwörter und Anmeldedaten aus dem Schlüsselbund löschen"
+          }
+        }
+      }
     },
     "同时将 Lumi 应用移到废纸篓" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi アプリも同時にゴミ箱に移動する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 앱도 함께 휴지통으로 이동"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover también la app Lumi a la papelera"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer aussi l’application Lumi vers la corbeille"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi-App ebenfalls in den Papierkorb verschieben"
+          }
+        }
+      }
     },
     "导出日志" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ログを書き出す"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로그 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportar registros"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporter les journaux"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protokolle exportieren"
+          }
+        }
+      }
     },
     "将处理 %lld 项 Lumi 数据，总计 %@。" : {
       "localizations" : {
@@ -1297,11 +2051,72 @@
             "state" : "new",
             "value" : "Will process %1$lld Lumi items, %2$@ in total."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi データ %1$lld 件（合計 %2$@）を処理します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 데이터 %1$lld개(총 %2$@)(을)를 처리합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se procesarán %1$lld elementos de Lumi, %2$@ en total."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld éléments Lumi seront traités, %2$@ au total."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld Lumi-Elemente werden verarbeitet, insgesamt %2$@."
+          }
         }
       }
     },
     "打包最近的运行日志，便于提交问题反馈。" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最近の実行ログをまとめて、問題報告をしやすくします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최근 실행 로그를 패키징하여 문제 보고를 쉽게 합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empaqueta los registros de ejecución recientes para facilitar el envío de informes de problemas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archive les journaux d’exécution récents pour faciliter les rapports de problème."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bündelt die letzten Ausführungsprotokolle für einfachere Fehlerberichte."
+          }
+        }
+      }
     },
     "暂时还没有说明书。" : {
       "extractionState" : "manual",
@@ -1339,19 +2154,180 @@
       }
     },
     "核心服务已停止，请退出后重新打开 Lumi。" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core service has stopped. Please quit and reopen Lumi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コアサービスが停止しました。Lumi を終了してから再度開いてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핵심 서비스가 중지되었습니다. Lumi를 종료한 후 다시 여세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El servicio principal se detuvo; sal y vuelve a abrir Lumi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le service principal est arrêté ; quittez puis rouvrez Lumi."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Kerndienst wurde gestoppt; beende Lumi und öffne es erneut."
+          }
+        }
+      }
     },
     "此操作无法撤销" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この操作は元に戻せません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 작업은 취소할 수 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta acción no se puede deshacer"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette action est irréversible"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Aktion kann nicht rückgängig gemacht werden"
+          }
+        }
+      }
     },
     "清除 Lumi 的插件数据、偏好设置、扩展数据和可选凭据。" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi のプラグインデータ、環境設定、拡張データ、およびオプションの認証情報を消去します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi의 플러그인 데이터, 환경 설정, 확장 데이터 및 선택적 자격 증명을 지웁니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borra los datos de plugins, preferencias, datos de extensiones y credenciales opcionales de Lumi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Efface les données de plug-ins, les préférences, les données d'extension et les identifiants facultatifs de Lumi."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löscht Plugin-Daten, Einstellungen, Erweiterungsdaten und optionale Anmeldedaten von Lumi."
+          }
+        }
+      }
     },
     "获取 main 分支发布的稳定版本。" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "main ブランチで公開される安定版を取得します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "main 브랜치에서 배포되는 안정 버전을 가져옵니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtén la versión estable publicada desde la rama main."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtenez la version stable publiée depuis la branche main."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezieht die stabile Version, die im main-Branch veröffentlicht wird."
+          }
+        }
+      }
     },
     "获取 pre 分支发布的预览版本，可能包含未修复的问题。" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pre ブランチで公開されるプレビュー版を取得します。未修正の問題を含む可能性があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pre 브랜치에서 배포되는 미리 보기 버전을 가져옵니다. 수정되지 않은 문제가 포함될 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtén la versión preliminar publicada desde la rama pre, que puede contener problemas sin corregir."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtenez la version d'aperçu publiée depuis la branche pre, susceptible de contenir des problèmes non corrigés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezieht die Vorschauversion aus dem pre-Branch, die unkorrigierte Probleme enthalten kann."
+          }
+        }
+      }
     },
     "说明书" : {
       "extractionState" : "manual",

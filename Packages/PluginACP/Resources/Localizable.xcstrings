@@ -1,9 +1,7 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "A JSON-RPC response with protocolVersion 1 and agentInfo.name \"lumi-acp\" means the handshake succeeded." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -35,6 +33,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "若回傳 protocolVersion 為 1 且 agentInfo.name 為 \"lumi-acp\" 的 JSON-RPC 回應，即表示握手成功。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "protocolVersion 1 と agentInfo.name \"lumi-acp\" を持つ JSON-RPC レスポンスは、ハンドシェイクが成功したことを意味します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "protocolVersion 1과 agentInfo.name \"lumi-acp\"가 포함된 JSON-RPC 응답은 핸드셰이크가 성공했음을 의미합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Una respuesta JSON-RPC con protocolVersion 1 y agentInfo.name \"lumi-acp\" significa que el handshake se realizó correctamente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une réponse JSON-RPC avec protocolVersion 1 et agentInfo.name « lumi-acp » signifie que la poignée de main a réussi."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine JSON-RPC-Antwort mit protocolVersion 1 und agentInfo.name „lumi-acp“ bedeutet, dass der Handshake erfolgreich war."
           }
         }
       }
@@ -71,11 +99,72 @@
             "state" : "translated",
             "value" : "已在 Lumi 中設定模型與 API 金鑰（headless 程序會複用應用程式的鑰匙圈）。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi で設定されたモデルと API キー。ヘッドレスプロセスはアプリのキーチェーンを再利用します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi에 구성된 모델과 API 키. 헤드리스 프로세스는 앱의 키체인을 재사용합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un modelo y una clave de API configurados en Lumi; el proceso sin interfaz reutiliza el llavero de la app."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un modèle et une clé d'API configurés dans Lumi — le processus sans interface réutilise le trousseau de l'application."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein in Lumi konfiguriertes Modell und API-Schlüssel – der Headless-Prozess nutzt den Schlüsselbund der App."
+          }
         }
       }
     },
     "About Intelligence in Xcode and privacy…" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode のインテリジェンスとプライバシーについて…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode의 인텔리전스 및 개인 정보 보호 정보…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de Intelligence en Xcode y la privacidad…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À propos d'Intelligence dans Xcode et de la confidentialité…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über Intelligence in Xcode und Datenschutz…"
+          }
+        }
+      }
     },
     "ACP" : {
       "localizations" : {
@@ -104,6 +193,36 @@
           }
         },
         "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP"
+          }
+        },
+        "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ACP"
@@ -142,6 +261,36 @@
             "state" : "translated",
             "value" : "ACP 可執行檔路徑"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP 実行ファイルのパス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP 실행 파일 경로"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruta del ejecutable ACP"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chemin de l'exécutable ACP"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pfad der ACP-Executable"
+          }
         }
       }
     },
@@ -177,6 +326,36 @@
             "state" : "translated",
             "value" : "Agent Client Protocol（ACP）讓支援該協議的編輯器（VS Code、Zed 等）透過 stdio 把 Lumi 作為內建編碼 agent 使用，並複用 Lumi 的模型路由、工具系統與專案智能。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP により、対応エディタ（VS Code、Zed など）は stdio 経由で Lumi を組み込みのコーディングエージェントとして実行でき、Lumi のモデルルーティング、ツールシステム、プロジェクトインテリジェンスを再利用できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP를 사용하면 지원되는 편집기(VS Code, Zed 등)에서 stdio를 통해 Lumi를 기본 제공 코딩 에이전트로 실행하고 Lumi의 모델 라우팅, 도구 시스템, 프로젝트 인텔리전스를 재사용할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP permite que los editores compatibles (VS Code, Zed y más) ejecuten Lumi como su agente de programación integrado mediante stdio, reutilizando el enrutamiento de modelos, el sistema de herramientas y la inteligencia de proyectos de Lumi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP permet aux éditeurs compatibles (VS Code, Zed, etc.) d'exécuter Lumi comme leur agent de codage intégré via stdio, en réutilisant le routage de modèles, le système d'outils et l'intelligence de projet de Lumi."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP ermöglicht unterstützten Editoren (VS Code, Zed und mehr), Lumi über stdio als integrierten Coding-Agenten auszuführen und dabei Lumis Modell-Routing, Tool-System und Projektintelligenz zu nutzen."
+          }
         }
       }
     },
@@ -211,14 +390,106 @@
             "state" : "translated",
             "value" : "新增自訂 agent"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタムエージェントを追加"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자 정의 에이전트 추가"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir un agente personalizado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un agent personnalisé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefinierten Agenten hinzufügen"
+          }
         }
       }
     },
     "Add Agent" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントを追加"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 추가"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenten hinzufügen"
+          }
+        }
+      }
     },
     "Add an ACP Agent" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP エージェントを追加"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP 에이전트 추가"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir un agente ACP"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un agent ACP"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP-Agenten hinzufügen"
+          }
+        }
+      }
     },
     "Add an agent" : {
       "localizations" : {
@@ -251,17 +522,140 @@
             "state" : "translated",
             "value" : "新增 agent"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントを追加"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 추가"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir un agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenten hinzufügen"
+          }
         }
       }
     },
     "Add an agent that supports the Agent Client Protocol (ACP)." : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent Client Protocol（ACP）をサポートするエージェントを追加します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent Client Protocol(ACP)을 지원하는 에이전트를 추가합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade un agente compatible con el Agent Client Protocol (ACP)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez un agent compatible avec l'Agent Client Protocol (ACP)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Füge einen Agenten hinzu, der das Agent Client Protocol (ACP) unterstützt."
+          }
+        }
+      }
     },
     "Add an Agent…" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントを追加…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 추가…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir un agente…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un agent…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenten hinzufügen…"
+          }
+        }
+      }
     },
     "Add Custom Agent" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "カスタムエージェントを追加"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용자 정의 에이전트 추가"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir agente personalizado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un agent personnalisé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefinierten Agenten hinzufügen"
+          }
+        }
+      }
     },
     "Add the following to agent_servers in settings.json, replacing the command path with your ACPBootstrap path:" : {
       "extractionState" : "stale",
@@ -294,6 +688,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在 settings.json 的 agent_servers 中新增以下配置，將 command 路徑取代為你的 ACPBootstrap 路徑："
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "settings.json の agent_servers に以下を追加し、コマンドパスを ACPBootstrap のパスに置き換えます:"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "settings.json의 agent_servers에 다음을 추가하고 명령 경로를 ACPBootstrap 경로로 바꾸세요:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade lo siguiente a agent_servers en settings.json, reemplazando la ruta del comando por tu ruta de ACPBootstrap:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez ce qui suit à agent_servers dans settings.json, en remplaçant le chemin de la commande par votre chemin ACPBootstrap :"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Füge Folgendes zu agent_servers in settings.json hinzu und ersetze den Befehlspfad durch deinen ACPBootstrap-Pfad:"
           }
         }
       }
@@ -329,23 +753,208 @@
             "state" : "translated",
             "value" : "在 settings.json 的 agent_servers 中新增以下配置，將 command 取代為從 Lumi 設定複製的 lumi-acp 路徑："
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "settings.json の agent_servers に以下を追加し、コマンドを Lumi 設定からコピーした lumi-acp パスに置き換えます:"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "settings.json의 agent_servers에 다음을 추가하고 명령을 Lumi 설정에서 복사한 lumi-acp 경로로 바꾸세요:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade lo siguiente a agent_servers en settings.json, reemplazando el comando por la ruta de lumi-acp copiada de los ajustes de Lumi:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez ce qui suit à agent_servers dans settings.json, en remplaçant la commande par le chemin lumi-acp copié depuis les réglages de Lumi :"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Füge Folgendes zu agent_servers in settings.json hinzu und ersetze den Befehl durch den aus den Lumi-Einstellungen kopierten lumi-acp-Pfad:"
+          }
         }
       }
     },
     "Agent Panel" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントパネル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 패널"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel del agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau de l'agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentenbereich"
+          }
+        }
+      }
     },
     "Agent Servers" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントサーバー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 서버"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Servidores de agentes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serveurs d'agents"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenten-Server"
+          }
+        }
+      }
     },
     "agent: open settings" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "agent: open settings"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "agent: open settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "agent: open settings"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "agent: open settings"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "agent: open settings"
+          }
+        }
+      }
     },
     "Agent: Open Settings" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent: Open Settings"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent: Open Settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agente: abrir ajustes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent : ouvrir les réglages"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent: Einstellungen öffnen"
+          }
+        }
+      }
     },
     "Agents" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェント"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agents"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenten"
+          }
+        }
+      }
     },
     "Allow" : {
       "localizations" : {
@@ -382,7 +991,38 @@
       }
     },
     "Allow external agents to use Xcode tools" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外部エージェントに Xcode ツールの使用を許可"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "외부 에이전트가 Xcode 도구를 사용하도록 허용"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permitir que agentes externos usen las herramientas de Xcode"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoriser les agents externes à utiliser les outils Xcode"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Externen Agenten die Nutzung von Xcode-Tools erlauben"
+          }
+        }
+      }
     },
     "Allow this operation?" : {
       "localizations" : {
@@ -415,11 +1055,72 @@
             "state" : "translated",
             "value" : "是否允許執行此操作？"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この操作を許可しますか？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 작업을 허용할까요?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Permitir esta operación?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoriser cette opération ?"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Operation erlauben?"
+          }
         }
       }
     },
     "Arguments" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "引数"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인수"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Argumentos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arguments"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Argumente"
+          }
+        }
+      }
     },
     "Build the headless entry point" : {
       "extractionState" : "stale",
@@ -452,6 +1153,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "建置 headless 入口"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘッドレスエントリポイントをビルド"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "헤드리스 진입점 빌드"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compilar el punto de entrada sin interfaz"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compiler le point d'entrée sans interface"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Headless-Einstiegspunkt erstellen"
           }
         }
       }
@@ -488,14 +1219,73 @@
             "state" : "translated",
             "value" : "先建置 Lumi ACP headless 入口（見上方步驟）。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まず Lumi ACP ヘッドレスエントリポイントをビルドしてください（上記の手順を参照）。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "먼저 Lumi ACP 헤드리스 진입점을 빌드하세요(위의 단계 참조)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Primero compila el punto de entrada sin interfaz de Lumi ACP (consulta los pasos anteriores)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compilez d'abord le point d'entrée sans interface Lumi ACP (voir les étapes ci-dessus)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle zuerst den Lumi ACP-Headless-Einstiegspunkt (siehe Schritte oben)."
+          }
         }
       }
     },
-    "Chat" : {
-
-    },
+    "Chat" : {},
     "ChatGPT in Xcode" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode の ChatGPT"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode의 ChatGPT"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ChatGPT en Xcode"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ChatGPT dans Xcode"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ChatGPT in Xcode"
+          }
+        }
+      }
     },
     "Click Add Agent, then choose Add Custom Agent." : {
       "localizations" : {
@@ -527,6 +1317,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "點擊 Add Agent，然後選擇 Add Custom Agent。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントを追加をクリックし、カスタムエージェントを追加を選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 추가를 클릭한 다음 사용자 정의 에이전트 추가를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Añadir agente y luego en Añadir agente personalizado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Ajouter un agent, puis sur Ajouter un agent personnalisé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf „Agent hinzufügen“ und dann auf „Benutzerdefinierten Agenten hinzufügen“."
           }
         }
       }
@@ -563,6 +1383,36 @@
             "state" : "translated",
             "value" : "點擊 Add，然後在新對話中選擇該 agent。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加をクリックし、新しい会話でエージェントを選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추가를 클릭한 다음 새 대화에서 에이전트를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Añadir y luego elige el agente en una conversación nueva."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Ajouter, puis choisissez l'agent dans une nouvelle conversation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf Hinzufügen und wähle den Agenten in einer neuen Unterhaltung."
+          }
         }
       }
     },
@@ -597,17 +1447,140 @@
             "state" : "translated",
             "value" : "點擊 Add，然後在新對話中選擇該 agent。Xcode 27 處於 Beta 階段，ACP 整合尚在早期。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "追加をクリックし、新しい会話でエージェントを選択します。Xcode 27 はベータ版であり、ACP 統合は初期段階です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "추가를 클릭한 다음 새 대화에서 에이전트를 선택하세요. Xcode 27은 베타이며 ACP 통합은 초기 단계입니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Añadir y luego elige el agente en una conversación nueva. Xcode 27 está en beta; la integración ACP es incipiente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Ajouter, puis choisissez l'agent dans une nouvelle conversation. Xcode 27 est en bêta ; l'intégration ACP est récente."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf Hinzufügen und wähle den Agenten in einer neuen Unterhaltung. Xcode 27 ist in der Beta; die ACP-Integration ist früh."
+          }
         }
       }
     },
     "Codex" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codex"
+          }
+        }
+      }
     },
     "Coding Assistant" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コーディングアシスタント"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "코딩 어시스턴트"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asistente de programación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assistant de codage"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coding-Assistent"
+          }
+        }
+      }
     },
     "Coding Intelligence" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コーディングインテリジェンス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "코딩 인텔리전스"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inteligencia de programación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intelligence de codage"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coding-Intelligenz"
+          }
+        }
+      }
     },
     "Configure the agent server" : {
       "localizations" : {
@@ -639,6 +1612,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "配置 agent 伺服器"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントサーバーを設定"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 서버 구성"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurar el servidor de agentes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configurer le serveur d'agents"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenten-Server konfigurieren"
           }
         }
       }
@@ -674,11 +1677,72 @@
             "state" : "translated",
             "value" : "將 Lumi 接入外部編輯器"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi を外部エディタに接続"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi를 외부 편집기에 연결"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conectar Lumi con editores externos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecter Lumi à des éditeurs externes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi mit externen Editoren verbinden"
+          }
         }
       }
     },
     "ContentView.swift" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ContentView.swift"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ContentView.swift"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ContentView.swift"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ContentView.swift"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ContentView.swift"
+          }
+        }
+      }
     },
     "Copied" : {
       "localizations" : {
@@ -745,6 +1809,36 @@
             "state" : "translated",
             "value" : "複製 ACP 路徑"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP パスをコピー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP 경로 복사"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar ruta de ACP"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier le chemin ACP"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP-Pfad kopieren"
+          }
         }
       }
     },
@@ -779,6 +1873,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在編輯器中建立新的 ACP 會話並發送提示。Lumi 會執行回合並將更新串流回編輯器。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディタで新しい ACP セッションを作成し、プロンプトを送信します。Lumi がターンを実行し、更新をエディタにストリーミングします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집기에서 새 ACP 세션을 만들고 프롬프트를 보냅니다. Lumi가 턴을 실행하고 업데이트를 편집기로 스트리밍합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una sesión ACP nueva en el editor y envía un mensaje. Lumi ejecuta el turno y transmite las actualizaciones de vuelta al editor."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez une nouvelle session ACP dans l'éditeur et envoyez une invite. Lumi exécute le tour et diffuse les mises à jour vers l'éditeur."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle eine neue ACP-Sitzung im Editor und sende einen Prompt. Lumi führt den Turn aus und streamt Aktualisierungen zurück an den Editor."
           }
         }
       }
@@ -818,10 +1942,72 @@
       }
     },
     "Environment Variables" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "環境変数"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "환경 변수"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Variables de entorno"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Variables d'environnement"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umgebungsvariablen"
+          }
+        }
+      }
     },
     "Executable" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行ファイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 파일"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ejecutable"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exécutable"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausführbare Datei"
+          }
+        }
+      }
     },
     "In any editor with Agent Client Protocol support, set the agent command to the path above. When the embedded agent ships inside Lumi.app, use /Applications/Lumi.app/Contents/MacOS/lumi-acp." : {
       "extractionState" : "stale",
@@ -854,6 +2040,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在任何支援 Agent Client Protocol 的編輯器中，將 agent 指令設為上述路徑。當 Lumi.app 內嵌 agent 正式發佈後，請改用 /Applications/Lumi.app/Contents/MacOS/lumi-acp。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent Client Protocol をサポートする任意のエディタで、エージェントコマンドを上記のパスに設定します。組み込みエージェントが Lumi.app 内に同梱されている場合は、/Applications/Lumi.app/Contents/MacOS/lumi-acp を使用します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent Client Protocol을 지원하는 모든 편집기에서 에이전트 명령을 위의 경로로 설정하세요. 내장 에이전트가 Lumi.app에 포함된 경우 /Applications/Lumi.app/Contents/MacOS/lumi-acp를 사용하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En cualquier editor compatible con Agent Client Protocol, establece el comando del agente en la ruta anterior. Cuando el agente integrado se distribuye dentro de Lumi.app, usa /Applications/Lumi.app/Contents/MacOS/lumi-acp."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans tout éditeur compatible avec Agent Client Protocol, définissez la commande de l'agent sur le chemin ci-dessus. Lorsque l'agent intégré est livré dans Lumi.app, utilisez /Applications/Lumi.app/Contents/MacOS/lumi-acp."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lege in jedem Editor mit Agent Client Protocol-Unterstützung den Agentenbefehl auf den obigen Pfad fest. Wenn der eingebettete Agent in Lumi.app ausgeliefert wird, verwende /Applications/Lumi.app/Contents/MacOS/lumi-acp."
           }
         }
       }
@@ -890,6 +2106,36 @@
             "state" : "translated",
             "value" : "在 Lumi 倉庫中執行："
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi リポジトリで実行します:"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 저장소에서 실행하세요:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En el repositorio de Lumi, ejecuta:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans le dépôt Lumi, exécutez :"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Führe im Lumi-Repository aus:"
+          }
         }
       }
     },
@@ -923,6 +2169,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在 Xcode 中，選擇 Xcode > Settings，然後選擇 Intelligence。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode で Xcode > Settings を選択し、Intelligence を選びます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode에서 Xcode > Settings를 선택한 다음 Intelligence를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En Xcode, elige Xcode > Settings y luego selecciona Intelligence."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans Xcode, choisissez Xcode > Settings, puis sélectionnez Intelligence."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle in Xcode Xcode > Settings und dann Intelligence."
           }
         }
       }
@@ -958,20 +2234,174 @@
             "state" : "translated",
             "value" : "需要你的輸入：%@"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "入力が必要です: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "입력 필요: %1$@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se requiere entrada: %1$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrée requise : %1$@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingabe erforderlich: %1$@"
+          }
         }
       }
     },
     "Install from Registry…" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レジストリからインストール…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레지스트리에서 설치…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instalar desde el registro…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installer depuis le registre…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Registry installieren…"
+          }
+        }
+      }
     },
     "Intelligence" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インテリジェンス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인텔리전스"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intelligence"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intelligence"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intelligence"
+          }
+        }
+      }
     },
     "Learn more about ACP agents…" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP エージェントの詳細…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP 에이전트 자세히 알아보기…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Más información sobre los agentes ACP…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En savoir plus sur les agents ACP…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehr über ACP-Agenten erfahren…"
+          }
+        }
+      }
     },
     "Lumi" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        }
+      }
     },
     "macOS 14 or later." : {
       "extractionState" : "stale",
@@ -1005,20 +2435,174 @@
             "state" : "translated",
             "value" : "macOS 14 或更高版本。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 14 以降。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 14 이상."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 14 o posterior."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 14 ou ultérieur."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 14 oder neuer."
+          }
         }
       }
     },
     "Model Context Protocol" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model Context Protocol"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model Context Protocol"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model Context Protocol"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model Context Protocol"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model Context Protocol"
+          }
+        }
+      }
     },
     "My Mac" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この Mac"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내 Mac"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mi Mac"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mon Mac"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mein Mac"
+          }
+        }
+      }
     },
     "MyProject" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MyProject"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MyProject"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MyProject"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MyProject"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MyProject"
+          }
+        }
+      }
     },
     "New Conversation" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規会話"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 대화"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nueva conversación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouvelle conversation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Unterhaltung"
+          }
+        }
+      }
     },
     "Next" : {
       "localizations" : {
@@ -1154,6 +2738,36 @@
             "state" : "translated",
             "value" : "打開 agent 設定"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェント設定を開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 설정 열기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir ajustes del agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir les réglages de l'agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agenteneinstellungen öffnen"
+          }
         }
       }
     },
@@ -1187,6 +2801,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打開 Intelligence 設定"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インテリジェンス設定を開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인텔리전스 설정 열기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir ajustes de Intelligence"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir les réglages Intelligence"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intelligence-Einstellungen öffnen"
           }
         }
       }
@@ -1222,6 +2866,36 @@
             "state" : "translated",
             "value" : "打開 Agent Panel，新建 thread，選擇 Lumi。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントパネルを開き、新しいスレッドを開始して Lumi を選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 패널을 열고 새 스레드를 시작한 다음 Lumi를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre el Panel del agente, inicia un hilo nuevo y selecciona Lumi."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez le Panneau de l'agent, démarrez un nouveau fil et sélectionnez Lumi."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Agentenbereich, starte einen neuen Thread und wähle Lumi."
+          }
         }
       }
     },
@@ -1256,6 +2930,36 @@
             "state" : "translated",
             "value" : "打開命令面板（Cmd+Shift+P），搜尋並執行 \"agent: open settings\"。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コマンドパレット（Cmd+Shift+P）を開き、\"agent: open settings\" を検索して実行します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "명령 팔레트(Cmd+Shift+P)를 열고 \"agent: open settings\"를 검색하여 실행하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la paleta de comandos (Cmd+Shift+P), busca y ejecuta \"agent: open settings\"."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez la palette de commandes (Cmd+Maj+P), recherchez et exécutez « agent: open settings »."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne die Befehlspalette (Cmd+Shift+P), suche und führe „agent: open settings“ aus."
+          }
         }
       }
     },
@@ -1289,6 +2993,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "指向 Lumi 二進位檔"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi バイナリを指定"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 바이너리 지정"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apuntar al binario de Lumi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pointer vers le binaire Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf die Lumi-Binärdatei zeigen"
           }
         }
       }
@@ -1325,6 +3059,36 @@
             "state" : "translated",
             "value" : "將編輯器指向該可執行檔"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディタをバイナリに向ける"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집기가 바이너리를 가리키도록 설정"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apuntar el editor al binario"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pointer l'éditeur vers le binaire"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Editor auf die Binärdatei verweisen"
+          }
         }
       }
     },
@@ -1359,6 +3123,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "前提條件"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前提条件"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사전 요구 사항"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Requisitos previos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prérequis"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voraussetzungen"
           }
         }
       }
@@ -1398,7 +3192,38 @@
       }
     },
     "PROJECT NAVIGATOR" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトナビゲーター"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 탐색기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAVEGADOR DE PROYECTOS"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAVIGATEUR DE PROJET"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PROJEKTNAVIGATOR"
+          }
+        }
+      }
     },
     "Recent Zed release" : {
       "localizations" : {
@@ -1430,6 +3255,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "近期 Zed 版本"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最新の Zed リリース"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "최근 Zed 릴리스"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versión reciente de Zed"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version récente de Zed"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neueres Zed-Release"
           }
         }
       }
@@ -1464,6 +3319,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "拒絕"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拒否"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "거부"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechazar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refuser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ablehnen"
           }
         }
       }
@@ -1500,6 +3385,36 @@
             "state" : "translated",
             "value" : "將 Executable 設為 ACPBootstrap 二進位檔路徑，Arguments 留空。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行ファイルを ACPBootstrap バイナリのパスに設定し、引数は空のままにします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 파일을 ACPBootstrap 바이너리 경로로 설정하고 인수는 비워 두세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Establece Ejecutable en la ruta del binario ACPBootstrap; deja Argumentos vacío."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Définissez Exécutable sur le chemin du binaire ACPBootstrap ; laissez Arguments vide."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setze Ausführbare Datei auf den Pfad der ACPBootstrap-Binärdatei; lasse Argumente leer."
+          }
         }
       }
     },
@@ -1534,6 +3449,36 @@
             "state" : "translated",
             "value" : "將 Executable 設為從 Lumi 設定複製的 lumi-acp 路徑，Arguments 留空。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行ファイルを Lumi 設定からコピーした lumi-acp パスに設定し、引数は空のままにします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실행 파일을 Lumi 설정에서 복사한 lumi-acp 경로로 설정하고 인수는 비워 두세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Establece Ejecutable en la ruta de lumi-acp copiada de los ajustes de Lumi; deja Argumentos vacío."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Définissez Exécutable sur le chemin lumi-acp copié depuis les réglages de Lumi ; laissez Arguments vide."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setze Ausführbare Datei auf den aus den Lumi-Einstellungen kopierten lumi-acp-Pfad; lasse Argumente leer."
+          }
         }
       }
     },
@@ -1567,6 +3512,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檢視配置步驟"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "セットアップ手順を表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정 단계 표시"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar pasos de configuración"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher les étapes de configuration"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einrichtungsschritte anzeigen"
           }
         }
       }
@@ -1603,6 +3578,36 @@
             "state" : "translated",
             "value" : "開始對話"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話を開始"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화 시작"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iniciar una conversación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Démarrer une conversation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unterhaltung starten"
+          }
         }
       }
     },
@@ -1637,6 +3642,36 @@
             "state" : "translated",
             "value" : "開始使用 Lumi"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi を使い始める"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 사용 시작"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empezar a usar Lumi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commencer à utiliser Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi verwenden"
+          }
         }
       }
     },
@@ -1646,6 +3681,36 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Step %1$lld / %2$lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ステップ %1$lld / %2$lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld단계"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paso %1$lld de %2$lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Étape %1$lld sur %2$lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritt %1$lld / %2$lld"
           }
         }
       }
@@ -1682,6 +3747,36 @@
             "state" : "translated",
             "value" : "接入步驟"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "手順"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "단계"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Étapes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schritte"
+          }
         }
       }
     },
@@ -1716,6 +3811,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "產物位於 Packages/ACPBootstrap/.build/debug/ACPBootstrap。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "バイナリは Packages/ACPBootstrap/.build/debug/ACPBootstrap に出力されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "바이너리는 Packages/ACPBootstrap/.build/debug/ACPBootstrap에 생성됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El binario se genera en Packages/ACPBootstrap/.build/debug/ACPBootstrap."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le binaire est généré dans Packages/ACPBootstrap/.build/debug/ACPBootstrap."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Binärdatei wird unter Packages/ACPBootstrap/.build/debug/ACPBootstrap erstellt."
           }
         }
       }
@@ -1752,6 +3877,36 @@
             "state" : "translated",
             "value" : "Lumi 應用程式不會自動啟動 ACP 伺服器——stdin 屬於編輯器，只有 headless 入口會提供該協定服務。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi アプリが ACP サーバーを自動起動することはありません。stdin はエディタに属します。プロトコルを提供するのはヘッドレスエントリポイントのみです。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 앱은 ACP 서버를 자동으로 시작하지 않습니다. stdin은 편집기에 속합니다. 프로토콜을 제공하는 것은 헤드리스 진입점뿐입니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La app Lumi nunca inicia automáticamente el servidor ACP: stdin pertenece al editor. Solo el punto de entrada sin interfaz sirve el protocolo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'application Lumi ne démarre jamais automatiquement le serveur ACP — stdin appartient à l'éditeur. Seul le point d'entrée sans interface sert le protocole."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Lumi-App startet den ACP-Server nie automatisch – stdin gehört dem Editor. Nur der Headless-Einstiegspunkt bedient das Protokoll."
+          }
         }
       }
     },
@@ -1787,6 +3942,36 @@
             "state" : "translated",
             "value" : "工具授權會以權限提示的形式顯示在編輯器中。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールの承認は、エディタ内の権限プロンプトとして表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 승인은 편집기 내 권한 프롬프트로 표시됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las aprobaciones de herramientas aparecen como solicitudes de permiso dentro del editor."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les approbations d'outils apparaissent sous forme d'invites d'autorisation dans l'éditeur."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tool-Genehmigungen erscheinen als Berechtigungsdialoge im Editor."
+          }
         }
       }
     },
@@ -1821,11 +4006,72 @@
             "state" : "translated",
             "value" : "在 Agents 下，點擊 Add an Agent。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントの下でエージェントを追加をクリックします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 아래에서 에이전트 추가를 클릭하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En Agentes, haz clic en Añadir un agente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sous Agents, cliquez sur Ajouter un agent."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke unter Agenten auf „Agent hinzufügen“."
+          }
         }
       }
     },
     "Use built-in and third-party intelligence to work with your project files and code." : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "組み込みおよびサードパーティのインテリジェンスを使用して、プロジェクトのファイルとコードを扱います。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 제공 및 타사 인텔리전스를 사용하여 프로젝트 파일과 코드를 작업합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa inteligencia integrada y de terceros para trabajar con los archivos y el código de tu proyecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez l'intelligence intégrée et tierce pour travailler avec les fichiers et le code de votre projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutze integrierte und Drittanbieter-Intelligenz, um mit den Dateien und dem Code deines Projekts zu arbeiten."
+          }
+        }
+      }
     },
     "Use in your editor" : {
       "extractionState" : "stale",
@@ -1858,6 +4104,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在編輯器中使用"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エディタで使用"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "편집기에서 사용"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usar en tu editor"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utiliser dans votre éditeur"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Editor verwenden"
           }
         }
       }
@@ -1893,6 +4169,36 @@
             "state" : "translated",
             "value" : "透過 Agent Client Protocol 在 Xcode 中把 Lumi 用作編碼 agent。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent Client Protocol を介して、Xcode 内で Lumi をコーディングエージェントとして使用します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent Client Protocol을 통해 Xcode에서 Lumi를 코딩 에이전트로 사용합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa Lumi como agente de programación dentro de Xcode mediante el Agent Client Protocol."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez Lumi comme agent de codage dans Xcode via l'Agent Client Protocol."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende Lumi als Coding-Agenten in Xcode über das Agent Client Protocol."
+          }
         }
       }
     },
@@ -1926,6 +4232,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "透過 ACP 在 Zed 的 Agent Panel 中把 Lumi 用作外部 agent。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP を介して、Zed のエージェントパネルで Lumi を外部エージェントとして使用します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP를 통해 Zed의 에이전트 패널에서 Lumi를 외부 에이전트로 사용합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa Lumi como agente externo en el Panel del agente de Zed mediante ACP."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez Lumi comme agent externe dans le Panneau de l'agent de Zed via ACP."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende Lumi als externen Agenten im Agentenbereich von Zed über ACP."
           }
         }
       }
@@ -1962,6 +4298,36 @@
             "state" : "translated",
             "value" : "驗證連線"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "接続を確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연결 확인"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verificar la conexión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérifier la connexion"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbindung prüfen"
+          }
         }
       }
     },
@@ -1996,6 +4362,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "什麼是 ACP"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP とは"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ACP란 무엇인가"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qué es ACP"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qu'est-ce que l'ACP"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was ist ACP"
           }
         }
       }
@@ -2032,6 +4428,36 @@
             "state" : "translated",
             "value" : "Xcode 27 目前處於 Beta 階段，ACP 整合尚在早期，協定相容性可能存在差異。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 は現在ベータ版であり、ACP 統合は初期段階のため、プロトコルの互換性が異なる場合があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27은 현재 베타이며 ACP 통합은 초기 단계이므로 프로토콜 호환성이 달라질 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 está actualmente en beta; la integración ACP es incipiente y la compatibilidad del protocolo puede variar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 est actuellement en bêta ; l'intégration ACP est récente et la compatibilité du protocole peut varier."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 ist derzeit in der Beta; die ACP-Integration ist früh und die Protokollkompatibilität kann variieren."
+          }
         }
       }
     },
@@ -2067,6 +4493,36 @@
             "state" : "translated",
             "value" : "Xcode 27 或更高版本（Xcode 26.6 有早期 ACP 支援）。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 以降（Xcode 26.6 には初期の ACP サポートがあります）。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 이상(Xcode 26.6에는 초기 ACP 지원이 있음)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 o posterior (Xcode 26.6 tiene soporte ACP temprano)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 ou ultérieur (Xcode 26.6 dispose d'un support ACP précoce)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27 oder neuer (Xcode 26.6 bietet frühe ACP-Unterstützung)."
+          }
         }
       }
     },
@@ -2098,6 +4554,36 @@
           }
         },
         "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27+"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27+"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27+"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27+"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 27+"
+          }
+        },
+        "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Xcode 27+"
@@ -2137,11 +4623,72 @@
             "state" : "translated",
             "value" : "Xcode 命令列工具（PATH 中包含 swift）。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "swift が PATH にある Xcode Command Line Tools。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PATH에 swift가 있는 Xcode Command Line Tools."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode Command Line Tools con swift disponible en el PATH."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode Command Line Tools avec swift disponible dans le PATH."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode Command Line Tools mit swift im PATH."
+          }
         }
       }
     },
     "Xcode Tools" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode ツール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 도구"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herramientas de Xcode"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outils Xcode"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode-Tools"
+          }
+        }
+      }
     },
     "Yes" : {
       "localizations" : {
@@ -2178,7 +4725,38 @@
       }
     },
     "Zed Agent" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zed エージェント"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zed 에이전트"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agente de Zed"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agent Zed"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zed-Agent"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

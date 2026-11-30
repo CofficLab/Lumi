@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "Agent 回合已取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントのターンがキャンセルされました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트 턴이 취소되었습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Turno del agente cancelado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tour de l'agent annulé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Agentendurchlauf abgebrochen" } }
       }
     },
     "Agent turn failed" : {
@@ -66,7 +71,12 @@
             "state" : "translated",
             "value" : "Agent 回合執行失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントのターンが失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트 턴이 실패했습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Turno del agente fallido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du tour de l'agent" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Agentendurchlauf fehlgeschlagen" } }
       }
     },
     "Agent turn finished" : {
@@ -100,7 +110,12 @@
             "state" : "translated",
             "value" : "Agent 回合已結束"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントのターンが完了しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트 턴이 완료되었습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Turno del agente finalizado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tour de l'agent terminé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Agentendurchlauf abgeschlossen" } }
       }
     },
     "Task Cancelled" : {
@@ -134,7 +149,12 @@
             "state" : "translated",
             "value" : "任務已取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タスクをキャンセルしました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 취소됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarea cancelada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tâche annulée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufgabe abgebrochen" } }
       }
     },
     "Task Completed" : {
@@ -168,7 +188,12 @@
             "state" : "translated",
             "value" : "任務完成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タスクが完了しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarea completada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tâche terminée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufgabe abgeschlossen" } }
       }
     },
     "Task Failed" : {
@@ -202,7 +227,12 @@
             "state" : "translated",
             "value" : "任務失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タスクが失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarea fallida" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec de la tâche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufgabe fehlgeschlagen" } }
       }
     },
     "Turn Finished" : {
@@ -236,7 +266,12 @@
             "state" : "translated",
             "value" : "回合結束"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ターンが完了しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "턴 완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Turno finalizado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tour terminé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Durchlauf abgeschlossen" } }
       }
     }
   },

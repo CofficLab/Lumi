@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : "硬碟測速"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク速度テスト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 속도 테스트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Prueba de velocidad del disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Test de vitesse du disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträger-Geschwindigkeitstest" } }
       }
     },
     "Measure disk sequential read and write speed, and show progress in the chat." : {
@@ -69,7 +74,12 @@
             "state" : "translated",
             "value" : "測量硬碟的循序讀寫速度，並在聊天區顯示測速進度。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスクのシーケンシャル読み書き速度を測定し、チャットに進行状況を表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크의 순차 읽기 및 쓰기 속도를 측정하고 채팅에 진행 상황을 표시합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mide la velocidad secuencial de lectura y escritura del disco y muestra el progreso en el chat." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mesurez la vitesse séquentielle de lecture et d'écriture du disque et affichez la progression dans la discussion." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Misst die sequenzielle Lese- und Schreibgeschwindigkeit des Datenträgers und zeigt den Fortschritt im Chat an." } }
       }
     },
     "Testing disk speed…" : {
@@ -103,7 +113,12 @@
             "state" : "translated",
             "value" : "正在測試硬碟速度…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク速度をテスト中…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 속도 테스트 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Probando la velocidad del disco…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Test de la vitesse du disque…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträgergeschwindigkeit wird getestet…" } }
       }
     },
     "Disk speed test completed" : {
@@ -137,7 +152,12 @@
             "state" : "translated",
             "value" : "硬碟測速完成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク速度テストが完了しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 속도 테스트 완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Prueba de velocidad del disco completada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Test de vitesse du disque terminé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträger-Geschwindigkeitstest abgeschlossen" } }
       }
     },
     "Disk speed test failed" : {
@@ -171,7 +191,12 @@
             "state" : "translated",
             "value" : "硬碟測速失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク速度テストに失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 속도 테스트 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La prueba de velocidad del disco falló" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du test de vitesse du disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträger-Geschwindigkeitstest fehlgeschlagen" } }
       }
     },
     "Writing and reading a temporary file to measure throughput." : {
@@ -205,7 +230,12 @@
             "state" : "translated",
             "value" : "正在寫入並讀取暫存檔以測量傳輸速度。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一時ファイルの書き込みと読み取りでスループットを測定します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "처리량을 측정하기 위해 임시 파일을 쓰고 읽습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Escribe y lee un archivo temporal para medir el rendimiento." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Écrit et lit un fichier temporaire pour mesurer le débit." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schreibt und liest eine temporäre Datei, um den Durchsatz zu messen." } }
       }
     },
     "Sample size" : {
@@ -239,7 +269,12 @@
             "state" : "translated",
             "value" : "測試資料量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サンプルサイズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "샘플 크기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tamaño de muestra" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Taille d'échantillon" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stichprobengröße" } }
       }
     },
     "Read" : {
@@ -273,7 +308,12 @@
             "state" : "translated",
             "value" : "讀取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み取り" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "읽기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lectura" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lecture" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lesen" } }
       }
     },
     "Write" : {
@@ -307,7 +347,12 @@
             "state" : "translated",
             "value" : "寫入"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き込み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "쓰기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Escritura" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Écriture" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schreiben" } }
       }
     },
     "Unavailable" : {

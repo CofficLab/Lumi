@@ -72,7 +72,12 @@
             "state" : "translated",
             "value" : "任意"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべて" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모두" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cualquiera" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "N'importe lequel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle" } }
       }
     },
     "App-Level Control" : {
@@ -106,7 +111,12 @@
             "state" : "translated",
             "value" : "應用程式級控制"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリ単位の制御" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱 수준 제어" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Control por aplicación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Contrôle par application" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "App-Ebene-Steuerung" } }
       }
     },
     "Applies rules based on your configuration" : {
@@ -140,7 +150,12 @@
             "state" : "translated",
             "value" : "根據你的設定套用規則"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定に基づいてルールを適用します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "구성에 따라 규칙을 적용합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aplica reglas según tu configuración" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Applique des règles selon votre configuration" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wendet Regeln gemäß deiner Konfiguration an" } }
       }
     },
     "Apps" : {
@@ -174,7 +189,12 @@
             "state" : "translated",
             "value" : "應用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Apps" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Apps" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Apps" } }
       }
     },
     "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission." : {
@@ -208,7 +228,12 @@
             "state" : "translated",
             "value" : "「應用程式」列表:每個應用程式顯示圖示、名稱和套件識別碼,行尾的開關控制該應用程式的網路權限。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリ一覧: 各アプリのアイコン、名前、バンドル識別子。各行のスイッチでネットワーク権限を制御します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱 목록: 각 앱의 아이콘, 이름, 번들 식별자. 각 행의 스위치로 네트워크 권한을 제어합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lista de apps: cada app con su icono, nombre e identificador de paquete; el interruptor de cada fila controla su permiso de red." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Liste des applications : chaque application avec son icône, son nom et son identifiant de bundle ; l'interrupteur de chaque ligne contrôle son autorisation réseau." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "App-Liste: jede App mit Symbol, Name und Bundle-Identifier; der Schalter in jeder Zeile steuert ihre Netzwerkberechtigung." } }
       }
     },
     "Basic Operations" : {
@@ -310,7 +335,12 @@
             "state" : "translated",
             "value" : "根據權限封鎖或允許流量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "権限に応じてトラフィックをブロックまたは許可します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "권한에 따라 트래픽을 차단하거나 허용합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Bloquea o permite el tráfico según los permisos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bloque ou autorise le trafic selon les autorisations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Blockiert oder erlaubt Datenverkehr gemäß den Berechtigungen" } }
       }
     },
     "Click Start in the header to start the firewall; the status badge shows the current state." : {
@@ -344,7 +374,12 @@
             "state" : "translated",
             "value" : "點擊頂部狀態列中的「啟動」啟動防火牆,狀態徽章會顯示目前狀態。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヘッダーの開始をクリックしてファイアウォールを起動します。ステータスバッジに現在の状態が表示されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "헤더의 시작을 클릭하여 방화벽을 시작하세요. 상태 배지에 현재 상태가 표시됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Iniciar en el encabezado para iniciar el cortafuegos; la insignia de estado muestra el estado actual." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Démarrer dans l'en-tête pour lancer le pare-feu ; le badge d'état affiche l'état actuel." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke im Header auf Starten, um die Firewall zu starten; das Statusabzeichen zeigt den aktuellen Zustand." } }
       }
     },
     "Click Stop in the header when you no longer need the firewall." : {
@@ -378,7 +413,12 @@
             "state" : "translated",
             "value" : "不再需要防火牆時,點擊頂部狀態列中的「停止」。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイアウォールが不要になったら、ヘッダーの停止をクリックしてください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "방화벽이 더 이상 필요하지 않으면 헤더의 중지를 클릭하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Detener en el encabezado cuando ya no necesites el cortafuegos." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Arrêter dans l'en-tête lorsque vous n'avez plus besoin du pare-feu." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke im Header auf Stoppen, wenn du die Firewall nicht mehr benötigst." } }
       }
     },
     "Control which applications can access the network" : {
@@ -412,7 +452,12 @@
             "state" : "translated",
             "value" : "控制哪些應用程式可以存取網路"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "どのアプリケーションがネットワークにアクセスできるかを制御します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "어떤 애플리케이션이 네트워크에 액세스할 수 있는지 제어합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Controla qué aplicaciones pueden acceder a la red" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Contrôlez quelles applications peuvent accéder au réseau" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Steuere, welche Anwendungen auf das Netzwerk zugreifen dürfen" } }
       }
     },
     "Create and switch between different firewall rule profiles" : {
@@ -446,7 +491,12 @@
             "state" : "translated",
             "value" : "建立並切換不同的防火牆規則設定檔"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "異なるファイアウォールルールプロファイルを作成・切り替えます" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다른 방화벽 규칙 프로필을 만들고 전환합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crea y cambia entre distintos perfiles de reglas del cortafuegos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créez et basculez entre différents profils de règles de pare-feu" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstelle und wechsle zwischen verschiedenen Firewall-Regelprofilen" } }
       }
     },
     "Figure 1: Interface layout" : {
@@ -514,7 +564,12 @@
             "state" : "translated",
             "value" : "狀態列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヘッダー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "헤더" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Encabezado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En-tête" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Header" } }
       }
     },
     "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button." : {
@@ -548,7 +603,12 @@
             "state" : "translated",
             "value" : "頂部狀態列:顯示插件標題、表示防火牆狀態的狀態徽章,以及「啟動 / 停止」按鈕。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヘッダー: プラグインタイトル、ファイアウォール状態を示すステータスバッジ、開始 / 停止ボタン。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "헤더: 플러그인 제목, 방화벽 상태를 나타내는 상태 배지, 시작 / 중지 버튼." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Encabezado: el título del plugin, una insignia de estado que muestra el estado del cortafuegos y el botón Iniciar / Detener." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En-tête : le titre du plug-in, un badge d'état indiquant l'état du pare-feu et le bouton Démarrer / Arrêter." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Header: der Plugin-Titel, ein Statusabzeichen mit dem Firewall-Zustand und die Schaltfläche Starten / Stoppen." } }
       }
     },
     "How It Works" : {
@@ -616,7 +676,12 @@
             "state" : "translated",
             "value" : "在「應用程式」列表中,開啟某個應用程式的開關允許其連網,關閉則拒絕。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリ一覧でアプリのスイッチをオンにするとネットワークアクセスを許可し、オフにすると拒否します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱 목록에서 앱의 스위치를 켜면 네트워크 액세스를 허용하고, 끄면 거부합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En la lista de apps, activa el interruptor de una app para permitir su acceso a la red o desactívalo para denegarlo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dans la liste des applications, activez l'interrupteur d'une application pour autoriser son accès réseau, ou désactivez-le pour le refuser." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktiviere in der App-Liste den Schalter einer App, um ihren Netzwerkzugriff zu erlauben, oder deaktiviere ihn, um ihn zu verweigern." } }
       }
     },
     "Incoming" : {
@@ -650,7 +715,12 @@
             "state" : "translated",
             "value" : "传入"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "受信" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수신" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Entrante" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Entrant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Eingehend" } }
       }
     },
     "Interface" : {
@@ -718,7 +788,12 @@
             "state" : "translated",
             "value" : "記錄網路活動以供查看"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "確認用にネットワークアクティビティを記録します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검토를 위해 네트워크 활동을 기록합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registra la actividad de red para su revisión" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Journalise l'activité réseau pour examen" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Protokolliert Netzwerkaktivitäten zur Überprüfung" } }
       }
     },
     "Monitor network traffic and connection attempts" : {
@@ -752,7 +827,12 @@
             "state" : "translated",
             "value" : "監控網路流量和連線嘗試"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ネットワークトラフィックと接続試行を監視します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "네트워크 트래픽과 연결 시도를 모니터링합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Supervisa el tráfico de red y los intentos de conexión" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Surveille le trafic réseau et les tentatives de connexion" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Überwacht Netzwerkverkehr und Verbindungsversuche" } }
       }
     },
     "Monitors network connection requests from applications" : {
@@ -786,7 +866,12 @@
             "state" : "translated",
             "value" : "監控來自應用程式的網路連線請求"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリケーションからのネットワーク接続要求を監視します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "애플리케이션의 네트워크 연결 요청을 모니터링합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Supervisa las solicitudes de conexión de red de las aplicaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Surveille les demandes de connexion réseau des applications" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Überwacht Netzwerkverbindungsanfragen von Anwendungen" } }
       }
     },
     "Netto Firewall" : {
@@ -820,7 +905,12 @@
             "state" : "translated",
             "value" : "Netto 防火牆"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Netto ファイアウォール" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Netto 방화벽" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Netto Firewall" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pare-feu Netto" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Netto Firewall" } }
       }
     },
     "Netto Firewall Plugin" : {
@@ -854,7 +944,12 @@
             "state" : "translated",
             "value" : "Netto 防火墙"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Netto ファイアウォールプラグイン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Netto 방화벽 플러그인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Plugin de Netto Firewall" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Plug-in Pare-feu Netto" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Netto Firewall-Plugin" } }
       }
     },
     "Network Permission Management" : {
@@ -888,7 +983,12 @@
             "state" : "translated",
             "value" : "網路權限管理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ネットワーク権限の管理" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "네트워크 권한 관리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestión de permisos de red" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gestion des autorisations réseau" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verwaltung der Netzwerkberechtigungen" } }
       }
     },
     "New Connection Request" : {
@@ -922,7 +1022,12 @@
             "state" : "translated",
             "value" : "新连接请求"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規接続要求" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 연결 요청" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nueva solicitud de conexión" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouvelle demande de connexion" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neue Verbindungsanfrage" } }
       }
     },
     "Notes" : {
@@ -990,7 +1095,12 @@
             "state" : "translated",
             "value" : "传出"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "送信" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "발신" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Saliente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sortant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausgehend" } }
       }
     },
     "Overview" : {
@@ -1058,7 +1168,12 @@
             "state" : "translated",
             "value" : "防火牆運行期間,權限修改立即生效。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイアウォールの実行中は、権限の変更が即座に反映されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "방화벽이 실행 중일 때 권한 변경이 즉시 적용됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Los cambios de permisos surten efecto de inmediato mientras el cortafuegos está en ejecución." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les modifications d'autorisation prennent effet immédiatement pendant que le pare-feu est en cours d'exécution." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Berechtigungsänderungen werden sofort wirksam, solange die Firewall läuft." } }
       }
     },
     "Recent Events" : {
@@ -1092,7 +1207,12 @@
             "state" : "translated",
             "value" : "最近事件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最近のイベント" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최근 이벤트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eventos recientes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Événements récents" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letzte Ereignisse" } }
       }
     },
     "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time." : {
@@ -1126,7 +1246,12 @@
             "state" : "translated",
             "value" : "「最近事件」列表:每條連線顯示允許或拒絕標記、位址與連接埠、所屬應用程式及時間。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最近のイベント一覧: 許可または拒否のマーク付きの最近の接続、アドレスとポート、アプリ、時刻。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최근 이벤트 목록: 허용 또는 거부 표시가 있는 최근 연결, 주소와 포트, 앱, 시각." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lista de eventos recientes: conexiones recientes con una marca de permitido o denegado, la dirección y el puerto, la app y la hora." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Liste des événements récents : les connexions récentes avec une marque autorisé ou refusé, l'adresse et le port, l'application et l'heure." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Liste der letzten Ereignisse: aktuelle Verbindungen mit Kennzeichnung „erlaubt“ oder „verweigert“, Adresse und Port, App und Zeitpunkt." } }
       }
     },
     "Review logs to identify unnecessary network access" : {
@@ -1160,7 +1285,12 @@
             "state" : "translated",
             "value" : "查看日誌以識別不必要的網路存取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ログを確認して不要なネットワークアクセスを特定します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "로그를 검토하여 불필요한 네트워크 액세스를 식별합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa los registros para identificar accesos de red innecesarios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Consultez les journaux pour identifier les accès réseau inutiles" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Überprüfe die Protokolle, um unnötige Netzwerkzugriffe zu erkennen" } }
       }
     },
     "Review the Recent Events list to check which connections were allowed or denied." : {
@@ -1194,7 +1324,12 @@
             "state" : "translated",
             "value" : "檢視「最近事件」列表,了解哪些連線被允許、哪些被拒絕。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最近のイベント一覧を確認して、どの接続が許可または拒否されたかをチェックします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최근 이벤트 목록을 검토하여 어떤 연결이 허용되거나 거부되었는지 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa la lista de eventos recientes para comprobar qué conexiones se permitieron o denegaron." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Consultez la liste des événements récents pour voir quelles connexions ont été autorisées ou refusées." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prüfe die Liste der letzten Ereignisse, um zu sehen, welche Verbindungen erlaubt oder verweigert wurden." } }
       }
     },
     "Rule Profiles" : {
@@ -1228,7 +1363,12 @@
             "state" : "translated",
             "value" : "規則設定檔"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ルールプロファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "규칙 프로필" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Perfiles de reglas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Profils de règles" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Regelprofile" } }
       }
     },
     "Set network permissions for individual applications" : {
@@ -1262,7 +1402,12 @@
             "state" : "translated",
             "value" : "為個別應用程式設定網路權限"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "個々のアプリケーションにネットワーク権限を設定します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개별 애플리케이션의 네트워크 권한을 설정합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura permisos de red para aplicaciones individuales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Définissez des autorisations réseau pour des applications individuelles" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lege Netzwerkberechtigungen für einzelne Anwendungen fest" } }
       }
     },
     "Start" : {
@@ -1330,7 +1475,12 @@
             "state" : "translated",
             "value" : "從寬鬆設定檔開始，逐步收緊規則"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "まず寛容なプロファイルから始めて、徐々にルールを厳格化します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "먼저 관대한 프로필로 시작하여 규칙을 점진적으로 강화하세요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Empieza con un perfil permisivo y endurece las reglas gradualmente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Commencez par un profil permissif et resserrez progressivement les règles" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beginne mit einem großzügigen Profil und verschärfe die Regeln schrittweise" } }
       }
     },
     "Stop" : {
@@ -1398,7 +1548,12 @@
             "state" : "translated",
             "value" : "本手冊介紹 Netto 防火牆的介面與基本操作:啟動和停止防火牆、為個別應用程式設定網路權限,以及檢視最近事件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは、Netto ファイアウォールのインターフェイスと基本操作（ファイアウォールの起動と停止、個々のアプリのネットワーク権限設定、最近のイベントの確認）について説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 매뉴얼은 Netto 방화벽의 인터페이스와 기본 작업(방화벽 시작 및 중지, 개별 앱의 네트워크 권한 설정, 최근 이벤트 검토)을 다룹니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas de Netto Firewall: iniciar y detener el cortafuegos, configurar permisos de red para apps individuales y revisar eventos recientes." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du pare-feu Netto : démarrer et arrêter le pare-feu, définir les autorisations réseau pour des applications individuelles et consulter les événements récents." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge der Netto Firewall: Starten und Stoppen der Firewall, Festlegen von Netzwerkberechtigungen für einzelne Apps und Überprüfen aktueller Ereignisse." } }
       }
     },
     "Tips" : {
@@ -1432,7 +1587,12 @@
             "state" : "translated",
             "value" : "使用技巧"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヒント" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "팁" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Consejos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Astuces" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tipps" } }
       }
     },
     "Traffic Monitoring" : {
@@ -1466,7 +1626,12 @@
             "state" : "translated",
             "value" : "流量監控"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "トラフィック監視" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "트래픽 모니터링" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Supervisión del tráfico" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Surveillance du trafic" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenverkehrsüberwachung" } }
       }
     },
     "Unknown" : {
@@ -1534,7 +1699,12 @@
             "state" : "translated",
             "value" : "為不同網路環境使用不同設定檔"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "異なるネットワーク環境にプロファイルを使い分けます" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다른 네트워크 환경에 프로필을 사용하세요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Usa perfiles para distintos entornos de red" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisez des profils pour différents environnements réseau" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verwende Profile für verschiedene Netzwerkumgebungen" } }
       }
     },
     "User Manual" : {
@@ -1602,7 +1772,12 @@
             "state" : "translated",
             "value" : "防火牆停止後,各應用程式的網路權限規則不再生效。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイアウォールが停止している場合、アプリごとのルールは適用されません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "방화벽이 중지되면 앱별 규칙이 적용되지 않습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cuando el cortafuegos está detenido, las reglas por aplicación no se aplican." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lorsque le pare-feu est arrêté, les règles par application ne sont pas appliquées." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wenn die Firewall gestoppt ist, werden die App-Regeln nicht durchgesetzt." } }
       }
     }
   },

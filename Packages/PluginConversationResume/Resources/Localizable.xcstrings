@@ -66,7 +66,12 @@
             "state" : "translated",
             "value" : "上一輪執行被中斷，可以繼續"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "前回の実行は中断されました。続行できます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이전 실행이 중단되었습니다. 계속할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La ejecución anterior se interrumpió. Puedes continuar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'exécution précédente a été interrompue. Vous pouvez continuer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der vorherige Lauf wurde unterbrochen. Du kannst fortfahren." } }
       }
     }
   },

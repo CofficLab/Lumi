@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "對話暫不可用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話を利用できません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화를 사용할 수 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conversación no disponible" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Conversation indisponible" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltung nicht verfügbar" } }
       }
     },
     "Element" : {
@@ -67,7 +72,12 @@
             "state" : "translated",
             "value" : "元素"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "要素" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "요소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elemento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Élément" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Element" } }
       }
     },
     "No HTML content to preview." : {
@@ -102,7 +112,12 @@
             "state" : "translated",
             "value" : "沒有可預覽的 HTML 內容。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プレビューする HTML コンテンツがありません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미리 볼 HTML 콘텐츠가 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay contenido HTML para previsualizar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun contenu HTML à prévisualiser." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kein HTML-Inhalt für die Vorschau." } }
       }
     },
     "Send “%@” to Conversation" : {
@@ -136,7 +151,12 @@
             "state" : "translated",
             "value" : "傳送「%@」至對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "「%@」を会話に送信" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "\"%1$@\"(을)를 대화로 보내기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviar «%1$@» a la conversación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyer « %1$@ » à la conversation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "„%1$@“ an Unterhaltung senden" } }
       }
     },
     "Send Parent “%@” to Conversation" : {
@@ -170,7 +190,12 @@
             "state" : "translated",
             "value" : "傳送父層「%@」至對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "親「%@」を会話に送信" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "상위 \"%1$@\"(을)를 대화로 보내기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviar el padre «%1$@» a la conversación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyer le parent « %1$@ » à la conversation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Übergeordneten „%1$@“ an Unterhaltung senden" } }
       }
     },
     "Unnamed Button" : {
@@ -205,7 +230,12 @@
             "state" : "translated",
             "value" : "未命名按鈕"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前のないボタン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 없는 버튼" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Botón sin nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bouton sans nom" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unbenannte Schaltfläche" } }
       }
     },
     "Unnamed Section" : {
@@ -240,7 +270,12 @@
             "state" : "translated",
             "value" : "未命名區塊"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前のないセクション" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름 없는 섹션" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sección sin nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Section sans nom" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unbenannter Bereich" } }
       }
     }
   },

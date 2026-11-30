@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "讓 Lumi 開啟一個頁面，或輸入網址。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi にページを開くよう依頼するか、ウェブサイトのアドレスを入力してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi에게 페이지를 열도록 요청하거나 웹사이트 주소를 입력하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pide a Lumi que abra una página o introduce una dirección web."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à Lumi d'ouvrir une page, ou saisissez une adresse de site web."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte Lumi, eine Seite zu öffnen, oder gib eine Website-Adresse ein."
+          }
         }
       }
     },
@@ -100,6 +130,36 @@
             "state": "translated",
             "value": "瀏覽器"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブラウザ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "브라우저"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegador"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigateur"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browser"
+          }
         }
       }
     },
@@ -134,6 +194,36 @@
             "state": "translated",
             "value": "前進"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "進む"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앞으로"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adelante"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suivant"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorwärts"
+          }
         }
       }
     },
@@ -164,6 +254,36 @@
           }
         },
         "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "https://example.com"
@@ -270,6 +390,36 @@
             "state": "translated",
             "value": "搜尋或輸入網址"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブサイト名を検索または入力"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹사이트 이름 검색 또는 입력"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busca o introduce el nombre del sitio web"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher ou saisir le nom du site"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website-Namen suchen oder eingeben"
+          }
         }
       }
     },
@@ -303,6 +453,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "停止載入"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "読み込みを停止"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로드 중지"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener carga"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter le chargement"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden stoppen"
           }
         }
       }
@@ -338,6 +518,36 @@
             "state": "translated",
             "value": "網址列"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブサイトのアドレス"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹사이트 주소"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección del sitio web"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse du site web"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website-Adresse"
+          }
         }
       }
     },
@@ -371,6 +581,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Lumi 的可見瀏覽器工作區中開啟 HTTP 或 HTTPS 頁面。該頁面與目前對話隔離。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi の可視ブラウザワークスペースで HTTP または HTTPS ページを開きます。ページは現在の会話に分離されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi의 표시되는 브라우저 작업 공간에서 HTTP 또는 HTTPS 페이지를 엽니다. 페이지는 현재 대화에 격리됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre una página HTTP o HTTPS en el espacio de trabajo del navegador visible de Lumi. La página está aislada en la conversación actual."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez une page HTTP ou HTTPS dans l'espace de navigation visible de Lumi. La page est isolée dans la conversation actuelle."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne eine HTTP- oder HTTPS-Seite im sichtbaren Browser-Arbeitsbereich von Lumi. Die Seite ist auf die aktuelle Unterhaltung beschränkt."
           }
         }
       }
@@ -678,6 +918,36 @@
             "state": "translated",
             "value": "要開啟的 HTTP 或 HTTPS 網址"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く HTTP または HTTPS URL"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "열 HTTP 또는 HTTPS URL"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La URL HTTP o HTTPS que se abrirá"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'URL HTTP ou HTTPS à ouvrir"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die zu öffnende HTTP- oder HTTPS-URL"
+          }
         }
       }
     },
@@ -711,6 +981,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "回傳的頁面文字最大字元數。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返すページテキストの最大文字数。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "반환할 페이지 텍스트의 최대 문자 수."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Número máximo de caracteres del texto de la página a devolver."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre maximal de caractères du texte de la page à renvoyer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximale Anzahl an Zeichen des zurückzugebenden Seitentexts."
           }
         }
       }
@@ -746,6 +1046,36 @@
             "state": "translated",
             "value": "要執行的動作。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行する操作。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "수행할 상호작용."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La interacción a realizar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'interaction à effectuer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die auszuführende Interaktion."
+          }
         }
       }
     },
@@ -779,6 +1109,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "來自 browser_snapshot 的元素參照，例如 @lumi-7。scroll 動作可不填。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "browser_snapshot からの要素参照（例: @lumi-7）。スクロールでは省略可能です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "browser_snapshot의 요소 참조(예: @lumi-7). 스크롤에서는 선택 사항입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una referencia de elemento de browser_snapshot, como @lumi-7. Opcional para desplazar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une référence d'élément issue de browser_snapshot, comme @lumi-7. Facultatif pour le défilement."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Elementreferenz aus browser_snapshot, z. B. @lumi-7. Für Scrollen optional."
           }
         }
       }
@@ -814,6 +1174,36 @@
             "state": "translated",
             "value": "動作的載荷：fill/type 填入的值，select 的選項標籤或值，press 的按鍵名，scroll 的捲動方向。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作のペイロード: fill/type の値、select のオプションラベルまたは値、press のキー名、scroll の方向。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업의 페이로드: fill/type의 값, select의 옵션 레이블 또는 값, press의 키 이름, scroll의 방향."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contenido de la acción: el valor para fill/type, la etiqueta u opción de valor para select, el nombre de tecla para press, la dirección para scroll."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charge utile de l'action : la valeur pour fill/type, le libellé ou la valeur d'option pour select, le nom de touche pour press, la direction pour scroll."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzdaten der Aktion: der Wert für fill/type, die Optionsbezeichnung oder der Wert für select, der Tastenname für press, die Richtung für scroll."
+          }
         }
       }
     },
@@ -847,6 +1237,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "只列出可互動元素（按鈕、連結、輸入框）。預設 false。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インタラクティブな要素（ボタン、リンク、入力）のみを一覧表示します。デフォルトは false です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화형 요소(버튼, 링크, 입력)만 나열합니다. 기본값은 false입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista solo elementos interactivos (botones, enlaces, entradas). Por defecto, false."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lister uniquement les éléments interactifs (boutons, liens, champs). Par défaut, false."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur interaktive Elemente auflisten (Schaltflächen, Links, Eingaben). Standardmäßig false."
           }
         }
       }
@@ -882,6 +1302,36 @@
             "state": "translated",
             "value": "可選的角色篩選條件，例如 button、link 或 textbox。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任意のロールフィルタ（例: button、link、textbox）。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택적 역할 필터(예: button, link, textbox)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtro de rol opcional, por ejemplo button, link o textbox."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtre de rôle facultatif, par exemple button, link ou textbox."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionaler Rollenfilter, z. B. button, link oder textbox."
+          }
         }
       }
     },
@@ -915,6 +1365,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "可選的可及名稱篩選條件。符合完整名稱或其中的子字串。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任意のアクセシブル名フィルタ。完全な名前または部分文字列に一致します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택적 접근성 이름 필터. 전체 이름 또는 부분 문자열과 일치합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtro opcional de nombre accesible. Coincide con nombres completos o subcadenas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtre facultatif de nom accessible. Correspond aux noms complets ou aux sous-chaînes."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionaler Filter für den barrierefreien Namen. Trifft auf vollständige Namen oder Teilzeichenfolgen zu."
           }
         }
       }
@@ -950,6 +1430,36 @@
             "state": "translated",
             "value": "可選的可見文字篩選條件。符合頁面文字中的子字串。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任意の可視テキストフィルタ。ページ上のテキストの部分文字列に一致します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택적 표시 텍스트 필터. 페이지 텍스트의 부분 문자열과 일치합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtro opcional de texto visible. Coincide con subcadenas del texto de la página."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtre facultatif de texte visible. Correspond aux sous-chaînes du texte de la page."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionaler Filter für sichtbaren Text. Trifft auf Teilzeichenfolgen des Seitentexts zu."
+          }
         }
       }
     },
@@ -983,6 +1493,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "使用篩選條件時最多回傳的符合數。預設 20。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フィルタ使用時の最大一致数。デフォルトは 20 です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필터 사용 시 최대 일치 수. 기본값은 20입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Número máximo de coincidencias al usar filtros. Por defecto, 20."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre maximal de correspondances lors de l'utilisation de filtres. Par défaut, 20."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximale Anzahl an Treffern bei Verwendung von Filtern. Standardmäßig 20."
           }
         }
       }
@@ -1018,6 +1558,36 @@
             "state": "translated",
             "value": "等待什麼。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "何を待つか。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "무엇을 기다릴지."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué esperar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qu'il faut attendre."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Worauf gewartet werden soll."
+          }
         }
       }
     },
@@ -1051,6 +1621,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "要等待的 CSS 選擇器或文字。load 與 navigation 不使用此參數。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待機する CSS セレクタまたはテキスト。load や navigation では使用されません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기다릴 CSS 선택자 또는 텍스트. load 또는 navigation에서는 사용되지 않습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El selector CSS o el texto que esperar. No lo usan load ni navigation."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le sélecteur CSS ou le texte à attendre. Non utilisé par load ni navigation."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der CSS-Selektor oder der Text, auf den gewartet werden soll. Wird von load oder navigation nicht verwendet."
           }
         }
       }
@@ -1086,6 +1686,36 @@
             "state": "translated",
             "value": "等待的秒數。預設 10。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待機時間（秒）。デフォルトは 10 です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기다릴 시간(초). 기본값은 10입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuánto esperar en segundos. Por defecto, 10."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durée d'attente en secondes. Par défaut, 10."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wartezeit in Sekunden. Standardmäßig 10."
+          }
         }
       }
     },
@@ -1119,6 +1749,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "擷取整頁可捾動內容，而非僅可見區域。預設 false。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示ビューポートではなく、スクロール可能なページ全体をキャプチャします。デフォルトは false です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "표시되는 뷰포트 대신 스크롤 가능한 전체 페이지를 캡처합니다. 기본값은 false입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Captura toda la página desplazable en lugar del área visible. Por defecto, false."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capture toute la page défilable au lieu de la zone visible. Par défaut, false."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erfasst die gesamte scrollbare Seite statt des sichtbaren Bereichs. Standardmäßig false."
           }
         }
       }
@@ -1154,6 +1814,36 @@
             "state": "translated",
             "value": "要執行的導覽動作。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行するナビゲーション。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "수행할 탐색."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La navegación a realizar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La navigation à effectuer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die auszuführende Navigation."
+          }
         }
       }
     },
@@ -1187,6 +1877,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "目標網址。goto 動作必填，其它動作忽略。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "対象アドレス。goto では必須、それ以外では無視されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대상 주소. goto에 필요하며 그 외에는 무시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La dirección de destino. Obligatoria para goto, ignorada en caso contrario."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'adresse cible. Requise pour goto, ignorée sinon."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Zieladresse. Erforderlich für goto, sonst ignoriert."
           }
         }
       }
@@ -1222,6 +1942,36 @@
             "state": "translated",
             "value": "要在頁面中執行的 JavaScript。用 return 陳述句回傳結果。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ページで実行する JavaScript。return 文で値を返します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "페이지에서 실행할 JavaScript. 값을 반환하려면 return 문을 사용하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JavaScript a ejecutar en la página. Usa una sentencia return para devolver un valor."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JavaScript à exécuter dans la page. Utilisez une instruction return pour renvoyer une valeur."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JavaScript, das auf der Seite ausgeführt werden soll. Verwende eine return-Anweisung, um einen Wert zurückzugeben."
+          }
         }
       }
     },
@@ -1255,6 +2005,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟網頁"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブページを開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹 페이지 열기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir página web"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir la page web"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webseite öffnen"
           }
         }
       }
@@ -1290,6 +2070,36 @@
             "state": "translated",
             "value": "讀取網頁結構"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブページ構造を読み取る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹 페이지 구조 읽기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer estructura de la página"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire la structure de la page"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenstruktur lesen"
+          }
         }
       }
     },
@@ -1323,6 +2133,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "尋找網頁元素"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブページ要素を検索"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹 페이지 요소 찾기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar elementos de la página"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher des éléments de la page"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenelemente finden"
           }
         }
       }
@@ -1358,6 +2198,36 @@
             "state": "translated",
             "value": "讀取網頁內容"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブページの内容を読み取る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹 페이지 콘텐츠 읽기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer contenido de la página"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire le contenu de la page"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiteninhalt lesen"
+          }
         }
       }
     },
@@ -1391,6 +2261,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "檢視目前網頁網址"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のウェブページアドレスを表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 웹 페이지 주소 보기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtener URL de la página actual"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenir l'URL de la page actuelle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle Seiten-URL abrufen"
           }
         }
       }
@@ -1426,6 +2326,36 @@
             "state": "translated",
             "value": "擷取網頁畫面"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブページのスクリーンショットを撮る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹 페이지 스크린샷 캡처"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturar pantalla de la página"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturer la page"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seiten-Screenshot aufnehmen"
+          }
         }
       }
     },
@@ -1460,6 +2390,36 @@
             "state": "translated",
             "value": "擷取整頁網頁"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブページ全体をキャプチャ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체 페이지 캡처"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturar página completa"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capturer la page entière"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ganze Seite erfassen"
+          }
         }
       }
     },
@@ -1493,6 +2453,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "執行網頁腳本"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブページスクリプトを実行"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹 페이지 스크립트 실행"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecutar script de página"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécuter un script de page"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenskript ausführen"
           }
         }
       }

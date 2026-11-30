@@ -1,9 +1,7 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {
-
-    },
+    "" : {},
     "%@ · %@" : {
       "localizations" : {
         "en" : {
@@ -14,9 +12,7 @@
         }
       }
     },
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "Agent-built HTML resumes with print-optimized PDF and PNG export." : {
       "localizations" : {
         "en" : {
@@ -47,6 +43,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Agent 生成 HTML 簡歷，支持面向打印優化的 PDF 與 PNG 導出。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントが作成した HTML 履歴書。印刷に最適化された PDF と PNG の書き出しに対応。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트가 만든 HTML 이력서. 인쇄에 최적화된 PDF 및 PNG 내보내기를 지원합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Currículums HTML creados por el agente con exportación a PDF y PNG optimizados para impresión."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CV HTML créés par l'agent avec export PDF et PNG optimisé pour l'impression."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vom Agenten erstellte HTML-Lebensläufe mit druckoptimiertem PDF- und PNG-Export."
           }
         }
       }
@@ -82,6 +108,36 @@
             "state" : "translated",
             "value" : "讓 Agent 幫你創建一份簡歷。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントに履歴書の作成を依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트에게 이력서 생성을 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide al agente que cree un currículum."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'agent de créer un CV."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte den Agenten, einen Lebenslauf zu erstellen."
+          }
         }
       }
     },
@@ -115,6 +171,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "讓 Agent 撰寫履歷"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントに履歴書を書いてもらう"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트에게 이력서 작성을 요청"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide al agente que escriba un currículum"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'agent de rédiger un CV"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte den Agenten, einen Lebenslauf zu schreiben"
           }
         }
       }
@@ -184,6 +270,36 @@
             "state" : "translated",
             "value" : "經典、現代、極簡或完全自訂佈局。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クラシック、モダン、ミニマル、または完全にカスタムなレイアウト。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클래식, 모던, 미니멀 또는 완전 맞춤형 레이아웃."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseños clásico, moderno, minimalista o totalmente personalizado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mises en page classiques, modernes, minimales ou entièrement personnalisées."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klassische, moderne, minimale oder vollständig individuelle Layouts."
+          }
         }
       }
     },
@@ -218,6 +334,36 @@
             "state" : "translated",
             "value" : "點擊「匯出 PDF」或「匯出 PNG」並選擇資料夾,或點擊「列印」。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF を書き出しまたは PNG を書き出しをクリックしてフォルダを選択するか、印刷をクリックします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF 내보내기 또는 PNG 내보내기를 클릭하고 폴더를 선택하거나 인쇄를 클릭하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Exportar PDF o Exportar PNG y elige una carpeta, o haz clic en Imprimir."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Exporter en PDF ou Exporter en PNG et choisissez un dossier, ou cliquez sur Imprimer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf PDF exportieren oder PNG exportieren und wähle einen Ordner, oder klicke auf Drucken."
+          }
         }
       }
     },
@@ -251,6 +397,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "完整確定的 HTML 文件，逐頁排版。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完全で決定論的な HTML ドキュメントを 1 ページずつ。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완전하고 결정적인 HTML 문서를 한 페이지씩."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documentos HTML completos y deterministas, página a página."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documents HTML complets et déterministes, une page à la fois."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vollständige deterministische HTML-Dokumente, Seite für Seite."
           }
         }
       }
@@ -320,11 +496,72 @@
             "state" : "translated",
             "value" : "建立並設計個人履歷。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "個人の履歴書を作成・デザインします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개인 이력서를 만들고 디자인합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea y diseña un currículum personal."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez et concevez un CV personnel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle und gestalte einen persönlichen Lebenslauf."
+          }
         }
       }
     },
     "CV" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴書"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력서"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CV"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CV"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lebenslauf"
+          }
+        }
+      }
     },
     "Cancel" : {
       "localizations" : {
@@ -425,6 +662,36 @@
             "state" : "translated",
             "value" : "精確的 A4 或 Letter 頁面，文字可選。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正確な A4 またはレターサイズのページで、テキストを選択可能。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "텍스트를 선택할 수 있는 정확한 A4 또는 Letter 페이지."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Páginas exactas A4 o Carta con texto seleccionable."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pages A4 ou Letter exactes avec texte sélectionnable."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exakte A4- oder Letter-Seiten mit auswählbarem Text."
+          }
         }
       }
     },
@@ -493,6 +760,36 @@
             "state" : "translated",
             "value" : "導出失敗"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出しに失敗しました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내보내기 실패"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error de exportación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Échec de l'exportation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export fehlgeschlagen"
+          }
         }
       }
     },
@@ -526,6 +823,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "導出 PDF"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF を書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportar PDF"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporter en PDF"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF exportieren"
           }
         }
       }
@@ -595,6 +922,36 @@
             "state" : "translated",
             "value" : "匯出列印就緒的 PDF 與預覽 PNG。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "印刷可能な PDF とプレビュー用 PNG を書き出します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인쇄 가능한 PDF와 미리보기 PNG를 내보냅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporta PDF listos para imprimir y PNG de vista previa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportez des PDF prêts à imprimer et des PNG d'aperçu."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportiere druckfertige PDFs und Vorschau-PNGs."
+          }
         }
       }
     },
@@ -628,6 +985,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯出資料夾中已存在同名檔案"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出しフォルダにファイルが既に存在します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내보내기 폴더에 파일이 이미 있습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya existen archivos en la carpeta de exportación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Des fichiers existent déjà dans le dossier d'exportation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Exportordner existieren bereits Dateien"
           }
         }
       }
@@ -697,6 +1084,36 @@
             "state" : "translated",
             "value" : "HTML"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
         }
       }
     },
@@ -730,6 +1147,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML 履歷"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML 履歴書"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML 이력서"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Currículums HTML"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CV HTML"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML-Lebensläufe"
           }
         }
       }
@@ -765,6 +1212,36 @@
             "state" : "translated",
             "value" : "將頭像照片匯入文件。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロフィール写真をドキュメントに読み込みます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로필 사진을 문서로 가져옵니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa una foto de perfil al documento."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importez une photo de profil dans le document."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiere ein Profilfoto in das Dokument."
+          }
         }
       }
     },
@@ -798,6 +1275,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在預覽中點選區塊,即可為智慧代理產生該區塊的修改請求。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビューでブロックをクリックして、エージェント向けの編集リクエストを作成します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리보기에서 블록을 클릭하여 에이전트용 편집 요청 초안을 작성합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En Vista previa, haz clic en un bloque para redactar una solicitud de edición para el agente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans l'Aperçu, cliquez sur un bloc pour rédiger une demande de modification pour l'agent."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke in der Vorschau auf einen Block, um eine Bearbeitungsanfrage für den Agenten zu entwerfen."
           }
         }
       }
@@ -867,6 +1374,36 @@
             "state" : "translated",
             "value" : "檢查與預覽"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint とプレビュー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint 및 미리보기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint y vista previa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint et aperçu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint und Vorschau"
+          }
         }
       }
     },
@@ -900,6 +1437,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本地素材"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ローカルアセット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "로컬 자산"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recursos locales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ressources locales"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokale Ressourcen"
           }
         }
       }
@@ -1003,6 +1570,36 @@
             "state" : "translated",
             "value" : "溢位檢查與渲染頁面預覽。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "オーバーフローチェックとレンダリングされたページのプレビュー。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오버플로 검사와 렌더링된 페이지 미리보기."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprobaciones de desbordamiento y vistas previas de páginas renderizadas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérifications de débordement et aperçus des pages rendues."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überlaufprüfungen und Vorschauen gerenderter Seiten."
+          }
         }
       }
     },
@@ -1071,6 +1668,36 @@
             "state" : "translated",
             "value" : "PDF"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
         }
       }
     },
@@ -1104,6 +1731,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "PDF 與 PNG 匯出"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF と PNG の書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF 및 PNG 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportación a PDF y PNG"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export PDF et PNG"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF- & PNG-Export"
           }
         }
       }
@@ -1139,6 +1796,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "插件存儲不可用。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラグインストレージを利用できません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "플러그인 저장소를 사용할 수 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El almacenamiento del complemento no está disponible."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le stockage de l'extension est indisponible."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plugin-Speicher ist nicht verfügbar."
           }
         }
       }
@@ -1242,6 +1929,36 @@
             "state" : "translated",
             "value" : "預覽區:顯示渲染後的頁面,點選某個區塊會在聊天中產生修改請求。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビュー: レンダリングされたページを表示し、ブロックをクリックするとチャットで編集リクエストが作成されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리보기: 렌더링된 페이지를 표시하며, 블록을 클릭하면 채팅에서 편집 요청 초안이 작성됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vista previa: muestra la página renderizada; al hacer clic en un bloque se redacta una solicitud de edición en el chat."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu : affiche la page rendue ; cliquer sur un bloc rédige une demande de modification dans la discussion."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschau: zeigt die gerenderte Seite; ein Klick auf einen Block erstellt einen Bearbeitungsentwurf im Chat."
+          }
         }
       }
     },
@@ -1275,6 +1992,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打印"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "印刷"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인쇄"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imprimir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imprimer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drucken"
           }
         }
       }
@@ -1310,6 +2057,36 @@
             "state" : "translated",
             "value" : "列印就緒"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "印刷可能"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "인쇄 준비 완료"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listo para imprimir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prêt à imprimer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Druckfertig"
+          }
         }
       }
     },
@@ -1344,6 +2121,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "幫我寫一份簡歷"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store のプロモ画像を作成して"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store 홍보 이미지를 만들어 줘"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una imagen promocional de App Store para mí"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crée une image promotionnelle App Store pour moi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle ein App Store-Werbeimage für mich"
           }
         }
       }
@@ -1447,11 +2254,72 @@
             "state" : "translated",
             "value" : "取代既有檔案後無法復原。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "既存のファイルの置き換えは元に戻せません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기존 파일 교체는 되돌릴 수 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reemplazar archivos existentes no se puede deshacer."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le remplacement de fichiers existants est irréversible."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Ersetzen vorhandener Dateien kann nicht rückgängig gemacht werden."
+          }
         }
       }
     },
     "RESUME" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴書"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력서"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CURRÍCULUM"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CURRICULUM VITAE"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LEBENSLAUF"
+          }
+        }
+      }
     },
     "Resume Designer" : {
       "localizations" : {
@@ -1483,6 +2351,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "履歷設計器"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴書デザイナー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력서 디자이너"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseñador de currículums"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concepteur de CV"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lebenslauf-Designer"
           }
         }
       }
@@ -1518,6 +2416,36 @@
             "state" : "translated",
             "value" : "側邊欄中的履歷標籤頁"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーの履歴書タブ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 이력서 탭"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pestaña Currículum en la barra lateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onglet CV dans la barre latérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lebenslauf-Tab in der Seitenleiste"
+          }
         }
       }
     },
@@ -1551,6 +2479,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "簡歷"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴書"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력서"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Currículums"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CV"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lebensläufe"
           }
         }
       }
@@ -1587,6 +2545,36 @@
             "state" : "translated",
             "value" : "履歷保存在應用程式內插件儲存空間中。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴書はアプリ内のプラグインストレージに保存されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력서는 앱 내 플러그인 저장소에 저장됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los currículums se guardan en el almacenamiento del plugin dentro de la app."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les CV sont stockés dans le stockage du plug-in à l'intérieur de l'application."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lebensläufe werden im Plugin-Speicher innerhalb der App gespeichert."
+          }
         }
       }
     },
@@ -1620,6 +2608,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「履歷」列表:每份履歷顯示標題、紙張和範本;點擊選擇,右鍵可刪除。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴書一覧: 各履歴書のタイトル、用紙サイズ、テンプレート。クリックで選択、右クリックで削除。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력서 목록: 각 이력서의 제목, 용지 크기, 템플릿. 클릭하여 선택하고 마우스 오른쪽 버튼으로 클릭하여 삭제합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de currículums: cada currículum con su título, tamaño de papel y plantilla; haz clic para seleccionar, clic derecho para eliminar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste des CV : chaque CV avec son titre, sa taille de papier et son modèle ; cliquez pour sélectionner, clic droit pour supprimer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lebenslaufliste: jeder Lebenslauf mit Titel, Papierformat und Vorlage; klicke zum Auswählen, Rechtsklick zum Löschen."
           }
         }
       }
@@ -1655,6 +2673,36 @@
             "state" : "translated",
             "value" : "在列表中右鍵點擊履歷即可刪除。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "一覧内の履歴書を右クリックして削除します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "목록에서 이력서를 마우스 오른쪽 버튼으로 클릭하여 삭제합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic derecho en un currículum de la lista para eliminarlo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez avec le bouton droit sur un CV de la liste pour le supprimer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechtsklick auf einen Lebenslauf in der Liste, um ihn zu löschen."
+          }
         }
       }
     },
@@ -1688,6 +2736,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在「履歷」列表中選擇一份履歷開啟。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴書一覧で履歴書を選択して開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이력서 목록에서 이력서를 선택하여 엽니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona un currículum en la lista de currículums para abrirlo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez un CV dans la liste des CV pour l'ouvrir."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen Lebenslauf in der Lebenslaufliste aus, um ihn zu öffnen."
           }
         }
       }
@@ -1757,6 +2835,36 @@
             "state" : "translated",
             "value" : "透過工具列在「預覽」和「原始碼」之間切換,檢視頁面或 HTML 原始碼。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバーでプレビューとソースを切り替えて、ページまたは HTML ソースを表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 모음에서 미리보기와 소스를 전환하여 페이지 또는 HTML 소스를 봅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambia entre Vista previa y Fuente en la barra de herramientas para ver la página o el código HTML."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basculez entre Aperçu et Source dans la barre d'outils pour voir la page ou le code HTML."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wechsle in der Symbolleiste zwischen Vorschau und Quelle, um die Seite oder den HTML-Quelltext anzuzeigen."
+          }
         }
       }
     },
@@ -1824,6 +2932,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本手冊介紹履歷設計器的介面與基本操作:讓智慧代理建立履歷、預覽與修改,以及匯出或列印成品。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは、履歴書デザイナーのインターフェイスと基本操作（エージェントに履歴書の作成を依頼する、プレビューと編集、結果の書き出しや印刷）について説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 매뉴얼은 이력서 디자이너의 인터페이스와 기본 작업(에이전트에게 이력서 생성 요청, 미리보기 및 편집, 결과 내보내기 또는 인쇄)을 다룹니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Diseñador de currículums: pedir al agente que cree currículums, previsualizarlos y editarlos, y exportar o imprimir el resultado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du Concepteur de CV : demander à l'agent de créer des CV, les prévisualiser et les modifier, puis exporter ou imprimer le résultat."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Lebenslauf-Designers: den Agenten bitten, Lebensläufe zu erstellen, sie in der Vorschau ansehen und bearbeiten und das Ergebnis exportieren oder drucken."
           }
         }
       }
@@ -1894,6 +3032,36 @@
             "state" : "translated",
             "value" : "工具列:「預覽 / 原始碼」切換、紙張規格說明,以及「列印」「匯出 PDF」「匯出 PNG」按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバー: プレビュー / ソースの切り替え、用紙サイズのキャプション、印刷、PDF を書き出し、PNG を書き出しボタン。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 모음: 미리보기 / 소스 전환, 용지 크기 캡션, 인쇄, PDF 내보내기, PNG 내보내기 버튼."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de herramientas: el conmutador Vista previa / Fuente, la leyenda del tamaño de papel y los botones Imprimir, Exportar PDF y Exportar PNG."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'outils : le commutateur Aperçu / Source, la légende de taille de papier et les boutons Imprimer, Exporter en PDF et Exporter en PNG."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbolleiste: der Umschalter Vorschau / Quelle, die Papierformat-Beschriftung und die Schaltflächen Drucken, PDF exportieren und PNG exportieren."
+          }
         }
       }
     },
@@ -1961,6 +3129,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用入口"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "場所の確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위치 확인"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dónde encontrarlo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Où le trouver"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo man es findet"
           }
         }
       }

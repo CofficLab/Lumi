@@ -69,7 +69,12 @@
             "state" : "translated",
             "value" : "%lld 個項目未能移動"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 件の項目を移動できませんでした" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목 %1$lld개를 이동할 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudieron mover %1$lld elementos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld éléments n'ont pas pu être déplacés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld Elemente konnten nicht verschoben werden" } }
       }
     },
     "Are you sure you want to delete \"%@\"?" : {
@@ -103,7 +108,12 @@
             "state" : "translated",
             "value" : "確定要刪除 \\\"%@\\\" 嗎？"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "「%@」を削除してもよろしいですか？" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "\"%1$@\"(을)를 삭제하시겠습니까?" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Seguro que quieres eliminar «%1$@»?" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voulez-vous vraiment supprimer « %1$@ » ?" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Möchtest du „%1$@“ wirklich löschen?" } }
       }
     },
     "Are you sure you want to delete %lld items?" : {
@@ -137,7 +147,12 @@
             "state" : "translated",
             "value" : "確定要刪除 %lld 個項目嗎？"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 件の項目を削除してもよろしいですか？" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목 %1$lld개를 삭제하시겠습니까?" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Seguro que quieres eliminar %1$lld elementos?" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voulez-vous vraiment supprimer %1$lld éléments ?" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Möchtest du wirklich %1$lld Elemente löschen?" } }
       }
     },
     "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail." : {
@@ -171,7 +186,12 @@
             "state" : "translated",
             "value" : "在「資源管理器」欄中瀏覽專案檔案，支援 Git 狀態、拖放與檔案操作。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エクスプローラーレールで Git ステータス、ドラッグ＆ドロップ、ファイル操作を備えたプロジェクトファイルを閲覧します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "탐색기 레일에서 Git 상태, 드래그 앤 드롭, 파일 작업과 함께 프로젝트 파일을 탐색합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Explora los archivos del proyecto con estado de Git, arrastrar y soltar y operaciones de archivos en el rail del Explorador." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Parcourez les fichiers du projet avec l'état Git, le glisser-déposer et les opérations sur les fichiers dans le rail Explorateur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Durchsuche Projektdateien mit Git-Status, Drag-and-Drop und Dateioperationen im Explorer-Rail." } }
       }
     },
     "Cancel" : {
@@ -239,7 +259,12 @@
             "state" : "translated",
             "value" : "對話輸入不可用。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話の入力は利用できません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화 입력을 사용할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La entrada de la conversación no está disponible." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La saisie de la conversation n'est pas disponible." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Eingabe der Unterhaltung ist nicht verfügbar." } }
       }
     },
     "Copy Path" : {
@@ -307,7 +332,12 @@
             "state" : "translated",
             "value" : "無法建立檔案。名稱可能無效，或同名檔案已存在。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルを作成できませんでした。名前が無効か、同じ名前のファイルが既に存在する可能性があります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일을 만들 수 없습니다. 이름이 유효하지 않거나 같은 이름의 파일이 이미 있을 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo crear el archivo. El nombre puede no ser válido o ya existir un archivo con ese nombre." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de créer le fichier. Le nom est peut-être invalide ou un fichier de ce nom existe déjà." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Datei konnte nicht erstellt werden. Der Name ist möglicherweise ungültig oder es existiert bereits eine Datei mit diesem Namen." } }
       }
     },
     "Could not create the folder. The name may be invalid or a folder with that name already exists." : {
@@ -341,7 +371,12 @@
             "state" : "translated",
             "value" : "無法建立資料夾。名稱可能無效，或同名資料夾已存在。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フォルダを作成できませんでした。名前が無効か、同じ名前のフォルダが既に存在する可能性があります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "폴더를 만들 수 없습니다. 이름이 유효하지 않거나 같은 이름의 폴더가 이미 있을 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo crear la carpeta. El nombre puede no ser válido o ya existir una carpeta con ese nombre." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de créer le dossier. Le nom est peut-être invalide ou un dossier de ce nom existe déjà." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Ordner konnte nicht erstellt werden. Der Name ist möglicherweise ungültig oder es existiert bereits ein Ordner mit diesem Namen." } }
       }
     },
     "Could not move the item to the Trash." : {
@@ -375,7 +410,12 @@
             "state" : "translated",
             "value" : "無法將該項目移到垃圾桶。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "項目をゴミ箱に移動できませんでした。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목을 휴지통으로 이동할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo mover el elemento a la papelera." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de déplacer l'élément vers la corbeille." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Element konnte nicht in den Papierkorb verschoben werden." } }
       }
     },
     "Could not open in VS Code." : {
@@ -409,7 +449,12 @@
             "state" : "translated",
             "value" : "無法在 VS Code 中開啟。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "VS Code で開けませんでした。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "VS Code에서 열 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo abrir en VS Code." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'ouvrir dans VS Code." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Konnte nicht in VS Code geöffnet werden." } }
       }
     },
     "Could not rename the item. The name may be invalid or an item with that name already exists." : {
@@ -443,7 +488,12 @@
             "state" : "translated",
             "value" : "無法重新命名該項目。名稱可能無效，或同名項目已存在。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "項目の名前を変更できませんでした。名前が無効か、同じ名前の項目が既に存在する可能性があります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "항목의 이름을 바꿀 수 없습니다. 이름이 유효하지 않거나 같은 이름의 항목이 이미 있을 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo cambiar el nombre del elemento. El nombre puede no ser válido o ya existir un elemento con ese nombre." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de renommer l'élément. Le nom est peut-être invalide ou un élément de ce nom existe déjà." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Element konnte nicht umbenannt werden. Der Name ist möglicherweise ungültig oder es existiert bereits ein Element mit diesem Namen." } }
       }
     },
     "Create" : {
@@ -511,7 +561,12 @@
             "state" : "translated",
             "value" : "請輸入新檔案的名稱。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいファイルの名前を入力します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일의 이름을 입력하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce el nombre del archivo nuevo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez le nom du nouveau fichier." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib den Namen der neuen Datei ein." } }
       }
     },
     "Enter the name for the new folder." : {
@@ -545,7 +600,12 @@
             "state" : "translated",
             "value" : "請輸入新資料夾的名稱。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいフォルダの名前を入力します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 폴더의 이름을 입력하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce el nombre de la carpeta nueva." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez le nom du nouveau dossier." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib den Namen des neuen Ordners ein." } }
       }
     },
     "Enter the new name for this item." : {
@@ -579,7 +639,12 @@
             "state" : "translated",
             "value" : "請輸入新的名稱。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この項目の新しい名前を入力します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목의 새 이름을 입력하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce el nuevo nombre de este elemento." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez le nouveau nom de cet élément." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib den neuen Namen für dieses Element ein." } }
       }
     },
     "Explorer" : {
@@ -613,7 +678,12 @@
             "state" : "translated",
             "value" : "資源管理器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エクスプローラー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "탐색기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Explorador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Explorateur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Explorer" } }
       }
     },
     "Missing" : {
@@ -681,7 +751,12 @@
             "state" : "translated",
             "value" : "移到垃圾桶"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ゴミ箱に移動" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "휴지통으로 이동" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mover a la papelera" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déplacer vers la corbeille" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In den Papierkorb" } }
       }
     },
     "Moved to Trash" : {
@@ -715,7 +790,12 @@
             "state" : "translated",
             "value" : "已移到垃圾桶"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ゴミ箱に移動しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "휴지통으로 이동됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Movido a la papelera" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Déplacé vers la corbeille" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In den Papierkorb verschoben" } }
       }
     },
     "name" : {
@@ -749,7 +829,12 @@
             "state" : "translated",
             "value" : "名稱"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "name" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "name" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "nombre" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "nom" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Name" } }
       }
     },
     "New File" : {
@@ -783,7 +868,12 @@
             "state" : "translated",
             "value" : "新增檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規ファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivo nuevo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neue Datei" } }
       }
     },
     "New Folder" : {
@@ -851,7 +941,12 @@
             "state" : "translated",
             "value" : "暫無專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトなし" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kein Projekt" } }
       }
     },
     "Open in Terminal" : {
@@ -953,7 +1048,12 @@
             "state" : "translated",
             "value" : "軟體套件依賴"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージ依存関係" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "패키지 종속성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Dependencias de paquetes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dépendances des paquets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Paketabhängigkeiten" } }
       }
     },
     "Path copied to clipboard" : {
@@ -987,7 +1087,12 @@
             "state" : "translated",
             "value" : "路徑已複製到剪貼簿"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パスをクリップボードにコピーしました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "경로가 클립보드에 복사됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruta copiada al portapapeles" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chemin copié dans le presse-papiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Pfad in die Zwischenablage kopiert" } }
       }
     },
     "Project File Tree" : {
@@ -1021,7 +1126,12 @@
             "state" : "translated",
             "value" : "项目文件树"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトファイルツリー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 파일 트리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Árbol de archivos del proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arborescence des fichiers du projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektdateibaum" } }
       }
     },
     "Rename" : {
@@ -1089,7 +1199,12 @@
             "state" : "translated",
             "value" : "已解析"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "解決済み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "해결됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resuelto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Résolu" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufgelöst" } }
       }
     },
     "Reveal in Finder" : {
@@ -1157,7 +1272,12 @@
             "state" : "translated",
             "value" : "傳送至對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話に送信" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화로 보내기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviar a la conversación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyer à la conversation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "An Unterhaltung senden" } }
       }
     },
     "Sent to Conversation" : {
@@ -1191,7 +1311,12 @@
             "state" : "translated",
             "value" : "已傳送至對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話に送信しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화로 전송됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviado a la conversación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyé à la conversation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "An Unterhaltung gesendet" } }
       }
     },
     "This item will be moved to the Trash." : {
@@ -1225,7 +1350,12 @@
             "state" : "translated",
             "value" : "該項目將被移到垃圾桶。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この項目はゴミ箱に移動されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목은 휴지통으로 이동됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este elemento se moverá a la papelera." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cet élément sera déplacé vers la corbeille." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Element wird in den Papierkorb verschoben." } }
       }
     },
     "These items will be moved to the Trash." : {
@@ -1259,7 +1389,12 @@
             "state" : "translated",
             "value" : "這些項目將被移到垃圾桶。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "これらの項目はゴミ箱に移動されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목들은 휴지통으로 이동됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estos elementos se moverán a la papelera." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ces éléments seront déplacés vers la corbeille." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Diese Elemente werden in den Papierkorb verschoben." } }
       }
     },
     "Unresolved" : {
@@ -1293,7 +1428,12 @@
             "state" : "translated",
             "value" : "未解析"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "未解決" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미해결" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin resolver" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Non résolu" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ungelöst" } }
       }
     }
   },

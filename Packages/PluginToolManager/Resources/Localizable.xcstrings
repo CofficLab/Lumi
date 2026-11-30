@@ -3,443 +3,2868 @@
   "strings": {
     "Output truncated": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Output truncated" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "输出已截断" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "輸出已截斷" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "輸出已截斷" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "輸出已截斷" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output truncated"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输出已截断"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出已截斷"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出已截斷"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出已截斷"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力が切り詰められました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출력이 잘림"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salida truncada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortie tronquée"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabe gekürzt"
+          }
+        }
       }
     },
     "Show more": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Show more" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "显示更多" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "顯示更多" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "顯示更多" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "顯示更多" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show more"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示更多"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示更多"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示更多"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示更多"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "さらに表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "더 보기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar más"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher plus"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehr anzeigen"
+          }
+        }
       }
     },
     "Background Task": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Background Task" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "后台任务" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "背景任務" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "背景任務" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "背景任務" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Background Task"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后台任务"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景任務"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景任務"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景任務"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バックグラウンドタスク"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "백그라운드 작업"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea en segundo plano"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tâche en arrière-plan"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hintergrundaufgabe"
+          }
+        }
       }
     },
     "Task ID": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Task ID" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "任务 ID" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "任務 ID" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "任務 ID" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "任務 ID" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task ID"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务 ID"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務 ID"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務 ID"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務 ID"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスク ID"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 ID"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID de tarea"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID de tâche"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufgaben-ID"
+          }
+        }
       }
     },
     "Output File": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Output File" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "输出文件" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "輸出檔案" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "輸出檔案" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "輸出檔案" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output File"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输出文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出檔案"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出檔案"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸出檔案"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力ファイル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출력 파일"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Archivo de salida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fichier de sortie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabedatei"
+          }
+        }
       }
     },
     "Exit Code": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Exit Code" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "退出码" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "結束碼" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "結束碼" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "結束碼" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit Code"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出码"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結束碼"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結束碼"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結束碼"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了コード"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "종료 코드"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código de salida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code de sortie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit-Code"
+          }
+        }
       }
     },
     "Command": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Command" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "命令" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "命令" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "命令" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "命令" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "命令"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "命令"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "命令"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "命令"
+          }
+        }
       }
     },
     "Last Output": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Last Output" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "末尾输出" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "末尾輸出" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "末尾輸出" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "末尾輸出" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last Output"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "末尾输出"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "末尾輸出"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "末尾輸出"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "末尾輸出"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終出力"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 출력"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última salida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière sortie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Ausgabe"
+          }
+        }
       }
     },
     "Stop": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Stop" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "停止" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "停止" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "停止" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "停止" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
       }
     },
     "Running in background": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Running in background" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "正在后台运行" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "正在背景執行" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "正在背景執行" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "正在背景執行" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Running in background"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在后台运行"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在背景執行"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在背景執行"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在背景執行"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バックグラウンドで実行中"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "백그라운드에서 실행 중"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecutando en segundo plano"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécution en arrière-plan"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft im Hintergrund"
+          }
+        }
       }
     },
     "Completed successfully": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Completed successfully" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已成功完成" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已成功完成" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "已成功完成" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "已成功完成" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed successfully"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已成功完成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已成功完成"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已成功完成"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已成功完成"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正常に完了しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "성공적으로 완료됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completado correctamente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé avec succès"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erfolgreich abgeschlossen"
+          }
+        }
       }
     },
     "Stopped": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Stopped" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已停止" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已停止" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "已停止" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "已停止" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopped"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已停止"
+          }
+        }
       }
     },
     "Interrupted": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Interrupted" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已中断" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已中斷" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "已中斷" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "已中斷" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interrupted"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已中断"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已中斷"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已中斷"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已中斷"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中断されました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "중단됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interrumpido"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interrompu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterbrochen"
+          }
+        }
       }
     },
     "Arguments": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Arguments" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "参数" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "參數" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "參數" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "參數" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arguments"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "參數"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "參數"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "參數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "引数"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "인수"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argumentos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arguments"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argumente"
+          }
+        }
       }
     },
     "Average Duration": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Average Duration" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "平均耗时" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "平均耗時" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "平均耗時" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "平均耗時" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Average Duration"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均耗时"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均耗時"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均耗時"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均耗時"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均時間"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평균 시간"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración media"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durée moyenne"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnittsdauer"
+          }
+        }
       }
     },
     "Choose a tool from the list to inspect its description and input schema.": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Choose a tool from the list to inspect its description and input schema." } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "从列表中选择一个工具，查看它的描述与输入参数。" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個工具，查看它的描述與輸入參數。" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個工具，查看它的描述與輸入參數。" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個工具，查看它的描述與輸入參數。" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a tool from the list to inspect its description and input schema."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从列表中选择一个工具，查看它的描述与输入参数。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一個工具，查看它的描述與輸入參數。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一個工具，查看它的描述與輸入參數。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一個工具，查看它的描述與輸入參數。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一覧からツールを選択して、説明と入力スキーマを確認します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "목록에서 도구를 선택하여 설명과 입력 스키마를 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige una herramienta de la lista para inspeccionar su descripción y esquema de entrada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez un outil dans la liste pour examiner sa description et son schéma d'entrée."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Tool aus der Liste, um seine Beschreibung und sein Eingabeschema zu prüfen."
+          }
+        }
       }
     },
     "Choose a tool from the list to inspect its usage statistics.": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Choose a tool from the list to inspect its usage statistics." } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "从列表中选择一个工具，查看它的调用统计。" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個工具，查看它的呼叫統計。" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個工具，查看它的呼叫統計。" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個工具，查看它的呼叫統計。" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a tool from the list to inspect its usage statistics."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从列表中选择一个工具，查看它的调用统计。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一個工具，查看它的呼叫統計。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一個工具，查看它的呼叫統計。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一個工具，查看它的呼叫統計。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一覧からツールを選択して、使用統計を確認します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "목록에서 도구를 선택하여 사용 통계를 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige una herramienta de la lista para inspeccionar sus estadísticas de uso."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez un outil dans la liste pour examiner ses statistiques d'utilisation."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Tool aus der Liste, um seine Nutzungsstatistiken zu prüfen."
+          }
+        }
       }
     },
     "Completed At": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Completed At" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "完成时间" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "完成時間" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "完成時間" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "完成時間" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed At"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成时间"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成時間"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成時間"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成時間"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完了日時"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완료 시각"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completado el"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé le"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgeschlossen am"
+          }
+        }
       }
     },
     "Conversation": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Conversation" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "会话" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "對話" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "對話" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "對話" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "對話"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会話"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterhaltung"
+          }
+        }
       }
     },
     "Created At": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Created At" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "创建时间" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "建立時間" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "建立時間" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "建立時間" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created At"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "创建时间"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建立時間"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建立時間"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建立時間"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作成日時"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "생성 시각"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creada el"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créée le"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstellt am"
+          }
+        }
       }
     },
     "Current: %@": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Current: %@" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "当前：%@" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "目前：%@" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "目前：%@" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "目前：%@" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前：%@"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前：%@"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前：%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在: %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재: %1$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actual: %1$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actuel : %1$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuell: %1$@"
+          }
+        }
       }
     },
     "Duration": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Duration" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "耗时" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "耗時" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "耗時" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "耗時" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duration"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "耗时"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "耗時"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "耗時"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "耗時"
+          }
+        }
       }
     },
     "Error Rate": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Error Rate" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "错误率" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "錯誤率" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "錯誤率" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "錯誤率" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error Rate"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误率"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤率"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤率"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤率"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エラー率"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류율"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa de errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taux d'erreur"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlerrate"
+          }
+        }
       }
     },
     "Errors": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Errors" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "错误数" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "錯誤數" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "錯誤數" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "錯誤數" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errors"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤數"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤數"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エラー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreurs"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler"
+          }
+        }
       }
     },
     "Execution": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Execution" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "执行方式" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "執行方式" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "執行方式" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "執行方式" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Execution"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "执行方式"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行方式"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行方式"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行方式"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실행"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecución"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécution"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausführung"
+          }
+        }
       }
     },
     "Execution Details": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Execution Details" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "执行详情" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "執行詳情" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "執行詳情" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "執行詳情" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Execution Details"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "执行详情"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行詳情"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行詳情"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行詳情"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行の詳細"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실행 세부 정보"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detalles de ejecución"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Détails d'exécution"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausführungsdetails"
+          }
+        }
       }
     },
     "Failed": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Failed" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "失败" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "失敗" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "失敗" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "失敗" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失败"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失敗"
+          }
+        }
       }
     },
     "Input Schema": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Input Schema" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "输入参数" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "輸入參數" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "輸入參數" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "輸入參數" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input Schema"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入参数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入參數"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入參數"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入參數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力スキーマ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 스키마"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esquema de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schéma d'entrée"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabeschema"
+          }
+        }
       }
     },
     "Interactive": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Interactive" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "交互式" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "互動式" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "互動式" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "互動式" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interactive"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交互式"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "互動式"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "互動式"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "互動式"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インタラクティブ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대화형"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interactivo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interactif"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interaktiv"
+          }
+        }
       }
     },
     "Loading...": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Loading..." } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "加载中..." } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "載入中..." } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "載入中..." } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "載入中..." } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading..."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加载中..."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "載入中..."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "載入中..."
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "載入中..."
+          }
+        }
       }
     },
     "No result content": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "No result content" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "无结果内容" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "無結果內容" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "無結果內容" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "無結果內容" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No result content"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无结果内容"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無結果內容"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無結果內容"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無結果內容"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果の内容はありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "결과 내용 없음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contenido de resultado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun contenu de résultat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Ergebnisinhalt"
+          }
+        }
       }
     },
     "Overview": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Overview" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "概述" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "概述" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "概述" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "概述" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overview"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "概述"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "概述"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "概述"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "概述"
+          }
+        }
       }
     },
     "Parallel (read-only)": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Parallel (read-only)" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "并行（只读）" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "並行（唯讀）" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "並行（唯讀）" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "並行（唯讀）" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parallel (read-only)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "并行（只读）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "並行（唯讀）"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "並行（唯讀）"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "並行（唯讀）"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "並列（読み取り専用）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "병렬(읽기 전용)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paralelo (solo lectura)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parallèle (lecture seule)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parallel (schreibgeschützt)"
+          }
+        }
       }
     },
     "Plugin": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Plugin" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "所属插件" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "所屬插件" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "所屬插件" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "所屬插件" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所属插件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所屬插件"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所屬插件"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所屬插件"
+          }
+        }
       }
     },
     "Result": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Result" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "结果" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "結果" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "結果" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "結果" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Result"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "결과"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resultado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résultat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnis"
+          }
+        }
       }
     },
     "Result JSON": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Result JSON" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "结果 JSON" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "結果 JSON" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "結果 JSON" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "結果 JSON" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Result JSON"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果 JSON"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果 JSON"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果 JSON"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果 JSON"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果 JSON"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "결과 JSON"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON del resultado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON du résultat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnis-JSON"
+          }
+        }
       }
     },
     "Risk Level": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Risk Level" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "风险等级" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "風險等級" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "風險等級" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "風險等級" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risk Level"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "风险等级"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "風險等級"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "風險等級"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "風險等級"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リスクレベル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "위험 수준"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nivel de riesgo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niveau de risque"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risikostufe"
+          }
+        }
       }
     },
     "Select a record from the list to inspect its arguments and result.": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Select a record from the list to inspect its arguments and result." } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "从列表中选择一条记录以查看参数和结果。" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "從列表中選擇一筆記錄以查看參數和結果。" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "從列表中選擇一筆記錄以查看參數和結果。" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "從列表中選擇一筆記錄以查看參數和結果。" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a record from the list to inspect its arguments and result."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从列表中选择一条记录以查看参数和结果。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一筆記錄以查看參數和結果。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一筆記錄以查看參數和結果。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從列表中選擇一筆記錄以查看參數和結果。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一覧からレコードを選択して、引数と結果を確認します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "목록에서 레코드를 선택하여 인수와 결과를 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un registro de la lista para inspeccionar sus argumentos y resultado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un enregistrement dans la liste pour examiner ses arguments et son résultat."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle einen Datensatz aus der Liste, um seine Argumente und sein Ergebnis zu prüfen."
+          }
+        }
       }
     },
     "Select a statistic": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Select a statistic" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "选择一项统计" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "選擇一項統計" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "選擇一項統計" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "選擇一項統計" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a statistic"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择一项统计"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一項統計"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一項統計"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一項統計"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "統計を選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "통계 선택"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar una estadística"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner une statistique"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistik auswählen"
+          }
+        }
       }
     },
     "Select a tool": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Select a tool" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "选择一个工具" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "選擇一個工具" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "選擇一個工具" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "選擇一個工具" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a tool"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择一个工具"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個工具"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個工具"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個工具"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 선택"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar una herramienta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner un outil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool auswählen"
+          }
+        }
       }
     },
     "Select a tool call": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Select a tool call" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "选择一条工具调用记录" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "選擇一筆工具呼叫記錄" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "選擇一筆工具呼叫記錄" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "選擇一筆工具呼叫記錄" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a tool call"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择一条工具调用记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一筆工具呼叫記錄"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一筆工具呼叫記錄"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一筆工具呼叫記錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール呼び出しを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 호출 선택"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar una llamada a herramienta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner un appel d'outil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool-Aufruf auswählen"
+          }
+        }
       }
     },
     "Serial": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Serial" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "串行" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "序列" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "序列" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "序列" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serial"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "串行"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "序列"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "序列"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "序列"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直列"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "직렬"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En serie"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En série"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seriell"
+          }
+        }
       }
     },
     "Started At": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Started At" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "开始时间" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "開始時間" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "開始時間" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "開始時間" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Started At"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始时间"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開始時間"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開始時間"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開始時間"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開始時刻"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시작 시간"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciado a las"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencé à"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestartet am"
+          }
+        }
       }
     },
     "Status": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Status" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "状态" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "狀態" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "狀態" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "狀態" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狀態"
+          }
+        }
       }
     },
     "Success": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Success" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "成功" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "成功" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "成功" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "成功" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Success"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "성공"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éxito"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Succès"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erfolg"
+          }
+        }
       }
     },
     "Tool": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Tool" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "工具" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "工具" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "工具" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "工具" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramienta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool"
+          }
+        }
       }
     },
     "Tool Call ID": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Tool Call ID" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "工具调用 ID" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "工具呼叫 ID" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "工具呼叫 ID" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "工具呼叫 ID" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool Call ID"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具调用 ID"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具呼叫 ID"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具呼叫 ID"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工具呼叫 ID"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール呼び出し ID"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 호출 ID"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID de llamada a herramienta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID d'appel d'outil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool-Aufruf-ID"
+          }
+        }
       }
     },
     "Total Calls": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Total Calls" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "调用总数" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "呼叫總數" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "呼叫總數" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "呼叫總數" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total Calls"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "调用总数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "呼叫總數"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "呼叫總數"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "呼叫總數"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "総呼び出し数"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "총 호출 수"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llamadas totales"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appels totaux"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufrufe insgesamt"
+          }
+        }
       }
     },
     "Turn": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Turn" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "轮次" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "回合" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "回合" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "回合" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轮次"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回合"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回合"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回合"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "턴"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Runde"
+          }
+        }
       }
     },
     "%lld calls": {
@@ -472,6 +2897,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld 次呼叫"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 回の呼び出し"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "호출 %1$lld회"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld llamadas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld appels"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Aufrufe"
           }
         }
       }
@@ -507,6 +2962,36 @@
             "state": "translated",
             "value": "%lld 個錯誤"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件のエラー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류 %1$lld개"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld errores"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld erreurs"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Fehler"
+          }
         }
       }
     },
@@ -540,6 +3025,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "已載入 %lld 筆記錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 件のレコードを読み込み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "레코드 %1$lld개 로드됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld registros cargados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld enregistrements chargés"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Datensätze geladen"
           }
         }
       }
@@ -575,6 +3090,36 @@
             "state": "translated",
             "value": "%lld 個工具"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個のツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 %1$lld개"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld herramientas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld outils"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Tools"
+          }
         }
       }
     },
@@ -609,16 +3154,101 @@
             "state": "translated",
             "value": "共 %lld 次呼叫"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合計 %lld 回の呼び出し"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "총 호출 %1$lld회"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld llamadas en total"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld appels au total"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld Aufrufe insgesamt"
+          }
         }
       }
     },
     "Usage": {
       "localizations": {
-        "en": { "stringUnit": { "state": "translated", "value": "Usage" } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "用量" } },
-        "zh-Hant": { "stringUnit": { "state": "translated", "value": "用量" } },
-        "zh-HK": { "stringUnit": { "state": "translated", "value": "用量" } },
-        "zh-TW": { "stringUnit": { "state": "translated", "value": "用量" } }
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usage"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用量"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用量"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用量"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用量"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用状況"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용량"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzung"
+          }
+        }
       }
     },
     "avg %.2fs": {
@@ -651,6 +3281,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "平均 %.2f 秒"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均 %.2f 秒"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "평균 %.2f초"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "prom. %.2f s"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "moy. %.2f s"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø %.2f s"
           }
         }
       }
@@ -686,6 +3346,36 @@
             "state": "translated",
             "value": "執行日誌"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行ログ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실행 로그"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro de ejecución"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal d'exécution"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausführungsprotokoll"
+          }
         }
       }
     },
@@ -719,6 +3409,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "執行日誌不可用"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行ログを利用できません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실행 로그 사용 불가"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro de ejecución no disponible"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal d'exécution indisponible"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausführungsprotokoll nicht verfügbar"
           }
         }
       }
@@ -754,6 +3474,36 @@
             "state": "translated",
             "value": "Lumi 儲存未配置，工具呼叫記錄無法持久化。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi ストレージが構成されていないため、ツール呼び出しレコードを保存できません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi 저장소가 구성되지 않아 도구 호출 레코드를 저장할 수 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El almacenamiento de Lumi no está configurado, por lo que no se pueden guardar los registros de llamadas a herramientas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le stockage de Lumi n'est pas configuré, les enregistrements d'appels d'outils ne peuvent donc pas être conservés."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Lumi-Speicher ist nicht konfiguriert, daher können Tool-Aufrufdatensätze nicht gespeichert werden."
+          }
         }
       }
     },
@@ -787,6 +3537,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lumi 儲存未配置。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi ストレージが構成されていません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lumi 저장소가 구성되지 않았습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El almacenamiento de Lumi no está configurado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le stockage de Lumi n'est pas configuré."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Lumi-Speicher ist nicht konfiguriert."
           }
         }
       }
@@ -822,6 +3602,36 @@
             "state": "translated",
             "value": "暫無統計"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "統計はまだありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 통계가 없습니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay estadísticas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de statistiques"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Statistiken"
+          }
         }
       }
     },
@@ -855,6 +3665,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "暫無工具呼叫記錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール呼び出しは記録されていません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기록된 도구 호출 없음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay llamadas a herramientas registradas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun appel d'outil enregistré"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Tool-Aufrufe aufgezeichnet"
           }
         }
       }
@@ -890,6 +3730,36 @@
             "state": "translated",
             "value": "目前核心中未註冊任何工具。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在カーネルに登録されているツールはありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 커널에 등록된 도구가 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualmente no hay herramientas registradas en el kernel."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun outil n'est actuellement enregistré dans le noyau."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Derzeit sind keine Tools im Kernel registriert."
+          }
         }
       }
     },
@@ -923,6 +3793,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "未註冊工具"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登録済みツールなし"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "등록된 도구 없음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay herramientas registradas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun outil enregistré"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Tools registriert"
           }
         }
       }
@@ -992,6 +3892,36 @@
             "state": "translated",
             "value": "工具執行記錄產生後將顯示於此。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールの実行は記録されるとここに表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 실행은 기록되면 여기에 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las ejecuciones de herramientas aparecerán aquí una vez registradas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les exécutions d'outils apparaîtront ici une fois enregistrées."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool-Ausführungen erscheinen hier, sobald sie aufgezeichnet sind."
+          }
         }
       }
     },
@@ -1025,6 +3955,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "工具被呼叫後，使用統計將顯示於此。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールが呼び出されると、使用統計がここに表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구가 호출되면 사용 통계가 여기에 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las estadísticas de uso de herramientas aparecerán aquí cuando se llamen herramientas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les statistiques d'utilisation des outils apparaîtront ici une fois les outils appelés."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool-Nutzungsstatistiken erscheinen hier, sobald Tools aufgerufen werden."
           }
         }
       }
@@ -1060,6 +4020,36 @@
             "state": "translated",
             "value": "工具"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramientas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outils"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkzeuge"
+          }
         }
       }
     },
@@ -1094,6 +4084,36 @@
             "state": "translated",
             "value": "使用統計"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用統計"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용 통계"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estadísticas de uso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistiques d'utilisation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzungsstatistiken"
+          }
         }
       }
     },
@@ -1127,6 +4147,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "使用統計不可用"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用統計を利用できません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용 통계 사용 불가"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estadísticas de uso no disponibles"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistiques d'utilisation indisponibles"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzungsstatistiken nicht verfügbar"
           }
         }
       }

@@ -11,7 +11,12 @@
             "state" : "new",
             "value" : "%1$@%2$@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$@%2$@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$@%2$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$@%2$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@%2$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$@%2$@" } }
       }
     },
     "%lld" : {
@@ -61,7 +66,12 @@
             "state" : "translated",
             "value" : "分析目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディレクトリを分析" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디렉터리 분석" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Analizar directorio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyser le répertoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verzeichnis analysieren" } }
       }
     },
     "Analyzing Directory Structure" : {
@@ -95,7 +105,12 @@
             "state" : "translated",
             "value" : "正在分析目錄結構"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディレクトリ構造を分析中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디렉터리 구조 분석 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Analizando estructura de directorios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse de la structure du répertoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verzeichnisstruktur wird analysiert" } }
       }
     },
     "App Cache" : {
@@ -129,7 +144,12 @@
             "state" : "translated",
             "value" : "应用缓存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリキャッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱 캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Caché de apps" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cache des apps" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "App-Cache" } }
       }
     },
     "App packaging archive files." : {
@@ -163,7 +183,12 @@
             "state" : "translated",
             "value" : "应用打包归档文件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリのパッケージングアーカイブファイル。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱 패키징 아카이브 파일." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos de archivo de empaquetado de apps." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers d'archive de packaging d'apps." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Archivdateien für das App-Packaging." } }
       }
     },
     "Apple TV debug symbol files." : {
@@ -197,7 +222,12 @@
             "state" : "translated",
             "value" : "Apple TV 调试符号文件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Apple TV のデバッグシンボルファイル。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Apple TV 디버그 심볼 파일." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos de símbolos de depuración de Apple TV." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers de symboles de débogage Apple TV." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Apple TV-Debug-Symboldateien." } }
       }
     },
     "Apple Watch debug symbol files." : {
@@ -231,7 +261,12 @@
             "state" : "translated",
             "value" : "Apple Watch 调试符号文件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Apple Watch のデバッグシンボルファイル。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Apple Watch 디버그 심볼 파일." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos de símbolos de depuración de Apple Watch." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers de symboles de débogage Apple Watch." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Apple Watch-Debug-Symboldateien." } }
       }
     },
     "Archives" : {
@@ -265,7 +300,12 @@
             "state" : "translated",
             "value" : "归档"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アーカイブ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아카이브" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Archives" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Archive" } }
       }
     },
     "Are you sure you want to clean %@ of Xcode cache? This action cannot be undone." : {
@@ -299,7 +339,12 @@
             "state" : "translated",
             "value" : "確定要清理 %@ 的 Xcode 快取嗎？此操作無法復原。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode キャッシュの %@ をクリーンアップしてもよろしいですか？この操作は取り消せません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 캐시 %1$@을(를) 정리하시겠습니까? 이 작업은 취소할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Seguro que quieres limpiar %1$@ de la caché de Xcode? Esta acción no se puede deshacer." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voulez-vous vraiment nettoyer %1$@ du cache Xcode ? Cette action est irréversible." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Möchtest du wirklich %1$@ des Xcode-Caches bereinigen? Diese Aktion kann nicht rückgängig gemacht werden." } }
       }
     },
     "Are you sure you want to clean the selected %@ files? This action cannot be undone." : {
@@ -333,7 +378,12 @@
             "state" : "translated",
             "value" : "確定要清理所選 %@ 檔案嗎？此操作無法撤銷。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択した %1$@ ファイルをクリーンアップしてもよろしいですか？この操作は取り消せません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택한 %1$@ 파일을 정리하시겠습니까? 이 작업은 취소할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Seguro que quieres limpiar los archivos %1$@ seleccionados? Esta acción no se puede deshacer." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voulez-vous vraiment nettoyer les fichiers %1$@ sélectionnés ? Cette action est irréversible." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Möchtest du wirklich die ausgewählten %1$@-Dateien bereinigen? Diese Aktion kann nicht rückgängig gemacht werden." } }
       }
     },
     "Are you sure you want to delete the selected build artifacts (node_modules, target, etc)? This will free up space but require rebuilding projects." : {
@@ -367,7 +417,12 @@
             "state" : "translated",
             "value" : "确定要删除选定的构建产物（node_modules、target 等）吗？这将释放空间但需要重新构建项目。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択したビルド成果物（node_modules、target など）を削除してもよろしいですか？容量は空きますが、プロジェクトの再ビルドが必要になります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택한 빌드 산출물(node_modules, target 등)을 삭제하시겠습니까? 공간은 확보되지만 프로젝트를 다시 빌드해야 합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Seguro que quieres eliminar los artefactos de compilación seleccionados (node_modules, target, etc.)? Se liberará espacio, pero habrá que recompilar los proyectos." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voulez-vous vraiment supprimer les artefacts de compilation sélectionnés (node_modules, target, etc.) ? Cela libérera de l'espace, mais nécessitera de recompiler les projets." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Möchtest du wirklich die ausgewählten Build-Artefakte (node_modules, target usw.) löschen? Das schafft Speicherplatz, erfordert aber einen Neubau der Projekte." } }
       }
     },
     "Basic Operations" : {
@@ -435,7 +490,12 @@
             "state" : "translated",
             "value" : "浏览器缓存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブラウザキャッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "브라우저 캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Caché del navegador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cache du navigateur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Browser-Cache" } }
       }
     },
     "build" : {
@@ -469,7 +529,12 @@
             "state" : "translated",
             "value" : "构建"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "build" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "build" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "build" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "build" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "build" } }
       }
     },
     "Build artifacts" : {
@@ -503,7 +568,12 @@
             "state" : "translated",
             "value" : "構建產物"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビルド成果物" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빌드 산출물" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Artefactos de compilación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Artefacts de compilation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Build-Artefakte" } }
       }
     },
     "Build directory" : {
@@ -537,7 +607,12 @@
             "state" : "translated",
             "value" : "構建目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビルドディレクトリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빌드 디렉터리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Directorio de compilación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Répertoire de compilation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Build-Verzeichnis" } }
       }
     },
     "Cache" : {
@@ -605,7 +680,12 @@
             "state" : "translated",
             "value" : "快取與構建清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャッシュとビルドのクリーンアップ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "캐시 및 빌드 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza de caché y compilaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage des caches et compilations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cache- und Build-Bereinigung" } }
       }
     },
     "Cancel" : {
@@ -673,7 +753,12 @@
             "state" : "translated",
             "value" : "分類"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カテゴリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카테고리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Categorías" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Catégories" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kategorien" } }
       }
     },
     "Check the total size in the footer and click Clean." : {
@@ -707,7 +792,12 @@
             "state" : "translated",
             "value" : "確認底部欄中的總大小後,點擊「清理」。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フッターで合計サイズを確認し、クリーンをクリックします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하단에서 전체 크기를 확인하고 정리를 클릭하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Comprueba el tamaño total en el pie y haz clic en Limpiar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vérifiez la taille totale dans le pied de page et cliquez sur Nettoyer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prüfe die Gesamtgröße in der Fußzeile und klicke auf „Bereinigen“." } }
       }
     },
     "Clean" : {
@@ -775,7 +865,12 @@
             "state" : "translated",
             "value" : "立即清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "今すぐクリーンアップ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지금 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpiar ahora" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyer maintenant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Jetzt bereinigen" } }
       }
     },
     "Cleanable Categories" : {
@@ -809,7 +904,12 @@
             "state" : "translated",
             "value" : "可清理的類別"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ可能なカテゴリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 가능한 카테고리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Categorías limpiables" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Catégories nettoyables" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereinigbare Kategorien" } }
       }
     },
     "Cleaning..." : {
@@ -843,7 +943,12 @@
             "state" : "translated",
             "value" : "清理中..."
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ中..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpiando..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird bereinigt..." } }
       }
     },
     "Cleanup Complete" : {
@@ -877,7 +982,12 @@
             "state" : "translated",
             "value" : "清理完成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza completada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage terminé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereinigung abgeschlossen" } }
       }
     },
     "Cleanup error: %@" : {
@@ -911,7 +1021,12 @@
             "state" : "translated",
             "value" : "清理錯誤：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップエラー: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 오류: %1$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error de limpieza: %1$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Erreur de nettoyage : %1$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fehler beim Bereinigen: %1$@" } }
       }
     },
     "Cleanup Failed" : {
@@ -945,7 +1060,12 @@
             "state" : "translated",
             "value" : "清理失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップに失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error de limpieza" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du nettoyage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereinigung fehlgeschlagen" } }
       }
     },
     "Cleanup Items" : {
@@ -979,7 +1099,12 @@
             "state" : "translated",
             "value" : "清理項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ項目" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 항목" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elementos de limpieza" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Éléments à nettoyer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zu bereinigende Elemente" } }
       }
     },
     "Cleanup sidebar" : {
@@ -1013,7 +1138,12 @@
             "state" : "translated",
             "value" : "清理側邊欄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップサイドバー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 사이드바" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra lateral de limpieza" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre latérale de nettoyage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Seitenleiste „Bereinigen“" } }
       }
     },
     "Cleanup sidebar: the category list, with a disk usage card above it showing the used and available space of the current disk." : {
@@ -1047,7 +1177,12 @@
             "state" : "translated",
             "value" : "清理側邊欄:分類列表,上方為磁碟用量卡,顯示目前磁碟的已用與可用空間。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップサイドバー: カテゴリリストと、その上に現在のディスクの使用容量・空き容量を示すディスク使用状況カードがあります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 사이드바: 카테고리 목록과 그 위에 현재 디스크의 사용 및 사용 가능 공간을 보여 주는 디스크 사용량 카드가 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra lateral de limpieza: la lista de categorías, con una tarjeta de uso de disco encima que muestra el espacio usado y disponible del disco actual." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre latérale de nettoyage : la liste des catégories, avec une carte d'utilisation du disque au-dessus affichant l'espace utilisé et disponible du disque actuel." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Seitenleiste „Bereinigen“: die Kategorienliste, darüber eine Datenträgerkarte mit belegtem und verfügbarem Speicherplatz des aktuellen Datenträgers." } }
       }
     },
     "Cleanup Strategy" : {
@@ -1081,7 +1216,12 @@
             "state" : "translated",
             "value" : "清理策略"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ戦略" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 전략" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estrategia de limpieza" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Stratégie de nettoyage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereinigungsstrategie" } }
       }
     },
     "Clear Chrome, Safari, Firefox and other browser caches" : {
@@ -1115,7 +1255,12 @@
             "state" : "translated",
             "value" : "清除 Chrome、Safari、Firefox 和其他浏览器缓存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Chrome、Safari、Firefox などのブラウザキャッシュを消去" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Chrome, Safari, Firefox 등 브라우저 캐시 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borra las cachés de Chrome, Safari, Firefox y otros navegadores" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer les caches de Chrome, Safari, Firefox et autres navigateurs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Chrome-, Safari-, Firefox- und andere Browser-Caches löschen" } }
       }
     },
     "Clear system runtime log files" : {
@@ -1149,7 +1294,12 @@
             "state" : "translated",
             "value" : "清除系统运行时日志文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムのランタイムログファイルを消去" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 런타임 로그 파일 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borra archivos de registro de ejecución del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer les fichiers journaux d'exécution du système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "System-Laufzeitprotokolle löschen" } }
       }
     },
     "Clear temporary files generated by applications" : {
@@ -1183,7 +1333,12 @@
             "state" : "translated",
             "value" : "清除应用程序生成的临时文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリケーションが生成した一時ファイルを消去" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "응용 프로그램이 생성한 임시 파일 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borra los archivos temporales generados por las aplicaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer les fichiers temporaires générés par les applications" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Temporäre Dateien von Anwendungen löschen" } }
       }
     },
     "Clear Xcode DerivedData and package manager caches" : {
@@ -1217,7 +1372,12 @@
             "state" : "translated",
             "value" : "清除 Xcode 派生数据和包管理器缓存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode の DerivedData とパッケージマネージャーのキャッシュを消去" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode DerivedData 및 패키지 관리자 캐시 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borra DerivedData de Xcode y las cachés del gestor de paquetes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer les DerivedData de Xcode et les caches du gestionnaire de paquets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Xcode-DerivedData und Caches der Paketmanager löschen" } }
       }
     },
     "Clear Xcode DerivedData, Archives, and package manager caches" : {
@@ -1252,7 +1412,12 @@
             "state" : "translated",
             "value" : "清除 Xcode 派生数据、归档和包管理器缓存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode の DerivedData、Archives、パッケージマネージャーのキャッシュを消去" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode DerivedData, Archives 및 패키지 관리자 캐시 지우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Borra DerivedData, Archives y cachés del gestor de paquetes de Xcode" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Effacer les DerivedData, Archives et caches du gestionnaire de paquets de Xcode" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Xcode-DerivedData, Archive und Caches der Paketmanager löschen" } }
       }
     },
     "Click Start Analysis to view directory usage and structure." : {
@@ -1286,7 +1451,12 @@
             "state" : "translated",
             "value" : "點擊開始分析，查看目錄佔用與結構。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開始分析をクリックしてディレクトリの使用状況と構造を表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "분석 시작을 클릭하여 디렉터리 사용량과 구조를 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Iniciar análisis para ver el uso y la estructura del directorio." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Démarrer l'analyse pour afficher l'utilisation et la structure du répertoire." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf „Analyse starten“, um Verzeichnisnutzung und -struktur anzuzeigen." } }
       }
     },
     "Click Start Scan and wait for the scan to finish; click Stop Scan to cancel at any time." : {
@@ -1320,7 +1490,12 @@
             "state" : "translated",
             "value" : "點擊「開始掃描」並等待掃描完成;隨時可點擊「停止掃描」取消。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャン開始をクリックしてスキャンの完了を待ちます。いつでもスキャン停止をクリックしてキャンセルできます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 시작을 클릭하고 검색이 끝날 때까지 기다리세요. 언제든지 검색 중지를 클릭하여 취소할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Iniciar búsqueda y espera a que termine; haz clic en Detener búsqueda para cancelar en cualquier momento." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Démarrer l'analyse et attendez la fin ; cliquez sur Arrêter l'analyse pour annuler à tout moment." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf „Suche starten“ und warte, bis sie abgeschlossen ist; klicke jederzeit auf „Suche stoppen“, um abzubrechen." } }
       }
     },
     "Click Start Scanning to analyze system caches and clean them." : {
@@ -1354,7 +1529,12 @@
             "state" : "translated",
             "value" : "點擊開始掃描，分析系統快取並可一鍵清理。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャン開始をクリックしてシステムキャッシュを分析し、クリーンアップします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 시작을 클릭하여 시스템 캐시를 분석하고 정리하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Iniciar búsqueda para analizar las cachés del sistema y limpiarlas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Démarrer l'analyse pour analyser les caches système et les nettoyer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf „Suche starten“, um System-Caches zu analysieren und zu bereinigen." } }
       }
     },
     "CocoaPods" : {
@@ -1388,7 +1568,12 @@
             "state" : "translated",
             "value" : "CocoaPods"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CocoaPods" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CocoaPods" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "CocoaPods" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "CocoaPods" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "CocoaPods" } }
       }
     },
     "Confirm Cleanup" : {
@@ -1422,7 +1607,12 @@
             "state" : "translated",
             "value" : "確認清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップの確認" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 확인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirmar limpieza" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Confirmer le nettoyage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereinigung bestätigen" } }
       }
     },
     "Confirm the selected items before cleaning; cleaned items cannot be restored." : {
@@ -1456,7 +1646,12 @@
             "state" : "translated",
             "value" : "清理前請確認勾選的項目;清理後無法還原。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ前に選択項目を確認してください。クリーンアップした項目は復元できません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리하기 전에 선택한 항목을 확인하세요. 정리된 항목은 복원할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirma los elementos seleccionados antes de limpiar; los elementos limpiados no se pueden restaurar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Confirmez les éléments sélectionnés avant le nettoyage ; les éléments nettoyés ne peuvent pas être restaurés." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bestätige die ausgewählten Elemente vor der Bereinigung; bereinigte Elemente können nicht wiederhergestellt werden." } }
       }
     },
     "Contains app archives and dSYMs that cannot be rebuilt" : {
@@ -1490,7 +1685,12 @@
             "state" : "translated",
             "value" : "包含无法重建的 App 归档和 dSYM 调试符号"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再ビルドできないアプリのアーカイブと dSYM を含みます" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다시 빌드할 수 없는 앱 아카이브와 dSYM이 포함되어 있습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Contiene archivos y dSYM de apps que no se pueden reconstruir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Contient des archives d'apps et des dSYM qui ne peuvent pas être reconstruits" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Enthält App-Archive und dSYMs, die nicht neu erstellt werden können" } }
       }
     },
     "Core Capabilities" : {
@@ -1592,7 +1792,12 @@
             "state" : "translated",
             "value" : "刪除檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルを削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datei löschen" } }
       }
     },
     "Derived Data" : {
@@ -1626,7 +1831,12 @@
             "state" : "translated",
             "value" : "派生数据"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Derived Data" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Derived Data" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Derived Data" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Derived Data" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Derived Data" } }
       }
     },
     "Developer Caches" : {
@@ -1660,7 +1870,12 @@
             "state" : "translated",
             "value" : "開發者快取目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開発者キャッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개발자 캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cachés de desarrollador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Caches développeur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entwickler-Caches" } }
       }
     },
     "Developer Tool Cache" : {
@@ -1694,7 +1909,12 @@
             "state" : "translated",
             "value" : "开发者工具缓存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開発者ツールのキャッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개발자 도구 캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Caché de herramientas de desarrollo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cache des outils de développement" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cache für Entwicklerwerkzeuge" } }
       }
     },
     "Directory Analysis" : {
@@ -1728,7 +1948,12 @@
             "state" : "translated",
             "value" : "目录分析"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディレクトリ分析" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디렉터리 분석" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Análisis de directorios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse des répertoires" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verzeichnisanalyse" } }
       }
     },
     "Directory Analysis: scans folder sizes to show how disk space is distributed." : {
@@ -1762,7 +1987,12 @@
             "state" : "translated",
             "value" : "目錄分析:掃描資料夾大小,展示磁碟空間的分佈情況。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディレクトリ分析: フォルダサイズをスキャンし、ディスク容量の配分を表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디렉터리 분석: 폴더 크기를 검색하여 디스크 공간 분포를 보여 줍니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Análisis de directorios: busca tamaños de carpetas para mostrar cómo se distribuye el espacio en disco." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse des répertoires : analyse la taille des dossiers pour montrer la répartition de l'espace disque." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verzeichnisanalyse: scannt Ordnergrößen, um die Verteilung des Speicherplatzes anzuzeigen." } }
       }
     },
     "Directory Share" : {
@@ -1796,7 +2026,12 @@
             "state" : "translated",
             "value" : "目錄佔比"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディレクトリの割合" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디렉터리 비중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Distribución por directorio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Répartition par répertoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verzeichnisanteil" } }
       }
     },
     "Directory Tree" : {
@@ -1830,7 +2065,12 @@
             "state" : "translated",
             "value" : "目錄樹"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディレクトリツリー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디렉터리 트리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Árbol de directorios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arborescence des répertoires" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verzeichnisbaum" } }
       }
     },
     "Disk Cleanup" : {
@@ -1864,7 +2104,12 @@
             "state" : "translated",
             "value" : "磁盘清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスククリーンアップ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza de disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage du disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträgerbereinigung" } }
       }
     },
     "Disk Manager" : {
@@ -1898,7 +2143,12 @@
             "state" : "translated",
             "value" : "磁碟管理器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスクマネージャー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 관리자" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestor de discos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gestionnaire de disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträger-Manager" } }
       }
     },
     "Disk Overview" : {
@@ -1932,7 +2182,12 @@
             "state" : "translated",
             "value" : "磁碟概覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen del disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu du disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträgerübersicht" } }
       }
     },
     "Disk Status at a Glance" : {
@@ -1966,7 +2221,12 @@
             "state" : "translated",
             "value" : "一眼掌握的磁碟狀態"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク状態の概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 상태 한눈에 보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estado del disco de un vistazo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "État du disque en un coup d'œil" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenträgerstatus auf einen Blick" } }
       }
     },
     "Empty files in the trash" : {
@@ -2000,7 +2260,12 @@
             "state" : "translated",
             "value" : "废纸篓中的空文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ゴミ箱内のファイルを空にする" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "휴지통 파일 비우기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vaciar archivos de la papelera" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vider les fichiers de la corbeille" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien im Papierkorb leeren" } }
       }
     },
     "Figure 1: Interface layout" : {
@@ -2068,7 +2333,12 @@
             "state" : "translated",
             "value" : "按大小排序找出佔地方的檔案，便於清理。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大きなファイルをサイズ順に並べて見つけ、簡単にクリーンアップします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "큰 파일을 크기순으로 찾아 쉽게 정리하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Encuentra archivos grandes ordenados por tamaño para limpiarlos fácilmente." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Trouvez les fichiers volumineux triés par taille pour un nettoyage facile." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Finde große Dateien nach Größe sortiert für eine einfache Bereinigung." } }
       }
     },
     "Finder Locate" : {
@@ -2102,7 +2372,12 @@
             "state" : "translated",
             "value" : "Finder 定位"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder で表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder에서 위치 표시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar en Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher dans le Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Finder anzeigen" } }
       }
     },
     "Footer" : {
@@ -2136,7 +2411,12 @@
             "state" : "translated",
             "value" : "底部欄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フッター" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하단" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pie de página" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pied de page" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fußzeile" } }
       }
     },
     "Footer: shows the total size of the selected items and the clean action." : {
@@ -2170,7 +2450,12 @@
             "state" : "translated",
             "value" : "底部欄:顯示已勾選項的總大小與清理操作。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フッター: 選択した項目の合計サイズとクリーンアップ操作を表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하단: 선택한 항목의 전체 크기와 정리 작업을 표시합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pie de página: muestra el tamaño total de los elementos seleccionados y la acción de limpieza." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pied de page : affiche la taille totale des éléments sélectionnés et l'action de nettoyage." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fußzeile: zeigt die Gesamtgröße der ausgewählten Elemente und die Bereinigungsaktion." } }
       }
     },
     "Generic" : {
@@ -2204,7 +2489,12 @@
             "state" : "translated",
             "value" : "通用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "その他" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Genérico" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Générique" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Allgemein" } }
       }
     },
     "Interface" : {
@@ -2272,7 +2562,12 @@
             "state" : "translated",
             "value" : "构建过程产生的中间文件与索引，可安全删除。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビルドプロセスの中間ファイルとインデックス。安全に削除できます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빌드 과정의 중간 파일과 인덱스로, 삭제해도 안전합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos intermedios e índices del proceso de compilación; es seguro eliminarlos." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers intermédiaires et index du processus de compilation ; leur suppression est sans risque." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zwischendateien und Indizes aus dem Buildprozess; können bedenkenlos gelöscht werden." } }
       }
     },
     "iOS Device Support" : {
@@ -2306,7 +2601,12 @@
             "state" : "translated",
             "value" : "iOS 设备支持"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "iOS デバイスサポート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "iOS 기기 지원" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Soporte de dispositivos iOS" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prise en charge des appareils iOS" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "iOS-Geräteunterstützung" } }
       }
     },
     "iOS Simulator" : {
@@ -2340,7 +2640,12 @@
             "state" : "translated",
             "value" : "iOS 模拟器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "iOS シミュレータ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "iOS 시뮬레이터" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Simulador de iOS" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Simulateur iOS" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "iOS-Simulator" } }
       }
     },
     "items" : {
@@ -2408,7 +2713,12 @@
             "state" : "translated",
             "value" : "大檔案排序"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大容量ファイルランキング" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대용량 파일 순위" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Clasificación de archivos grandes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Classement des fichiers volumineux" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rangliste großer Dateien" } }
       }
     },
     "Large File Scan" : {
@@ -2442,7 +2752,12 @@
             "state" : "translated",
             "value" : "大檔案掃描"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大容量ファイルスキャン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대용량 파일 검색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Búsqueda de archivos grandes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse des fichiers volumineux" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suche nach großen Dateien" } }
       }
     },
     "Large Files" : {
@@ -2476,7 +2791,12 @@
             "state" : "translated",
             "value" : "大文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大容量ファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대용량 파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos grandes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers volumineux" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Große Dateien" } }
       }
     },
     "Large Files: finds the largest files on the disk and sorts them by size." : {
@@ -2510,7 +2830,12 @@
             "state" : "translated",
             "value" : "大檔案:找出磁碟上最大的檔案並按大小排序。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大容量ファイル: ディスク上で最も大きなファイルを見つけ、サイズ順に並べます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대용량 파일: 디스크에서 가장 큰 파일을 찾아 크기순으로 정렬합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos grandes: encuentra los archivos más grandes del disco y los ordena por tamaño." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers volumineux : trouve les plus gros fichiers du disque et les trie par taille." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Große Dateien: findet die größten Dateien auf dem Datenträger und sortiert sie nach Größe." } }
       }
     },
     "Locate any scan result in Finder with one click." : {
@@ -2544,7 +2869,12 @@
             "state" : "translated",
             "value" : "對任意掃描結果一鍵在 Finder 中定位。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ワンクリックで任意のスキャン結果を Finder で表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "한 번의 클릭으로 스캔 결과를 Finder에서 위치 표시합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Localiza cualquier resultado de búsqueda en el Finder con un clic." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Localisez n'importe quel résultat d'analyse dans le Finder en un clic." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Jedes Suchergebnis mit einem Klick im Finder anzeigen." } }
       }
     },
     "Logs" : {
@@ -2612,7 +2942,12 @@
             "state" : "translated",
             "value" : "Macintosh HD"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Macintosh HD" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Macintosh HD" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Macintosh HD" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Macintosh HD" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Macintosh HD" } }
       }
     },
     "Main area" : {
@@ -2646,7 +2981,12 @@
             "state" : "translated",
             "value" : "主區域"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メイン領域" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 영역" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Área principal" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Zone principale" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hauptbereich" } }
       }
     },
     "Main area: shows the scan control, the scan progress, and the results list of the selected category." : {
@@ -2680,7 +3020,12 @@
             "state" : "translated",
             "value" : "主區域:顯示所選分類的掃描控制、掃描進度與結果列表。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メイン領域: スキャン操作、スキャンの進行状況、選択したカテゴリの結果リストを表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 영역: 검색 제어, 검색 진행 상황, 선택한 카테고리의 결과 목록을 표시합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Área principal: muestra el control de búsqueda, el progreso y la lista de resultados de la categoría seleccionada." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Zone principale : affiche le contrôle d'analyse, la progression et la liste des résultats de la catégorie sélectionnée." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hauptbereich: zeigt die Suchsteuerung, den Suchfortschritt und die Ergebnisliste der ausgewählten Kategorie." } }
       }
     },
     "Manage disk space and volumes." : {
@@ -2714,7 +3059,12 @@
             "state" : "translated",
             "value" : "管理磁碟空間與卷宗。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク容量とボリュームを管理します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 공간과 볼륨을 관리합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestiona el espacio en disco y los volúmenes." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gérez l'espace disque et les volumes." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verwalte Speicherplatz und Volumes." } }
       }
     },
     "Medium" : {
@@ -2748,7 +3098,12 @@
             "state" : "translated",
             "value" : "中"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "보통" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Medio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Moyen" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mittel" } }
       }
     },
     "No cleanable cache files found" : {
@@ -2782,7 +3137,12 @@
             "state" : "translated",
             "value" : "沒有發現可清理的快取檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ可能なキャッシュファイルが見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 가능한 캐시 파일을 찾을 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontraron archivos de caché que limpiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "No se encontraron archivos de caché limpiables" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aucun fichier de cache nettoyable trouvé" } }
       }
     },
     "No Cleanable Projects Found" : {
@@ -2816,7 +3176,12 @@
             "state" : "translated",
             "value" : "未發現可清理的專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ可能なプロジェクトが見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 가능한 프로젝트를 찾을 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontraron proyectos que limpiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun projet nettoyable trouvé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine bereinigbaren Projekte gefunden" } }
       }
     },
     "No Directory Data" : {
@@ -2850,7 +3215,12 @@
             "state" : "translated",
             "value" : "暫無目錄資料"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディレクトリデータなし" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디렉터리 데이터 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin datos de directorio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune donnée de répertoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Verzeichnisdaten" } }
       }
     },
     "No Large Files Found" : {
@@ -2884,7 +3254,12 @@
             "state" : "translated",
             "value" : "暫無大檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大容量ファイルが見つかりません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대용량 파일을 찾을 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontraron archivos grandes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun fichier volumineux trouvé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine großen Dateien gefunden" } }
       }
     },
     "Node.js" : {
@@ -2918,7 +3293,12 @@
             "state" : "translated",
             "value" : "Node.js"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Node.js" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Node.js" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Node.js" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Node.js" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Node.js" } }
       }
     },
     "Notes" : {
@@ -3020,7 +3400,12 @@
             "state" : "translated",
             "value" : "旧的模拟器日志与调试记录。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "古いシミュレータのログとデバッグ記録。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "오래된 시뮬레이터 로그와 디버그 기록." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registros antiguos de simulación y registros de depuración." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Anciens journaux de simulateur et enregistrements de débogage." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alte Simulator-Protokolle und Debug-Aufzeichnungen." } }
       }
     },
     "Old Simulators" : {
@@ -3054,7 +3439,12 @@
             "state" : "translated",
             "value" : "舊模擬器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "古いシミュレータ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "오래된 시뮬레이터" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Simuladores antiguos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Anciens simulateurs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alte Simulatoren" } }
       }
     },
     "Open System Settings" : {
@@ -3156,7 +3546,12 @@
             "state" : "translated",
             "value" : "项目清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトのクリーンアップ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza de proyectos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage des projets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektbereinigung" } }
       }
     },
     "Project Cleanup: removes build products and cached dependencies in development projects." : {
@@ -3190,7 +3585,12 @@
             "state" : "translated",
             "value" : "專案清理:移除開發專案中的建置產物與快取的依賴。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトのクリーンアップ: 開発プロジェクトのビルド生成物とキャッシュされた依存関係を削除します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 정리: 개발 프로젝트의 빌드 산출물과 캐시된 종속성을 제거합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza de proyectos: elimina productos de compilación y dependencias en caché en proyectos de desarrollo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage des projets : supprime les produits de compilation et les dépendances en cache dans les projets de développement." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektbereinigung: entfernt Build-Produkte und zwischengespeicherte Abhängigkeiten in Entwicklungsprojekten." } }
       }
     },
     "Python" : {
@@ -3224,7 +3624,12 @@
             "state" : "translated",
             "value" : "Python"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Python" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Python" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Python" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Python" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Python" } }
       }
     },
     "Ready to Scan" : {
@@ -3258,7 +3663,12 @@
             "state" : "translated",
             "value" : "準備就緒"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャンの準備完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 준비 완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Listo para buscar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prêt à analyser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereit zum Scannen" } }
       }
     },
     "Rescan" : {
@@ -3360,7 +3770,12 @@
             "state" : "translated",
             "value" : "查看結果列表,勾選需要清理的項目。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "結果リストを確認し、クリーンアップする項目にチェックを入れます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "결과 목록을 검토하고 정리할 항목을 선택하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa la lista de resultados y marca los elementos que quieras limpiar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Passez en revue la liste des résultats et cochez les éléments à nettoyer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prüfe die Ergebnisliste und markiere die zu bereinigenden Elemente." } }
       }
     },
     "Risky" : {
@@ -3394,7 +3809,12 @@
             "state" : "translated",
             "value" : "危险"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "危険" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "위험" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Riesgoso" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Risqué" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Riskant" } }
       }
     },
     "Rust" : {
@@ -3428,7 +3848,12 @@
             "state" : "translated",
             "value" : "Rust"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Rust" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Rust" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rust" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rust" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rust" } }
       }
     },
     "Safe" : {
@@ -3496,7 +3921,12 @@
             "state" : "translated",
             "value" : "安全清理 Xcode DerivedData、模擬器、歸檔等構建產物。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode の DerivedData、シミュレータ、アーカイブ、ビルド成果物を安全にクリーンアップします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode DerivedData, 시뮬레이터, 아카이브 및 빌드 산출물을 안전하게 정리합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpia de forma segura DerivedData de Xcode, simuladores, archivos y artefactos de compilación." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyez en toute sécurité les DerivedData, simulateurs, archives et artefacts de compilation de Xcode." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereinige Xcode-DerivedData, Simulatoren, Archive und Build-Artefakte sicher." } }
       }
     },
     "Scan DerivedData, build, CocoaPods caches and other cleanable items." : {
@@ -3530,7 +3960,12 @@
             "state" : "translated",
             "value" : "掃描專案裡的 DerivedData、build、CocoaPods 快取等可刪項目。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "DerivedData、build、CocoaPods キャッシュなどのクリーンアップ可能な項目をスキャンします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "DerivedData, build, CocoaPods 캐시 및 기타 정리 가능한 항목을 검색합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Busca DerivedData, build, cachés de CocoaPods y otros elementos que se pueden limpiar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analysez DerivedData, build, les caches CocoaPods et d'autres éléments nettoyables." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Scannt DerivedData, build, CocoaPods-Caches und andere bereinigbare Elemente." } }
       }
     },
     "Scan directory: User Home" : {
@@ -3564,7 +3999,12 @@
             "state" : "translated",
             "value" : "掃描目錄：使用者主目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャンディレクトリ: ユーザーホーム" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 디렉터리: 사용자 홈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Directorio de búsqueda: carpeta de inicio del usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Répertoire d'analyse : dossier personnel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suchverzeichnis: Benutzerordner" } }
       }
     },
     "Scan scope: Code, Projects, Developer directories" : {
@@ -3598,7 +4038,12 @@
             "state" : "translated",
             "value" : "掃描範圍：Code、Projects、Developer 等目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャン範囲: コード、プロジェクト、開発者ディレクトリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 범위: 코드, 프로젝트, 개발자 디렉터리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ámbito de búsqueda: directorios de código, proyectos y desarrollador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Portée de l'analyse : répertoires de code, projets et développeur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suchbereich: Code-, Projekt- und Entwicklerverzeichnisse" } }
       }
     },
     "Scan scope: User Home" : {
@@ -3632,7 +4077,12 @@
             "state" : "translated",
             "value" : "掃描範圍：使用者主目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャン範囲: ユーザーホーム" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 범위: 사용자 홈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ámbito de búsqueda: carpeta de inicio del usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Portée de l'analyse : dossier personnel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suchbereich: Benutzerordner" } }
       }
     },
     "Scan scope: Xcode-related cache directories" : {
@@ -3666,7 +4116,12 @@
             "state" : "translated",
             "value" : "掃描範圍：Xcode 相關快取目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャン範囲: Xcode 関連のキャッシュディレクトリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 범위: Xcode 관련 캐시 디렉터리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ámbito de búsqueda: directorios de caché relacionados con Xcode" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Portée de l'analyse : répertoires de cache liés à Xcode" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suchbereich: Xcode-bezogene Cache-Verzeichnisse" } }
       }
     },
     "Scanned: Code, Projects, Developer directories" : {
@@ -3700,7 +4155,12 @@
             "state" : "translated",
             "value" : "已掃描：Code、Projects、Developer 等目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャン完了: コード、プロジェクト、開発者ディレクトリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 완료: 코드, 프로젝트, 개발자 디렉터리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Analizado: directorios de código, proyectos y desarrollador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analysé : répertoires de code, projets et développeur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gescannt: Code-, Projekt- und Entwicklerverzeichnisse" } }
       }
     },
     "Scanning Large Files" : {
@@ -3734,7 +4194,12 @@
             "state" : "translated",
             "value" : "正在掃描大檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大容量ファイルをスキャン中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대용량 파일 검색 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando archivos grandes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse des fichiers volumineux" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Große Dateien werden gescannt" } }
       }
     },
     "Scanning Projects" : {
@@ -3768,7 +4233,12 @@
             "state" : "translated",
             "value" : "正在掃描專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトをスキャン中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 검색 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando proyectos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse des projets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekte werden gescannt" } }
       }
     },
     "Scanning System Caches" : {
@@ -3802,7 +4272,12 @@
             "state" : "translated",
             "value" : "正在掃描系統快取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムキャッシュをスキャン中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 캐시 검색 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando cachés del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse des caches système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "System-Caches werden gescannt" } }
       }
     },
     "Scanning Xcode Caches" : {
@@ -3836,7 +4311,12 @@
             "state" : "translated",
             "value" : "正在掃描 Xcode 快取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode キャッシュをスキャン中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 캐시 검색 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscando cachés de Xcode" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Analyse des caches Xcode" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Xcode-Caches werden gescannt" } }
       }
     },
     "See disk usage clearly, find large files, and clean caches and build artifacts to reclaim space." : {
@@ -3870,7 +4350,12 @@
             "state" : "translated",
             "value" : "看清磁碟佔用、揪出大檔案、一鍵清理快取與構建產物，把空間找回來。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク使用状況を明確に把握し、大容量ファイルを見つけ、キャッシュやビルド成果物をクリーンアップして容量を確保します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 사용량을 명확히 파악하고, 대용량 파일을 찾고, 캐시와 빌드 산출물을 정리하여 공간을 확보합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ve el uso del disco con claridad, encuentra archivos grandes y limpia cachés y artefactos de compilación para recuperar espacio." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Visualisez clairement l'utilisation du disque, trouvez les fichiers volumineux et nettoyez les caches et artefacts de compilation pour récupérer de l'espace." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Behalte die Datenträgernutzung im Blick, finde große Dateien und bereinige Caches und Build-Artefakte, um Speicherplatz zurückzugewinnen." } }
       }
     },
     "Select a category in the cleanup sidebar, such as Large Files or System Cleanup." : {
@@ -3904,7 +4389,12 @@
             "state" : "translated",
             "value" : "在清理側邊欄中選擇一個分類,例如「大檔案」或「系統清理」。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップサイドバーで、大容量ファイルやシステムクリーンアップなどのカテゴリを選択します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 사이드바에서 대용량 파일 또는 시스템 정리 같은 카테고리를 선택하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona una categoría en la barra lateral de limpieza, como Archivos grandes o Limpieza del sistema." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionnez une catégorie dans la barre latérale de nettoyage, comme Fichiers volumineux ou Nettoyage du système." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle in der Seitenleiste „Bereinigen“ eine Kategorie wie „Große Dateien“ oder „Systembereinigung“." } }
       }
     },
     "Selected for Cleanup" : {
@@ -3938,7 +4428,12 @@
             "state" : "translated",
             "value" : "已選擇清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリーンアップ対象" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 대상" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionado para limpiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionné pour le nettoyage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zum Bereinigen ausgewählt" } }
       }
     },
     "Selected:" : {
@@ -3972,7 +4467,12 @@
             "state" : "translated",
             "value" : "已選擇："
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択中:" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택됨:" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionado:" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionné :" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausgewählt:" } }
       }
     },
     "Simulator Caches" : {
@@ -4006,7 +4506,12 @@
             "state" : "translated",
             "value" : "模拟器缓存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "シミュレータキャッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시뮬레이터 캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cachés de simuladores" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Caches des simulateurs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Simulator-Caches" } }
       }
     },
     "Simulator runtime cache." : {
@@ -4040,7 +4545,12 @@
             "state" : "translated",
             "value" : "模拟器运行时缓存。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "シミュレータのランタイムキャッシュ。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시뮬레이터 런타임 캐시." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Caché de ejecución de simuladores." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cache d'exécution des simulateurs." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Laufzeit-Cache der Simulatoren." } }
       }
     },
     "Start Analysis" : {
@@ -4074,7 +4584,12 @@
             "state" : "translated",
             "value" : "開始分析"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "分析を開始" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "분석 시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar análisis" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrer l'analyse" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Analyse starten" } }
       }
     },
     "Start Scanning" : {
@@ -4108,7 +4623,12 @@
             "state" : "translated",
             "value" : "開始掃描"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャンを開始" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar búsqueda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrer l'analyse" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suche starten" } }
       }
     },
     "Starting scan..." : {
@@ -4142,7 +4662,12 @@
             "state" : "translated",
             "value" : "正在开始扫描..."
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャンを開始中..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 시작 중..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciando búsqueda..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrage de l'analyse..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suche wird gestartet..." } }
       }
     },
     "Stop Analysis" : {
@@ -4176,7 +4701,12 @@
             "state" : "translated",
             "value" : "停止分析"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "分析を停止" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "분석 중지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detener análisis" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêter l'analyse" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Analyse stoppen" } }
       }
     },
     "Stop Scanning" : {
@@ -4210,7 +4740,12 @@
             "state" : "translated",
             "value" : "停止掃描"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スキャンを停止" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 중지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detener búsqueda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêter l'analyse" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suche stoppen" } }
       }
     },
     "Successfully freed %@ space." : {
@@ -4244,7 +4779,12 @@
             "state" : "translated",
             "value" : "成功釋放 %@ 空間。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%@ の空き容量を確保しました。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$@의 공간을 확보했습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se liberaron %1$@ de espacio." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ d'espace libérés avec succès." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ Speicherplatz erfolgreich freigegeben." } }
       }
     },
     "Swift/Xcode" : {
@@ -4278,7 +4818,12 @@
             "state" : "translated",
             "value" : "Swift/Xcode"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Swift/Xcode" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Swift/Xcode" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Swift/Xcode" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Swift/Xcode" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Swift/Xcode" } }
       }
     },
     "Symbol files generated when debugging connected devices." : {
@@ -4312,7 +4857,12 @@
             "state" : "translated",
             "value" : "连接设备调试时生成的符号文件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "接続デバイスのデバッグ時に生成されるシンボルファイル。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "연결된 기기를 디버깅할 때 생성되는 심볼 파일." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos de símbolos generados al depurar dispositivos conectados." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers de symboles générés lors du débogage d'appareils connectés." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Symboldateien, die beim Debuggen verbundener Geräte erzeugt werden." } }
       }
     },
     "System and Xcode caches can be rebuilt automatically, but files that are currently in use should not be deleted." : {
@@ -4346,7 +4896,12 @@
             "state" : "translated",
             "value" : "系統與 Xcode 快取可自動重建,但正在使用的檔案不應刪除。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムと Xcode のキャッシュは自動的に再構築できますが、現在使用中のファイルは削除しないでください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 및 Xcode 캐시는 자동으로 다시 생성할 수 있지만 현재 사용 중인 파일은 삭제하지 마세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Las cachés del sistema y de Xcode se pueden reconstruir automáticamente, pero no deben eliminarse los archivos que se están usando." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les caches système et Xcode peuvent être reconstruits automatiquement, mais les fichiers en cours d'utilisation ne doivent pas être supprimés." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "System- und Xcode-Caches können automatisch neu erstellt werden, aber derzeit verwendete Dateien sollten nicht gelöscht werden." } }
       }
     },
     "System Caches" : {
@@ -4380,7 +4935,12 @@
             "state" : "translated",
             "value" : "系統快取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムキャッシュ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cachés del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Caches système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "System-Caches" } }
       }
     },
     "System Cleanup" : {
@@ -4414,7 +4974,12 @@
             "state" : "translated",
             "value" : "系统清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムクリーンアップ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage du système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systembereinigung" } }
       }
     },
     "System Cleanup: finds system and application caches that can be safely rebuilt." : {
@@ -4448,7 +5013,12 @@
             "state" : "translated",
             "value" : "系統清理:查找可安全重建的系統與應用快取。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムクリーンアップ: 安全に再構築できるシステムとアプリケーションのキャッシュを見つけます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 정리: 안전하게 다시 생성할 수 있는 시스템 및 앱 캐시를 찾습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza del sistema: encuentra cachés del sistema y de aplicaciones que se pueden reconstruir de forma segura." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage du système : trouve les caches système et d'application qui peuvent être reconstruits sans risque." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systembereinigung: findet System- und Anwendungs-Caches, die sicher neu erstellt werden können." } }
       }
     },
     "System Logs" : {
@@ -4482,7 +5052,12 @@
             "state" : "translated",
             "value" : "系统日志"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムログ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 로그" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registros del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Journaux système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systemprotokolle" } }
       }
     },
     "Temporary files" : {
@@ -4516,7 +5091,12 @@
             "state" : "translated",
             "value" : "暫存檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一時ファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "임시 파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos temporales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers temporaires" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Temporäre Dateien" } }
       }
     },
     "This manual covers the interface and basic operations of the Disk Manager: viewing disk usage, scanning for large files and caches, and cleaning them." : {
@@ -4550,7 +5130,12 @@
             "state" : "translated",
             "value" : "本手冊介紹磁碟管理器的介面與基本操作:查看磁碟使用情況、掃描大檔案與快取並予以清理。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルではディスクマネージャーのインターフェースと基本操作（ディスク使用状況の表示、大容量ファイルとキャッシュのスキャン、クリーンアップ）を説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 설명서에서는 디스크 관리자의 인터페이스와 기본 작업(디스크 사용량 보기, 대용량 파일 및 캐시 검색, 정리)을 설명합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas del Gestor de discos: ver el uso del disco, buscar archivos grandes y cachés, y limpiarlos." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du Gestionnaire de disque : afficher l'utilisation du disque, rechercher les fichiers volumineux et les caches, et les nettoyer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Datenträger-Managers: Datenträgernutzung anzeigen, nach großen Dateien und Caches suchen und sie bereinigen." } }
       }
     },
     "Total:" : {
@@ -4584,7 +5169,12 @@
             "state" : "translated",
             "value" : "總計："
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "合計:" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "합계:" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Total:" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Total :" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gesamt:" } }
       }
     },
     "Trash" : {
@@ -4618,7 +5208,12 @@
             "state" : "translated",
             "value" : "Trash"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ゴミ箱" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "휴지통" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Papelera" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Corbeille" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Papierkorb" } }
       }
     },
     "tvOS Device Support" : {
@@ -4652,7 +5247,12 @@
             "state" : "translated",
             "value" : "tvOS 设备支持"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "tvOS デバイスサポート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "tvOS 기기 지원" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Soporte de dispositivos tvOS" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prise en charge des appareils tvOS" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "tvOS-Geräteunterstützung" } }
       }
     },
     "Usage Overview" : {
@@ -4686,7 +5286,12 @@
             "state" : "translated",
             "value" : "用量概覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使用状況の概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용량 개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen de uso" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu de l'utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nutzungsübersicht" } }
       }
     },
     "User Home" : {
@@ -4720,7 +5325,12 @@
             "state" : "translated",
             "value" : "使用者主目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーホーム" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용자 홈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Carpeta de inicio del usuario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dossier personnel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benutzerordner" } }
       }
     },
     "User Manual" : {
@@ -4788,7 +5398,12 @@
             "state" : "translated",
             "value" : "以可互動的樹狀視圖查看各資料夾的佔用占比。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インタラクティブなツリービューでフォルダの使用内訳を表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화형 트리 보기로 폴더 사용량 분석을 확인합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Consulta el desglose del uso de carpetas con una vista de árbol interactiva." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Consultez la répartition de l'utilisation des dossiers avec une vue arborescente interactive." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeige die Ordnernutzung mit einer interaktiven Baumansicht an." } }
       }
     },
     "View total capacity, used and available space at a glance." : {
@@ -4822,7 +5437,12 @@
             "state" : "translated",
             "value" : "一眼查看總容量、已用與可用，掌握空間消耗趨勢。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "合計容量、使用済み容量、空き容量をひと目で確認できます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "전체 용량, 사용 중 및 사용 가능한 공간을 한눈에 확인합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Consulta la capacidad total y el espacio usado y disponible de un vistazo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Consultez la capacité totale, l'espace utilisé et disponible en un coup d'œil." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gesamtkapazität sowie belegten und verfügbaren Speicher auf einen Blick." } }
       }
     },
     "watchOS Device Support" : {
@@ -4856,7 +5476,12 @@
             "state" : "translated",
             "value" : "watchOS 设备支持"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "watchOS デバイスサポート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "watchOS 기기 지원" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Soporte de dispositivos watchOS" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prise en charge des appareils watchOS" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "watchOS-Geräteunterstützung" } }
       }
     },
     "Xcode Cleanup" : {
@@ -4890,7 +5515,12 @@
             "state" : "translated",
             "value" : "Xcode 清理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode クリーンアップ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza de Xcode" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage de Xcode" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Xcode-Bereinigung" } }
       }
     },
     "Xcode cleanup may require Full Disk Access; grant it in System Settings if prompted." : {
@@ -4924,7 +5554,12 @@
             "state" : "translated",
             "value" : "Xcode 清理可能需要完全磁碟存取權限;如遇提示,請在系統設定中授權。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode のクリーンアップにはフルディスクアクセスが必要な場合があります。求められたらシステム設定で許可してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 정리에는 전체 디스크 접근 권한이 필요할 수 있습니다. 요청되면 시스템 설정에서 허용하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La limpieza de Xcode puede requerir acceso completo al disco; concédelo en Ajustes del Sistema si se solicita." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le nettoyage de Xcode peut nécessiter l'accès complet au disque ; accordez-le dans Réglages Système si demandé." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Xcode-Bereinigung kann Vollzugriff auf den Datenträger erfordern; erteile ihn in den Systemeinstellungen, wenn dazu aufgefordert." } }
       }
     },
     "Xcode cleanup requires Full Disk Access. Please grant permission in System Settings." : {
@@ -4958,7 +5593,12 @@
             "state" : "translated",
             "value" : "Xcode 清理需要「完整磁碟存取權限」。請在系統設定中授予權限。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode のクリーンアップにはフルディスクアクセスが必要です。システム設定で許可してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 정리에는 전체 디스크 접근 권한이 필요합니다. 시스템 설정에서 허용하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La limpieza de Xcode requiere acceso completo al disco. Concédelo en Ajustes del Sistema." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le nettoyage de Xcode nécessite l'accès complet au disque. Accordez l'autorisation dans Réglages Système." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Xcode-Bereinigung erfordert Vollzugriff auf den Datenträger. Bitte erteile die Berechtigung in den Systemeinstellungen." } }
       }
     },
     "Xcode Cleanup: clears build caches, archives, and simulator files generated by Xcode." : {
@@ -4992,7 +5632,12 @@
             "state" : "translated",
             "value" : "Xcode 清理:清除 Xcode 產生的建置快取、歸檔與模擬器檔案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode クリーンアップ: Xcode が生成したビルドキャッシュ、アーカイブ、シミュレータファイルを消去します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 정리: Xcode가 생성한 빌드 캐시, 아카이브, 시뮬레이터 파일을 지웁니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpieza de Xcode: borra cachés de compilación, archivos y archivos de simuladores generados por Xcode." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage de Xcode : efface les caches de compilation, les archives et les fichiers de simulateurs générés par Xcode." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Xcode-Bereinigung: löscht Build-Caches, Archive und von Xcode erzeugte Simulatordateien." } }
       }
     },
     "Xcode DerivedData" : {
@@ -5026,7 +5671,12 @@
             "state" : "translated",
             "value" : "Xcode DerivedData"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode DerivedData" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode DerivedData" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "DerivedData de Xcode" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "DerivedData de Xcode" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Xcode-DerivedData" } }
       }
     },
     "Xcode environment is clean!" : {
@@ -5060,7 +5710,12 @@
             "state" : "translated",
             "value" : "Xcode 環境很乾淨！"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 環境はクリーンです！" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Xcode 환경이 깨끗합니다!" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¡El entorno de Xcode está limpio!" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'environnement Xcode est propre !" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Xcode-Umgebung ist sauber!" } }
       }
     },
     "You can scan the user home directory to find large files." : {
@@ -5094,7 +5749,12 @@
             "state" : "translated",
             "value" : "你可以掃描使用者主目錄，找到佔用空間較大的檔案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーホームディレクトリをスキャンして大容量ファイルを見つけることができます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용자 홈 디렉터리를 검색하여 대용량 파일을 찾을 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Puedes buscar en la carpeta de inicio del usuario para encontrar archivos grandes." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vous pouvez analyser le dossier personnel pour trouver des fichiers volumineux." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Du kannst den Benutzerordner durchsuchen, um große Dateien zu finden." } }
       }
     }
   },

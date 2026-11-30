@@ -66,11 +66,72 @@
             "state" : "translated",
             "value" : "%lld × %lld · %lld 個圖層"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld × %2$lld · %3$lld レイヤー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld × %2$lld · %3$lld개 레이어"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld × %2$lld · %3$lld capas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld × %2$lld · %3$lld calques"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld × %2$lld · %3$lld Ebenen"
+          }
         }
       }
     },
     "1024 × 1024" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1024 × 1024"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1024 × 1024"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1024 × 1024"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1024 × 1024"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1024 × 1024"
+          }
+        }
+      }
     },
     "Add and edit shapes: rectangle, circle, capsule, triangle, line, symbol, and text." : {
       "localizations" : {
@@ -102,6 +163,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新增與修改形狀:矩形、圓形、膠囊、三角形、線條、符號與文字。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図形の追加と編集: 長方形、円、カプセル、三角形、線、シンボル、テキスト。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도형 추가 및 편집: 사각형, 원, 캡슐, 삼각형, 선, 심볼, 텍스트."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade y edita formas: rectángulo, círculo, cápsula, triángulo, línea, símbolo y texto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez et modifiez des formes : rectangle, cercle, capsule, triangle, ligne, symbole et texte."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formen hinzufügen und bearbeiten: Rechteck, Kreis, Kapsel, Dreieck, Linie, Symbol und Text."
           }
         }
       }
@@ -137,6 +228,36 @@
             "state" : "translated",
             "value" : "調整圖層:填充(純色或漸層)、描邊、陰影、模糊、透明度與旋轉。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイヤーの調整: 塗り（単色またはグラデーション）、線、影、ぼかし、不透明度、回転。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레이어 조정: 채우기(단색 또는 그라데이션), 선, 그림자, 흐림, 불투명도, 회전."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajusta capas: relleno (sólido o degradado), trazo, sombra, desenfoque, opacidad y rotación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réglez les calques : remplissage (uni ou dégradé), contour, ombre, flou, opacité et rotation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ebenen anpassen: Füllung (einfarbig oder Verlauf), Kontur, Schatten, Unschärfe, Deckkraft und Drehung."
+          }
         }
       }
     },
@@ -171,11 +292,72 @@
             "state" : "translated",
             "value" : "AI 可執行的操作"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI 操作"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI 작업"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Operaciones de IA"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opérations IA"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "KI-Vorgänge"
+          }
         }
       }
     },
     "APP ICON" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリアイコン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 아이콘"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ICONO DE APP"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ICÔNE D'APP"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP-SYMBOL"
+          }
+        }
+      }
     },
     "App Icon Designer" : {
       "localizations" : {
@@ -207,6 +389,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "App 圖示設計器"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリアイコンデザイナー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 아이콘 디자이너"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseñador de iconos de app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concepteur d'icônes d'app"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Symbol-Designer"
           }
         }
       }
@@ -242,6 +454,36 @@
             "state" : "translated",
             "value" : "应用图标设计器"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppIconDesigner"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppIconDesigner"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppIconDesigner"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppIconDesigner"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AppIconDesigner"
+          }
         }
       }
     },
@@ -276,6 +518,36 @@
             "state" : "translated",
             "value" : "讓 Agent 建立一個圖示文件"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントにアイコン文書の作成を依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트에게 아이콘 문서 생성을 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide al agente que cree un documento de icono."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'agent de créer un document d'icône."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte den Agenten, ein Symboldokument zu erstellen."
+          }
         }
       }
     },
@@ -309,6 +581,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "讓 Agent 建立或載入一個圖示文件"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントにアイコン文書の作成または読み込みを依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트에게 아이콘 문서를 생성하거나 불러오도록 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide al agente que cree o cargue un documento de icono."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'agent de créer ou de charger un document d'icône."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte den Agenten, ein Symboldokument zu erstellen oder zu laden."
           }
         }
       }
@@ -378,6 +680,36 @@
             "state" : "translated",
             "value" : "藍色漸層,加一個咖啡杯符號"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コーヒーカップ付きの青いグラデーション"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커피잔이 있는 파란색 그라데이션"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Degradado azul con una taza de café"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dégradé bleu avec une tasse de café"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blauer Verlauf mit einer Kaffeetasse"
+          }
         }
       }
     },
@@ -411,6 +743,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "適合編碼和系統工具的括號圖案。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コーディングやシステムツール向けのブラケットモチーフ。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "코딩 및 시스템 도구를 위한 브래킷 모티프."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motivo de corchetes para herramientas de código y del sistema."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motif à accolades pour les outils de code et système."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klammer-Motiv für Coding- und Systemwerkzeuge."
           }
         }
       }
@@ -446,6 +808,36 @@
             "state" : "translated",
             "value" : "畫布不是正方形。App 圖示最適合使用正方形畫布。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンバスが正方形ではありません。アプリアイコンは正方形のキャンバスが最適です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "캔버스가 정사각형이 아닙니다. 앱 아이콘은 정사각형 캔버스에서 가장 잘 보입니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El lienzo no es cuadrado. Los iconos de app se ven mejor en un lienzo cuadrado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le canevas n'est pas carré. Les icônes d'app sont optimales sur un canevas carré."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Arbeitsfläche ist nicht quadratisch. App-Symbole wirken auf einer quadratischen Arbeitsfläche am besten."
+          }
         }
       }
     },
@@ -479,6 +871,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "鮮明漸層上的置中 SF Symbol。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "鮮やかなグラデーション上の中央配置の SF シンボル。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선명한 그라데이션 위에 중앙 정렬된 SF 심볼."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Símbolo SF centrado sobre un degradado vivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbole SF centré sur un dégradé éclatant."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zentriertes SF-Symbol auf lebendigem Verlauf."
           }
         }
       }
@@ -514,6 +936,36 @@
             "state" : "translated",
             "value" : "檢查圖示並提出改進建議。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコンを確認し、改善点を提案します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘을 검토하고 개선 사항을 제안합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa el icono y sugiere mejoras."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérifiez l'icône et suggérez des améliorations."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfe das Symbol und schlage Verbesserungen vor."
+          }
         }
       }
     },
@@ -547,6 +999,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "選擇 Xcode 圖示匯出位置"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode アイコンの書き出し先を選択"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 아이콘 내보내기 위치 선택"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elegir la ubicación de exportación del icono de Xcode"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir l'emplacement d'exportation de l'icône Xcode"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportort für Xcode-Symbol wählen"
           }
         }
       }
@@ -582,6 +1064,36 @@
             "state" : "translated",
             "value" : "點按 + 新增圖示檔案,或從列表中選擇已有檔案。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+ をクリックして新しいアイコン文書を作成するか、リストから既存のものを選択してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+를 클릭하여 새 아이콘 문서를 만들거나 목록에서 기존 문서를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en + para crear un documento de icono nuevo o selecciona uno existente de la lista."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur + pour créer un document d'icône ou sélectionnez-en un existant dans la liste."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf +, um ein neues Symboldokument zu erstellen, oder wähle ein vorhandenes aus der Liste."
+          }
         }
       }
     },
@@ -615,6 +1127,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新增圖示並套用內建風格。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコンを作成し、組み込みスタイルを適用します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘을 만들고 기본 제공 스타일을 적용합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea iconos y aplica estilos integrados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez des icônes et appliquez des styles intégrés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle Symbole und wende integrierte Stile an."
           }
         }
       }
@@ -651,6 +1193,36 @@
             "state" : "translated",
             "value" : "創建圖標"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコンの作成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘 만들기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear un icono"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer une icône"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Symbol erstellen"
+          }
         }
       }
     },
@@ -686,6 +1258,36 @@
             "state" : "translated",
             "value" : "目前儲存作用域"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在の保存領域"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 저장 범위"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ámbito de almacenamiento actual"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portée de stockage actuelle"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktueller Speicherbereich"
+          }
         }
       }
     },
@@ -719,6 +1321,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "設計應用程式圖示並匯出多種尺寸。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリアイコンをデザインし、複数のサイズで書き出します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 아이콘을 디자인하고 여러 크기로 내보냅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseña iconos de app y expórtalos en varios tamaños."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concevez des icônes d'app et exportez-les en plusieurs tailles."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entwirf App-Symbole und exportiere sie in mehreren Größen."
           }
         }
       }
@@ -754,6 +1386,36 @@
             "state" : "translated",
             "value" : "開發者工具"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開発者ツール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개발자 도구"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herramienta de desarrollo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outil de développement"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entwicklerwerkzeug"
+          }
         }
       }
     },
@@ -788,6 +1450,36 @@
             "state" : "translated",
             "value" : "檔案沒有圖層。匯出結果只會包含背景。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文書にレイヤーがありません。書き出しには背景のみが含まれます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "문서에 레이어가 없습니다. 내보내기에는 배경만 포함됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El documento no tiene capas. La exportación solo contendrá el fondo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le document n'a aucun calque. L'exportation ne contiendra que l'arrière-plan."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Dokument hat keine Ebenen. Der Export enthält nur den Hintergrund."
+          }
         }
       }
     },
@@ -821,6 +1513,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯出適用於 macOS 15 及更新版本的 AppIcon.icon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 15 以降用の AppIcon.icon を書き出します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS 15 이상용 AppIcon.icon을 내보냅니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporta un AppIcon.icon para macOS 15 y posteriores"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportez un AppIcon.icon pour macOS 15 et versions ultérieures"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportiere ein AppIcon.icon für macOS 15 und neuer"
           }
         }
       }
@@ -891,6 +1613,36 @@
             "state" : "translated",
             "value" : "導出完成的資源。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完成したアセットを書き出します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완성된 애셋을 내보냅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporta el recurso terminado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportez l'élément terminé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportiere das fertige Asset."
+          }
         }
       }
     },
@@ -924,6 +1676,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯出 Xcode 圖示"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode アイコンを書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode 아이콘 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportar icono de Xcode"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporter l'icône Xcode"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xcode-Symbol exportieren"
           }
         }
       }
@@ -993,6 +1775,36 @@
             "state" : "translated",
             "value" : "圖 2 在對話中描述需求"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図 2: 会話でアイコンを説明する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그림 2: 대화에서 아이콘 설명하기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 2: Describe el icono en la conversación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figure 2 : Décrivez l'icône dans la conversation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbildung 2: Beschreibe das Symbol im Gespräch"
+          }
         }
       }
     },
@@ -1028,6 +1840,36 @@
             "state" : "translated",
             "value" : "圖 3 檔案分組"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図 3: 文書のグループ化"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그림 3: 문서 그룹화"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 3: Agrupación de documentos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figure 3 : Regroupement des documents"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbildung 3: Gruppierung der Dokumente"
+          }
         }
       }
     },
@@ -1061,6 +1903,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "玻璃面板"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ガラスタイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "유리 타일"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baldosa de cristal"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuile de verre"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glasfliese"
           }
         }
       }
@@ -1096,6 +1968,36 @@
             "state" : "translated",
             "value" : "漸層符號"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "グラデーションシンボル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그라데이션 심볼"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Símbolo degradado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbole dégradé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlaufsymbol"
+          }
         }
       }
     },
@@ -1130,11 +2032,72 @@
             "state" : "translated",
             "value" : "高對比圓環與發光字形。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "高コントラストのリングと発光するグリフ。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고대비 링과 발광 글리프."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anillo de alto contraste y glifo luminoso."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anneau à fort contraste et glyphe lumineux."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontrastreicher Ring und leuchtende Glyphe."
+          }
         }
       }
     },
     "ICON" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ICONO"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ICÔNE"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SYMBOL"
+          }
+        }
+      }
     },
     "Icon document is not exportable. %@" : {
       "localizations" : {
@@ -1166,6 +2129,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "圖示檔案無法匯出。%@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコン文書を書き出せません。%@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘 문서를 내보낼 수 없습니다. %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El documento de icono no se puede exportar. %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le document d'icône n'est pas exportable. %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Symboldokument kann nicht exportiert werden. %@"
           }
         }
       }
@@ -1200,6 +2193,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "圖示文件"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコン文書"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘 문서"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documentos de iconos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documents d'icônes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symboldokumente"
           }
         }
       }
@@ -1236,6 +2259,36 @@
             "state" : "translated",
             "value" : "圖標文檔存儲在當前項目中。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコン文書は現在のプロジェクトとともに保存されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘 문서는 현재 프로젝트와 함께 저장됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los documentos de iconos se guardan con el proyecto actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les documents d'icônes sont stockés avec le projet actuel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symboldokumente werden mit dem aktuellen Projekt gespeichert."
+          }
         }
       }
     },
@@ -1271,6 +2324,36 @@
             "state" : "translated",
             "value" : "App 內"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ内"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 내"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En la app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans l'app"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der App"
+          }
         }
       }
     },
@@ -1304,6 +2387,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "專案內"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクト内"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 내"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En el proyecto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans le projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Projekt"
           }
         }
       }
@@ -1373,6 +2486,36 @@
             "state" : "translated",
             "value" : "圖層"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイヤー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레이어"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calque"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ebene"
+          }
         }
       }
     },
@@ -1406,6 +2549,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "圖層沒有有效可見尺寸。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイヤーに有効な表示サイズがありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레이어에 유효한 표시 크기가 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La capa no tiene un tamaño visible útil."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le calque n'a pas de taille visible utile."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Ebene hat keine sinnvolle sichtbare Größe."
           }
         }
       }
@@ -1441,6 +2614,36 @@
             "state" : "translated",
             "value" : "圖層幾乎完全透明。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイヤーがほぼ透明です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레이어가 거의 투명합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La capa es casi transparente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le calque est presque transparent."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Ebene ist nahezu transparent."
+          }
         }
       }
     },
@@ -1475,6 +2678,36 @@
             "state" : "translated",
             "value" : "圖層縮放非常小。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイヤーの拡大率が極端に小さいです。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레이어 배율이 지나치게 작습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La escala de la capa es extremadamente pequeña."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'échelle du calque est extrêmement petite."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Ebenenskalierung ist extrem klein."
+          }
         }
       }
     },
@@ -1508,6 +2741,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "適合工具類 App 的分層半透明面板。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ユーティリティ向けのレイヤー付き半透明タイル。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "유틸리티용 레이어드 반투명 타일."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baldosa translúcida por capas para utilidades."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuile translucide multicouche pour utilitaires."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrschichtige transluzente Kachel für Dienstprogramme."
           }
         }
       }
@@ -1544,6 +2807,36 @@
             "state" : "translated",
             "value" : "圖層矢量"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レイヤー化されたベクター"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레이어드 벡터"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vectores por capas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vecteurs multicouches"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrschichtige Vektoren"
+          }
         }
       }
     },
@@ -1577,6 +2870,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "规范检查"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リント"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "린트"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lint"
           }
         }
       }
@@ -1612,6 +2935,36 @@
             "state" : "translated",
             "value" : "極簡單色"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミニマルモノ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미니멀 모노"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mono minimal"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mono minimal"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimal Mono"
+          }
         }
       }
     },
@@ -1645,6 +2998,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "霓虹圓環"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ネオンリング"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "네온 링"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anillo neón"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anneau néon"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neonring"
           }
         }
       }
@@ -1680,6 +3063,36 @@
             "state" : "translated",
             "value" : "新增圖示文件"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規アイコン文書"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 아이콘 문서"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuevo documento de icono"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveau document d'icône"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Symboldokument"
+          }
         }
       }
     },
@@ -1713,6 +3126,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新圖示預設尺寸為 1024 × 1024。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいアイコンはデフォルトで 1024 × 1024 です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 아이콘은 기본적으로 1024 × 1024입니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los iconos nuevos son de 1024 × 1024 por defecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les nouvelles icônes sont en 1024 × 1024 par défaut."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Symbole sind standardmäßig 1024 × 1024."
           }
         }
       }
@@ -1749,6 +3192,36 @@
             "state" : "translated",
             "value" : "未選擇圖示文件"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコン文書が選択されていません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이콘 문서가 선택되지 않음"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ningún documento de icono seleccionado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun document d'icône sélectionné"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Symboldokument ausgewählt"
+          }
         }
       }
     },
@@ -1783,6 +3256,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚無圖示文件。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アイコン文書はまだありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아직 아이콘 문서가 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay documentos de iconos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore de documents d'icônes."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Symboldokumente."
           }
         }
       }
@@ -1852,6 +3355,36 @@
             "state" : "translated",
             "value" : "開啟專案以啟用專案內儲存空間。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトローカルストレージを有効にするにはプロジェクトを開いてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 로컬 저장소를 사용하려면 프로젝트를 여세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre un proyecto para habilitar el almacenamiento local del proyecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez un projet pour activer le stockage local du projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne ein Projekt, um den projektspezifischen Speicher zu aktivieren."
+          }
         }
       }
     },
@@ -1885,6 +3418,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟側邊欄中的「應用程式圖示設計器」標籤。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのアプリアイコンデザイナータブを開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 앱 아이콘 디자이너 탭을 엽니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la pestaña Diseñador de iconos de app en la barra lateral."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet Concepteur d'icônes d'app dans la barre latérale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Tab „App-Symbol-Designer“ in der Seitenleiste."
           }
         }
       }
@@ -1988,6 +3551,36 @@
             "state" : "translated",
             "value" : "預覽區:顯示目前圖示的效果、尺寸與圖層數量。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビュー: 現在のアイコンをサイズとレイヤー数とともに表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리보기: 현재 아이콘을 크기 및 레이어 수와 함께 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vista previa: muestra el icono actual con su tamaño y número de capas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu : affiche l'icône actuelle avec sa taille et son nombre de calques."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschau: zeigt das aktuelle Symbol mit Größe und Ebenenanzahl."
+          }
         }
       }
     },
@@ -2056,6 +3649,36 @@
             "state" : "translated",
             "value" : "專案檔案:保存在目前的專案中,僅該專案可用。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクト文書: 現在のプロジェクトとともに保存され、そのプロジェクトでのみ利用できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 문서: 현재 프로젝트와 함께 저장되며 해당 프로젝트에서만 사용할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documentos del proyecto: se guardan con el proyecto actual y solo están disponibles para él."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documents de projet : stockés avec le projet actuel et disponibles uniquement pour celui-ci."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektdokumente: werden mit dem aktuellen Projekt gespeichert und sind nur für dieses verfügbar."
+          }
         }
       }
     },
@@ -2091,6 +3714,36 @@
             "state" : "translated",
             "value" : "幫我設計一個應用圖示"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリアイコンをデザインして"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 아이콘을 디자인해 줘"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseña un icono de app para mí"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conçois une icône d'app pour moi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entwirf ein App-Symbol für mich"
+          }
         }
       }
     },
@@ -2124,6 +3777,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "適合專業 App 的克制單色標記。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロ向けアプリのための落ち着いたモノクロマーク。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로 앱을 위한 차분한 모노크롬 마크."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marca monocromática discreta para apps profesionales."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marque monochrome discrète pour apps pro."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurückhaltendes monochromes Zeichen für Profi-Apps."
           }
         }
       }
@@ -2160,6 +3843,36 @@
             "state" : "translated",
             "value" : "在對話中調整顏色、形狀、圖層和構圖。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話の中で色、形状、レイヤー、構図を調整します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화에서 색상, 도형, 레이어, 구성을 다듬습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refina colores, formas, capas y composición en la conversación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affinez les couleurs, les formes, les calques et la composition dans la conversation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfeinere Farben, Formen, Ebenen und Komposition im Gespräch."
+          }
         }
       }
     },
@@ -2195,6 +3908,36 @@
             "state" : "translated",
             "value" : "檢查並迭代生成的圖標。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "生成されたアイコンを確認し、反復改善します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "생성된 아이콘을 검토하고 반복 개선합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa e itera sobre el icono generado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passez en revue et itérez sur l'icône générée."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfe das erzeugte Symbol und iteriere daran."
+          }
         }
       }
     },
@@ -2229,6 +3972,36 @@
             "state" : "translated",
             "value" : "右鍵點按列表中的檔案可將其刪除。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リスト内の文書を右クリックして削除します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "목록에서 문서를 마우스 오른쪽 버튼으로 클릭하여 삭제합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic derecho en un documento de la lista para eliminarlo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez avec le bouton droit sur un document de la liste pour le supprimer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke mit der rechten Maustaste auf ein Dokument in der Liste, um es zu löschen."
+          }
         }
       }
     },
@@ -2262,6 +4035,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請從左側選擇一個圖示文件，或讓 Agent 建立一個圖示文件。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左側からアイコン文書を選択するか、エージェントに作成を依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽에서 아이콘 문서를 선택하거나 에이전트에게 생성을 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona un documento de icono a la izquierda o pide al agente que cree uno."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez un document d'icône à gauche ou demandez à l'agent d'en créer un."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle links ein Symboldokument aus oder bitte den Agenten, eines zu erstellen."
           }
         }
       }
@@ -2298,6 +4101,36 @@
             "state" : "translated",
             "value" : "全域"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공유"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partagé"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geteilt"
+          }
         }
       }
     },
@@ -2332,6 +4165,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "全域檔案:保存在應用程式中,所有專案均可使用。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共有文書: アプリ内に保存され、すべてのプロジェクトで利用できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "공유 문서: 앱에 저장되며 모든 프로젝트에서 사용할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documentos compartidos: se guardan en la app y están disponibles en todos los proyectos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documents partagés : stockés dans l'app et disponibles dans tous les projets."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geteilte Dokumente: in der App gespeichert und in jedem Projekt verfügbar."
           }
         }
       }
@@ -2402,6 +4265,36 @@
             "state" : "translated",
             "value" : "側邊欄:圖示檔案列表,分為專案檔案與全域檔案兩組。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバー: アイコン文書のリストで、プロジェクト文書と共有文書にグループ化されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바: 아이콘 문서 목록으로, 프로젝트 문서와 공유 문서로 그룹화됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra lateral: la lista de documentos de iconos, agrupada en documentos del proyecto y documentos compartidos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre latérale : la liste des documents d'icônes, regroupée en documents de projet et documents partagés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste: die Liste der Symboldokumente, gruppiert in Projektdokumente und geteilte Dokumente."
+          }
         }
       }
     },
@@ -2470,6 +4363,36 @@
             "state" : "translated",
             "value" : "符號"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シンボル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "심볼"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Símbolo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbole"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbol"
+          }
         }
       }
     },
@@ -2503,6 +4426,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "符號圖層的符號名稱為空。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シンボルレイヤーのシンボル名が空です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "심볼 레이어의 심볼 이름이 비어 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La capa de símbolo tiene un nombre vacío."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le calque de symbole a un nom vide."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Symbol-Ebene hat einen leeren Symbolnamen."
           }
         }
       }
@@ -2538,6 +4491,36 @@
             "state" : "translated",
             "value" : "符號尺寸對 App 圖示來說太小。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリアイコンとしてはシンボルサイズが非常に小さいです。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 아이콘에 비해 심볼 크기가 매우 작습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El tamaño del símbolo es muy pequeño para iconos de app."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La taille du symbole est très petite pour des icônes d'app."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Symbolgröße ist für App-Symbole sehr klein."
+          }
         }
       }
     },
@@ -2571,6 +4554,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "文字圖層在小尺寸圖示中可能難以辨認。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "小さいアイコンサイズではテキストレイヤーが読めない可能性があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작은 아이콘 크기에서는 텍스트 레이어를 읽기 어려울 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La capa de texto puede ser ilegible en tamaños de icono pequeños."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le calque de texte peut être illisible aux petites tailles d'icône."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Textebene ist bei kleinen Symbolgrößen möglicherweise unlesbar."
           }
         }
       }
@@ -2606,6 +4619,36 @@
             "state" : "translated",
             "value" : "文字尺寸對 App 圖示來說太小。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリアイコンとしてはテキストサイズが非常に小さいです。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 아이콘에 비해 텍스트 크기가 매우 작습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El tamaño del texto es muy pequeño para iconos de app."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La taille du texte est très petite pour des icônes d'app."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Textgröße ist für App-Symbole sehr klein."
+          }
         }
       }
     },
@@ -2640,6 +4683,36 @@
             "state" : "translated",
             "value" : "最近一次匯出的位置顯示在預覽下方。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "最新の書き出し先がプレビューの下に表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가장 최근 내보내기 위치가 미리보기 아래에 표시됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La ubicación de exportación más reciente se muestra debajo de la vista previa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le dernier emplacement d'exportation s'affiche sous l'aperçu."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der letzte Exportort wird unter der Vorschau angezeigt."
+          }
         }
       }
     },
@@ -2673,6 +4746,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本手冊介紹應用程式圖示設計器的介面與基本操作,包括建立、編輯與匯出應用程式圖示。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルではアプリアイコンデザイナーのインターフェースと基本操作（アプリアイコンの作成、編集、書き出し）を説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 설명서에서는 앱 아이콘 디자이너의 인터페이스와 기본 작업(앱 아이콘 생성, 편집, 내보내기)을 설명합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Diseñador de iconos de app: crear, editar y exportar iconos de app."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du Concepteur d'icônes d'app : créer, modifier et exporter des icônes d'app."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des App-Symbol-Designers: App-Symbole erstellen, bearbeiten und exportieren."
           }
         }
       }
@@ -2743,6 +4846,36 @@
             "state" : "translated",
             "value" : "工具列:提供「匯出 SVG」與「匯出 Xcode 圖示」按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバー: SVG 書き出しと Xcode アイコン書き出しのボタンを提供します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 막대: SVG 내보내기 및 Xcode 아이콘 내보내기 버튼을 제공합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de herramientas: proporciona los botones Exportar SVG y Exportar icono de Xcode."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'outils : fournit les boutons Exporter SVG et Exporter l'icône Xcode."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbolleiste: bietet die Schaltflächen SVG exportieren und Xcode-Symbol exportieren."
+          }
         }
       }
     },
@@ -2776,6 +4909,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未命名圖示"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "名称未設定のアイコン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제목 없는 아이콘"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icono sin título"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icône sans titre"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbenanntes Symbol"
           }
         }
       }
@@ -2844,6 +5007,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預覽無誤後,點按「匯出 SVG」或「匯出 Xcode 圖示」,並選擇儲存位置。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビューが正しければ、SVG 書き出しまたは Xcode アイコン書き出しをクリックし、保存先を選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리보기가 올바르면 SVG 내보내기 또는 Xcode 아이콘 내보내기를 클릭하고 저장 위치를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuando la vista previa sea correcta, haz clic en Exportar SVG o Exportar icono de Xcode y elige dónde guardar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lorsque l'aperçu est correct, cliquez sur Exporter SVG ou Exporter l'icône Xcode et choisissez où enregistrer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn die Vorschau stimmt, klicke auf SVG exportieren oder Xcode-Symbol exportieren und wähle den Speicherort."
           }
         }
       }

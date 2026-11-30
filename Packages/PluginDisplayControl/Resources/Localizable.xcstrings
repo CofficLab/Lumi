@@ -72,7 +72,12 @@
             "state" : "translated",
             "value" : "亮度"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "明るさ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "밝기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Brillo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Luminosité" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Helligkeit" } }
       }
     },
     "Brightness, Volume & Contrast" : {
@@ -106,7 +111,12 @@
             "state" : "translated",
             "value" : "亮度、音量與對比度"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "明るさ、音量、コントラスト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "밝기, 음량 및 대비" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Brillo, volumen y contraste" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Luminosité, volume et contraste" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Helligkeit, Lautstärke und Kontrast" } }
       }
     },
     "Built-in" : {
@@ -140,7 +150,12 @@
             "state" : "translated",
             "value" : "內建"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "内蔵" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "내장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Integrada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Intégré" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Integriert" } }
       }
     },
     "Click Restore in the Restore Defaults card to reset all displays." : {
@@ -174,7 +189,12 @@
             "state" : "translated",
             "value" : "在還原預設卡中點擊「還原」,將所有顯示器還原為預設設定。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デフォルトに戻すカードの復元をクリックして、すべてのディスプレイをリセットします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본값 복원 카드에서 복원을 클릭하여 모든 디스플레이를 재설정하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Restaurar en la tarjeta Restaurar valores predeterminados para restablecer todas las pantallas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Restaurer dans la carte Rétablir les réglages par défaut pour réinitialiser tous les écrans." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke in der Karte „Standardwerte wiederherstellen“ auf „Wiederherstellen“, um alle Bildschirme zurückzusetzen." } }
       }
     },
     "Connect an external display or check your display connections." : {
@@ -208,7 +228,12 @@
             "state" : "translated",
             "value" : "請連接外接顯示器或檢查顯示器連線。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "外付けディスプレイを接続するか、ディスプレイの接続を確認してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "외부 디스플레이를 연결하거나 디스플레이 연결을 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conecta una pantalla externa o comprueba las conexiones de las pantallas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Connectez un écran externe ou vérifiez les connexions des écrans." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schließe einen externen Bildschirm an oder prüfe die Bildschirmverbindungen." } }
       }
     },
     "Contrast" : {
@@ -242,7 +267,12 @@
             "state" : "translated",
             "value" : "對比度"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コントラスト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대비" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Contraste" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Contraste" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kontrast" } }
       }
     },
     "Control brightness, volume, and contrast for external displays via DDC/CI." : {
@@ -276,7 +306,12 @@
             "state" : "translated",
             "value" : "透過 DDC/CI 控制外接顯示器的亮度、音量與對比度。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "DDC/CI 経由で外付けディスプレイの明るさ、音量、コントラストを制御します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "DDC/CI를 통해 외부 디스플레이의 밝기, 음량, 대비를 제어합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Controla el brillo, el volumen y el contraste de pantallas externas mediante DDC/CI." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Contrôlez la luminosité, le volume et le contraste des écrans externes via DDC/CI." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Steuere Helligkeit, Lautstärke und Kontrast externer Bildschirme über DDC/CI." } }
       }
     },
     "Display card" : {
@@ -310,7 +345,12 @@
             "state" : "translated",
             "value" : "顯示器卡"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスプレイカード" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스플레이 카드" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta de pantalla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte d'écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirmkarte" } }
       }
     },
     "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%." : {
@@ -344,7 +384,12 @@
             "state" : "translated",
             "value" : "顯示器卡:每台顯示器一張卡片,含顯示器名稱、內建或外接徽標,以及範圍 0 到 100% 的「亮度」「音量」「對比度」滑桿。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスプレイカード: ディスプレイごとに 1 枚のカードで、ディスプレイ名、内蔵/外付けのバッジ、0～100% の明るさ・音量・コントラストのスライダーがあります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스플레이 카드: 디스플레이마다 하나의 카드에 디스플레이 이름, 내장 또는 외부 배지, 0~100% 범위의 밝기, 음량, 대비 슬라이더가 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta de pantalla: una tarjeta por pantalla, con el nombre, una insignia de integrada o externa, y controles deslizantes de Brillo, Volumen y Contraste de 0 a 100 %." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte d'écran : une carte par écran, avec le nom de l'écran, un badge intégré ou externe, et des curseurs Luminosité, Volume et Contraste de 0 à 100 %." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirmkarte: eine Karte pro Bildschirm mit Bildschirmname, einem Abzeichen „Integriert“ oder „Extern“ sowie Reglern für Helligkeit, Lautstärke und Kontrast von 0 bis 100 %." } }
       }
     },
     "Display Control" : {
@@ -378,7 +423,12 @@
             "state" : "translated",
             "value" : "顯示器控制"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスプレイ制御" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스플레이 제어" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Control de pantallas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Contrôle des écrans" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirmsteuerung" } }
       }
     },
     "Displays" : {
@@ -412,7 +462,12 @@
             "state" : "translated",
             "value" : "顯示器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスプレイ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스플레이" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pantallas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Écrans" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirme" } }
       }
     },
     "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%." : {
@@ -446,7 +501,12 @@
             "state" : "translated",
             "value" : "拖動「亮度」「音量」或「對比度」滑桿,在 0 到 100% 之間調節數值。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "明るさ、音量、コントラストのスライダーをドラッグして、値を 0～100% で調整します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "밝기, 음량 또는 대비 슬라이더를 드래그하여 값을 0~100%로 조정하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Arrastra el control de Brillo, Volumen o Contraste para ajustar el valor de 0 a 100 %." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Faites glisser le curseur Luminosité, Volume ou Contraste pour régler la valeur de 0 à 100 %." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ziehe den Regler für Helligkeit, Lautstärke oder Kontrast, um den Wert zwischen 0 und 100 % einzustellen." } }
       }
     },
     "External" : {
@@ -480,7 +540,12 @@
             "state" : "translated",
             "value" : "外接"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "外付け" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "외부" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Externa" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Externe" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Extern" } }
       }
     },
     "Figure 1: Interface layout" : {
@@ -548,7 +613,12 @@
             "state" : "translated",
             "value" : "頭部卡"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヘッダーカード" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "헤더 카드" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta de encabezado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte d'en-tête" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kopfkarte" } }
       }
     },
     "Header card: shows the plugin name and a short description." : {
@@ -582,7 +652,12 @@
             "state" : "translated",
             "value" : "頭部卡:顯示外掛名稱與簡要說明。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヘッダーカード: プラグイン名と簡単な説明を表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "헤더 카드: 플러그인 이름과 짧은 설명을 표시합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta de encabezado: muestra el nombre del complemento y una breve descripción." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte d'en-tête : affiche le nom de l'extension et une brève description." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kopfkarte: zeigt den Plugin-Namen und eine kurze Beschreibung." } }
       }
     },
     "If no displays are detected, check the display connections and reopen the tab." : {
@@ -616,7 +691,12 @@
             "state" : "translated",
             "value" : "若未偵測到顯示器,請檢查顯示器連線後重新開啟該標籤頁。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスプレイが検出されない場合は、ディスプレイの接続を確認してタブを開き直してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스플레이가 감지되지 않으면 디스플레이 연결을 확인하고 탭을 다시 여세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Si no se detectan pantallas, comprueba las conexiones y vuelve a abrir la pestaña." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Si aucun écran n'est détecté, vérifiez les connexions et rouvrez l'onglet." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wenn keine Bildschirme erkannt werden, prüfe die Verbindungen und öffne den Tab erneut." } }
       }
     },
     "Interface" : {
@@ -684,7 +764,12 @@
             "state" : "translated",
             "value" : "未偵測到顯示器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスプレイが検出されません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스플레이가 감지되지 않음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se detectaron pantallas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun écran détecté" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Bildschirme erkannt" } }
       }
     },
     "Notes" : {
@@ -820,7 +905,12 @@
             "state" : "translated",
             "value" : "恢復預設值"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デフォルトに戻す" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본값 복원" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restaurar valores predeterminados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rétablir les réglages par défaut" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Standardwerte wiederherstellen" } }
       }
     },
     "Restore Defaults card" : {
@@ -854,7 +944,12 @@
             "state" : "translated",
             "value" : "還原預設卡"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デフォルトに戻すカード" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본값 복원 카드" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta Restaurar valores predeterminados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte Rétablir les réglages par défaut" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Karte „Standardwerte wiederherstellen“" } }
       }
     },
     "Restore Defaults card: the Restore button resets every display to its default settings." : {
@@ -888,7 +983,12 @@
             "state" : "translated",
             "value" : "還原預設卡:點擊「還原」按鈕可將所有顯示器重置為預設設定。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デフォルトに戻すカード: 復元ボタンですべてのディスプレイをデフォルト設定にリセットします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본값 복원 카드: 복원 버튼을 누르면 모든 디스플레이가 기본 설정으로 초기화됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta Restaurar valores predeterminados: el botón Restaurar restablece cada pantalla a su configuración predeterminada." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte Rétablir les réglages par défaut : le bouton Restaurer réinitialise chaque écran à ses réglages par défaut." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Karte „Standardwerte wiederherstellen“: Die Schaltfläche „Wiederherstellen“ setzt jeden Bildschirm auf seine Standardwerte zurück." } }
       }
     },
     "Select the display card you want to adjust; each connected display has its own card." : {
@@ -922,7 +1022,12 @@
             "state" : "translated",
             "value" : "選擇要調節的顯示器卡;每台已連接的顯示器都有各自的卡片。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "調整したいディスプレイカードを選択します。接続されているディスプレイごとにカードがあります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "조정할 디스플레이 카드를 선택하세요. 연결된 디스플레이마다 자체 카드가 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona la tarjeta de la pantalla que quieras ajustar; cada pantalla conectada tiene su propia tarjeta." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionnez la carte d'écran à ajuster ; chaque écran connecté a sa propre carte." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle die Bildschirmkarte, die du anpassen möchtest; jeder angeschlossene Bildschirm hat eine eigene Karte." } }
       }
     },
     "Support for external displays depends on the display model; unavailable controls are shown dimmed." : {
@@ -956,7 +1061,12 @@
             "state" : "translated",
             "value" : "外接顯示器的支援情況取決於顯示器型號;不可用的控制項會以置灰顯示。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "外付けディスプレイのサポートはディスプレイのモデルによって異なります。利用できないコントロールは淡色で表示されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "외부 디스플레이 지원은 디스플레이 모델에 따라 다릅니다. 사용할 수 없는 컨트롤은 흐리게 표시됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La compatibilidad con pantallas externas depende del modelo; los controles no disponibles aparecen atenuados." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La prise en charge des écrans externes dépend du modèle ; les contrôles indisponibles sont grisés." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Unterstützung externer Bildschirme hängt vom Modell ab; nicht verfügbare Steuerelemente werden abgeblendet angezeigt." } }
       }
     },
     "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display." : {
@@ -990,7 +1100,12 @@
             "state" : "translated",
             "value" : "本手冊介紹顯示器控制的介面與基本操作:為每台已連接的顯示器調節亮度、音量與對比度。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルではディスプレイ制御のインターフェースと基本操作（接続された各ディスプレイの明るさ、音量、コントラストの調整）を説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 설명서에서는 디스플레이 제어의 인터페이스와 기본 작업(연결된 각 디스플레이의 밝기, 음량, 대비 조정)을 설명합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas del Control de pantallas: ajustar el brillo, el volumen y el contraste de cada pantalla conectada." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du Contrôle des écrans : régler la luminosité, le volume et le contraste de chaque écran connecté." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge der Bildschirmsteuerung: Helligkeit, Lautstärke und Kontrast für jeden angeschlossenen Bildschirm anpassen." } }
       }
     },
     "User Manual" : {
@@ -1058,7 +1173,12 @@
             "state" : "translated",
             "value" : "音量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "音量" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "음량" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Volumen" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Volume" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lautstärke" } }
       }
     }
   },

@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "項目概覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクト概要" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 개요" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resumen del proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu du projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektübersicht" } }
       }
     },
     "ProjectOverview" : {
@@ -66,7 +71,12 @@
             "state" : "translated",
             "value" : "项目概览"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ProjectOverview" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "ProjectOverview" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "ProjectOverview" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "ProjectOverview" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "ProjectOverview" } }
       }
     },
     "Prompt.Suggestion.Overview" : {
@@ -100,7 +110,12 @@
             "state" : "translated",
             "value" : "瞭解當前項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトの概要を取得" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 개요 가져오기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Obtener un resumen del proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Obtenir un aperçu du projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektübersicht abrufen" } }
       }
     }
   },

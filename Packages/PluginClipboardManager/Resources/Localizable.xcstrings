@@ -1,11 +1,40 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {
-
-    },
+    "" : {},
     "%lld items" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個の項目"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "항목 %lld개"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld elementos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld éléments"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Elemente"
+          }
+        }
+      }
     },
     "100" : {
       "localizations" : {
@@ -34,6 +63,36 @@
           }
         },
         "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100"
+          }
+        },
+        "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "100"
@@ -72,6 +131,36 @@
             "state" : "translated",
             "value" : "500"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "500"
+          }
         }
       }
     },
@@ -102,6 +191,36 @@
           }
         },
         "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1000"
+          }
+        },
+        "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "1000"
@@ -139,6 +258,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "所有資料儲存在本地 SwiftData 資料庫中，不會上傳到任何伺服器。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "すべてのデータはローカルの SwiftData データベースに保存され、どのサーバーにもアップロードされません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 데이터는 로컬 SwiftData 데이터베이스에 저장되며 어떤 서버에도 업로드되지 않습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos los datos se guardan localmente en la base de datos SwiftData y no se suben a ningún servidor."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les données sont stockées localement dans la base de données SwiftData et ne sont jamais téléversées vers un serveur."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Daten werden lokal in der SwiftData-Datenbank gespeichert und nicht auf einen Server hochgeladen."
           }
         }
       }
@@ -276,6 +425,36 @@
             "state" : "translated",
             "value" : "清除所有歷史"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴をすべて消去"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 기록 지우기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar todo el historial"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Effacer tout l'historique"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesamten Verlauf löschen"
+          }
         }
       }
     },
@@ -309,6 +488,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「清除所有歷史」:刪除全部已保存的記錄。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴をすべて消去: 保存されたすべての記録を削除します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 기록 지우기: 저장된 모든 기록을 제거합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Borrar todo el historial: elimina todos los registros guardados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Effacer tout l'historique : supprime tous les enregistrements stockés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesamten Verlauf löschen: entfernt alle gespeicherten Einträge."
           }
         }
       }
@@ -378,6 +587,36 @@
             "state" : "translated",
             "value" : "點擊「刪除」移除單條記錄,或使用工具列的「清除歷史」清空全部記錄。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 件の記録を削除するには削除をクリックするか、ツールバーの履歴を消去ですべてを消去します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개별 기록을 제거하려면 삭제를 클릭하거나 도구 막대의 기록 지우기로 모두 지우세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Eliminar para quitar un único registro, o en Borrar historial en la barra de herramientas para borrarlo todo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Supprimer pour retirer un seul enregistrement, ou sur Effacer l'historique dans la barre d'outils pour tout effacer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf „Löschen“, um einen einzelnen Eintrag zu entfernen, oder auf „Verlauf löschen“ in der Symbolleiste, um alles zu löschen."
+          }
         }
       }
     },
@@ -411,6 +650,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪貼簿"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portapapeles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presse-papiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenablage"
           }
         }
       }
@@ -446,6 +715,36 @@
             "state" : "translated",
             "value" : "剪貼簿歷程管理員。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボード履歴マネージャー。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드 기록 관리자."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestor del historial del portapapeles."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestionnaire d'historique du presse-papiers."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwaltung des Zwischenablageverlaufs."
+          }
         }
       }
     },
@@ -479,6 +778,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "剪貼簿管理器"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボードマネージャー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드 관리자"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestor del portapapeles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestionnaire du presse-papiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenablage-Manager"
           }
         }
       }
@@ -548,6 +877,36 @@
             "state" : "translated",
             "value" : "在 Mac 上複製任意內容;監控開啟時會自動記錄到列表中。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac で何かをコピーすると、監視が有効な間は自動的にリストに記録されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac에서 무엇이든 복사하면 모니터링이 활성화된 동안 자동으로 목록에 기록됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia cualquier cosa en tu Mac; con la supervisión activada, se registra automáticamente en la lista."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiez n'importe quoi sur votre Mac ; tant que la surveillance est activée, l'élément est enregistré automatiquement dans la liste."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiere alles auf deinem Mac; solange die Überwachung aktiviert ist, wird es automatisch in der Liste aufgezeichnet."
+          }
         }
       }
     },
@@ -581,6 +940,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "資料"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "データ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "데이터"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Données"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daten"
           }
         }
       }
@@ -650,6 +1039,36 @@
             "state" : "translated",
             "value" : "启用剪贴板监控"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボード監視を有効化"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드 모니터링 활성화"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activar supervisión del portapapeles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer la surveillance du presse-papiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenablage-Überwachung aktivieren"
+          }
         }
       }
     },
@@ -683,6 +1102,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「啟用剪貼簿監控」:開啟或關閉自動記錄。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボード監視を有効化: 自動記録のオン/オフを切り替えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드 모니터링 활성화: 자동 기록을 켜거나 끕니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activar supervisión del portapapeles: activa o desactiva el registro automático."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer la surveillance du presse-papiers : active ou désactive l'enregistrement automatique."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenablage-Überwachung aktivieren: schaltet die automatische Aufzeichnung ein oder aus."
           }
         }
       }
@@ -752,6 +1201,36 @@
             "state" : "translated",
             "value" : "在列表中找到需要的內容,點擊「複製」將其重新放入剪貼簿,再到目標位置貼上。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "必要な項目を見つけてコピーをクリックするとクリップボードに戻ります。その後、任意の場所に貼り付けてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "필요한 항목을 찾아 복사를 클릭하여 클립보드에 다시 올린 다음 원하는 곳에 붙여 넣으세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encuentra el elemento que necesitas y haz clic en Copiar para devolverlo al portapapeles; luego pégalo donde quieras."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trouvez l'élément voulu et cliquez sur Copier pour le remettre dans le presse-papiers, puis collez-le où vous voulez."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finde das gewünschte Element und klicke auf „Kopieren“, um es zurück in die Zwischenablage zu legen, und füge es dann an der gewünschten Stelle ein."
+          }
         }
       }
     },
@@ -820,6 +1299,36 @@
             "state" : "translated",
             "value" : "歷史資料僅保存在本機,不會上傳到任何伺服器。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴はこのデバイスにのみ保存され、アップロードされることはありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록은 이 기기에만 저장되며 절대 업로드되지 않습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El historial se guarda solo en este dispositivo y nunca se sube."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'historique est stocké uniquement sur cet appareil et n'est jamais téléversé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Verlauf wird nur auf diesem Gerät gespeichert und nie hochgeladen."
+          }
         }
       }
     },
@@ -853,6 +1362,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "歷史列表"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴リスト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 목록"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista del historial"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste de l'historique"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlaufsliste"
           }
         }
       }
@@ -888,6 +1427,36 @@
             "state" : "translated",
             "value" : "歷史列表:按時間倒序顯示複製過的內容;沒有記錄時顯示「暫無剪貼簿記錄」。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴リスト: コピーした項目を新しい順に表示します。記録がない場合は、クリップボードの記録がありませんと表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 목록: 복사한 항목을 최신 순으로 표시합니다. 기록이 없으면 클립보드 기록이 없습니다라고 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista del historial: muestra los elementos copiados, del más reciente al más antiguo. Cuando no hay registros, muestra No hay registros del portapapeles."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste de l'historique : affiche les éléments copiés, du plus récent au plus ancien. Sans enregistrement, elle affiche Aucun enregistrement du presse-papiers."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlaufsliste: zeigt kopierte Elemente, neueste zuerst. Ohne Einträge wird „Keine Zwischenablage-Einträge“ angezeigt."
+          }
         }
       }
     },
@@ -922,6 +1491,36 @@
             "state" : "translated",
             "value" : "历史大小"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴サイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 크기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño del historial"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille de l'historique"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlaufsgröße"
+          }
         }
       }
     },
@@ -955,6 +1554,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「歷史大小」:限制保留的記錄數量,可選 100、500、1000 或無限制。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴サイズ: 保持する項目数を制限します — 100、500、1000、または無制限。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 크기: 보관할 항목 수를 제한합니다 — 100, 500, 1000 또는 무제한."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño del historial: limita cuántos elementos se conservan: 100, 500, 1000 o Ilimitado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille de l'historique : limite le nombre d'éléments conservés — 100, 500, 1000 ou Illimité."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlaufsgröße: begrenzt die Anzahl der aufbewahrten Elemente – 100, 500, 1000 oder Unbegrenzt."
           }
         }
       }
@@ -1024,6 +1653,36 @@
             "state" : "translated",
             "value" : "條目操作"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "項目の操作"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "항목 작업"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acciones del elemento"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actions de l'élément"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elementaktionen"
+          }
         }
       }
     },
@@ -1057,6 +1716,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "條目操作:每條記錄提供「複製」和「刪除」按鈕。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "項目の操作: 各項目にコピーと削除のボタンがあります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "항목 작업: 각 항목에 복사 및 삭제 버튼이 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acciones del elemento: cada elemento ofrece botones Copiar y Eliminar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actions de l'élément : chaque élément propose les boutons Copier et Supprimer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elementaktionen: Jedes Element bietet die Schaltflächen „Kopieren“ und „Löschen“."
           }
         }
       }
@@ -1092,6 +1781,36 @@
             "state" : "translated",
             "value" : "在此设备上本地监控剪贴板历史。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このデバイスでローカルにクリップボード履歴を監視します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 기기에서 로컬로 클립보드 기록을 모니터링합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supervisa el historial del portapapeles localmente en este dispositivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Surveillez l'historique du presse-papiers localement sur cet appareil."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überwacht den Zwischenablageverlauf lokal auf diesem Gerät."
+          }
         }
       }
     },
@@ -1125,6 +1844,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "暫無剪貼簿記錄"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボードの記録がありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드 기록이 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay registros del portapapeles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun enregistrement du presse-papiers"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Zwischenablage-Einträge"
           }
         }
       }
@@ -1193,6 +1942,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在側邊欄中開啟「剪貼簿」。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのクリップボードタブを開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 클립보드 탭을 엽니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la pestaña Portapapeles en la barra lateral."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet Presse-papiers dans la barre latérale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Tab „Zwischenablage“ in der Seitenleiste."
           }
         }
       }
@@ -1297,6 +2076,36 @@
             "state" : "translated",
             "value" : "搜索剪贴板历史…"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリップボード履歴を検索..."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클립보드 기록 검색..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar en el historial del portapapeles..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher dans l'historique du presse-papiers..."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwischenablageverlauf durchsuchen..."
+          }
         }
       }
     },
@@ -1365,6 +2174,36 @@
             "state" : "translated",
             "value" : "本手冊介紹「剪貼簿」的介面與基本操作。它會記錄你複製的內容,方便瀏覽和再次使用之前的剪貼簿內容。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルではクリップボードマネージャーのインターフェースと基本操作を説明します。コピーした内容を記録し、以前のクリップボード内容を閲覧・再利用できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 설명서에서는 클립보드 관리자의 인터페이스와 기본 작업을 설명합니다. 복사한 내용을 기록하고 이전 클립보드 콘텐츠를 둘러보고 재사용할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Gestor del portapapeles: registra lo que copias y te permite explorar y reutilizar contenido anterior del portapapeles."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du Gestionnaire du presse-papiers : il enregistre ce que vous copiez et vous permet de parcourir et de réutiliser le contenu précédent."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Zwischenablage-Managers: Er zeichnet auf, was du kopierst, und lässt dich frühere Inhalte durchsuchen und wiederverwenden."
+          }
         }
       }
     },
@@ -1432,6 +2271,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "工具列:「清除歷史」按鈕可一次清除全部記錄。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバー: 履歴を消去ボタンですべての記録を一度に削除します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 막대: 기록 지우기 버튼으로 모든 기록을 한 번에 제거합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de herramientas: el botón Borrar historial elimina todos los registros de una vez."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'outils : le bouton Effacer l'historique supprime tous les enregistrements en une fois."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbolleiste: Die Schaltfläche „Verlauf löschen“ entfernt alle Einträge auf einmal."
           }
         }
       }

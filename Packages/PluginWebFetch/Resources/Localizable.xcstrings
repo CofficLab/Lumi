@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "网页抓取"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
         }
       }
     }

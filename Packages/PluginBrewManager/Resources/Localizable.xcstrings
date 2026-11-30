@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "所有套件都是最新的"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのパッケージは最新です"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모든 패키지가 최신입니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los paquetes están actualizados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les paquets sont à jour"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Pakete sind aktuell"
+          }
         }
       }
     },
@@ -100,6 +130,36 @@
             "state": "translated",
             "value": "brew info"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew info"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew info"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew info"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew info"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew info"
+          }
         }
       }
     },
@@ -130,6 +190,36 @@
           }
         },
         "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew install"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew install"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew install"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew install"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew install"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "brew install"
@@ -168,6 +258,36 @@
             "state": "translated",
             "value": "brew list"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew list"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew list"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew list"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew list"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew list"
+          }
         }
       }
     },
@@ -198,6 +318,36 @@
           }
         },
         "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew search"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew search"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew search"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew search"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew search"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "brew search"
@@ -236,6 +386,36 @@
             "state": "translated",
             "value": "brew uninstall"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew uninstall"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew uninstall"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew uninstall"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew uninstall"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew uninstall"
+          }
         }
       }
     },
@@ -266,6 +446,36 @@
           }
         },
         "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew upgrade"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew upgrade"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew upgrade"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew upgrade"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "brew upgrade"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "brew upgrade"
@@ -304,6 +514,36 @@
             "state": "translated",
             "value": "浏览包"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージを閲覧"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지 둘러보기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explorar paquetes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parcourir les paquets"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakete durchsuchen"
+          }
         }
       }
     },
@@ -338,6 +578,36 @@
             "state": "translated",
             "value": "Cask"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cask"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cask"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cask"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cask"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cask"
+          }
         }
       }
     },
@@ -368,6 +638,36 @@
           }
         },
         "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cask"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Cask"
@@ -405,6 +705,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "當清單內容過期時,點擊「重新整理」。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リストが古いと感じたら更新をクリックしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "목록이 오래된 것 같으면 새로 고침을 클릭하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en Actualizar si una lista parece desactualizada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur Actualiser si une liste semble obsolète."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf Aktualisieren, wenn eine Liste veraltet wirkt."
           }
         }
       }
@@ -474,6 +804,36 @@
             "state": "translated",
             "value": "輸入關鍵字開始搜尋"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーワードを入力して検索を開始"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검색어를 입력하여 검색 시작"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce palabras clave para empezar a buscar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez des mots-clés pour lancer la recherche"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib Schlüsselwörter ein, um die Suche zu starten"
+          }
         }
       }
     },
@@ -542,6 +902,36 @@
             "state": "translated",
             "value": "配方"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formula"
+          }
         }
       }
     },
@@ -575,6 +965,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "未檢測到 Homebrew，請先安裝 Homebrew。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew が検出されません。先に Homebrew をインストールしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew가 감지되지 않았습니다. 먼저 Homebrew를 설치하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se detectó Homebrew; instala Homebrew primero."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew n'est pas détecté, installez d'abord Homebrew."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew wurde nicht gefunden; installiere zuerst Homebrew."
           }
         }
       }
@@ -644,6 +1064,36 @@
             "state": "translated",
             "value": "已安裝"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール済み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치됨"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiert"
+          }
         }
       }
     },
@@ -677,6 +1127,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "「已安裝」分頁:列出已安裝的套件及其版本;cask 類套件帶有標記,每列提供「解除安裝」按鈕。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール済みタブ: インストール済みのパッケージとバージョンを一覧表示します。Cask にはタグが付き、各行にアンインストールがあります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치됨 탭: 설치된 패키지와 버전을 나열합니다. Cask에는 태그가 표시되며 각 행에 제거가 있습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pestaña Instalados: enumera los paquetes instalados con sus versiones; los casks llevan etiqueta y cada fila ofrece Desinstalar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onglet Installés : liste les paquets installés et leurs versions ; les casks sont étiquetés et chaque ligne propose Désinstaller."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tab „Installiert“: listet installierte Pakete mit ihren Versionen auf; Casks sind gekennzeichnet, und jede Zeile bietet „Deinstallieren“."
           }
         }
       }
@@ -746,6 +1226,36 @@
             "state": "translated",
             "value": "了解更多"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "詳細を見る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자세히 알아보기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más información"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En savoir plus"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehr erfahren"
+          }
         }
       }
     },
@@ -780,6 +1290,36 @@
             "state": "translated",
             "value": "未安裝任何套件"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージがインストールされていません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치된 패키지가 없습니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay paquetes instalados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun paquet installé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Pakete installiert"
+          }
         }
       }
     },
@@ -813,6 +1353,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "未找到相關套件"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "関連パッケージが見つかりません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "관련 패키지를 찾을 수 없습니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron paquetes relacionados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun paquet associé trouvé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine zugehörigen Pakete gefunden"
           }
         }
       }
@@ -882,6 +1452,36 @@
             "state": "translated",
             "value": "開啟「已安裝」分頁,查看已安裝的套件及其版本。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インストール済みタブを開いて、インストール済みパッケージとバージョンを表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설치됨 탭을 열어 설치된 패키지와 버전을 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la pestaña Instalados para ver los paquetes instalados y sus versiones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez l'onglet Installés pour afficher les paquets installés et leurs versions."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne den Tab „Installiert“, um installierte Pakete und ihre Versionen anzuzeigen."
+          }
         }
       }
     },
@@ -916,6 +1516,36 @@
             "state": "translated",
             "value": "開啟「搜尋」分頁,輸入名稱,並在某條結果上點擊「安裝」。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索タブを開いて名前を入力し、結果のインストールをクリックします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검색 탭을 열고 이름을 입력한 후 결과에서 설치를 클릭하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la pestaña Buscar, escribe un nombre y haz clic en Instalar en un resultado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez l'onglet Rechercher, saisissez un nom et cliquez sur Installer sur un résultat."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne den Tab „Suchen“, gib einen Namen ein und klicke bei einem Ergebnis auf „Installieren“."
+          }
         }
       }
     },
@@ -949,6 +1579,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟「更新」分頁,點擊「更新全部」,或使用單列的「更新」按鈕更新單一套件。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートタブを開いてすべて更新をクリックするか、個別のパッケージを更新で更新します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업데이트 탭을 열고 모두 업데이트를 클릭하거나, 개별 패키지를 업데이트로 업데이트하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la pestaña Actualizaciones y haz clic en Actualizar todo, o actualiza un solo paquete con Actualizar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez l'onglet Mises à jour et cliquez sur Tout mettre à jour, ou mettez à jour un paquet avec Mettre à jour."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne den Tab „Updates“ und klicke auf „Alle aktualisieren“, oder aktualisiere ein einzelnes Paket mit „Aktualisieren“."
           }
         }
       }
@@ -1018,6 +1678,36 @@
             "state": "translated",
             "value": "套件清單"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージリスト"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지 목록"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de paquetes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste des paquets"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paketliste"
+          }
         }
       }
     },
@@ -1051,6 +1741,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "套件管理"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージ管理"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지 관리"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestión de paquetes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestion des paquets"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paketverwaltung"
           }
         }
       }
@@ -1222,6 +1942,36 @@
             "state": "translated",
             "value": "搜索 Homebrew 包..."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew パッケージを検索..."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew 패키지 검색..."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar paquetes de Homebrew..."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher des paquets Homebrew..."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew-Pakete suchen..."
+          }
         }
       }
     },
@@ -1255,6 +2005,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "「搜尋」分頁:提供搜尋欄與結果清單,每條結果提供「安裝」按鈕。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索タブ: 検索フィールドと結果。各結果にインストールがあります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검색 탭: 검색 필드와 결과. 각 결과에 설치가 제공됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pestaña Buscar: campo de búsqueda y resultados; cada resultado ofrece Instalar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onglet Rechercher : champ de recherche et résultats ; chaque résultat propose Installer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tab „Suchen“: Suchfeld und Ergebnisse; jedes Ergebnis bietet „Installieren“."
           }
         }
       }
@@ -1290,6 +2070,36 @@
             "state": "translated",
             "value": "搜索 Homebrew 仓库安装你的第一个 formula 或 cask，然后回到这里管理更新和卸载。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最初の Formula または Cask をインストールするために Homebrew リポジトリを検索し、ここに戻って更新やアンインストールを管理してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "첫 번째 Formula 또는 Cask를 설치하려면 Homebrew 저장소를 검색한 후 여기로 돌아와 업데이트와 제거를 관리하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busca en el repositorio de Homebrew para instalar tu primera fórmula o cask, y vuelve aquí para gestionar actualizaciones y desinstalaciones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherchez dans le dépôt Homebrew pour installer votre premier formula ou cask, puis revenez ici pour gérer les mises à jour et désinstallations."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchsuche das Homebrew-Repository, um dein erstes Formula oder Cask zu installieren, und kehre hierher zurück, um Updates und Deinstallationen zu verwalten."
+          }
         }
       }
     },
@@ -1323,6 +2133,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "出错了"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題が発生しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "문제가 발생했습니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo salió mal"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une erreur s'est produite"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwas ist schiefgelaufen"
           }
         }
       }
@@ -1358,6 +2198,36 @@
             "state": "translated",
             "value": "本手冊介紹套件管理的介面與基本操作:查看已安裝的套件、更新套件以及搜尋並安裝套件。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このマニュアルではパッケージ管理ツールのインターフェースと基本操作（インストール済みパッケージの表示、パッケージの更新、検索とインストール）を説明します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 설명서에서는 패키지 관리 도구의 인터페이스와 기본 작업(설치된 패키지 보기, 패키지 업데이트, 검색 및 설치)을 설명합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este manual cubre la interfaz y las operaciones básicas de la herramienta de gestión de paquetes: ver paquetes instalados, actualizarlos y buscarlos e instalarlos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce manuel couvre l'interface et les opérations de base de l'outil de gestion des paquets : afficher les paquets installés, les mettre à jour, et les rechercher et installer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Paketverwaltungswerkzeugs: installierte Pakete anzeigen, Pakete aktualisieren sowie suchen und installieren."
+          }
         }
       }
     },
@@ -1391,6 +2261,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "如需移除套件,在「已安裝」分頁中點擊該列的「解除安裝」按鈕並確認。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージを削除するには、インストール済みタブのその行のアンインストールをクリックし、確認します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지를 제거하려면 설치됨 탭의 해당 행에서 제거를 클릭하고 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para eliminar un paquete, haz clic en Desinstalar en su fila de la pestaña Instalados y confirma."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour supprimer un paquet, cliquez sur Désinstaller sur sa ligne dans l'onglet Installés et confirmez."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um ein Paket zu entfernen, klicke in der Zeile im Tab „Installiert“ auf „Deinstallieren“ und bestätige."
           }
         }
       }
@@ -1460,6 +2360,36 @@
             "state": "translated",
             "value": "「工具列」:「重新整理」按鈕用於重新載入套件清單。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツールバー: 更新ボタンでパッケージリストを再読み込みします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 막대: 새로 고침 버튼으로 패키지 목록을 다시 불러옵니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de herramientas: el botón Actualizar recarga la lista de paquetes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre d'outils : le bouton Actualiser recharge la liste des paquets."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbolleiste: Die Schaltfläche Aktualisieren lädt die Paketliste neu."
+          }
         }
       }
     },
@@ -1527,6 +2457,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "解除安裝套件可能影響依賴它的其他套件,操作前請先確認。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パッケージをアンインストールすると、それに依存する他のパッケージに影響する可能性があります。実行前に確認してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "패키지를 제거하면 이를 의존하는 다른 패키지에 영향을 줄 수 있습니다. 진행 전에 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desinstalar un paquete puede afectar a otros paquetes que dependen de él; revísalo antes de continuar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désinstaller un paquet peut affecter d'autres paquets qui en dépendent ; vérifiez avant de continuer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Deinstallation eines Pakets kann andere Pakete beeinträchtigen, die davon abhängen; prüfe dies vor dem Fortfahren."
           }
         }
       }
@@ -1596,6 +2556,36 @@
             "state": "translated",
             "value": "更新全部"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべて更新"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "모두 업데이트"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar todo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout mettre à jour"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle aktualisieren"
+          }
         }
       }
     },
@@ -1629,6 +2619,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "回報問題前請先將套件更新到新版本;許多問題在新版本中已修復。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "問題を報告する前にパッケージを更新してください。多くの問題は新しいバージョンで修正されています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "문제를 보고하기 전에 패키지를 업데이트하세요. 많은 문제가 최신 버전에서 수정되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualiza los paquetes antes de informar de problemas; muchos se corrigen en versiones más recientes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettez à jour les paquets avant de signaler un problème ; de nombreux problèmes sont corrigés dans les versions récentes."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisiere Pakete, bevor du Probleme meldest; viele werden in neueren Versionen behoben."
           }
         }
       }
@@ -1697,6 +2717,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "「更新」分頁:列出可用更新,頂部為「更新全部」,每列提供「更新」按鈕。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートタブ: 利用可能なアップデートを一覧表示し、上部にすべて更新、各行に更新があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업데이트 탭: 사용 가능한 업데이트를 나열하며 상단에 모두 업데이트, 각 행에 업데이트가 있습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pestaña Actualizaciones: enumera las actualizaciones disponibles, con Actualizar todo arriba y Actualizar en cada fila."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onglet Mises à jour : liste les mises à jour disponibles, avec Tout mettre à jour en haut et Mettre à jour sur chaque ligne."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tab „Updates“: listet verfügbare Updates auf, oben „Alle aktualisieren“ und in jeder Zeile „Aktualisieren“."
           }
         }
       }
@@ -1800,6 +2850,36 @@
             "state": "translated",
             "value": "檢視切換"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビュー切り替え"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보기 전환"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selector de vistas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélecteur de vue"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ansichtsauswahl"
+          }
         }
       }
     },
@@ -1834,6 +2914,36 @@
             "state": "translated",
             "value": "「檢視切換」:在「已安裝」「更新」「搜尋」三個分頁之間切換。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビュー切り替え: インストール済み、アップデート、検索のタブを切り替えます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보기 전환: 설치됨, 업데이트, 검색 탭 간에 전환합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selector de vistas: cambia entre las pestañas Instalados, Actualizaciones y Buscar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélecteur de vue : bascule entre les onglets Installés, Mises à jour et Rechercher."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ansichtsauswahl: wechselt zwischen den Tabs „Installiert“, „Updates“ und „Suchen“."
+          }
         }
       }
     },
@@ -1867,6 +2977,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "管理 Homebrew 軟體套件與 casks。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew のパッケージと Cask を管理します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Homebrew 패키지와 Cask를 관리합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestiona paquetes y casks de Homebrew."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gérez les paquets et casks Homebrew."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwalte Homebrew-Pakete und Casks."
           }
         }
       }

@@ -38,7 +38,12 @@
             "state" : "translated",
             "value" : "15 / 30 / 60 分鐘後自動停止,帶倒計時。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "15 / 30 / 60 分後にカウントダウン付きで自動停止します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "15 / 30 / 60분 후 카운트다운과 함께 자동 중지됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Parada automática tras 15 / 30 / 60 minutos con cuenta atrás." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêt automatique après 15 / 30 / 60 minutes avec compte à rebours." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Automatisches Stoppen nach 15 / 30 / 60 Minuten mit Countdown." } }
       }
     },
     "Basic Operations" : {
@@ -106,7 +111,12 @@
             "state" : "translated",
             "value" : "棕噪音"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブラウンノイズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "브라운 노이즈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido marrón" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit brun" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Braunes Rauschen" } }
       }
     },
     "Core Capabilities" : {
@@ -174,7 +184,12 @@
             "state" : "translated",
             "value" : "啟用外掛"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグインを有効化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인 활성화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activar el plugin" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activer le plug-in" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Plugin aktivieren" } }
       }
     },
     "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless." : {
@@ -208,7 +223,12 @@
             "state" : "translated",
             "value" : "基於 AVAudioEngine 逐幀生成,無音訊檔案、真正無縫循環。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "AVAudioEngine によるフレーム単位の生成。音声ファイルなし、真にシームレス。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "AVAudioEngine을 통한 프레임별 생성. 오디오 파일 없이 진정한 심리스." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Generación fotograma a fotograma mediante AVAudioEngine, sin archivos de audio, totalmente continua." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Génération image par image via AVAudioEngine, sans fichiers audio, parfaitement continue." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildweise Erzeugung über AVAudioEngine, keine Audiodateien, wirklich nahtlos." } }
       }
     },
     "How It Works" : {
@@ -276,7 +296,12 @@
             "state" : "translated",
             "value" : "獨立音量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "独立した音量" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "독립 볼륨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "volúmenes independientes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "volumes indépendants" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "unabhängige Lautstärken" } }
       }
     },
     "Interface" : {
@@ -344,7 +369,12 @@
             "state" : "translated",
             "value" : "主音量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "マスター音量" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마스터 볼륨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Volumen maestro" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Volume général" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hauptlautstärke" } }
       }
     },
     "Mix" : {
@@ -378,7 +408,12 @@
             "state" : "translated",
             "value" : "混音"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ミックス" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "믹스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mezcla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mixage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mix" } }
       }
     },
     "Mix your noise" : {
@@ -412,7 +447,12 @@
             "state" : "translated",
             "value" : "混合噪聲"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ノイズをミックス" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "노이즈 믹스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mezcla tu ruido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mixez votre bruit" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rauschen mixen" } }
       }
     },
     "Mixes with other apps' audio without interrupting your music." : {
@@ -446,7 +486,12 @@
             "state" : "translated",
             "value" : "以混音模式運行,不打斷你正在聽的音樂。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "他のアプリの音声とミックスされ、音楽を中断しません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다른 앱의 오디오와 믹스되어 음악을 방해하지 않습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se mezcla con el audio de otras apps sin interrumpir tu música." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Se mixe avec l'audio d'autres applications sans interrompre votre musique." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mischt sich mit dem Audio anderer Apps, ohne deine Musik zu unterbrechen." } }
       }
     },
     "noise tracks" : {
@@ -480,7 +525,12 @@
             "state" : "translated",
             "value" : "噪聲音軌"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ノイズトラック" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "노이즈 트랙" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "pistas de ruido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "pistes de bruit" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rauschspuren" } }
       }
     },
     "Notes" : {
@@ -548,7 +598,12 @@
             "state" : "translated",
             "value" : "打開側邊欄視圖"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイドバービューを開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사이드바 보기 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir la vista de la barra lateral" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir la vue de la barre latérale" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Seitenleistenansicht öffnen" } }
       }
     },
     "Overview" : {
@@ -650,7 +705,12 @@
             "state" : "translated",
             "value" : "粉噪音"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ピンクノイズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "핑크 노이즈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido rosa" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit rose" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rosa Rauschen" } }
       }
     },
     "Playing" : {
@@ -718,7 +778,12 @@
             "state" : "translated",
             "value" : "與其它音訊共存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "音楽と一緒に再生" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "음악과 함께 재생" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se reproduce junto con tu música" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Joue avec votre musique" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spielt zusammen mit deiner Musik" } }
       }
     },
     "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks." : {
@@ -752,7 +817,12 @@
             "state" : "translated",
             "value" : "即時生成白噪音、粉噪音、棕噪音,助力專注與助眠:無音訊檔案、真正無縫循環、多軌自由混音。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "集中と睡眠のためのリアルタイム生成のホワイト、ピンク、ブラウンノイズ。音声ファイルなし、シームレスループ、ミックス可能なトラック。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "집중과 수면을 위한 실시간 생성 화이트, 핑크, 브라운 노이즈. 오디오 파일 없이 심리스 루프, 믹스 가능한 트랙." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido blanco, rosa y marrón generado en tiempo real para concentración y sueño: sin archivos de audio, bucles perfectos y pistas mezclables." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit blanc, rose et brun généré en temps réel pour la concentration et le sommeil — sans fichiers audio, boucles parfaites, pistes mixables." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In Echtzeit erzeugtes weißes, rosa und braunes Rauschen für Fokus und Schlaf – keine Audiodateien, nahtlose Schleifen, mischbare Spuren." } }
       }
     },
     "Real-time Synthesis" : {
@@ -786,7 +856,12 @@
             "state" : "translated",
             "value" : "即時演算法生成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リアルタイム合成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실시간 합성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Síntesis en tiempo real" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Synthèse en temps réel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Echtzeit-Synthese" } }
       }
     },
     "sleep timer" : {
@@ -820,7 +895,12 @@
             "state" : "translated",
             "value" : "睡眠定時"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スリープタイマー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수면 타이머" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "temporizador de sueño" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "minuteur de sommeil" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einschlaftimer" } }
       }
     },
     "Sleep Timer" : {
@@ -854,7 +934,12 @@
             "state" : "translated",
             "value" : "睡眠定時"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スリープタイマー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수면 타이머" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Temporizador de sueño" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Minuteur de sommeil" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einschlaftimer" } }
       }
     },
     "The White Noise container appears in the ActivityBar." : {
@@ -888,7 +973,12 @@
             "state" : "translated",
             "value" : "側邊欄 ActivityBar 出現白噪音容器。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "White Noise コンテナは ActivityBar に表示されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "White Noise 컨테이너가 ActivityBar에 표시됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El contenedor White Noise aparece en la ActivityBar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le conteneur White Noise apparaît dans l'ActivityBar." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der White Noise-Container erscheint in der ActivityBar." } }
       }
     },
     "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer." : {
@@ -922,7 +1012,12 @@
             "state" : "translated",
             "value" : "本手册介绍白噪声的界面与基本操作：播放噪声音轨、调节音量以及设置睡眠定时器。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは、White Noise のインターフェイスと基本操作（ノイズトラックの再生、音量調整、スリープタイマーの設定）について説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 매뉴얼은 White Noise의 인터페이스와 기본 작업(노이즈 트랙 재생, 볼륨 조정, 수면 타이머 설정)을 다룹니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas de White Noise: reproducir pistas de ruido, ajustar volúmenes y configurar el temporizador de sueño." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base de White Noise : lire des pistes de bruit, ajuster les volumes et régler le minuteur de sommeil." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge von White Noise: Rauschspuren abspielen, Lautstärken anpassen und den Einschlaftimer einstellen." } }
       }
     },
     "Three-track Mixer" : {
@@ -956,7 +1051,12 @@
             "state" : "translated",
             "value" : "三軌混音"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "3 トラックミキサー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "3트랙 믹서" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mezclador de tres pistas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mixeur à trois pistes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Drei-Spur-Mixer" } }
       }
     },
     "Toggle tracks, tweak volumes and set a sleep timer." : {
@@ -990,7 +1090,12 @@
             "state" : "translated",
             "value" : "開關音軌、調節音量、按需設定睡眠定時。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "トラックのオン/オフ、音量の調整、スリープタイマーの設定を行います。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "트랙을 켜고 끄고, 볼륨을 조정하고, 수면 타이머를 설정합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activa o desactiva pistas, ajusta volúmenes y configura un temporizador de sueño." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activez ou désactivez des pistes, ajustez les volumes et réglez un minuteur de sommeil." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spuren umschalten, Lautstärken anpassen und einen Einschlaftimer einstellen." } }
       }
     },
     "Toggle white, pink and brown noise independently and blend with per-track volume." : {
@@ -1024,7 +1129,12 @@
             "state" : "translated",
             "value" : "白 / 粉 / 棕噪聲獨立開關、各自調節音量,混合輸出。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホワイト、ピンク、ブラウンノイズを個別に切り替え、トラックごとの音量でブレンドします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화이트, 핑크, 브라운 노이즈를 개별적으로 전환하고 트랙별 볼륨으로 블렌드합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activa o desactiva independientemente el ruido blanco, rosa y marrón y mézclalos con el volumen de cada pista." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activez ou désactivez indépendamment le bruit blanc, rose et brun et mélangez-les avec le volume par piste." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schalte weißes, rosa und braunes Rauschen unabhängig um und mische sie mit Lautstärke pro Spur." } }
       }
     },
     "Turn it on in Plugin Manager (off by default)." : {
@@ -1058,7 +1168,12 @@
             "state" : "translated",
             "value" : "預設關閉,在外掛管理中啟用。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグインマネージャーでオンにします（デフォルトではオフ）。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인 관리자에서 켜세요(기본적으로 꺼짐)." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actívalo en el Gestor de plugins (desactivado de forma predeterminada)." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activez-le dans le Gestionnaire de plug-ins (désactivé par défaut)." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktiviere es im Plugin-Manager (standardmäßig aus)." } }
       }
     },
     "User Manual" : {
@@ -1127,7 +1242,12 @@
             "state" : "translated",
             "value" : "白噪音"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホワイトノイズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화이트 노이즈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ruido blanco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bruit blanc" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Weißes Rauschen" } }
       }
     }
   },

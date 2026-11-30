@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : "切換註冊表後,新安裝的相依套件才會使用新來源。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切り替えたレジストリは新しいインストールに反映されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "전환한 레지스트리는 새 설치부터 적용됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Un registro cambiado surte efecto para las nuevas instalaciones." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Un registre changé prend effet pour les nouvelles installations." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Eine umgestellte Registry gilt für neue Installationen." } }
       }
     },
     "After switching the Docker registry, restart Docker Desktop." : {
@@ -69,7 +74,12 @@
             "state" : "translated",
             "value" : "切換 Docker 註冊表後,需要重新啟動 Docker Desktop。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Docker レジストリを切り替えた後、Docker Desktop を再起動してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Docker 레지스트리를 전환한 후 Docker Desktop을 다시 시작하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tras cambiar el registro de Docker, reinicia Docker Desktop." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Après avoir changé le registre Docker, redémarrez Docker Desktop." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Starte nach dem Umstellen der Docker-Registry Docker Desktop neu." } }
       }
     },
     "Basic Operations" : {
@@ -137,7 +147,12 @@
             "state" : "translated",
             "value" : "快取套件中繼資料以加快存取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージメタデータをキャッシュして高速アクセス" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빠른 액세스를 위해 패키지 메타데이터 캐시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Almacena en caché los metadatos de paquetes para un acceso más rápido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Met en cache les métadonnées des paquets pour un accès plus rapide" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zwischenspeichert Paketmetadaten für schnelleren Zugriff" } }
       }
     },
     "Card Grid" : {
@@ -171,7 +186,12 @@
             "state" : "translated",
             "value" : "卡片格狀排列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードグリッド" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드 그리드" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cuadrícula de tarjetas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Grille de cartes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kartenraster" } }
       }
     },
     "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy." : {
@@ -205,7 +225,12 @@
             "state" : "translated",
             "value" : "「卡片格狀排列」:每種註冊表類型一張卡片,如 NPM、Yarn、PNPM、Docker、Pip 和 Go Proxy。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードグリッド: NPM、Yarn、PNPM、Docker、Pip、Go Proxy など、レジストリタイプごとに 1 枚のカード。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드 그리드: NPM, Yarn, PNPM, Docker, Pip, Go Proxy 등 레지스트리 유형마다 하나의 카드." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cuadrícula de tarjetas: una tarjeta por tipo de registro, como NPM, Yarn, PNPM, Docker, Pip y Go Proxy." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Grille de cartes : une carte par type de registre, comme NPM, Yarn, PNPM, Docker, Pip et Go Proxy." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kartenraster: eine Karte pro Registry-Typ wie NPM, Yarn, PNPM, Docker, Pip und Go Proxy." } }
       }
     },
     "Card header: the registry icon and name, with a refresh button on the right." : {
@@ -239,7 +264,12 @@
             "state" : "translated",
             "value" : "卡片頭部:註冊表圖示和名稱,右側為重新整理按鈕。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードヘッダー: レジストリアイコンと名前、右側に更新ボタン。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드 헤더: 레지스트리 아이콘과 이름, 오른쪽에 새로 고침 버튼." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Encabezado de tarjeta: el icono y el nombre del registro, con un botón de actualizar a la derecha." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En-tête de carte : l'icône et le nom du registre, avec un bouton d'actualisation à droite." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kartenkopf: Symbol und Name der Registry mit einer Aktualisieren-Schaltfläche rechts." } }
       }
     },
     "Choose a mirror from the Switch Source menu to switch the registry." : {
@@ -273,7 +303,12 @@
             "state" : "translated",
             "value" : "從「切換來源」選單中選擇鏡像,即可切換註冊表。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ソースを切り替えメニューからミラーを選択してレジストリを切り替えます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소스 전환 메뉴에서 미러를 선택하여 레지스트리를 전환합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elige un espejo en el menú Cambiar fuente para cambiar el registro." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez un miroir dans le menu Changer de source pour changer de registre." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle im Menü „Quelle wechseln“ einen Mirror, um die Registry umzustellen." } }
       }
     },
     "Click the Current Registry address to copy it; a toast confirms the copy." : {
@@ -307,7 +342,12 @@
             "state" : "translated",
             "value" : "點擊「目前註冊表」位址即可複製,彈出提示確認已複製。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のレジストリアドレスをクリックしてコピーします。トーストでコピーが確認されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 레지스트리 주소를 클릭하여 복사합니다. 토스트로 복사가 확인됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en la dirección del registro actual para copiarla; un aviso confirma la copia." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur l'adresse du registre actuel pour la copier ; une notification confirme la copie." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf die Adresse der aktuellen Registry, um sie zu kopieren; ein Hinweis bestätigt das Kopieren." } }
       }
     },
     "Click the refresh button on a card to re-read that registry." : {
@@ -341,7 +381,12 @@
             "state" : "translated",
             "value" : "點擊卡片上的重新整理按鈕,重新讀取該註冊表。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "カードの更新ボタンをクリックして、そのレジストリを再読み込みします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "카드의 새로 고침 버튼을 클릭하여 해당 레지스트리를 다시 읽습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en el botón de actualizar de una tarjeta para volver a leer ese registro." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur le bouton d'actualisation d'une carte pour relire ce registre." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf die Aktualisieren-Schaltfläche einer Karte, um die Registry neu einzulesen." } }
       }
     },
     "Configure authentication for private registries" : {
@@ -375,7 +420,12 @@
             "state" : "translated",
             "value" : "為私有註冊表設定驗證"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プライベートレジストリの認証を設定" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "비공개 레지스트리 인증 구성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura la autenticación para registros privados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configurez l'authentification pour les registres privés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Authentifizierung für private Registries konfigurieren" } }
       }
     },
     "Configure registry mirrors for better performance" : {
@@ -409,7 +459,12 @@
             "state" : "translated",
             "value" : "設定註冊表鏡像以提升效能"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パフォーマンス向上のためレジストリミラーを設定" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "더 나은 성능을 위해 레지스트리 미러 구성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura espejos de registro para un mejor rendimiento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configurez des miroirs de registre pour de meilleures performances" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Registry-Mirrors für bessere Leistung konfigurieren" } }
       }
     },
     "Configures mirrors based on your region and preferences" : {
@@ -443,7 +498,12 @@
             "state" : "translated",
             "value" : "根據你的地區和偏好設定鏡像"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "地域と設定に基づいてミラーを構成します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지역과 환경 설정에 따라 미러를 구성합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura espejos según tu región y preferencias" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configure des miroirs selon votre région et vos préférences" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Konfiguriert Mirrors nach Region und Einstellungen" } }
       }
     },
     "Connects to package registries for dependency resolution" : {
@@ -477,7 +537,12 @@
             "state" : "translated",
             "value" : "連接套件註冊表以解析相依性"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "依存関係の解決のためにパッケージレジストリに接続します" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "종속성 해결을 위해 패키지 레지스트리에 연결합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se conecta a los registros de paquetes para resolver dependencias" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Se connecte aux registres de paquets pour résoudre les dépendances" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbindet sich zur Auflösung von Abhängigkeiten mit Paket-Registries" } }
       }
     },
     "Copied to clipboard" : {
@@ -546,7 +611,12 @@
             "state" : "translated",
             "value" : "当前注册表"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のレジストリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 레지스트리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registro actual" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre actuel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuelle Registry" } }
       }
     },
     "Current Registry: the registry address in use; click it to copy the address to the clipboard." : {
@@ -580,7 +650,12 @@
             "state" : "translated",
             "value" : "「目前註冊表」:正在使用的註冊表位址,點擊可將位址複製到剪貼簿。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のレジストリ: 使用中のレジストリアドレス。クリックするとアドレスがクリップボードにコピーされます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 레지스트리: 사용 중인 레지스트리 주소. 클릭하면 주소가 클립보드에 복사됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registro actual: la dirección del registro en uso; haz clic para copiar la dirección al portapapeles." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre actuel : l'adresse du registre utilisée ; cliquez pour copier l'adresse dans le presse-papiers." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuelle Registry: die verwendete Registry-Adresse; klicke darauf, um sie in die Zwischenablage zu kopieren." } }
       }
     },
     "Docker registry updated. Please restart Docker Desktop." : {
@@ -614,7 +689,12 @@
             "state" : "translated",
             "value" : "Docker 倉庫已更新。請重啟 Docker Desktop。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Docker レジストリを更新しました。Docker Desktop を再起動してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Docker 레지스트리가 업데이트되었습니다. Docker Desktop을 다시 시작하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Registro de Docker actualizado. Reinicia Docker Desktop." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre Docker mis à jour. Veuillez redémarrer Docker Desktop." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Docker-Registry aktualisiert. Bitte starte Docker Desktop neu." } }
       }
     },
     "Ensure secure connections to package registries" : {
@@ -648,7 +728,12 @@
             "state" : "translated",
             "value" : "確保與套件註冊表的安全連線"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージレジストリへの安全な接続を確保" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "패키지 레지스트리에 대한 보안 연결 보장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Garantiza conexiones seguras a los registros de paquetes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Garantissez des connexions sécurisées aux registres de paquets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stelle sichere Verbindungen zu Paket-Registries sicher" } }
       }
     },
     "Failed to set {type}: {error}" : {
@@ -682,7 +767,12 @@
             "state" : "translated",
             "value" : "設定 {type} 失敗：{error}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{type} の設定に失敗しました: {error}" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{type} 설정 실패: {error}" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo configurar {type}: {error}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de définir {type} : {error}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "{type} konnte nicht festgelegt werden: {error}" } }
       }
     },
     "Failed: {error}" : {
@@ -716,7 +806,12 @@
             "state" : "translated",
             "value" : "失敗：{error}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "失敗しました: {error}" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "실패: {error}" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error: {error}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec : {error}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fehlgeschlagen: {error}" } }
       }
     },
     "Figure 1: Interface layout" : {
@@ -852,7 +947,12 @@
             "state" : "translated",
             "value" : "在一個地方管理所有包倉庫"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべてのパッケージレジストリを一か所で管理" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모든 패키지 레지스트리를 한곳에서 관리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestiona todos tus registros de paquetes en un solo lugar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gérez tous vos registres de paquets au même endroit" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle Paket-Registries an einem Ort verwalten" } }
       }
     },
     "Manage and configure Lumi registries for package management" : {
@@ -886,7 +986,12 @@
             "state" : "translated",
             "value" : "管理和設定 Lumi 註冊表以進行套件管理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パッケージ管理用の Lumi レジストリを管理・設定" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "패키지 관리를 위한 Lumi 레지스트리 관리 및 구성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestiona y configura los registros de Lumi para la gestión de paquetes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gérez et configurez les registres Lumi pour la gestion des paquets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi-Registries für die Paketverwaltung verwalten und konfigurieren" } }
       }
     },
     "Mirror Configuration" : {
@@ -920,7 +1025,12 @@
             "state" : "translated",
             "value" : "鏡像設定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ミラー設定" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미러 구성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configuración de espejos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configuration des miroirs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mirror-Konfiguration" } }
       }
     },
     "Notes" : {
@@ -988,7 +1098,12 @@
             "state" : "translated",
             "value" : "開啟註冊表管理器標籤頁,各類型的目前註冊表會自動讀取。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリマネージャータブを開きます。各タイプの現在のレジストリは自動的に読み取られます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리자 탭을 여세요. 각 유형의 현재 레지스트리는 자동으로 읽힙니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abre la pestaña Gestor de registros; el registro actual de cada tipo se lee automáticamente." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrez l'onglet Gestionnaire de registres ; le registre actuel de chaque type est lu automatiquement." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Öffne den Tab „Registry-Manager“; die aktuelle Registry jedes Typs wird automatisch gelesen." } }
       }
     },
     "Optimize package download speeds with regional mirrors" : {
@@ -1022,7 +1137,12 @@
             "state" : "translated",
             "value" : "透過區域鏡像最佳化套件下載速度"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "地域ミラーでパッケージのダウンロード速度を最適化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지역 미러로 패키지 다운로드 속도 최적화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimiza la velocidad de descarga de paquetes con espejos regionales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimisez la vitesse de téléchargement des paquets avec des miroirs régionaux" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Optimiere Paket-Downloadgeschwindigkeiten mit regionalen Mirrors" } }
       }
     },
     "Overview" : {
@@ -1090,7 +1210,12 @@
             "state" : "translated",
             "value" : "效能最佳化"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "パフォーマンス最適化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "성능 최적화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimización del rendimiento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimisation des performances" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leistungsoptimierung" } }
       }
     },
     "Provides a unified interface for registry management" : {
@@ -1124,7 +1249,12 @@
             "state" : "translated",
             "value" : "提供統一的註冊表管理介面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリ管理のための統合インターフェイスを提供" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리를 위한 통합 인터페이스 제공" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Proporciona una interfaz unificada para la gestión de registros" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fournit une interface unifiée pour la gestion des registres" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bietet eine einheitliche Oberfläche für die Registry-Verwaltung" } }
       }
     },
     "Refresh" : {
@@ -1192,7 +1322,12 @@
             "state" : "translated",
             "value" : "註冊表管理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリ管理" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestión de registros" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gestion des registres" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Registry-Verwaltung" } }
       }
     },
     "Registry Manager" : {
@@ -1226,7 +1361,12 @@
             "state" : "translated",
             "value" : "注册表管理器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レジストリマネージャー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레지스트리 관리자" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gestor de registros" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Gestionnaire de registres" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Registry-Manager" } }
       }
     },
     "Regularly update registry cache for latest packages" : {
@@ -1260,7 +1400,12 @@
             "state" : "translated",
             "value" : "定期更新註冊表快取以取得最新套件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最新パッケージのためにレジストリキャッシュを定期的に更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최신 패키지를 위해 레지스트리 캐시를 정기적으로 업데이트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualiza regularmente la caché del registro para tener los paquetes más recientes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mettez régulièrement à jour le cache du registre pour les derniers paquets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktualisiere den Registry-Cache regelmäßig für die neuesten Pakete" } }
       }
     },
     "Secure Connections" : {
@@ -1294,7 +1439,12 @@
             "state" : "translated",
             "value" : "安全連線"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "安全な接続" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "보안 연결" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conexiones seguras" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Connexions sécurisées" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sichere Verbindungen" } }
       }
     },
     "Switch Source" : {
@@ -1328,7 +1478,12 @@
             "state" : "translated",
             "value" : "切换来源"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ソースを切り替え" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소스 전환" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar fuente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Changer de source" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Quelle wechseln" } }
       }
     },
     "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark." : {
@@ -1362,7 +1517,12 @@
             "state" : "translated",
             "value" : "「切換來源」:預設鏡像選單,正在使用的鏡像帶有勾選標記。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ソースを切り替え: プリセットミラーのメニュー。使用中のものにはチェックマークが付きます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소스 전환: 사전 설정된 미러 메뉴. 사용 중인 미러에는 체크 표시가 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar fuente: un menú de espejos predefinidos; el que está en uso se marca con una marca de verificación." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Changer de source : un menu de miroirs prédéfinis ; celui utilisé est marqué d'une coche." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Quelle wechseln: ein Menü mit voreingestellten Mirrors; der verwendete ist mit einem Häkchen markiert." } }
       }
     },
     "Switched {type} registry to {name}" : {
@@ -1396,7 +1556,12 @@
             "state" : "translated",
             "value" : "已切換 {type} 倉庫到 {name}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{type} レジストリを {name} に切り替えました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{type} 레지스트리를 {name}(으)로 전환했습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se cambió el registro de {type} a {name}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Registre {type} basculé vers {name}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "{type}-Registry auf {name} umgestellt" } }
       }
     },
     "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror." : {
@@ -1430,7 +1595,12 @@
             "state" : "translated",
             "value" : "本手冊介紹註冊表管理器的介面與基本操作:檢視各套件管理器的目前鏡像來源,並切換到預設鏡像來源。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは、レジストリマネージャーのインターフェイスと基本操作（各パッケージマネージャーの現在のレジストリの表示とプリセットミラーへの切り替え）について説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 매뉴얼은 레지스트리 관리자의 인터페이스와 기본 작업(각 패키지 관리자의 현재 레지스트리 확인 및 사전 설정 미러로 전환)을 다룹니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas del Gestor de registros: ver el registro actual de cada gestor de paquetes y cambiarlo a un espejo predefinido." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du Gestionnaire de registres : afficher le registre actuel de chaque gestionnaire de paquets et le basculer vers un miroir prédéfini." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Registry-Managers: die aktuelle Registry jedes Paketmanagers anzeigen und sie auf einen voreingestellten Mirror umstellen." } }
       }
     },
     "Tips" : {
@@ -1464,7 +1634,12 @@
             "state" : "translated",
             "value" : "使用技巧"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ヒント" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "팁" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Consejos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Astuces" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tipps" } }
       }
     },
     "Use regional mirrors for faster downloads" : {
@@ -1498,7 +1673,12 @@
             "state" : "translated",
             "value" : "使用區域鏡像加快下載"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "地域ミラーでダウンロードを高速化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "지역 미러로 다운로드 속도 향상" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Usa espejos regionales para descargas más rápidas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisez des miroirs régionaux pour des téléchargements plus rapides" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Regionale Mirrors für schnellere Downloads nutzen" } }
       }
     },
     "User Manual" : {

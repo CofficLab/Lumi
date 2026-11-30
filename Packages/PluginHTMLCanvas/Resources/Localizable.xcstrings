@@ -8,7 +8,12 @@
             "state" : "new",
             "value" : "%1$lld × %2$lld"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld" } }
       }
     },
     "HTML Canvas" : {
@@ -42,7 +47,12 @@
             "state" : "translated",
             "value" : "HTML 畫布"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "HTML キャンバス" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "HTML 캔버스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lienzo HTML" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Canvas HTML" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "HTML-Canvas" } }
       }
     },
     "HTML content is no longer available" : {
@@ -76,7 +86,12 @@
             "state" : "translated",
             "value" : "HTML 內容已不可用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "HTML コンテンツは利用できなくなりました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "HTML 콘텐츠를 더 이상 사용할 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El contenido HTML ya no está disponible" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le contenu HTML n'est plus disponible" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "HTML-Inhalt ist nicht mehr verfügbar" } }
       }
     },
     "HTML Preview" : {
@@ -110,7 +125,12 @@
             "state" : "translated",
             "value" : "HTML 預覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "HTML プレビュー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "HTML 미리보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista previa de HTML" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu HTML" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "HTML-Vorschau" } }
       }
     },
     "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card." : {
@@ -144,7 +164,12 @@
             "state" : "translated",
             "value" : "在聊天中顯示 HTML 介面。助理會把你寫的 HTML 算繪成一張卡片。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "チャットに HTML インターフェースを表示します。エージェントが作成した HTML をレンダリングし、カードとして表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "채팅에 HTML 인터페이스를 표시합니다. 에이전트가 작성한 HTML을 렌더링하여 카드로 표시합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Muestra interfaces HTML en el chat. El agente renderiza el HTML que escribes y lo muestra como una tarjeta." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Affiche des interfaces HTML dans la discussion. L'agent rend le HTML que vous écrivez et l'affiche sous forme de carte." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeigt HTML-Oberflächen im Chat an. Der Agent rendert das von dir geschriebene HTML und zeigt es als Karte an." } }
       }
     }
   },

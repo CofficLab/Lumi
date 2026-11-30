@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "應用程式"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリケーション" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "애플리케이션" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aplicaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Applications" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Programme" } }
       }
     },
     "Ask AI" : {
@@ -66,7 +71,12 @@
             "state" : "translated",
             "value" : "詢問 AI"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "AI に質問" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "AI에게 질문" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Preguntar a la IA" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Demander à l'IA" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "KI fragen" } }
       }
     },
     "Could not open" : {
@@ -100,7 +110,12 @@
             "state" : "translated",
             "value" : "無法開啟"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開けませんでした" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "열 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo abrir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'ouvrir" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Konnte nicht geöffnet werden" } }
       }
     },
     "Could not run this item" : {
@@ -134,7 +149,12 @@
             "state" : "translated",
             "value" : "無法執行此項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この項目を実行できませんでした" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 항목을 실행할 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo ejecutar este elemento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'exécuter cet élément" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Element konnte nicht ausgeführt werden" } }
       }
     },
     "Cancel" : {
@@ -236,7 +256,12 @@
             "state" : "translated",
             "value" : "關閉啟動器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ランチャーを閉じる" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "런처 닫기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar el lanzador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fermer le lanceur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Launcher schließen" } }
       }
     },
     "Commands" : {
@@ -270,7 +295,12 @@
             "state" : "translated",
             "value" : "命令"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コマンド" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "명령" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Comandos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Commandes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Befehle" } }
       }
     },
     "Files" : {
@@ -338,7 +368,12 @@
             "state" : "translated",
             "value" : "檔案（Spotlight）"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイル（Spotlight）" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일(Spotlight)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivos (Spotlight)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fichiers (Spotlight)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien (Spotlight)" } }
       }
     },
     "Global Hotkey" : {
@@ -372,7 +407,12 @@
             "state" : "translated",
             "value" : "全域快捷鍵"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "グローバルホットキー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "전역 단축키" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Atajo global" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Raccourci global" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Globaler Hotkey" } }
       }
     },
     "How to Use" : {
@@ -406,7 +446,12 @@
             "state" : "translated",
             "value" : "使用方法"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "使い方" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 방법" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo usar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bedienung" } }
       }
     },
     "Navigate results" : {
@@ -440,7 +485,12 @@
             "state" : "translated",
             "value" : "切換結果"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "結果を移動" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "결과 탐색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Navegar por los resultados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Parcourir les résultats" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ergebnisse durchblättern" } }
       }
     },
     "No matching results" : {
@@ -474,7 +524,12 @@
             "state" : "translated",
             "value" : "未找到符合結果"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一致する結果はありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일치하는 결과가 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay resultados coincidentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun résultat correspondant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine passenden Ergebnisse" } }
       }
     },
     "Open / execute selected result" : {
@@ -508,7 +563,12 @@
             "state" : "translated",
             "value" : "開啟 / 執行所選結果"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択した結果を開く / 実行" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택한 결과 열기 / 실행" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir / ejecutar el resultado seleccionado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir / exécuter le résultat sélectionné" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausgewähltes Ergebnis öffnen / ausführen" } }
       }
     },
     "Open the launcher anywhere" : {
@@ -542,7 +602,12 @@
             "state" : "translated",
             "value" : "在任何位置開啟啟動器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "どこからでもランチャーを開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "어디서나 런처 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir el lanzador en cualquier lugar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir le lanceur n'importe où" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Launcher überall öffnen" } }
       }
     },
     "Prefix with ? to ask Lumi directly" : {
@@ -576,7 +641,12 @@
             "state" : "translated",
             "value" : "以 ? 開頭可直接詢問 Lumi"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "? を先頭に付けて Lumi に直接質問" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "?로 시작하여 Lumi에 직접 질문" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Antepón ? para preguntar directamente a Lumi" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Préfixez avec ? pour demander directement à Lumi" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mit ? davor Lumi direkt fragen" } }
       }
     },
     "Press Return to ask Lumi" : {
@@ -610,7 +680,12 @@
             "state" : "translated",
             "value" : "按 Return 詢問 Lumi"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Return を押して Lumi に質問" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Return 키를 눌러 Lumi에 질문" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pulsa Return para preguntar a Lumi" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Appuyez sur Retour pour demander à Lumi" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Return drücken, um Lumi zu fragen" } }
       }
     },
     "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃." : {
@@ -644,7 +719,12 @@
             "state" : "translated",
             "value" : "在任何畫面按快捷鍵即可開啟啟動器。點擊「錄製」後按下包含 ⌘/⌥/⌃ 的組合鍵。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "どこでもホットキーを押してランチャーを開きます。記録をクリックして、⌘/⌥/⌃ を含むキーの組み合わせを押してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "어디서나 단축키를 눌러 런처를 엽니다. 기록을 클릭한 뒤 ⌘/⌥/⌃가 포함된 키 조합을 누르세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pulsa el atajo en cualquier lugar para abrir el lanzador. Haz clic en Grabar y pulsa una combinación con ⌘/⌥/⌃." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Appuyez sur le raccourci n'importe où pour ouvrir le lanceur. Cliquez sur Enregistrer, puis appuyez sur une combinaison avec ⌘/⌥/⌃." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Drücke den Hotkey überall, um den Launcher zu öffnen. Klicke auf Aufzeichnen und drücke eine Tastenkombination mit ⌘/⌥/⌃." } }
       }
     },
     "Quick Launcher" : {
@@ -678,7 +758,12 @@
             "state" : "translated",
             "value" : "快速啟動器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クイックランチャー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빠른 런처" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lanzador rápido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lanceur rapide" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnellstarter" } }
       }
     },
     "Raycast-style global launcher" : {
@@ -713,7 +798,12 @@
             "state" : "translated",
             "value" : "Raycast 式全域啟動器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Raycast スタイルのグローバルランチャー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Raycast 스타일 전역 런처" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lanzador global estilo Raycast" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lanceur global de style Raycast" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Globaler Launcher im Raycast-Stil" } }
       }
     },
     "Record" : {
@@ -747,7 +837,12 @@
             "state" : "translated",
             "value" : "錄製"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "記録" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기록" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Grabar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aufzeichnen" } }
       }
     },
     "Reset" : {
@@ -815,7 +910,12 @@
             "state" : "translated",
             "value" : "搜尋應用程式、檔案、命令，或輸入 ? 詢問 AI..."
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリ、ファイル、コマンドを検索、または ? を入力して AI に質問..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "앱, 파일, 명령 검색 또는 ? 입력하여 AI에게 질문..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Busca apps, archivos, comandos o escribe ? para preguntar a la IA..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Recherchez des applications, fichiers, commandes ou tapez ? pour demander à l'IA..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Apps, Dateien, Befehle suchen oder ? tippen, um die KI zu fragen..." } }
       }
     },
     "Search Sources" : {
@@ -849,7 +949,12 @@
             "state" : "translated",
             "value" : "搜尋內容來源"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "検索ソース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "검색 소스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Fuentes de búsqueda" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sources de recherche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Suchquellen" } }
       }
     },
     "Toggle Launcher" : {
@@ -883,7 +988,12 @@
             "state" : "translated",
             "value" : "啟動器開關"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ランチャーの切り替え" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "런처 전환" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Alternar lanzador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Basculer le lanceur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Launcher umschalten" } }
       }
     },
     "Type to search apps, files and commands" : {
@@ -917,7 +1027,12 @@
             "state" : "translated",
             "value" : "輸入以搜尋應用程式、檔案和命令"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "入力してアプリ、ファイル、コマンドを検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "입력하여 앱, 파일, 명령 검색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Escribe para buscar apps, archivos y comandos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tapez pour rechercher des applications, fichiers et commandes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tippen, um Apps, Dateien und Befehle zu suchen" } }
       }
     },
     "Hotkey registration failed. The combination may be in use by another app." : {
@@ -951,7 +1066,12 @@
             "state" : "translated",
             "value" : "熱鍵註冊失敗，該組合可能已被其它應用佔用。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホットキーの登録に失敗しました。この組み合わせは別のアプリで使用中の可能性があります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "단축키 등록에 실패했습니다. 이 조합은 다른 앱에서 사용 중일 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo registrar el atajo. La combinación puede estar en uso por otra app." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'enregistrement du raccourci a échoué. La combinaison est peut-être utilisée par une autre application." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Hotkey-Registrierung fehlgeschlagen. Die Kombination wird möglicherweise von einer anderen App verwendet." } }
       }
     }
   },

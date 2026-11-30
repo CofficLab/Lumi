@@ -32,6 +32,36 @@
             "state" : "translated",
             "value" : "在選取處直接出現選單。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択範囲のすぐそばにメニューが表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택 항목 바로 옆에 메뉴가 표시됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aparece un menú justo junto a la selección."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un menu apparaît juste à côté de la sélection."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Menü erscheint direkt an der Auswahl."
+          }
         }
       }
     },
@@ -65,6 +95,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "輔助使用"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセシビリティ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "손쉬운 사용"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accesibilidad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibilité"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedienungshilfen"
           }
         }
       }
@@ -100,6 +160,36 @@
             "state" : "translated",
             "value" : "輔助使用權限"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセシビリティ権限"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "손쉬운 사용 권한"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permiso de accesibilidad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorisation d'accessibilité"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedienungshilfen-Berechtigung"
+          }
         }
       }
     },
@@ -134,6 +224,36 @@
             "state" : "translated",
             "value" : "在其他應用程式中選取文字後,選區附近會出現包含「拷貝」「搜尋」「翻譯」的浮層選單。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "別のアプリでテキストを選択すると、コピー、検索、翻訳を含むフローティングメニューが選択範囲の近くに表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다른 앱에서 텍스트를 선택하면 복사, 검색, 번역이 포함된 떠 있는 메뉴가 선택 항목 근처에 나타납니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tras seleccionar texto en otra app, aparece un menú flotante con Copiar, Buscar y Traducir junto a la selección."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Après avoir sélectionné du texte dans une autre application, un menu flottant avec Copier, Rechercher et Traduire apparaît près de la sélection."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachdem Text in einer anderen App ausgewählt wurde, erscheint ein schwebendes Menü mit Kopieren, Suchen und Übersetzen nahe der Auswahl."
+          }
         }
       }
     },
@@ -167,6 +287,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "允許 Lumi 讀取其他應用程式中的選取文字。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi が他のアプリで選択されたテキストを読み取ることを許可します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi가 다른 앱에서 선택한 텍스트를 읽도록 허용합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permite que Lumi lea el texto seleccionado en otras apps."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permet à Lumi de lire le texte sélectionné dans d'autres applications."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erlaubt Lumi, ausgewählten Text in anderen Apps zu lesen."
           }
         }
       }
@@ -235,6 +385,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在選單中選擇「拷貝」「搜尋」或「翻譯」。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "メニューからコピー、検索、翻訳を選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메뉴에서 복사, 검색 또는 번역을 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige Copiar, Buscar o Traducir en el menú."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez Copier, Rechercher ou Traduire dans le menu."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle im Menü Kopieren, Suchen oder Übersetzen."
           }
         }
       }
@@ -372,6 +552,36 @@
             "state" : "translated",
             "value" : "立即複製所選文字。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したテキストを即座にコピーします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 텍스트를 즉시 복사합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia el texto seleccionado al instante."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie instantanément le texte sélectionné."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiert den ausgewählten Text sofort."
+          }
         }
       }
     },
@@ -405,6 +615,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "複製譯文"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳をコピー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 복사"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiar traducción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier la traduction"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersetzung kopieren"
           }
         }
       }
@@ -474,6 +714,36 @@
             "state" : "translated",
             "value" : "启用选中文本操作"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキスト選択アクションを有効化"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택 텍스트 동작 활성화"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activar acciones de texto seleccionado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer les actions sur texte sélectionné"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktionen für ausgewählten Text aktivieren"
+          }
         }
       }
     },
@@ -507,6 +777,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "啟用開關"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効化スイッチ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "활성화 스위치"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interruptor de activación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interrupteur d'activation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivierungsschalter"
           }
         }
       }
@@ -542,6 +842,36 @@
             "state" : "translated",
             "value" : "啟用開關"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有効化スイッチ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "활성화 스위치"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interruptor de activación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Interrupteur d'activation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivierungsschalter"
+          }
         }
       }
     },
@@ -575,6 +905,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「啟用文字操作」開關:用於開啟或關閉浮層選單。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキストアクションを有効化: フローティングメニューのオン/オフを切り替えるスイッチ。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "텍스트 동작 활성화: 떠 있는 메뉴를 켜거나 끄는 스위치."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activar acciones de texto: un interruptor que activa o desactiva el menú flotante."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer les actions de texte : un interrupteur qui active ou désactive le menu flottant."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textaktionen aktivieren: ein Schalter, der das schwebende Menü ein- oder ausschaltet."
           }
         }
       }
@@ -644,6 +1004,36 @@
             "state" : "translated",
             "value" : "浮動選單"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フローティングメニュー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "떠 있는 메뉴"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menú flotante"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu flottant"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schwebendes Menü"
+          }
         }
       }
     },
@@ -712,6 +1102,36 @@
             "state" : "translated",
             "value" : "依提示授予輔助使用權限,必要時可點擊「打開系統設定」。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "求められたらアクセシビリティ権限を許可します。必要に応じてシステム設定を開くを使用してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "메시지가 표시되면 손쉬운 사용 권한을 허용하고, 필요한 경우 시스템 설정 열기를 사용하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concede el permiso de accesibilidad cuando se solicite, usando Abrir Ajustes del Sistema si es necesario."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accordez l'autorisation d'accessibilité lorsqu'elle est demandée, en utilisant Ouvrir Réglages Système si nécessaire."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erteile die Bedienungshilfen-Berechtigung bei Aufforderung und nutze bei Bedarf „Systemeinstellungen öffnen“."
+          }
         }
       }
     },
@@ -746,6 +1166,36 @@
             "state" : "translated",
             "value" : "頂部卡片:顯示外掛程式名稱與簡要說明。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヘッダーカード: プラグイン名と簡単な説明を表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "헤더 카드: 플러그인 이름과 짧은 설명을 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjeta de encabezado: muestra el nombre del complemento y una breve descripción."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carte d'en-tête : affiche le nom de l'extension et une brève description."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopfkarte: zeigt den Plugin-Namen und eine kurze Beschreibung."
+          }
         }
       }
     },
@@ -779,6 +1229,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "權限被回收後,該功能將失效。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "権限が取り消されると、この機能は動作しなくなります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "권한이 취소되면 기능이 작동하지 않습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si se revoca el permiso, la función deja de funcionar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Si l'autorisation est révoquée, la fonction cesse de fonctionner."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird die Berechtigung entzogen, funktioniert die Funktion nicht mehr."
           }
         }
       }
@@ -818,7 +1298,38 @@
       }
     },
     "Lumi" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi"
+          }
+        }
+      }
     },
     "No translation provider is configured." : {
       "localizations" : {
@@ -850,6 +1361,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚未配置翻譯模型，請先在模型設置中選擇要使用的模型。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳プロバイダーが設定されていません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 제공자가 구성되지 않았습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay ningún proveedor de traducción configurado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun fournisseur de traduction n'est configuré."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es ist kein Übersetzungsanbieter konfiguriert."
           }
         }
       }
@@ -953,6 +1494,36 @@
             "state" : "translated",
             "value" : "在側邊欄中開啟「文字操作」標籤頁。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのテキストアクションタブを開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바에서 텍스트 동작 탭을 여세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la pestaña Acciones de texto en la barra lateral."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet Actions de texte dans la barre latérale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Tab „Textaktionen“ in der Seitenleiste."
+          }
         }
       }
     },
@@ -1021,6 +1592,36 @@
             "state" : "translated",
             "value" : "權限卡片"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "権限カード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "권한 카드"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjeta de permisos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carte d'autorisation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berechtigungskarte"
+          }
         }
       }
     },
@@ -1054,6 +1655,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "權限卡片:顯示輔助使用權限狀態、相關說明以及「打開系統設定」按鈕。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "権限カード: アクセシビリティ権限の状態、説明、システム設定を開くボタンを表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "권한 카드: 손쉬운 사용 권한 상태, 설명, 시스템 설정 열기 버튼을 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjeta de permisos: muestra el estado del permiso de accesibilidad, una explicación y el botón Abrir Ajustes del Sistema."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carte d'autorisation : affiche l'état de l'autorisation d'accessibilité, une explication et le bouton Ouvrir Réglages Système."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berechtigungskarte: zeigt den Status der Bedienungshilfen-Berechtigung, eine Erklärung und die Schaltfläche „Systemeinstellungen öffnen“."
           }
         }
       }
@@ -1089,6 +1720,36 @@
             "state" : "translated",
             "value" : "对选中文本的快速操作。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したテキストに対するクイックテキスト操作アクション。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 텍스트에 대한 빠른 텍스트 조작 동작."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acciones rápidas de manipulación de texto sobre el texto seleccionado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actions rapides de manipulation de texte sur le texte sélectionné."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnelle Textbearbeitungsaktionen für ausgewählten Text."
+          }
         }
       }
     },
@@ -1123,6 +1784,36 @@
             "state" : "translated",
             "value" : "透過輔助使用權限讀取選取文字。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセシビリティ権限を通じて選択範囲を読み取ります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "손쉬운 사용 권한을 통해 선택 항목을 읽습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lee la selección mediante el permiso de accesibilidad."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lit la sélection via l'autorisation d'accessibilité."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liest die Auswahl über die Bedienungshilfen-Berechtigung."
+          }
         }
       }
     },
@@ -1156,6 +1847,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "请求辅助功能权限"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アクセシビリティ権限を要求"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "손쉬운 사용 권한 요청"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solicitar permiso de accesibilidad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demander l'autorisation d'accessibilité"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bedienungshilfen-Berechtigung anfordern"
           }
         }
       }
@@ -1259,6 +1980,36 @@
             "state" : "translated",
             "value" : "在網頁上搜尋所選文字。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したテキストを Web で検索します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 텍스트를 웹에서 검색합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca el texto seleccionado en la web."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherchez le texte sélectionné sur le web."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sucht den ausgewählten Text im Web."
+          }
         }
       }
     },
@@ -1292,6 +2043,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在任何 macOS 應用程式中選取文字,選區附近會出現浮層選單。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS の任意のアプリでテキストを選択すると、選択範囲の近くにフローティングメニューが表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS의 모든 앱에서 텍스트를 선택하면 선택 항목 근처에 떠 있는 메뉴가 나타납니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona texto en cualquier app de macOS; aparece un menú flotante junto a la selección."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez du texte dans n'importe quelle application macOS ; un menu flottant apparaît près de la sélection."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle Text in einer beliebigen macOS-App aus; ein schwebendes Menü erscheint nahe der Auswahl."
           }
         }
       }
@@ -1327,6 +2108,36 @@
             "state" : "translated",
             "value" : "設定 → 文字操作"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定 → テキストアクション"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정 → 텍스트 동작"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajustes → Acciones de texto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réglages → Actions de texte"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen → Textaktionen"
+          }
         }
       }
     },
@@ -1360,6 +2171,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在其他 macOS 應用程式中為選取文字提供複製、搜尋與翻譯操作。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "他の macOS アプリで選択したテキストに対して、コピー、検索、翻訳のアクションを表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다른 macOS 앱에서 선택한 텍스트에 대해 복사, 검색, 번역 동작을 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muestra acciones de copiar, buscar y traducir para el texto seleccionado en otras apps de macOS."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affiche les actions copier, rechercher et traduire pour le texte sélectionné dans d'autres applications macOS."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt Kopieren-, Suchen- und Übersetzen-Aktionen für ausgewählten Text in anderen macOS-Apps an."
           }
         }
       }
@@ -1395,6 +2236,36 @@
             "state" : "translated",
             "value" : "文字操作"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキストアクション"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "텍스트 동작"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acciones de texto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actions de texte"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textaktionen"
+          }
         }
       }
     },
@@ -1428,6 +2299,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "側邊欄中的文字操作標籤頁"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのテキストアクションタブ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 텍스트 동작 탭"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pestaña Acciones de texto en la barra lateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onglet Actions de texte dans la barre latérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textaktionen-Tab in der Seitenleiste"
           }
         }
       }
@@ -1463,6 +2364,36 @@
             "state" : "translated",
             "value" : "浮層選單需要輔助使用權限才能讀取選取的文字。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フローティングメニューは、選択したテキストを読み取るためにアクセシビリティ権限を必要とします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "떠 있는 메뉴는 선택한 텍스트를 읽기 위해 손쉬운 사용 권한이 필요합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El menú flotante requiere el permiso de accesibilidad para leer el texto seleccionado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le menu flottant nécessite l'autorisation d'accessibilité pour lire le texte sélectionné."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das schwebende Menü benötigt die Bedienungshilfen-Berechtigung, um den ausgewählten Text zu lesen."
+          }
         }
       }
     },
@@ -1496,6 +2427,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本手冊介紹「文字操作」的介面與基本操作:啟用外掛程式、授予權限,以及對選取文字使用浮層選單。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは、テキストアクションのインターフェイスと基本操作（プラグインの有効化、権限の付与、選択したテキストでのフローティングメニューの使用）について説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 매뉴얼은 텍스트 동작의 인터페이스와 기본 작업(플러그인 활성화, 권한 부여, 선택한 텍스트에 떠 있는 메뉴 사용)을 다룹니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas de Acciones de texto: activar el plugin, conceder permisos y usar el menú flotante sobre el texto seleccionado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base des Actions de texte : activer le plug-in, accorder les autorisations et utiliser le menu flottant sur le texte sélectionné."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge der Textaktionen: das Plugin aktivieren, Berechtigungen erteilen und das schwebende Menü für ausgewählten Text verwenden."
           }
         }
       }
@@ -1531,6 +2492,36 @@
             "state" : "translated",
             "value" : "翻譯"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traducir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduire"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersetzen"
+          }
         }
       }
     },
@@ -1564,6 +2555,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "翻譯所選文字。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したテキストを翻訳します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 텍스트를 번역합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduce el texto seleccionado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduisez le texte sélectionné."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersetzt den ausgewählten Text."
           }
         }
       }
@@ -1599,6 +2620,36 @@
             "state" : "translated",
             "value" : "翻譯中…"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳中…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 중…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduciendo…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduction…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersetzung läuft…"
+          }
         }
       }
     },
@@ -1632,6 +2683,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "譯文"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traducción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduction"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersetzung"
           }
         }
       }
@@ -1667,6 +2748,36 @@
             "state" : "translated",
             "value" : "翻譯失敗"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "翻訳に失敗しました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "번역 실패"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error de traducción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Échec de la traduction"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übersetzung fehlgeschlagen"
+          }
         }
       }
     },
@@ -1701,6 +2812,36 @@
             "state" : "translated",
             "value" : "開啟「啟用文字操作」開關。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "テキストアクションを有効化スイッチをオンにします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "텍스트 동작 활성화 스위치를 켜세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activa el interruptor Activar acciones de texto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activez l'interrupteur Activer les actions de texte."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schalte den Schalter „Textaktionen aktivieren“ ein."
+          }
         }
       }
     },
@@ -1734,6 +2875,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟或關閉浮動選單。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フローティングメニューのオン/オフを切り替えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "떠 있는 메뉴를 켜거나 끕니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activa o desactiva el menú flotante."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activez ou désactivez le menu flottant."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schaltet das schwebende Menü ein oder aus."
           }
         }
       }
@@ -1802,6 +2973,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用入口"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "場所の確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위치 확인"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dónde encontrarlo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Où le trouver"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo man es findet"
           }
         }
       }

@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : ".cadproj（JSON）"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : ".cadproj (JSON)" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : ".cadproj (JSON)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : ".cadproj (JSON)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : ".cadproj (JSON)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : ".cadproj (JSON)" } }
       }
     },
     "%@ · %@" : {
@@ -103,7 +108,12 @@
             "state" : "translated",
             "value" : "%@ · %@ 克"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ g" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ g" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ g" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ g" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ g" } }
       }
     },
     "%@ · %@ kg/m" : {
@@ -137,7 +147,12 @@
             "state" : "translated",
             "value" : "%@ · %@ 千克/米"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ kg/m" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ kg/m" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ kg/m" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ kg/m" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ · %2$@ kg/m" } }
       }
     },
     "%@ %lld°" : {
@@ -171,7 +186,12 @@
             "state" : "translated",
             "value" : "%@ %lld°"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ %2$lld°" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ %2$lld°" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ %2$lld°" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ %2$lld°" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ %2$lld°" } }
       }
     },
     "%lld · %@ kg" : {
@@ -205,7 +225,12 @@
             "state" : "translated",
             "value" : "%lld · %@ 千克"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld · %2$@ kg" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld · %2$@ kg" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld · %2$@ kg" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld · %2$@ kg" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld · %2$@ kg" } }
       }
     },
     "%lld × %lldmm 原料 · 总利用率 %@" : {
@@ -239,7 +264,12 @@
             "state" : "new",
             "value" : "%lld × %lldmm 原料 · 总利用率 %@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lldmm の素材 · 総使用率 %3$@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lldmm 소재 · 총 사용률 %3$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld mm de material · utilización total %3$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld mm de matière · utilisation totale %3$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld × %2$lld mm Material · Gesamtauslastung %3$@" } }
       }
     },
     "%lld components" : {
@@ -273,7 +303,12 @@
             "state" : "translated",
             "value" : "%lld 个组件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 個のコンポーネント" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 %lld개" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%lld componentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%lld composants" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%lld Komponenten" } }
       }
     },
     "%lld mm" : {
@@ -307,7 +342,12 @@
             "state" : "translated",
             "value" : "%lld 毫米"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld mm" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%lld mm" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%lld mm" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%lld mm" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%lld mm" } }
       }
     },
     "3D Engine" : {
@@ -342,7 +382,12 @@
             "state" : "translated",
             "value" : "3D 引擎"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "3D エンジン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "3D 엔진" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Motor 3D" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Moteur 3D" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "3D-Engine" } }
       }
     },
     "3D Viewport" : {
@@ -377,7 +422,12 @@
             "state" : "translated",
             "value" : "3D 视口"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "3D ビューポート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "3D 뷰포트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Visor 3D" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fenêtre 3D" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "3D-Ansicht" } }
       }
     },
     "Access European standard 20/30/40 series aluminum profiles (12 specifications) plus connectors: brackets, bolts, sliding nuts, end caps, and hinges." : {
@@ -412,7 +462,12 @@
             "state" : "translated",
             "value" : "提供欧标 20/30/40 系列铝型材（12 种规格）以及连接件：支架、螺栓、滑块螺母、端盖与铰链。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "欧州規格の 20/30/40 シリーズアルミプロファイル（12 仕様）とコネクター（ブラケット、ボルト、スライドナット、エンドキャップ、ヒンジ）にアクセスできます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "유럽 표준 20/30/40 시리즈 알루미늄 프로파일(12가지 규격)과 커넥터(브래킷, 볼트, 슬라이딩 너트, 엔드 캡, 힌지)를 사용할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Accede a perfiles de aluminio europeos de las series 20/30/40 (12 especificaciones) y conectores: escuadras, tornillos, tuercas deslizantes, tapas y bisagras." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Accédez aux profilés aluminium européens des séries 20/30/40 (12 spécifications) et aux connecteurs : équerres, boulons, écrous coulissants, embouts et charnières." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Greife auf europäische Aluminiumprofile der Serien 20/30/40 (12 Spezifikationen) sowie Verbinder zu: Winkel, Schrauben, Gleitmuttern, Endkappen und Scharniere." } }
       }
     },
     "Add a profile from the component library to start." : {
@@ -446,7 +501,12 @@
             "state" : "translated",
             "value" : "從組件庫添加型材開始設計。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開始するにはコンポーネントライブラリからプロファイルを追加してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시작하려면 컴포넌트 라이브러리에서 프로파일을 추가하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añade un perfil de la biblioteca de componentes para empezar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajoutez un profilé depuis la bibliothèque de composants pour commencer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Füge ein Profil aus der Komponentenbibliothek hinzu, um zu beginnen." } }
       }
     },
     "AI-Powered Design" : {
@@ -481,7 +541,12 @@
             "state" : "translated",
             "value" : "AI 智能设计"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "AI による設計" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "AI 기반 설계" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Diseño con IA" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Conception assistée par IA" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "KI-gestütztes Design" } }
       }
     },
     "Assembly Relationships" : {
@@ -516,7 +581,12 @@
             "state" : "translated",
             "value" : "装配关系"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アセンブリ関係" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "조립 관계" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Relaciones de ensamblaje" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Relations d'assemblage" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Montagebeziehungen" } }
       }
     },
     "Auto-generate rectangular frame" : {
@@ -551,7 +621,12 @@
             "state" : "translated",
             "value" : "自动生成矩形框架"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "長方形フレームを自動生成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "직사각형 프레임 자동 생성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Generar marco rectangular automáticamente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Générer automatiquement un cadre rectangulaire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rechteckigen Rahmen automatisch erzeugen" } }
       }
     },
     "Automatically aggregate identical profiles and connectors into a bill of materials with quantities and specifications." : {
@@ -586,7 +661,12 @@
             "state" : "translated",
             "value" : "自动将相同型材与连接件汇总为物料清单，包含数量与规格。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "同一のプロファイルとコネクターを数量と仕様付きの部品表に自動的に集計します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "동일한 프로파일과 커넥터를 수량 및 사양이 포함된 부품 목록으로 자동 집계합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Agrupa automáticamente perfiles y conectores idénticos en una lista de materiales con cantidades y especificaciones." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Regroupe automatiquement les profilés et connecteurs identiques dans une nomenclature avec quantités et spécifications." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fasst identische Profile und Verbinder automatisch mit Mengen und Spezifikationen in einer Stückliste zusammen." } }
       }
     },
     "Available AI Tools" : {
@@ -621,7 +701,12 @@
             "state" : "translated",
             "value" : "可用的 AI 工具"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "利用可能な AI ツール" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용 가능한 AI 도구" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Herramientas de IA disponibles" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Outils IA disponibles" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verfügbare KI-Tools" } }
       }
     },
     "Bill of Materials" : {
@@ -655,7 +740,12 @@
             "state" : "translated",
             "value" : "物料清單"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "部品表" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "부품 목록" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lista de materiales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nomenclature" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stückliste" } }
       }
     },
     "BOM Generation" : {
@@ -690,7 +780,12 @@
             "state" : "translated",
             "value" : "物料清单生成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "BOM 生成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "BOM 생성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Generación de BOM" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Génération de la nomenclature" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "BOM-Erzeugung" } }
       }
     },
     "CAD Designer" : {
@@ -724,7 +819,12 @@
             "state" : "translated",
             "value" : "CAD 設計"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CAD デザイナー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CAD 디자이너" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Diseñador CAD" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Concepteur CAO" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "CAD-Designer" } }
       }
     },
     "Component Library" : {
@@ -759,7 +859,12 @@
             "state" : "translated",
             "value" : "组件库"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントライブラリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 라이브러리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Biblioteca de componentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bibliothèque de composants" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Komponentenbibliothek" } }
       }
     },
     "Components" : {
@@ -793,7 +898,12 @@
             "state" : "translated",
             "value" : "組件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネント" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Componentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Composants" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Komponenten" } }
       }
     },
     "Connectors" : {
@@ -827,7 +937,12 @@
             "state" : "translated",
             "value" : "連接件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コネクター" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커넥터" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conectores" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Connecteurs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbinder" } }
       }
     },
     "Create new CAD project" : {
@@ -862,7 +977,12 @@
             "state" : "translated",
             "value" : "创建新 CAD 项目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しい CAD プロジェクトを作成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 CAD 프로젝트 만들기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crear nuevo proyecto CAD" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créer un nouveau projet CAO" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neues CAD-Projekt erstellen" } }
       }
     },
     "Cut Optimization" : {
@@ -896,7 +1016,12 @@
             "state" : "translated",
             "value" : "切割優化"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切断最適化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "절단 최적화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimización de corte" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimisation de coupe" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnittoptimierung" } }
       }
     },
     "Cutting Optimization" : {
@@ -931,7 +1056,12 @@
             "state" : "translated",
             "value" : "切割优化"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切断最適化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "절단 최적화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimización de cortes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimisation des coupes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnittoptimierung" } }
       }
     },
     "Define connections" : {
@@ -966,7 +1096,12 @@
             "state" : "translated",
             "value" : "定义连接关系"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "接続を定義" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "연결 정의" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Définir conexiones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Définir les connexions" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbindungen definieren" } }
       }
     },
     "Define connections between components with rigid, hinge, or bolt joint types to build accurate assembly structures." : {
@@ -1001,7 +1136,12 @@
             "state" : "translated",
             "value" : "通过刚性、铰链或螺栓等连接类型定义组件间关系，构建精确的装配结构。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "剛接合、ヒンジ、ボルト結合のタイプでコンポーネント間の接続を定義し、正確なアセンブリ構造を構築します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 사이의 연결을 고정, 힌지 또는 볼트 조인트 유형으로 정의하여 정확한 조립 구조를 만듭니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Define conexiones entre componentes con tipos de unión rígida, de bisagra o de tornillo para crear estructuras de ensamblaje precisas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Définissez les connexions entre composants avec des types d'assemblage rigide, charnière ou boulon pour construire des structures d'assemblage précises." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Definiere Verbindungen zwischen Komponenten mit starren, Scharnier- oder Schraubverbindungen, um präzise Montagestrukturen zu erstellen." } }
       }
     },
     "Delete" : {
@@ -1104,7 +1244,12 @@
             "state" : "translated",
             "value" : "在交互式 3D 视口中使用轨道相机、参考网格与 XYZ 坐标轴辅助线设计铝型材框架。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "オービットカメラ、参照グリッド、XYZ 軸ガイドを備えたインタラクティブな 3D ビューポートでアルミプロファイルフレームを設計します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "오빗 카메라, 참조 그리드, XYZ 축 가이드가 있는 인터랙티브 3D 뷰포트에서 알루미늄 프로파일 프레임을 설계합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Diseña marcos de perfiles de aluminio en un visor 3D interactivo con cámara orbital, cuadrícula de referencia y guías de ejes XYZ." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Concevez des cadres en profilés aluminium dans une fenêtre 3D interactive avec caméra orbitale, grille de référence et repères d'axes XYZ." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entwirf Aluminiumprofilrahmen in einer interaktiven 3D-Ansicht mit Orbit-Kamera, Referenzraster und XYZ-Achsenhilfen." } }
       }
     },
     "Design aluminum profile frames with 3D preview, BOM, and cut optimization." : {
@@ -1138,7 +1283,12 @@
             "state" : "translated",
             "value" : "通過 3D 預覽、物料清單與切割優化設計鋁型材框架。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "3D プレビュー、BOM、切断最適化を備えたアルミプロファイルフレームを設計します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "3D 미리보기, BOM, 절단 최적화를 갖춘 알루미늄 프로파일 프레임을 설계합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Diseña marcos de perfiles de aluminio con vista previa 3D, BOM y optimización de cortes." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Concevez des cadres en profilés aluminium avec aperçu 3D, nomenclature et optimisation de coupe." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entwirf Aluminiumprofilrahmen mit 3D-Vorschau, Stückliste und Schnittoptimierung." } }
       }
     },
     "Empty viewport" : {
@@ -1172,7 +1322,12 @@
             "state" : "translated",
             "value" : "空視口"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "空のビューポート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "빈 뷰포트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Visor vacío" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fenêtre vide" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Leere Ansicht" } }
       }
     },
     "EU 20/30/40 series" : {
@@ -1207,7 +1362,12 @@
             "state" : "translated",
             "value" : "欧标 20/30/40 系列"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "EU 20/30/40 シリーズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "EU 20/30/40 시리즈" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Serie EU 20/30/40" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Série EU 20/30/40" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "EU-Serie 20/30/40" } }
       }
     },
     "Export Options" : {
@@ -1242,7 +1402,12 @@
             "state" : "translated",
             "value" : "导出选项"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き出しオプション" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "내보내기 옵션" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Opciones de exportación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Options d'exportation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Exportoptionen" } }
       }
     },
     "Export PNG" : {
@@ -1311,7 +1476,12 @@
             "state" : "translated",
             "value" : "将视口渲染导出为 PNG 或 PDF，并以 .cadproj JSON 格式保存与加载项目。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビューポートのレンダリングを PNG または PDF で書き出します。プロジェクトは .cadproj JSON 形式で保存・読み込みします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "뷰포트 렌더링을 PNG 또는 PDF로 내보냅니다. 프로젝트는 .cadproj JSON 형식으로 저장 및 불러옵니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Exporta las representaciones del visor como PNG o PDF. Guarda y carga proyectos en formato JSON .cadproj." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Exportez le rendu de la fenêtre en PNG ou PDF. Enregistrez et chargez les projets au format JSON .cadproj." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Exportiere Viewport-Renderings als PNG oder PDF. Speichere und lade Projekte im .cadproj-JSON-Format." } }
       }
     },
     "Generate bill of materials" : {
@@ -1346,7 +1516,12 @@
             "state" : "translated",
             "value" : "生成物料清单"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "部品表を生成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "부품 목록 생성" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Generar lista de materiales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Générer la nomenclature" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Stückliste erzeugen" } }
       }
     },
     "Inspector" : {
@@ -1414,7 +1589,12 @@
             "state" : "translated",
             "value" : "長度"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "長さ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "길이" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Longitud" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Longueur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Länge" } }
       }
     },
     "Load" : {
@@ -1448,7 +1628,12 @@
             "state" : "translated",
             "value" : "加載"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み込み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "불러오기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Charger" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Laden" } }
       }
     },
     "Load project from file" : {
@@ -1483,7 +1668,12 @@
             "state" : "translated",
             "value" : "从文件加载项目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルからプロジェクトを読み込む" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일에서 프로젝트 불러오기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargar proyecto desde archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Charger le projet depuis un fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekt aus Datei laden" } }
       }
     },
     "macOS 14.0 or later" : {
@@ -1518,7 +1708,12 @@
             "state" : "translated",
             "value" : "macOS 14.0 或更高版本"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "macOS 14.0 以降" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "macOS 14.0 이상" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "macOS 14.0 o posterior" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "macOS 14.0 ou ultérieur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "macOS 14.0 oder neuer" } }
       }
     },
     "Material" : {
@@ -1552,7 +1747,12 @@
             "state" : "translated",
             "value" : "材質"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "材料" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "재질" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Material" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Matériau" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Material" } }
       }
     },
     "Measure" : {
@@ -1586,7 +1786,12 @@
             "state" : "translated",
             "value" : "測量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "測定" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "측정" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Medir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mesurer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Messen" } }
       }
     },
     "Natural language commands like 'build a 1m × 0.5m workbench' to automatically create frames with optimal component placement." : {
@@ -1621,7 +1826,12 @@
             "state" : "translated",
             "value" : "通过自然语言指令（如“搭建一个 1m × 0.5m 的工作台”）自动生成框架并优化组件布局。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "「1m × 0.5m の作業台を作成」のような自然言語コマンドで、最適なコンポーネント配置のフレームを自動的に作成します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "\"1m × 0.5m 작업대 만들어줘\"와 같은 자연어 명령으로 최적의 컴포넌트 배치를 갖춘 프레임을 자동 생성합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Comandos en lenguaje natural como «crea un banco de trabajo de 1m × 0,5m» para crear marcos automáticamente con la colocación óptima de componentes." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Des commandes en langage naturel comme « crée un établi de 1 m × 0,5 m » pour créer automatiquement des cadres avec un placement optimal des composants." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Befehle in natürlicher Sprache wie „baue eine Werkbank von 1 m × 0,5 m“, um automatisch Rahmen mit optimaler Komponentenplatzierung zu erstellen." } }
       }
     },
     "New Project" : {
@@ -1655,7 +1865,12 @@
             "state" : "translated",
             "value" : "新建項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規プロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nuevo proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neues Projekt" } }
       }
     },
     "No components" : {
@@ -1689,7 +1904,12 @@
             "state" : "translated",
             "value" : "暫無組件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントなし" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin componentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun composant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Komponenten" } }
       }
     },
     "Components exceed stock length" : {
@@ -1723,7 +1943,12 @@
             "state" : "translated",
             "value" : "%1$lld 個組件超過原料長度，未排入方案：%2$@ mm"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld 個のコンポーネントが素材長を超えているため、スケジュールされませんでした: %2$@ mm" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld개 컴포넌트가 소재 길이를 초과하여 예약되지 않았습니다: %2$@ mm" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld componentes superan la longitud del material y no se programaron: %2$@ mm" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld composants dépassent la longueur du matériau et n’ont pas été planifiés : %2$@ mm" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld Komponenten überschreiten die Materiallänge und wurden nicht eingeplant: %2$@ mm" } }
       }
     },
     "Optimize" : {
@@ -1757,7 +1982,12 @@
             "state" : "translated",
             "value" : "優化"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最適化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최적화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimizar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimiser" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Optimieren" } }
       }
     },
     "Optimize cutting plan" : {
@@ -1792,7 +2022,12 @@
             "state" : "translated",
             "value" : "优化切割方案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切断計画を最適化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "절단 계획 최적화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimizar plan de corte" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimiser le plan de coupe" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schnittplan optimieren" } }
       }
     },
     "Optimize cutting plans using First Fit Decreasing algorithm to minimize material waste and leftover scraps." : {
@@ -1827,7 +2062,12 @@
             "state" : "translated",
             "value" : "使用首次适应递减（First Fit Decreasing）算法优化切割方案，最大限度减少材料浪费与余料。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "First Fit Decreasing アルゴリズムで切断計画を最適化し、材料の無駄と端材を最小化します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "First Fit Decreasing 알고리즘으로 절단 계획을 최적화하여 재료 낭비와 남은 자투리를 최소화합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Optimiza los planes de corte con el algoritmo First Fit Decreasing para minimizar el desperdicio de material y las sobras." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Optimisez les plans de coupe avec l'algorithme First Fit Decreasing pour minimiser le gaspillage de matière et les chutes." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Optimiere Schnittpläne mit dem First-Fit-Decreasing-Algorithmus, um Materialverschwendung und Reststücke zu minimieren." } }
       }
     },
     "Part Number" : {
@@ -1861,7 +2101,12 @@
             "state" : "translated",
             "value" : "零件號"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "部品番号" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "부품 번호" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Número de pieza" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Numéro de pièce" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Teilenummer" } }
       }
     },
     "Place aluminum profile" : {
@@ -1896,7 +2141,12 @@
             "state" : "translated",
             "value" : "放置铝型材"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アルミプロファイルを配置" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "알루미늄 프로파일 배치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Colocar perfil de aluminio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Placer le profilé aluminium" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aluminiumprofil platzieren" } }
       }
     },
     "Place connector" : {
@@ -1931,7 +2181,12 @@
             "state" : "translated",
             "value" : "放置连接件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コネクターを配置" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "커넥터 배치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Colocar conector" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Placer le connecteur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbinder platzieren" } }
       }
     },
     "Position" : {
@@ -1999,7 +2254,12 @@
             "state" : "translated",
             "value" : "位置 X"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "X 位置" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "X 위치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Posición X" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Position X" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Position X" } }
       }
     },
     "Position Y" : {
@@ -2033,7 +2293,12 @@
             "state" : "translated",
             "value" : "位置 Y"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Y 位置" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Y 위치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Posición Y" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Position Y" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Position Y" } }
       }
     },
     "Position Z" : {
@@ -2067,7 +2332,12 @@
             "state" : "translated",
             "value" : "位置 Z"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Z 位置" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Z 위치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Posición Z" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Position Z" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Position Z" } }
       }
     },
     "Profile Standards" : {
@@ -2102,7 +2372,12 @@
             "state" : "translated",
             "value" : "型材标准"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロファイル規格" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로파일 규격" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estándares de perfiles" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Normes de profilés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Profilnormen" } }
       }
     },
     "profile: %@" : {
@@ -2136,7 +2411,12 @@
             "state" : "translated",
             "value" : "配置文件：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロファイル: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로파일: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "perfil: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "profilé : %@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Profil: %@" } }
       }
     },
     "Profiles" : {
@@ -2170,7 +2450,12 @@
             "state" : "translated",
             "value" : "型材"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Perfiles" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Profilés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Profile" } }
       }
     },
     "Project Format" : {
@@ -2205,7 +2490,12 @@
             "state" : "translated",
             "value" : "项目格式"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクト形式" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 형식" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Formato del proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Format du projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektformat" } }
       }
     },
     "Quantity" : {
@@ -2239,7 +2529,12 @@
             "state" : "translated",
             "value" : "數量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "数量" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "수량" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cantidad" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Quantité" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Menge" } }
       }
     },
     "Redo" : {
@@ -2308,7 +2603,12 @@
             "state" : "translated",
             "value" : "系统要求"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "要件" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "요구 사항" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Requisitos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Exigences" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Voraussetzungen" } }
       }
     },
     "Reset View" : {
@@ -2342,7 +2642,12 @@
             "state" : "translated",
             "value" : "重置視圖"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビューをリセット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "보기 초기화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restablecer vista" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réinitialiser la vue" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ansicht zurücksetzen" } }
       }
     },
     "Rotation" : {
@@ -2376,7 +2681,12 @@
             "state" : "translated",
             "value" : "旋转"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "回転" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "회전" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rotación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rotation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Drehung" } }
       }
     },
     "Rotation Y" : {
@@ -2410,7 +2720,12 @@
             "state" : "translated",
             "value" : "旋轉 Y"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Y 回転" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Y 회전" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rotación Y" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rotation Y" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Drehung Y" } }
       }
     },
     "Save" : {
@@ -2479,7 +2794,12 @@
             "state" : "translated",
             "value" : "将项目保存到文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトをファイルに保存" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일에 프로젝트 저장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardar proyecto en archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrer le projet dans un fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekt in Datei speichern" } }
       }
     },
     "SceneKit (native macOS)" : {
@@ -2514,7 +2834,12 @@
             "state" : "translated",
             "value" : "SceneKit（原生 macOS）"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit（macOS ネイティブ）" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit(macOS 기본)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit (nativo de macOS)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit (natif macOS)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit (nativ unter macOS)" } }
       }
     },
     "SceneKit-capable GPU" : {
@@ -2549,7 +2874,12 @@
             "state" : "translated",
             "value" : "支持 SceneKit 的 GPU"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit 対応 GPU" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit 지원 GPU" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "GPU compatible con SceneKit" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "GPU compatible SceneKit" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "SceneKit-fähige GPU" } }
       }
     },
     "Search components" : {
@@ -2583,7 +2913,12 @@
             "state" : "translated",
             "value" : "搜索組件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントを検索" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 검색" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar componentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher des composants" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Komponenten suchen" } }
       }
     },
     "Select" : {
@@ -2617,7 +2952,12 @@
             "state" : "translated",
             "value" : "選擇"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionner" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Auswählen" } }
       }
     },
     "Select a component to edit it." : {
@@ -2651,7 +2991,12 @@
             "state" : "translated",
             "value" : "選擇組件進行編輯。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントを選択して編集します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "편집할 컴포넌트를 선택하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona un componente para editarlo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionnez un composant pour le modifier." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle eine Komponente aus, um sie zu bearbeiten." } }
       }
     },
     "Selected: %@" : {
@@ -2686,7 +3031,12 @@
             "state" : "translated",
             "value" : "已選中：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択中: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택됨: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionado: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionné : %@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausgewählt: %@" } }
       }
     },
     "Stock Length" : {
@@ -2720,7 +3070,12 @@
             "state" : "translated",
             "value" : "原料長度"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "素材長" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소재 길이" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Longitud del material" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Longueur du stock" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Materiallänge" } }
       }
     },
     "Swift 6.0 or later" : {
@@ -2755,7 +3110,12 @@
             "state" : "translated",
             "value" : "Swift 6.0 或更高版本"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Swift 6.0 以降" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Swift 6.0 이상" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Swift 6.0 o posterior" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Swift 6.0 ou ultérieur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Swift 6.0 oder neuer" } }
       }
     },
     "SwiftUI + NSViewRepresentable" : {
@@ -2790,7 +3150,12 @@
             "state" : "translated",
             "value" : "SwiftUI + NSViewRepresentable"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "SwiftUI + NSViewRepresentable" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "SwiftUI + NSViewRepresentable" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "SwiftUI + NSViewRepresentable" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "SwiftUI + NSViewRepresentable" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "SwiftUI + NSViewRepresentable" } }
       }
     },
     "Technical Details" : {
@@ -2825,7 +3190,12 @@
             "state" : "translated",
             "value" : "技术细节"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "技術的な詳細" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기술 세부 정보" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detalles técnicos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Détails techniques" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Technische Details" } }
       }
     },
     "UI Framework" : {
@@ -2860,7 +3230,12 @@
             "state" : "translated",
             "value" : "UI 框架"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "UI フレームワーク" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "UI 프레임워크" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Framework de interfaz" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Framework d'interface" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "UI-Framework" } }
       }
     },
     "Undo" : {
@@ -2928,7 +3303,12 @@
             "state" : "translated",
             "value" : "未命名項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名称未設定のプロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제목 없는 프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Proyecto sin título" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Projet sans titre" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unbenanntes Projekt" } }
       }
     },
     "Update component properties" : {
@@ -2963,7 +3343,12 @@
             "state" : "translated",
             "value" : "更新组件属性"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントのプロパティを更新" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 속성 업데이트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar propiedades del componente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mettre à jour les propriétés du composant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Komponenteneigenschaften aktualisieren" } }
       }
     },
     "Weight" : {
@@ -2997,7 +3382,12 @@
             "state" : "translated",
             "value" : "重量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "重量" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "무게" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Peso" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Poids" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gewicht" } }
       }
     },
     "原料 #%lld：余 %lldmm · 利用率 %@" : {
@@ -3031,7 +3421,12 @@
             "state" : "new",
             "value" : "原料 #%lld：余 %lldmm · 利用率 %@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "素材 #%1$lld: 残り %2$lldmm · 使用率 %3$@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소재 #%1$lld: 남음 %2$lldmm · 사용률 %3$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Material n.º %1$lld: quedan %2$lld mm · utilización %3$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Stock n° %1$lld : reste %2$lld mm · utilisation %3$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Material Nr. %1$lld: %2$lld mm übrig · Auslastung %3$@" } }
       }
     },
     "已选中：%@" : {
@@ -3065,7 +3460,12 @@
             "state" : "translated",
             "value" : "已选中：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択中: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택됨: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Seleccionado: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionné : %@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausgewählt: %@" } }
       }
     },
     "User Manual" : {
@@ -3167,7 +3567,12 @@
             "state" : "translated",
             "value" : "本手冊介紹 CAD 設計的介面與基本操作:組裝型材框架、調整組件、產生物料清單以及切割最佳化。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは CAD デザイナーのインターフェースと基本操作（プロファイルフレームの組み立て、コンポーネントの調整、部品表の生成、切断の最適化）を説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 설명서에서는 CAD 디자이너의 인터페이스와 기본 작업(프로파일 프레임 조립, 컴포넌트 조정, 부품 목록 생성, 절단 최적화)을 설명합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas del Diseñador CAD: montar marcos de perfiles, ajustar componentes, generar la lista de materiales y optimizar cortes." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du Concepteur CAO : assembler des cadres de profilés, ajuster les composants, générer la nomenclature et optimiser les coupes." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des CAD-Designers: Profilrahmen zusammenbauen, Komponenten anpassen, Stückliste erzeugen und Schnitte optimieren." } }
       }
     },
     "Interface" : {
@@ -3235,7 +3640,12 @@
             "state" : "translated",
             "value" : "「工具列」:提供「新增專案」「復原」「重做」「儲存」「載入」與「匯出 PNG」。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ツールバー: 新規プロジェクト、取り消し、やり直し、保存、読み込み、PNG 書き出しを提供します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "도구 막대: 새 프로젝트, 실행 취소, 다시 실행, 저장, 불러오기, PNG 내보내기를 제공합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra de herramientas: proporciona Nuevo proyecto, Deshacer, Rehacer, Guardar, Cargar y Exportar PNG." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre d'outils : fournit Nouveau projet, Annuler, Rétablir, Enregistrer, Charger et Exporter PNG." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Symbolleiste: bietet Neues Projekt, Widerrufen, Wiederholen, Sichern, Laden und PNG exportieren." } }
       }
     },
     "Component library: the left pane groups profiles by series and lists connectors; use the search field to filter, and click + to add a component." : {
@@ -3269,7 +3679,12 @@
             "state" : "translated",
             "value" : "「組件庫」:左側面板按系列分組顯示型材並列出連接件;可用搜尋欄篩選,點擊「+」新增組件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントライブラリ: 左ペインではプロファイルをシリーズ別にグループ化し、コネクターを一覧表示します。検索フィールドで絞り込み、+ をクリックしてコンポーネントを追加します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 라이브러리: 왼쪽 창에서 프로파일을 시리즈별로 그룹화하고 커넥터를 나열합니다. 검색 필드로 필터링하고 +를 클릭하여 컴포넌트를 추가하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Biblioteca de componentes: el panel izquierdo agrupa los perfiles por serie y lista los conectores; usa el campo de búsqueda para filtrar y haz clic en + para añadir un componente." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bibliothèque de composants : le volet gauche regroupe les profilés par série et liste les connecteurs ; utilisez le champ de recherche pour filtrer et cliquez sur + pour ajouter un composant." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Komponentenbibliothek: Der linke Bereich gruppiert Profile nach Serie und listet Verbinder auf; verwende das Suchfeld zum Filtern und klicke auf +, um eine Komponente hinzuzufügen." } }
       }
     },
     "Viewport: the center area previews the design in 3D; when empty, it prompts you to add a profile." : {
@@ -3303,7 +3718,12 @@
             "state" : "translated",
             "value" : "「視埠」:中央區域以三維方式預覽設計;為空時會提示先新增型材。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビューポート: 中央領域でデザインを 3D プレビューします。空の場合はプロファイルの追加を促します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "뷰포트: 가운데 영역에서 디자인을 3D로 미리 봅니다. 비어 있으면 프로파일 추가를 안내합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Visor: el área central previsualiza el diseño en 3D; cuando está vacío, te pide añadir un perfil." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fenêtre : la zone centrale prévisualise la conception en 3D ; vide, elle vous invite à ajouter un profilé." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ansicht: Der mittlere Bereich zeigt das Design als 3D-Vorschau; wenn er leer ist, wird zum Hinzufügen eines Profils aufgefordert." } }
       }
     },
     "Inspector: the right pane edits the selected component's length, position, and rotation, and provides Delete and Measure." : {
@@ -3337,7 +3757,12 @@
             "state" : "translated",
             "value" : "「屬性面板」:右側面板編輯所選組件的長度、位置與旋轉,並提供「刪除」「測量」。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インスペクタ: 右ペインでは選択したコンポーネントの長さ、位置、回転を編集し、削除と測定を提供します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "속성 관리자: 오른쪽 창에서 선택한 컴포넌트의 길이, 위치, 회전을 편집하고 삭제 및 측정을 제공합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Inspector: el panel derecho edita la longitud, la posición y la rotación del componente seleccionado, y ofrece Eliminar y Medir." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Inspecteur : le volet droit modifie la longueur, la position et la rotation du composant sélectionné, et propose Supprimer et Mesurer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Inspektor: Der rechte Bereich bearbeitet Länge, Position und Drehung der ausgewählten Komponente und bietet Löschen und Messen." } }
       }
     },
     "Bottom area: the bill of materials table, plus cut optimization with a stock length field and the Optimize button." : {
@@ -3371,7 +3796,12 @@
             "state" : "translated",
             "value" : "「底部區域」:物料清單表格,以及帶「庫存長度」輸入欄與「最佳化」按鈕的切割最佳化。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "下部領域: 部品表テーブルに加え、素材長フィールドと最適化ボタンを備えた切断最適化があります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하단 영역: 부품 목록 표와 소재 길이 필드 및 최적화 버튼이 있는 절단 최적화가 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Área inferior: la tabla de la lista de materiales, además de la optimización de cortes con un campo de longitud del material y el botón Optimizar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Zone inférieure : le tableau de nomenclature, plus l'optimisation de coupe avec un champ de longueur de stock et le bouton Optimiser." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterer Bereich: die Stücklistentabelle sowie die Schnittoptimierung mit einem Feld für die Materiallänge und der Schaltfläche Optimieren." } }
       }
     },
     "Figure 1: Interface layout" : {
@@ -3473,7 +3903,12 @@
             "state" : "translated",
             "value" : "視埠"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ビューポート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "뷰포트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Visor" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Fenêtre" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ansicht" } }
       }
     },
     "Basic Operations" : {
@@ -3541,7 +3976,12 @@
             "state" : "translated",
             "value" : "使用「新增專案」建立新專案,或使用「載入」開啟既有專案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規プロジェクトで新しいプロジェクトを作成するか、読み込みで既存のプロジェクトを開きます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 프로젝트로 새 프로젝트를 만들거나 불러오기로 기존 프로젝트를 엽니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crea un proyecto nuevo con Nuevo proyecto o carga uno existente con Cargar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créez un nouveau projet avec Nouveau projet ou chargez-en un existant avec Charger." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstelle ein neues Projekt mit Neues Projekt oder lade ein vorhandenes mit Laden." } }
       }
     },
     "Click + on a profile in the component library to add it to the viewport." : {
@@ -3575,7 +4015,12 @@
             "state" : "translated",
             "value" : "點擊組件庫中型材上的「+」,將其新增到視埠。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントライブラリのプロファイルの + をクリックしてビューポートに追加します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 라이브러리의 프로파일에서 +를 클릭하여 뷰포트에 추가하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en + en un perfil de la biblioteca de componentes para añadirlo al visor." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur + sur un profilé dans la bibliothèque de composants pour l'ajouter à la fenêtre." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke in der Komponentenbibliothek auf + bei einem Profil, um es der Ansicht hinzuzufügen." } }
       }
     },
     "Select a component and adjust its length, position, and rotation in the inspector." : {
@@ -3609,7 +4054,12 @@
             "state" : "translated",
             "value" : "選取某個組件,在屬性面板中調整其長度、位置與旋轉。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントを選択し、インスペクタで長さ、位置、回転を調整します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트를 선택하고 속성 관리자에서 길이, 위치, 회전을 조정하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona un componente y ajusta su longitud, posición y rotación en el inspector." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionnez un composant et ajustez sa longueur, sa position et sa rotation dans l'inspecteur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle eine Komponente aus und passe Länge, Position und Drehung im Inspektor an." } }
       }
     },
     "Add connectors from the component library to assemble the frame." : {
@@ -3643,7 +4093,12 @@
             "state" : "translated",
             "value" : "從組件庫新增連接件,將框架組裝起來。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントライブラリからコネクターを追加してフレームを組み立てます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트 라이브러리에서 커넥터를 추가하여 프레임을 조립하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añade conectores de la biblioteca de componentes para montar el marco." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajoutez des connecteurs depuis la bibliothèque de composants pour assembler le cadre." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Füge Verbinder aus der Komponentenbibliothek hinzu, um den Rahmen zusammenzubauen." } }
       }
     },
     "Review the bill of materials at the bottom of the workspace." : {
@@ -3677,7 +4132,12 @@
             "state" : "translated",
             "value" : "在工作區底部查看物料清單。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ワークスペース下部の部品表を確認します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 공간 하단의 부품 목록을 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa la lista de materiales en la parte inferior del espacio de trabajo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Consultez la nomenclature en bas de l'espace de travail." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Überprüfe die Stückliste unten im Arbeitsbereich." } }
       }
     },
     "Enter the stock length and click Optimize to plan the cuts." : {
@@ -3711,7 +4171,12 @@
             "state" : "translated",
             "value" : "輸入庫存長度,點擊「最佳化」產生切割方案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "素材長を入力し、最適化をクリックして切断を計画します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "소재 길이를 입력하고 최적화를 클릭하여 절단을 계획하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Introduce la longitud del material y haz clic en Optimizar para planificar los cortes." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez la longueur du stock et cliquez sur Optimiser pour planifier les coupes." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib die Materiallänge ein und klicke auf Optimieren, um die Schnitte zu planen." } }
       }
     },
     "Click Export PNG to export an image of the design." : {
@@ -3745,7 +4210,12 @@
             "state" : "translated",
             "value" : "點擊「匯出 PNG」匯出設計圖片。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "PNG を書き出すをクリックしてデザインの画像を書き出します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "PNG 내보내기를 클릭하여 디자인 이미지를 내보내세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Exportar PNG para exportar una imagen del diseño." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Exporter PNG pour exporter une image de la conception." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf PNG exportieren, um ein Bild des Designs zu exportieren." } }
       }
     },
     "AI Operations" : {
@@ -3779,7 +4249,12 @@
             "state" : "translated",
             "value" : "AI 可執行的操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "AI 操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "AI 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operaciones de IA" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opérations IA" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "KI-Vorgänge" } }
       }
     },
     "Design complete profile frames from a description." : {
@@ -3813,7 +4288,12 @@
             "state" : "translated",
             "value" : "依文字描述設計完整的型材框架。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "説明から完全なプロファイルフレームを設計します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "설명으로 완성된 프로파일 프레임을 설계합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Diseña marcos de perfiles completos a partir de una descripción." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Concevez des cadres de profilés complets à partir d'une description." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entwirf vollständige Profilrahmen aus einer Beschreibung." } }
       }
     },
     "Generate and update the bill of materials for the current design." : {
@@ -3847,7 +4327,12 @@
             "state" : "translated",
             "value" : "為目前設計產生並更新物料清單。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のデザインの部品表を生成・更新します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 디자인의 부품 목록을 생성 및 업데이트합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Genera y actualiza la lista de materiales del diseño actual." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Générez et mettez à jour la nomenclature de la conception actuelle." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erzeuge und aktualisiere die Stückliste für das aktuelle Design." } }
       }
     },
     "Notes" : {
@@ -3915,7 +4400,12 @@
             "state" : "translated",
             "value" : "關閉前請先儲存專案,以免遺失修改。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "変更を保持するには閉じる前にプロジェクトを保存してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "변경 사항을 유지하려면 닫기 전에 프로젝트를 저장하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guarda el proyecto antes de cerrar para conservar los cambios." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrez le projet avant de fermer pour conserver vos modifications." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speichere das Projekt vor dem Schließen, um deine Änderungen zu behalten." } }
       }
     },
     "Review the bill of materials after editing components; quantities follow the current design." : {
@@ -3949,7 +4439,12 @@
             "state" : "translated",
             "value" : "編輯組件後請核對物料清單;數量隨目前設計變化。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンポーネントを編集した後は部品表を確認してください。数量は現在のデザインに従います。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴포넌트를 편집한 후 부품 목록을 확인하세요. 수량은 현재 디자인을 따릅니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa la lista de materiales tras editar componentes; las cantidades siguen el diseño actual." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Consultez la nomenclature après avoir modifié des composants ; les quantités suivent la conception actuelle." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Überprüfe die Stückliste nach dem Bearbeiten von Komponenten; die Mengen folgen dem aktuellen Design." } }
       }
     },
     "Cut optimization depends on the entered stock length; verify the result before cutting." : {
@@ -3983,7 +4478,12 @@
             "state" : "translated",
             "value" : "切割最佳化結果取決於輸入的庫存長度;下料前請先核對方案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "切断最適化は入力した素材長に依存します。切断前に結果を確認してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "절단 최적화는 입력한 소재 길이에 따라 달라집니다. 절단 전에 결과를 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La optimización de cortes depende de la longitud del material introducida; verifica el resultado antes de cortar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'optimisation de coupe dépend de la longueur de stock saisie ; vérifiez le résultat avant de couper." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Schnittoptimierung hängt von der eingegebenen Materiallänge ab; prüfe das Ergebnis vor dem Schneiden." } }
       }
     }
   },

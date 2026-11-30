@@ -103,7 +103,12 @@
             "state" : "translated",
             "value" : "確認刪除"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリを削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar recuerdo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le souvenir" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erinnerung löschen" } }
       }
     },
     "Delete memory \"%@\"? This action cannot be undone." : {
@@ -138,7 +143,12 @@
             "state" : "translated",
             "value" : "確定要刪除記憶「%@」嗎？此操作不可撤銷。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリ「%@」を削除しますか？この操作は取り消せません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리 \"%1$@\"(을)를 삭제하시겠습니까? 이 작업은 취소할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Eliminar el recuerdo «%1$@»? Esta acción no se puede deshacer." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le souvenir « %1$@ » ? Cette action est irréversible." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erinnerung „%1$@“ löschen? Diese Aktion kann nicht rückgängig gemacht werden." } }
       }
     },
     "Loading..." : {
@@ -208,7 +218,12 @@
             "state" : "translated",
             "value" : "記憶"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Recuerdos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Souvenirs" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erinnerungen" } }
       }
     },
     "Search memories..." : {
@@ -243,7 +258,12 @@
             "state" : "translated",
             "value" : "搜索記憶..."
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリを検索..." } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리 검색..." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar recuerdos..." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher des souvenirs..." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erinnerungen durchsuchen..." } }
       }
     }
   },

@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : ".%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : ".%@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : ".%1$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : ".%1$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : ".%1$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : ".%1$@" } }
       }
     },
     "%@ (.%@)" : {
@@ -45,7 +50,12 @@
             "state" : "new",
             "value" : "%1$@ (.%2$@)"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%1$@（.%2$@）" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ (.%2$@)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ (.%2$@)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ (.%2$@)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$@ (.%2$@)" } }
       }
     },
     "A macOS extension enabled from System Settings." : {
@@ -79,7 +89,12 @@
             "state" : "translated",
             "value" : "從系統設定啟用的 macOS 延伸功能。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定から有効にする macOS 拡張。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 설정에서 활성화하는 macOS 확장입니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Una extensión de macOS habilitada desde Ajustes del Sistema." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Une extension macOS activée depuis Réglages Système." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Eine macOS-Erweiterung, die in den Systemeinstellungen aktiviert wird." } }
       }
     },
     "Add" : {
@@ -147,7 +162,12 @@
             "state" : "translated",
             "value" : "新增新範本"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新しいテンプレートを追加" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 템플릿 추가" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añadir plantilla nueva" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajouter un modèle" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neue Vorlage hinzufügen" } }
       }
     },
     "Add Template" : {
@@ -181,7 +201,12 @@
             "state" : "translated",
             "value" : "新增範本"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テンプレートを追加" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "템플릿 추가" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Añadir plantilla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ajouter un modèle" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorlage hinzufügen" } }
       }
     },
     "Basic Operations" : {
@@ -283,7 +308,12 @@
             "state" : "translated",
             "value" : "點擊「打開系統設定」,在系統設定中啟用本應用程式的 Finder 擴充功能。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定を開くをクリックし、アプリの Finder 拡張を有効にします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 설정 열기를 클릭하고 앱의 Finder 확장을 활성화하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Abrir Ajustes del Sistema y activa la extensión de Finder de la app." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Ouvrir Réglages Système et activez l'extension Finder de l'application." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf Systemeinstellungen öffnen und aktiviere die Finder-Erweiterung der App." } }
       }
     },
     "Configure right-click actions and preview their behavior." : {
@@ -317,7 +347,12 @@
             "state" : "translated",
             "value" : "設定右鍵操作並預覽其行為。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "右クリックアクションを設定し、動作をプレビューします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마우스 오른쪽 버튼 클릭 동작을 구성하고 동작을 미리 봅니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Configura las acciones de clic derecho y previsualiza su comportamiento." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Configurez les actions de clic droit et prévisualisez leur comportement." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Konfiguriere Rechtsklick-Aktionen und sieh dir ihr Verhalten in der Vorschau an." } }
       }
     },
     "Context Actions" : {
@@ -351,7 +386,12 @@
             "state" : "translated",
             "value" : "右鍵動作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンテキストアクション" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "상황별 동작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acciones contextuales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actions contextuelles" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kontextaktionen" } }
       }
     },
     "Context menu" : {
@@ -385,7 +425,12 @@
             "state" : "translated",
             "value" : "右鍵選單"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンテキストメニュー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "상황별 메뉴" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Menú contextual" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Menu contextuel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kontextmenü" } }
       }
     },
     "Copy Path" : {
@@ -487,7 +532,12 @@
             "state" : "translated",
             "value" : "無法保存模板。請確認 Lumi 有寫入配置的權限後重試。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テンプレートを保存できませんでした。Lumi が構成を書き込めるか確認してから、もう一度お試しください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "템플릿을 저장하지 못했습니다. Lumi가 구성을 쓸 수 있는지 확인한 후 다시 시도하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo guardar la plantilla. Comprueba que Lumi pueda escribir su configuración e inténtalo de nuevo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'enregistrer le modèle. Vérifiez que Lumi peut écrire sa configuration, puis réessayez." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Vorlage konnte nicht gespeichert werden. Prüfe, ob Lumi seine Konfiguration schreiben kann, und versuche es dann erneut." } }
       }
     },
     "Create files from user-defined templates." : {
@@ -521,7 +571,12 @@
             "state" : "translated",
             "value" : "根據自訂範本建立檔案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザー定義テンプレートからファイルを作成します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용자 정의 템플릿으로 파일을 만듭니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crea archivos a partir de plantillas definidas por el usuario." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créez des fichiers à partir de modèles définis par l'utilisateur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstelle Dateien aus benutzerdefinierten Vorlagen." } }
       }
     },
     "Customize Finder right-click menu actions" : {
@@ -555,7 +610,12 @@
             "state" : "translated",
             "value" : "自定义访达右键菜单操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder の右クリックメニューアクションをカスタマイズ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder 마우스 오른쪽 버튼 클릭 메뉴 동작 사용자화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Personaliza las acciones del menú de clic derecho de Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Personnalisez les actions du menu de clic droit du Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Finder-Rechtsklickmenü-Aktionen anpassen" } }
       }
     },
     "Default Content" : {
@@ -589,7 +649,12 @@
             "state" : "translated",
             "value" : "默認內容"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デフォルト内容" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본 내용" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Contenido predeterminado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Contenu par défaut" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Standardinhalt" } }
       }
     },
     "Define name, extension and default content." : {
@@ -623,7 +688,12 @@
             "state" : "translated",
             "value" : "定義名稱、副檔名與預設內容。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前、拡張子、デフォルト内容を定義します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름, 확장자, 기본 내용을 정의합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Define el nombre, la extensión y el contenido predeterminado." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Définissez le nom, l'extension et le contenu par défaut." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Definiere Name, Erweiterung und Standardinhalt." } }
       }
     },
     "Delete File" : {
@@ -657,7 +727,12 @@
             "state" : "translated",
             "value" : "刪除檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルを削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datei löschen" } }
       }
     },
     "Delete Template" : {
@@ -691,7 +766,12 @@
             "state" : "translated",
             "value" : "刪除範本"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テンプレートを削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "템플릿 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar plantilla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le modèle" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorlage löschen" } }
       }
     },
     "Do Not Show Hidden Files" : {
@@ -725,7 +805,12 @@
             "state" : "translated",
             "value" : "不顯示隱藏檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "隠しファイルを表示しない" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "숨김 파일 표시 안 함" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No mostrar archivos ocultos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ne pas afficher les fichiers cachés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Versteckte Dateien nicht anzeigen" } }
       }
     },
     "Enable 'New File' Submenu" : {
@@ -759,7 +844,12 @@
             "state" : "translated",
             "value" : "啟用“新建檔案”子選單"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "「新規ファイル」サブメニューを有効化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "'새 파일' 하위 메뉴 활성화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activar submenú «Nuevo archivo»" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activer le sous-menu « Nouveau fichier »" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Untermenü „Neue Datei“ aktivieren" } }
       }
     },
     "Enable Finder Extension" : {
@@ -793,7 +883,12 @@
             "state" : "translated",
             "value" : "啟用 Finder 擴充"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder 拡張を有効化" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder 확장 활성화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Activar extensión de Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Activer l'extension Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Finder-Erweiterung aktivieren" } }
       }
     },
     "Enable Finder Extension card: the Open System Settings button for enabling the extension." : {
@@ -827,7 +922,12 @@
             "state" : "translated",
             "value" : "「啟用 Finder 擴充功能」卡片:提供「打開系統設定」按鈕,用於啟用擴充功能。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder 拡張を有効化カード: 拡張を有効にするためのシステム設定を開くボタン。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder 확장 활성화 카드: 확장을 활성화하기 위한 시스템 설정 열기 버튼." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta Activar extensión de Finder: el botón Abrir Ajustes del Sistema para habilitar la extensión." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte Activer l'extension Finder : le bouton Ouvrir Réglages Système pour activer l'extension." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Karte „Finder-Erweiterung aktivieren“: die Schaltfläche „Systemeinstellungen öffnen“ zum Aktivieren der Erweiterung." } }
       }
     },
     "Extension (e.g. py)" : {
@@ -861,7 +961,12 @@
             "state" : "translated",
             "value" : "后缀名 (例如 py)"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "拡張子（例: py）" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "확장자(예: py)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Extensión (p. ej. py)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Extension (par ex. py)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erweiterung (z. B. py)" } }
       }
     },
     "Extension can only contain letters, numbers, hyphen, or underscore" : {
@@ -895,7 +1000,12 @@
             "state" : "translated",
             "value" : "扩展名只能包含字母、数字、连字符或下划线"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "拡張子には英字、数字、ハイフン、アンダースコアのみ使用できます" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "확장자에는 문자, 숫자, 하이픈, 밑줄만 포함할 수 있습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La extensión solo puede contener letras, números, guiones o guiones bajos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'extension ne peut contenir que des lettres, des chiffres, un trait d'union ou un souligné" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Erweiterung darf nur Buchstaben, Ziffern, Bindestriche oder Unterstriche enthalten" } }
       }
     },
     "Extra actions in the Finder right-click menu." : {
@@ -929,7 +1039,12 @@
             "state" : "translated",
             "value" : "Finder 右鍵選單中的額外動作。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder の右クリックメニューに追加のアクション。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder 마우스 오른쪽 버튼 클릭 메뉴에 추가 동작." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acciones adicionales en el menú de clic derecho de Finder." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actions supplémentaires dans le menu de clic droit du Finder." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zusätzliche Aktionen im Finder-Rechtsklickmenü." } }
       }
     },
     "Figure 1: Interface layout" : {
@@ -997,7 +1112,12 @@
             "state" : "translated",
             "value" : "Finder"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } }
       }
     },
     "Finder Extension" : {
@@ -1031,7 +1151,12 @@
             "state" : "translated",
             "value" : "Finder 延伸功能"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder 拡張" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder 확장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Extensión de Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Extension Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Finder-Erweiterung" } }
       }
     },
     "Finder Extension Settings Path" : {
@@ -1065,7 +1190,12 @@
             "state" : "translated",
             "value" : "系統設定 → 一般 → 登入項目與擴充功能 → Finder 擴充功能"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定 → 一般 → ログイン項目と拡張機能 → Finder 拡張機能" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 설정 → 일반 → 로그인 항목 및 확장 → Finder 확장" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes del Sistema → General → Ítems de inicio y extensiones → Extensiones de Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages Système → Général → Ouverture et extensions → Extensions Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "System Settings → General → Login Items & Extensions → Finder Extensions" } }
       }
     },
     "Finder Extension Settings Path (macOS 15+)" : {
@@ -1099,7 +1229,12 @@
             "state" : "translated",
             "value" : "系統設定 → 一般 → 登入項目與擴充功能 → 擴充功能 → 檔案提供者"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定 → 一般 → ログイン項目と拡張機能 → 拡張機能 → ファイルプロバイダ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 설정 → 일반 → 로그인 항목 및 확장 → 확장 → 파일 제공자" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes del Sistema → General → Ítems de inicio y extensiones → Extensiones → Proveedor de archivos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages Système → Général → Ouverture et extensions → Extensions → Fournisseur de fichiers" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "System Settings → General → Login Items & Extensions → Extensions → File Provider" } }
       }
     },
     "General Actions" : {
@@ -1133,7 +1268,12 @@
             "state" : "translated",
             "value" : "通用操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一般アクション" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반 동작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acciones generales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actions générales" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Allgemeine Aktionen" } }
       }
     },
     "General Actions card: a switch for each right-click action." : {
@@ -1167,7 +1307,12 @@
             "state" : "translated",
             "value" : "「一般動作」卡片:每個右鍵動作一個開關。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一般アクションカード: 各右クリックアクションのスイッチ。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반 동작 카드: 각 마우스 오른쪽 버튼 클릭 동작의 스위치." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta Acciones generales: un interruptor para cada acción de clic derecho." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte Actions générales : un interrupteur pour chaque action de clic droit." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Karte „Allgemeine Aktionen“: ein Schalter für jede Rechtsklick-Aktion." } }
       }
     },
     "Hide File" : {
@@ -1201,7 +1346,12 @@
             "state" : "translated",
             "value" : "隐藏檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルを隠す" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 가리기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ocultar archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Masquer le fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datei ausblenden" } }
       }
     },
     "In General Actions, turn the right-click actions on or off as needed." : {
@@ -1235,7 +1385,12 @@
             "state" : "translated",
             "value" : "在「一般動作」中,按需開關各個右鍵動作。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一般アクションで、右クリックアクションを必要に応じてオン/オフにします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일반 동작에서 필요한 만큼 마우스 오른쪽 버튼 클릭 동작을 켜거나 끕니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En Acciones generales, activa o desactiva las acciones de clic derecho según sea necesario." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dans Actions générales, activez ou désactivez les actions de clic droit selon vos besoins." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktiviere oder deaktiviere in „Allgemeine Aktionen“ die Rechtsklick-Aktionen nach Bedarf." } }
       }
     },
     "In New File Menu, click Add Template and fill in the name, extension, and default content." : {
@@ -1269,7 +1424,12 @@
             "state" : "translated",
             "value" : "在「新增檔案選單」中,點擊「新增範本」,填寫名稱、副檔名和預設內容。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規ファイルメニューでテンプレートを追加をクリックし、名前、拡張子、デフォルト内容を入力します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일 메뉴에서 템플릿 추가를 클릭하고 이름, 확장자, 기본 내용을 입력하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En el menú Nuevo archivo, haz clic en Añadir plantilla y rellena el nombre, la extensión y el contenido predeterminado." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dans le menu Nouveau fichier, cliquez sur Ajouter un modèle et renseignez le nom, l'extension et le contenu par défaut." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke im Menü „Neue Datei“ auf „Vorlage hinzufügen“ und gib Name, Erweiterung und Standardinhalt ein." } }
       }
     },
     "Interface" : {
@@ -1371,7 +1531,12 @@
             "state" : "translated",
             "value" : "選單"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メニュー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메뉴" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Menú" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Menu" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Menü" } }
       }
     },
     "Name (e.g. Python Script)" : {
@@ -1405,7 +1570,12 @@
             "state" : "translated",
             "value" : "名称 (例如 Python Script)"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "名前（例: Python スクリプト）" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이름(예: Python 스크립트)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Nombre (p. ej. Script de Python)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nom (par ex. Script Python)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Name (z. B. Python-Skript)" } }
       }
     },
     "New File" : {
@@ -1439,7 +1609,12 @@
             "state" : "translated",
             "value" : "新建檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規ファイル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Archivo nuevo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouveau fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neue Datei" } }
       }
     },
     "New File Menu" : {
@@ -1473,7 +1648,12 @@
             "state" : "translated",
             "value" : "新建檔案菜单"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規ファイルメニュー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일 메뉴" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Menú Nuevo archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Menu Nouveau fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Menü „Neue Datei“" } }
       }
     },
     "New File Menu card: the 'New File' submenu switch, the Add Template button, and the template list with a switch and a delete button on each row." : {
@@ -1507,7 +1687,12 @@
             "state" : "translated",
             "value" : "「新增檔案選單」卡片:「新增檔案」子選單開關、「新增範本」按鈕,以及每行帶開關和刪除按鈕的範本列表。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規ファイルメニューカード: 「新規ファイル」サブメニューのスイッチ、テンプレートを追加ボタン、各行にスイッチと削除ボタンのあるテンプレート一覧。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일 메뉴 카드: '새 파일' 하위 메뉴 스위치, 템플릿 추가 버튼, 각 행에 스위치와 삭제 버튼이 있는 템플릿 목록." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta Menú Nuevo archivo: el interruptor del submenú «Nuevo archivo», el botón Añadir plantilla y la lista de plantillas con un interruptor y un botón de eliminar en cada fila." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte Menu Nouveau fichier : l'interrupteur du sous-menu « Nouveau fichier », le bouton Ajouter un modèle et la liste des modèles avec un interrupteur et un bouton de suppression sur chaque ligne." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Karte „Menü Neue Datei“: der Schalter für das Untermenü „Neue Datei“, die Schaltfläche „Vorlage hinzufügen“ und die Vorlagenliste mit Schalter und Löschen-Schaltfläche in jeder Zeile." } }
       }
     },
     "New File Submenu" : {
@@ -1541,7 +1726,12 @@
             "state" : "translated",
             "value" : "新建檔案子選單"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "新規ファイルサブメニュー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "새 파일 하위 메뉴" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Submenú Nuevo archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sous-menu Nouveau fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Untermenü Neue Datei" } }
       }
     },
     "Notes" : {
@@ -1609,7 +1799,12 @@
             "state" : "translated",
             "value" : "在 Lumi 中開啟"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi で開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi에서 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir en Lumi" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir dans Lumi" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In Lumi öffnen" } }
       }
     },
     "Open in Terminal" : {
@@ -1745,7 +1940,12 @@
             "state" : "translated",
             "value" : "開啟側欄「預覽」標籤頁,檢視最終的選單效果。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レールのプレビュータブを開いて、結果のメニューを確認します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레일의 미리보기 탭을 열어 결과 메뉴를 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abre la pestaña Vista previa en el rail para comprobar el menú resultante." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrez l'onglet Aperçu dans le rail pour vérifier le menu résultant." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Öffne den Vorschau-Tab im Rail, um das resultierende Menü zu prüfen." } }
       }
     },
     "Overview" : {
@@ -1847,7 +2047,12 @@
             "state" : "translated",
             "value" : "側欄「預覽」標籤頁:即時預覽 Finder 右鍵選單。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レールのプレビュータブ: Finder 右クリックメニューのライブプレビュー。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "레일의 미리보기 탭: Finder 마우스 오른쪽 버튼 클릭 메뉴의 실시간 미리보기." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pestaña Vista previa en el rail: una vista previa en vivo del menú de clic derecho de Finder." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Onglet Aperçu dans le rail : un aperçu en direct du menu de clic droit du Finder." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorschau-Tab im Rail: eine Live-Vorschau des Finder-Rechtsklickmenüs." } }
       }
     },
     "Preview the resulting right-click menu." : {
@@ -1881,7 +2086,12 @@
             "state" : "translated",
             "value" : "預覽最終的右鍵選單。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "結果の右クリックメニューをプレビューします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "결과 마우스 오른쪽 버튼 클릭 메뉴를 미리 봅니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Previsualiza el menú de clic derecho resultante." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prévisualisez le menu de clic droit résultant." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sieh dir das resultierende Rechtsklickmenü in der Vorschau an." } }
       }
     },
     "Reset" : {
@@ -1949,7 +2159,12 @@
             "state" : "translated",
             "value" : "「重設」卡片:還原預設設定。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リセットカード: デフォルト構成を復元します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "초기화 카드: 기본 구성을 복원합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarjeta Restablecer: restaura la configuración predeterminada." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Carte Réinitialiser : restaure la configuration par défaut." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Karte „Zurücksetzen“: stellt die Standardkonfiguration wieder her." } }
       }
     },
     "Reset restores all actions and templates to the defaults." : {
@@ -1983,7 +2198,12 @@
             "state" : "translated",
             "value" : "重設會將所有動作和範本還原為預設值。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リセットはすべてのアクションとテンプレートをデフォルトに戻します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "초기화는 모든 동작과 템플릿을 기본값으로 복원합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restablecer devuelve todas las acciones y plantillas a los valores predeterminados." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réinitialiser restaure toutes les actions et tous les modèles par défaut." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zurücksetzen stellt alle Aktionen und Vorlagen auf die Standardwerte zurück." } }
       }
     },
     "Reset to Defaults" : {
@@ -2017,7 +2237,12 @@
             "state" : "translated",
             "value" : "恢复默認設定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デフォルトに戻す" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기본값으로 초기화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restablecer valores predeterminados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rétablir les valeurs par défaut" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Auf Standard zurücksetzen" } }
       }
     },
     "Restore actions and templates to defaults." : {
@@ -2051,7 +2276,12 @@
             "state" : "translated",
             "value" : "將動作與範本恢復為預設。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アクションとテンプレートをデフォルトに戻します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "동작과 템플릿을 기본값으로 복원합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Restaura las acciones y plantillas a los valores predeterminados." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Restaure les actions et les modèles par défaut." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktionen und Vorlagen auf Standardwerte zurücksetzen." } }
       }
     },
     "Right Click" : {
@@ -2085,7 +2315,12 @@
             "state" : "translated",
             "value" : "右键"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "右クリック" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마우스 오른쪽 버튼 클릭" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Clic derecho" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Clic droit" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rechtsklick" } }
       }
     },
     "Right Click tab in the sidebar" : {
@@ -2119,7 +2354,12 @@
             "state" : "translated",
             "value" : "側邊欄中的右鍵標籤頁"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイドバーの右クリックタブ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사이드바의 마우스 오른쪽 버튼 클릭 탭" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pestaña Clic derecho en la barra lateral" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Onglet Clic droit dans la barre latérale" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rechtsklick-Tab in der Seitenleiste" } }
       }
     },
     "Right-click context menu actions in Finder." : {
@@ -2153,7 +2393,12 @@
             "state" : "translated",
             "value" : "访达中的右键上下文菜单操作。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder の右クリックコンテキストメニューアクション。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder의 마우스 오른쪽 버튼 클릭 상황별 메뉴 동작." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acciones del menú contextual de clic derecho en Finder." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Actions du menu contextuel de clic droit dans le Finder." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rechtsklick-Kontextmenü-Aktionen im Finder." } }
       }
     },
     "Settings → Right Click" : {
@@ -2187,7 +2432,12 @@
             "state" : "translated",
             "value" : "設定 → 右鍵"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "設定 → 右クリック" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "설정 → 마우스 오른쪽 버튼 클릭" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ajustes → Clic derecho" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Réglages → Clic droit" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einstellungen → Rechtsklick" } }
       }
     },
     "Show Hidden Files" : {
@@ -2221,7 +2471,12 @@
             "state" : "translated",
             "value" : "顯示隐藏檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "隠しファイルを表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "숨김 파일 표시" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar archivos ocultos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher les fichiers cachés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Versteckte Dateien anzeigen" } }
       }
     },
     "Template name cannot be empty or contain path separators" : {
@@ -2255,7 +2510,12 @@
             "state" : "translated",
             "value" : "模板名称不能为空或包含路径分隔符"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テンプレート名を空にしたり、パス区切り文字を含めたりすることはできません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "템플릿 이름은 비워 둘 수 없으며 경로 구분자를 포함할 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El nombre de la plantilla no puede estar vacío ni contener separadores de ruta" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le nom du modèle ne peut pas être vide ni contenir des séparateurs de chemin" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Vorlagenname darf nicht leer sein oder Pfadtrennzeichen enthalten" } }
       }
     },
     "Templates" : {
@@ -2323,7 +2583,12 @@
             "state" : "translated",
             "value" : "右鍵菜单功能需要先在系統設定中啟用 Finder 擴充。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "右クリックメニュー機能には、システム設定で Finder 拡張を有効にする必要があります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마우스 오른쪽 버튼 클릭 메뉴 기능을 사용하려면 시스템 설정에서 Finder 확장을 활성화해야 합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La función del menú de clic derecho requiere habilitar la extensión de Finder en Ajustes del Sistema." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La fonction du menu de clic droit nécessite l'activation de l'extension Finder dans Réglages Système." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Rechtsklickmenü-Funktion erfordert, dass die Finder-Erweiterung in den Systemeinstellungen aktiviert ist." } }
       }
     },
     "The right-click menu works only after the Finder extension is enabled in System Settings." : {
@@ -2357,7 +2622,12 @@
             "state" : "translated",
             "value" : "只有在系統設定中啟用 Finder 擴充功能後,右鍵選單才會生效。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "右クリックメニューは、システム設定で Finder 拡張を有効にした後にのみ機能します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마우스 오른쪽 버튼 클릭 메뉴는 시스템 설정에서 Finder 확장을 활성화한 후에만 작동합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El menú de clic derecho solo funciona después de habilitar la extensión de Finder en Ajustes del Sistema." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le menu de clic droit ne fonctionne qu'après l'activation de l'extension Finder dans Réglages Système." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Rechtsklickmenü funktioniert erst, nachdem die Finder-Erweiterung in den Systemeinstellungen aktiviert wurde." } }
       }
     },
     "This manual covers the interface and basic operations of the Right Click plugin: enabling the Finder extension, switching right-click actions, and managing New File templates." : {
@@ -2391,7 +2661,12 @@
             "state" : "translated",
             "value" : "本手冊介紹右鍵的介面與基本操作:啟用 Finder 擴充功能、開關右鍵選單動作,以及管理新增檔案範本。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは、右クリックプラグインのインターフェイスと基本操作（Finder 拡張の有効化、右クリックアクションの切り替え、新規ファイルテンプレートの管理）について説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 매뉴얼은 마우스 오른쪽 버튼 클릭 플러그인의 인터페이스와 기본 작업(Finder 확장 활성화, 마우스 오른쪽 버튼 클릭 동작 전환, 새 파일 템플릿 관리)을 다룹니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas del plugin Clic derecho: habilitar la extensión de Finder, cambiar las acciones de clic derecho y gestionar plantillas de Nuevo archivo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du plug-in Clic droit : activer l'extension Finder, changer les actions de clic droit et gérer les modèles Nouveau fichier." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Rechtsklick-Plugins: Finder-Erweiterung aktivieren, Rechtsklick-Aktionen umschalten und Vorlagen für neue Dateien verwalten." } }
       }
     },
     "Unhide File" : {
@@ -2425,7 +2700,12 @@
             "state" : "translated",
             "value" : "取消隱藏文件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルの非表示を解除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 가리기 해제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mostrar archivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Afficher le fichier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datei einblenden" } }
       }
     },
     "Use the switch and the delete button on a template row to manage it." : {
@@ -2459,7 +2739,12 @@
             "state" : "translated",
             "value" : "使用範本行上的開關和刪除按鈕管理該範本。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テンプレート行のスイッチと削除ボタンを使用して管理します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "템플릿 행의 스위치와 삭제 버튼을 사용하여 관리하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Usa el interruptor y el botón de eliminar de una fila de plantilla para gestionarla." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisez l'interrupteur et le bouton de suppression d'une ligne de modèle pour la gérer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verwende den Schalter und die Löschen-Schaltfläche in einer Vorlagenzeile, um sie zu verwalten." } }
       }
     },
     "User Manual" : {
@@ -2527,7 +2812,12 @@
             "state" : "translated",
             "value" : "使用入口"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "場所の確認" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "위치 확인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Dónde encontrarlo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Où le trouver" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wo man es findet" } }
       }
     }
   },

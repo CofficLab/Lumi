@@ -66,6 +66,36 @@
             "state": "translated",
             "value": "添加應用和對應的輸入源，切換應用時自動切換輸入法"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリと対応する入力ソースを追加して、アプリ切り替え時に入力メソッドを自動で切り替えます"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱과 해당 입력 소스를 추가하여 앱 전환 시 입력기를 자동으로 전환합니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade apps y sus fuentes de entrada para cambiar automáticamente de método de entrada al cambiar de app"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez des apps et leurs sources de saisie pour changer automatiquement de méthode de saisie lors du changement d'app"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge Apps und zugehörige Eingabequellen hinzu, um die Eingabemethode beim App-Wechsel automatisch zu wechseln"
+          }
         }
       }
     },
@@ -99,6 +129,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "新建規則"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいルールを追加"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 규칙 추가"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir regla nueva"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter une règle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Regel hinzufügen"
           }
         }
       }
@@ -134,6 +194,36 @@
             "state": "translated",
             "value": "新建規則卡片"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルール追加カード"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙 추가 카드"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjeta de añadir regla"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte d'ajout de règle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regel-hinzufügen-Karte"
+          }
         }
       }
     },
@@ -167,6 +257,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "新建規則卡片：在「新建規則」下選擇應用與輸入源，然後點擊「新增」。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルール追加カード: 「新しいルールを追加」でアプリケーションと入力ソースを選び、「追加」をクリックします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙 추가 카드: 「새 규칙 추가」에서 응용 프로그램과 입력 소스를 선택한 후 「추가」를 클릭하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjeta de añadir regla: en «Añadir regla nueva», elige una aplicación y una fuente de entrada, y haz clic en «Añadir»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte d'ajout de règle : sous « Ajouter une règle », choisissez une application et une source de saisie, puis cliquez sur « Ajouter »."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regel-hinzufügen-Karte: Wähle unter „Neue Regel hinzufügen“ eine Anwendung und eine Eingabequelle und klicke auf „Hinzufügen“."
           }
         }
       }
@@ -202,6 +322,36 @@
             "state": "translated",
             "value": "應用"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリケーション"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "응용 프로그램"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Application"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anwendung"
+          }
         }
       }
     },
@@ -235,6 +385,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "按應用自動切換輸入源。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリごとに入力ソースを自動的に切り替えます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱별로 입력 소스를 자동으로 전환합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambia automáticamente las fuentes de entrada por aplicación."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change automatiquement les sources de saisie par application."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wechselt die Eingabequellen automatisch pro Anwendung."
           }
         }
       }
@@ -304,6 +484,36 @@
             "state": "translated",
             "value": "從「選擇輸入源」選取輸入源。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「入力ソースを選択」から入力ソースを選びます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「입력 소스 선택」에서 입력 소스를 선택하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige una fuente de entrada en «Seleccionar fuente de entrada»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez une source de saisie dans « Sélectionner la source de saisie »."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle unter „Eingabequelle auswählen“ eine Eingabequelle."
+          }
         }
       }
     },
@@ -337,6 +547,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "點擊「新增」，規則即顯示在「規則」列表中。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「追加」をクリックすると、ルールが「ルール」リストに表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「추가」를 클릭하면 규칙이 「규칙」 목록에 나타납니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en «Añadir»; la regla aparece en la lista «Reglas»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur « Ajouter » ; la règle apparaît dans la liste « Règles »."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf „Hinzufügen“; die Regel erscheint in der Liste „Regeln“."
           }
         }
       }
@@ -406,6 +646,36 @@
             "state": "translated",
             "value": "啟用自動輸入源切換"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力ソースの自動切り替えを有効化"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 소스 자동 전환 활성화"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar cambio automático de fuente de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activer le changement automatique de source de saisie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatischen Eingabequellenwechsel aktivieren"
+          }
         }
       }
     },
@@ -474,6 +744,36 @@
             "state": "translated",
             "value": "輸入管理器"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力マネージャー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 관리자"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestor de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestionnaire de saisie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabemanager"
+          }
         }
       }
     },
@@ -507,6 +807,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "輸入源"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力ソース"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 소스"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuente de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source de saisie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabequelle"
           }
         }
       }
@@ -576,6 +906,36 @@
             "state": "translated",
             "value": "管理聊天输入区与文本撰写。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャットの入力領域とテキスト構成を管理します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅 입력 영역과 텍스트 구성을 관리합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestiona el área de entrada del chat y la composición de texto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gère la zone de saisie de la discussion et la composition du texte."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwaltet den Chat-Eingabebereich und die Textkomposition."
+          }
         }
       }
     },
@@ -609,6 +969,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "暫無輸入源切換規則"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力ソース切り替えルールはありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 소스 전환 규칙이 없습니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay reglas de cambio de fuente de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune règle de changement de source de saisie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Regeln für den Eingabequellenwechsel"
           }
         }
       }
@@ -678,6 +1068,36 @@
             "state": "translated",
             "value": "在側邊欄中開啟「輸入管理器」標籤頁。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバーの入力マネージャータブを開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사이드바의 입력 관리자 탭을 엽니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la pestaña Gestor de entrada en la barra lateral."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez l'onglet Gestionnaire de saisie dans la barre latérale."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne den Tab „Eingabemanager“ in der Seitenleiste."
+          }
         }
       }
     },
@@ -746,6 +1166,36 @@
             "state": "translated",
             "value": "規則"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reglas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Règles"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regeln"
+          }
         }
       }
     },
@@ -779,6 +1229,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "規則卡片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルールカード"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙 카드"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjeta de reglas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte des règles"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regelkarte"
           }
         }
       }
@@ -814,6 +1294,36 @@
             "state": "translated",
             "value": "規則卡片：列出全部規則，每行顯示應用及其輸入源；右鍵點擊某行並選擇「刪除」即可移除該規則。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルールカード: ルールを一覧表示します。各行にはアプリケーションと入力ソースが表示されます。行を右クリックして「削除」を選ぶと削除できます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙 카드: 규칙을 나열합니다. 각 행에는 응용 프로그램과 입력 소스가 표시됩니다. 행을 마우스 오른쪽 버튼으로 클릭하고 「삭제」를 선택하여 제거하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjeta de reglas: enumera las reglas; cada fila muestra una aplicación y su fuente de entrada. Haz clic derecho en una fila y elige «Eliminar» para quitarla."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte des règles : liste les règles ; chaque ligne affiche une application et sa source de saisie. Cliquez avec le bouton droit sur une ligne et choisissez « Supprimer » pour la retirer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regelkarte: listet die Regeln auf; jede Zeile zeigt eine Anwendung und ihre Eingabequelle. Klicke mit der rechten Maustaste auf eine Zeile und wähle „Löschen“, um sie zu entfernen."
+          }
         }
       }
     },
@@ -847,6 +1357,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "僅在總開關開啟時規則才會生效。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルールはマスタースイッチがオンの間のみ有効です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙은 마스터 스위치가 켜져 있는 동안에만 적용됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las reglas solo se aplican mientras el interruptor principal está activado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les règles ne prennent effet que lorsque l'interrupteur principal est activé."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regeln gelten nur, solange der Hauptschalter aktiviert ist."
           }
         }
       }
@@ -882,6 +1422,36 @@
             "state": "translated",
             "value": "選擇應用"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリケーションを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "응용 프로그램 선택"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar aplicación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner l'application"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anwendung auswählen"
+          }
         }
       }
     },
@@ -915,6 +1485,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "選擇輸入源"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力ソースを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 소스 선택"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar fuente de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner la source de saisie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabequelle auswählen"
           }
         }
       }
@@ -950,6 +1550,36 @@
             "state": "translated",
             "value": "開關卡片"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切り替えカード"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전환 카드"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjeta de cambio"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte de changement"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schaltkarte"
+          }
         }
       }
     },
@@ -983,6 +1613,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "開關卡片：「啟用自動輸入源切換」開關用於開啟或關閉此功能。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切り替えカード: 「入力ソースの自動切り替えを有効化」トグルで機能をオン/オフします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전환 카드: 「입력 소스 자동 전환 활성화」 토글로 기능을 켜거나 끕니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjeta de cambio: el interruptor «Activar cambio automático de fuente de entrada» activa o desactiva la función."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte de changement : l'interrupteur « Activer le changement automatique de source de saisie » active ou désactive la fonction."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schaltkarte: Der Schalter „Automatischen Eingabequellenwechsel aktivieren“ schaltet die Funktion ein oder aus."
           }
         }
       }
@@ -1018,6 +1678,36 @@
             "state": "translated",
             "value": "當匹配的應用位於前台時，輸入源才會切換。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一致したアプリケーションが前面に来ると入力ソースが切り替わります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일치하는 응용 프로그램이 전면으로 오면 입력 소스가 전환됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La fuente de entrada cambia cuando la aplicación coincidente pasa al primer plano."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La source de saisie change lorsque l'application correspondante passe au premier plan."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Eingabequelle wechselt, wenn die passende Anwendung in den Vordergrund kommt."
+          }
         }
       }
     },
@@ -1051,6 +1741,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "本手冊介紹「輸入管理器」的介面與基本操作：按應用自動切換輸入源。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このマニュアルでは入力マネージャーのインターフェースと基本操作（アプリケーションごとに入力ソースを自動的に切り替える方法）を説明します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 설명서에서는 입력 관리자의 인터페이스와 기본 작업(앱별로 입력 소스를 자동으로 전환)을 설명합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este manual cubre la interfaz y las operaciones básicas del Gestor de entrada: cambiar automáticamente la fuente de entrada para cada aplicación."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce manuel couvre l'interface et les opérations de base du Gestionnaire de saisie : changer automatiquement la source de saisie pour chaque application."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Eingabemanagers: die Eingabequelle automatisch pro Anwendung wechseln."
           }
         }
       }
@@ -1086,6 +1806,36 @@
             "state": "translated",
             "value": "如需移除規則，請右鍵點擊該規則並選擇「刪除」。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルールを削除するには、右クリックして「削除」を選びます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙을 제거하려면 마우스 오른쪽 버튼으로 클릭하고 「삭제」를 선택하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para quitar una regla, haz clic derecho en ella y elige «Eliminar»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour retirer une règle, cliquez dessus avec le bouton droit et choisissez « Supprimer »."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um eine Regel zu entfernen, klicke darauf mit der rechten Maustaste und wähle „Löschen“."
+          }
         }
       }
     },
@@ -1120,6 +1870,36 @@
             "state": "translated",
             "value": "開啟「啟用自動輸入源切換」。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「入力ソースの自動切り替えを有効化」をオンにします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「입력 소스 자동 전환 활성화」를 켜세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa «Activar cambio automático de fuente de entrada»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activez « Activer le changement automatique de source de saisie »."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktiviere „Automatischen Eingabequellenwechsel aktivieren“."
+          }
         }
       }
     },
@@ -1153,6 +1933,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "在「新建規則」中，從「選擇應用」選取應用；列表中列出正在執行的應用。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「新しいルールを追加」で、「アプリケーションを選択」からアプリケーションを選びます。実行中のアプリケーションが一覧表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「새 규칙 추가」에서 「응용 프로그램 선택」으로 응용 프로그램을 선택하세요. 실행 중인 응용 프로그램이 나열됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En «Añadir regla nueva», elige una aplicación en «Seleccionar aplicación»; se listan las aplicaciones en ejecución."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sous « Ajouter une règle », choisissez une application dans « Sélectionner l'application » ; les applications en cours d'exécution sont listées."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle unter „Neue Regel hinzufügen“ eine Anwendung unter „Anwendung auswählen“ aus; laufende Anwendungen werden aufgelistet."
           }
         }
       }
@@ -1222,6 +2032,36 @@
             "state": "translated",
             "value": "沒有規則時，列表顯示「暫無輸入源切換規則」。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルールがない場合、リストには「入力ソース切り替えルールはありません」と表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "규칙이 없으면 목록에 「입력 소스 전환 규칙이 없습니다」가 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin reglas, la lista muestra «No hay reglas de cambio de fuente de entrada»."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sans règles, la liste affiche « Aucune règle de changement de source de saisie »."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohne Regeln zeigt die Liste „Keine Regeln für den Eingabequellenwechsel“ an."
+          }
         }
       }
     },
@@ -1290,6 +2130,36 @@
             "state": "translated",
             "value": "使用入口"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "場所の確認"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "위치 확인"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dónde encontrarlo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Où le trouver"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wo man es findet"
+          }
         }
       }
     },
@@ -1323,6 +2193,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "輸入區"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力領域"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 영역"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Área de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone de saisie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabebereich"
           }
         }
       }
@@ -1358,6 +2258,36 @@
             "state": "translated",
             "value": "文字合成"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "構成"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "구성"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Composición"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Composition"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komposition"
+          }
         }
       }
     },
@@ -1391,6 +2321,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "聊天輸入"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャット入力"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅 입력"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrada del chat"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisie de la discussion"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-Eingabe"
           }
         }
       }
@@ -1426,6 +2386,36 @@
             "state": "translated",
             "value": "撰寫訊息的主輸入區。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メッセージを作成するためのメイン入力領域です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메시지를 작성하는 기본 입력 영역입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El área de entrada principal para redactar mensajes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La zone de saisie principale pour rédiger des messages."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Haupteingabebereich zum Verfassen von Nachrichten."
+          }
         }
       }
     },
@@ -1459,6 +2449,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "文字合成"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テキスト構成"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "텍스트 구성"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Composición de texto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Composition de texte"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Textkomposition"
           }
         }
       }
@@ -1494,6 +2514,36 @@
             "state": "translated",
             "value": "使用者文字的結構化合成。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ユーザーテキストの構造化された構成。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용자 텍스트의 구조화된 구성."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Composición estructurada del texto del usuario."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Composition structurée du texte utilisateur."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Strukturierte Komposition von Benutzertext."
+          }
         }
       }
     },
@@ -1527,6 +2577,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "輸入介面"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力 UI"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 UI"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IU de entrada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IU de saisie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabe-UI"
           }
         }
       }
@@ -1562,6 +2642,36 @@
             "state": "translated",
             "value": "專用的輸入介面容器。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力面のための専用ビューコンテナ。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력 표면을 위한 전용 보기 컨테이너."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un contenedor de vista dedicado para la superficie de entrada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un conteneur de vue dédié à la surface de saisie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein eigener Ansichtscontainer für die Eingabeoberfläche."
+          }
         }
       }
     },
@@ -1596,6 +2706,36 @@
             "state": "translated",
             "value": "聊天輸入列"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャット入力バー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅 입력 바"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de entrada del chat"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre de saisie de la discussion"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat-Eingabeleiste"
+          }
         }
       }
     },
@@ -1629,6 +2769,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "設定輸入法及其行為。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力メソッドとその動作を設定します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "입력기와 그 동작을 구성합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura los métodos de entrada y su comportamiento."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurez les méthodes de saisie et leur comportement."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfiguriere Eingabemethoden und ihr Verhalten."
           }
         }
       }

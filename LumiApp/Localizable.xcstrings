@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "某個插件"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグイン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "un complemento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "une extension" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "ein Plugin" } }
       }
     },
     "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate." : {
@@ -68,7 +73,12 @@
             "state" : "translated",
             "value" : "啓動過程中發生未預期的錯誤。原始報錯在下方技術詳情里，可複製後排查。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "起動中に予期しないエラーが発生しました。元のエラーは以下の技術的な詳細にあります。コピーして調査してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시작하는 중 예기치 않은 오류가 발생했습니다. 원래 오류는 아래 기술 세부 정보에 있습니다. 복사하여 조사하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se produjo un error inesperado durante el inicio. El error original está en los detalles técnicos a continuación; cópialo para investigarlo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Une erreur inattendue s'est produite au démarrage. L'erreur d'origine figure dans les détails techniques ci-dessous ; copiez-les pour l'analyser." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beim Start ist ein unerwarteter Fehler aufgetreten. Der ursprüngliche Fehler steht in den technischen Details unten; kopiere sie zur Untersuchung." } }
       }
     },
     "Check for Updates" : {
@@ -138,7 +148,12 @@
             "state" : "translated",
             "value" : "複製技術詳情"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "技術的な詳細をコピー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기술 세부 정보 복사" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Copiar detalles técnicos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Copier les détails techniques" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Technische Details kopieren" } }
       }
     },
     "Insufficient Disk Space" : {
@@ -173,7 +188,12 @@
             "state" : "translated",
             "value" : "磁盤空間不足"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスク容量不足" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 공간 부족" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Espacio en disco insuficiente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Espace disque insuffisant" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nicht genügend Speicherplatz" } }
       }
     },
     "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon." : {
@@ -208,7 +228,12 @@
             "state" : "translated",
             "value" : "Lumi 至少需要 %@ 的可用磁盤空間才能啓動，當前只剩 %@。空間不足會導致插件啓動失敗或數據寫入失敗，請盡快清理磁盤。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi の実行には少なくとも %@ の空きディスク容量が必要です。残りは %@ のみです。空き容量が少ないと、プラグインの起動やデータの書き込みに失敗することがあります。早めに容量を空けてください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi를 실행하려면 최소 %@의 여유 디스크 공간이 필요합니다. 현재 %@만 남아 있습니다. 디스크 공간이 부족하면 플러그인 시작이나 데이터 쓰기에 실패할 수 있으니 곧 공간을 확보하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lumi necesita al menos %@ de espacio libre en disco para funcionar. Solo quedan %@. El poco espacio en disco puede provocar fallos al iniciar complementos o al escribir datos; libera espacio pronto." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lumi a besoin d'au moins %@ d'espace disque libre pour fonctionner. Il ne reste que %@. Un espace disque faible peut entraîner des échecs de démarrage d'extensions ou d'écriture de données ; libérez de l'espace rapidement." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi benötigt mindestens %@ freien Speicherplatz zum Ausführen. Es verbleiben nur %@. Wenig Speicherplatz kann zu Fehlern beim Plugin-Start oder beim Schreiben von Daten führen; gib bald Speicher frei." } }
       }
     },
     "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up." : {
@@ -243,7 +268,12 @@
             "state" : "translated",
             "value" : "Lumi 至少需要 %@ 的可用磁盤空間才能啓動，當前只剩 %@。釋放磁盤空間後重新啓動即可——數據目錄里通常藏著可以清理的大文件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi の起動には少なくとも %@ の空きディスク容量が必要です。残りは %@ のみです。容量を空けて再起動してください。データディレクトリには削除できる大きなファイルがよく含まれています。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi를 시작하려면 최소 %@의 여유 디스크 공간이 필요합니다. 현재 %@만 남아 있습니다. 공간을 확보한 후 다시 시작하세요. 데이터 디렉터리에는 정리할 수 있는 큰 파일이 자주 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lumi necesita al menos %@ de espacio libre en disco para iniciarse. Solo quedan %@. Libera espacio en disco y reinicia; el directorio de datos suele contener archivos grandes que puedes limpiar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lumi a besoin d'au moins %@ d'espace disque libre pour démarrer. Il ne reste que %@. Libérez de l'espace disque et redémarrez — le répertoire de données contient souvent de gros fichiers à nettoyer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi benötigt mindestens %@ freien Speicherplatz zum Starten. Es verbleiben nur %@. Gib Speicher frei und starte neu – das Datenverzeichnis enthält oft große Dateien, die du bereinigen kannst." } }
       }
     },
     "LumiMinimal Failed to Start" : {
@@ -278,7 +308,12 @@
             "state" : "translated",
             "value" : "LumiMinimal 啓動失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "LumiMinimal を起動できませんでした" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "LumiMinimal 시작 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "LumiMinimal no pudo iniciarse" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du démarrage de LumiMinimal" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "LumiMinimal konnte nicht gestartet werden" } }
       }
     },
     "Open Data Directory in Finder" : {
@@ -313,7 +348,12 @@
             "state" : "translated",
             "value" : "在訪達中打開數據目錄"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder でデータディレクトリを開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder에서 데이터 디렉터리 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir el directorio de datos en Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir le répertoire de données dans le Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Datenverzeichnis im Finder öffnen" } }
       }
     },
     "Open Lumi" : {
@@ -348,7 +388,12 @@
             "state" : "translated",
             "value" : "打開 Lumi"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi を開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir Lumi" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir Lumi" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi öffnen" } }
       }
     },
     "Phase: %@" : {
@@ -383,7 +428,12 @@
             "state" : "translated",
             "value" : "階段：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フェーズ: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "단계: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Fase: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Phase : %@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Phase: %@" } }
       }
     },
     "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate." : {
@@ -418,7 +468,12 @@
             "state" : "translated",
             "value" : "插件 %@ 在 %@ 階段失敗。原始報錯在下方技術詳情里，可複製後排查。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグイン %1$@ が %2$@ フェーズで失敗しました。元のエラーは以下の技術的な詳細にあります。コピーして調査してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인 %1$@이(가) %2$@ 단계에서 실패했습니다. 원래 오류는 아래 기술 세부 정보에 있습니다. 복사하여 조사하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El complemento %1$@ falló durante la fase %2$@. El error original está en los detalles técnicos a continuación; cópialo para investigarlo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'extension %1$@ a échoué lors de la phase %2$@. L'erreur d'origine figure dans les détails techniques ci-dessous ; copiez-les pour l'analyser." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Plugin %1$@ ist in der Phase %2$@ fehlgeschlagen. Der ursprüngliche Fehler steht in den technischen Details unten; kopiere sie zur Untersuchung." } }
       }
     },
     "Plugin Failed to Start" : {
@@ -453,7 +508,12 @@
             "state" : "translated",
             "value" : "插件啓動失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグインを起動できませんでした" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인 시작 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El complemento no pudo iniciarse" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du démarrage de l'extension" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Plugin konnte nicht gestartet werden" } }
       }
     },
     "Plugin: %@" : {
@@ -488,7 +548,12 @@
             "state" : "translated",
             "value" : "插件：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プラグイン: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "플러그인: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Complemento: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Extension : %@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Plugin: %@" } }
       }
     },
     "Quit" : {
@@ -558,7 +623,12 @@
             "state" : "translated",
             "value" : "退出 Lumi"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi を終了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi 종료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Salir de Lumi" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Quitter Lumi" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi beenden" } }
       }
     },
     "Restart" : {
@@ -593,7 +663,12 @@
             "state" : "translated",
             "value" : "重新啓動"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再起動" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다시 시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reiniciar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Redémarrer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Neu starten" } }
       }
     },
     "Settings" : {
@@ -663,7 +738,12 @@
             "state" : "translated",
             "value" : "技術詳情"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "技術的な詳細" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기술 세부 정보" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detalles técnicos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Détails techniques" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Technische Details" } }
       }
     }
   },

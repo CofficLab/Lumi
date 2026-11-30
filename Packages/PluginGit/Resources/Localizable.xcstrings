@@ -1,11 +1,40 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    " " : {
-
-    },
+    " " : {},
     "-" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "-"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "-"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "-"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "-"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "-"
+          }
+        }
+      }
     },
     ".gitignore" : {
       "localizations" : {
@@ -72,6 +101,36 @@
             "state" : "translated",
             "value" : ".gitignore:查看與編輯儲存庫的忽略規則。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".gitignore: リポジトリの無視ルールを表示・編集します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".gitignore: 저장소의 무시 규칙을 보고 편집합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".gitignore: consulta y edita las reglas de exclusión del repositorio."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".gitignore : consultez et modifiez les règles d'exclusion du dépôt."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".gitignore: Ignorierregeln des Repositorys anzeigen und bearbeiten."
+          }
         }
       }
     },
@@ -110,9 +169,7 @@
         }
       }
     },
-    "+" : {
-
-    },
+    "+" : {},
     "A project must be open; the Git tabs are hidden when no project is open." : {
       "localizations" : {
         "en" : {
@@ -143,6 +200,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "需先開啟專案;未開啟專案時 Git 標籤頁不會顯示。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトを開いている必要があります。プロジェクトが開いていない場合、Git タブは非表示になります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트가 열려 있어야 합니다. 프로젝트가 열려 있지 않으면 Git 탭이 숨겨집니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Debe haber un proyecto abierto; las pestañas Git se ocultan cuando no hay ninguno abierto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un projet doit être ouvert ; les onglets Git sont masqués lorsqu'aucun projet n'est ouvert."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es muss ein Projekt geöffnet sein; ohne geöffnetes Projekt werden die Git-Tabs ausgeblendet."
           }
         }
       }
@@ -177,6 +264,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Agent 工具"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントツール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 도구"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herramientas del agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outils de l'agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentenwerkzeuge"
           }
         }
       }
@@ -246,6 +363,36 @@
             "state" : "translated",
             "value" : "自動推送:提交後自動推送提交。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動プッシュ: コミット後に自動的にプッシュします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동 푸시: 커밋 후 자동으로 푸시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Push automático: envía los commits automáticamente tras confirmarlos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Push automatique : poussez les commits automatiquement après validation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch pushen: Commits nach dem Festschreiben automatisch pushen."
+          }
         }
       }
     },
@@ -314,6 +461,36 @@
             "state" : "translated",
             "value" : "分支管理"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブランチ管理"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "브랜치 관리"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestión de ramas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestion des branches"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Branch-Verwaltung"
+          }
         }
       }
     },
@@ -347,6 +524,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "分支"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブランチ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "브랜치"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ramas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Branches"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Branches"
           }
         }
       }
@@ -382,6 +589,36 @@
             "state" : "translated",
             "value" : "按相對日期瀏覽提交、作者與統計資訊。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "相対日付、作成者、統計付きでコミットを閲覧します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상대 날짜, 작성자 및 통계와 함께 커밋을 둘러봅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explora commits con fechas relativas, autores y estadísticas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parcourez les commits avec des dates relatives, les auteurs et les statistiques."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchstöbere Commits mit relativen Daten, Autoren und Statistiken."
+          }
         }
       }
     },
@@ -415,6 +652,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "點擊「提交」以提交目前變更。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミットをクリックして現在の変更をコミットします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋을 클릭하여 현재 변경 사항을 커밋하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Confirmar para confirmar los cambios actuales."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Valider pour valider les modifications actuelles."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf „Festschreiben“, um die aktuellen Änderungen zu committen."
           }
         }
       }
@@ -484,6 +751,36 @@
             "state" : "translated",
             "value" : "提交歷史"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミット履歴"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋 기록"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Historial de confirmaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Historique des commits"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit-Verlauf"
+          }
         }
       }
     },
@@ -517,6 +814,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "提交輸入"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミット入力"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋 입력"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrada de confirmación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisie de commit"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit-Eingabe"
           }
         }
       }
@@ -552,6 +879,36 @@
             "state" : "translated",
             "value" : "提交輸入:提交訊息輸入框、「AI」按鈕(用於自動產生提交訊息)與「提交」按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミット入力: コミットメッセージを生成する AI ボタン付きのメッセージフィールドと、コミットボタン。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋 입력: 커밋 메시지를 생성하는 AI 버튼이 있는 메시지 필드와 커밋 버튼."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrada de confirmación: el campo de mensaje con el botón de IA, que genera un mensaje de confirmación, y el botón Confirmar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisie de commit : le champ de message avec le bouton IA, qui génère un message de commit, et le bouton Valider."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commit-Eingabe: das Nachrichtenfeld mit der KI-Schaltfläche, die eine Commit-Nachricht erzeugt, und die Schaltfläche „Festschreiben“."
+          }
         }
       }
     },
@@ -585,6 +942,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "衝突:檢視並解決合併衝突。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "競合: マージ競合を検査して解決します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "충돌: 병합 충돌을 검사하고 해결합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflictos: inspecciona y resuelve conflictos de fusión."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflits : inspectez et résolvez les conflits de fusion."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konflikte: Merge-Konflikte prüfen und lösen."
           }
         }
       }
@@ -654,6 +1041,36 @@
             "state" : "translated",
             "value" : "建立、切換與管理分支。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブランチの作成、切り替え、管理を行います。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "브랜치를 만들고 전환하고 관리합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea, cambia y gestiona ramas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez, changez et gérez des branches."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Branches erstellen, wechseln und verwalten."
+          }
         }
       }
     },
@@ -688,6 +1105,36 @@
             "state" : "translated",
             "value" : "詳情區"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細領域"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세부 영역"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Área de detalles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone de détails"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detailbereich"
+          }
         }
       }
     },
@@ -721,6 +1168,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "詳情區:顯示工作狀態、儲存庫統計(總提交數、貢獻者數、最新提交)以及所選提交的差異。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細領域: 作業状態、リポジトリ統計（総コミット数、コントリビューター、最新コミット）、選択したコミットの差分を表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세부 영역: 작업 상태, 저장소 통계(전체 커밋, 기여자, 최신 커밋), 선택한 커밋의 차이를 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Área de detalles: muestra el estado de trabajo, las estadísticas del repositorio (total de confirmaciones, colaboradores, última confirmación) y el diff de la confirmación seleccionada."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone de détails : affiche l'état de travail, les statistiques du dépôt (total des commits, contributeurs, dernier commit) et le diff du commit sélectionné."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detailbereich: zeigt den Arbeitszustand, die Repository-Statistiken (Commits gesamt, Mitwirkende, letzter Commit) und das Diff des ausgewählten Commits."
           }
         }
       }
@@ -790,6 +1267,36 @@
             "state" : "translated",
             "value" : "差異檢視"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "差分レビュー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "차이 검토"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisión de diferencias"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revue des différences"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diff-Überprüfung"
+          }
         }
       }
     },
@@ -824,6 +1331,36 @@
             "state" : "translated",
             "value" : "在輸入框中填寫提交訊息;點擊「AI」可自動產生。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "フィールドにコミットメッセージを入力するか、AI をクリックして自動生成します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "필드에 커밋 메시지를 입력하거나 AI를 클릭하여 자동으로 생성하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce un mensaje de confirmación en el campo; haz clic en IA para generarlo automáticamente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisissez un message de commit dans le champ ; cliquez sur IA pour le générer automatiquement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib eine Commit-Nachricht in das Feld ein; klicke auf KI, um eine automatisch zu erzeugen."
+          }
         }
       }
     },
@@ -857,6 +1394,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "查看歷史、差異、分支與提交，側邊欄內還整合了六個 Git 工具。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーの 6 つの Git ツールで、履歴、差分、ブランチ、コミットを探索できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 6가지 Git 도구로 기록, 차이, 브랜치 및 커밋을 살펴보세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explora el historial, los diffs, las ramas y las confirmaciones con seis herramientas de Git en la barra lateral."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explorez l'historique, les diffs, les branches et les commits — avec six outils Git dans la barre latérale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erkunde Verlauf, Diffs, Branches und Commits – mit sechs Git-Werkzeugen in der Seitenleiste."
           }
         }
       }
@@ -994,6 +1561,36 @@
             "state" : "translated",
             "value" : "側邊欄中的 Git 歷史面板"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーの Git 履歴パネル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 Git 기록 패널"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de historial de Git en la barra lateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau d'historique Git dans la barre latérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git-Verlaufsbereich in der Seitenleiste"
+          }
         }
       }
     },
@@ -1061,6 +1658,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Git 工具"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git ツール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git 도구"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herramientas de Git"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outils Git"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git-Werkzeuge"
           }
         }
       }
@@ -1130,6 +1757,36 @@
             "state" : "translated",
             "value" : "歷史側欄"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴サイドバー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 사이드바"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra lateral del historial"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre latérale de l'historique"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlaufsseitenleiste"
+          }
         }
       }
     },
@@ -1164,6 +1821,36 @@
             "state" : "translated",
             "value" : "歷史側欄:頂部為目前狀態(工作樹乾淨或未提交檔案數),下方為帶相對時間的提交列表。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴サイドバー: 現在の状態（クリーンな作業ツリーまたは未コミットファイル数）に続いて、相対日付付きのコミットリストを表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 사이드바: 현재 상태(깨끗한 작업 트리 또는 커밋되지 않은 파일 수) 다음에 상대 날짜가 포함된 커밋 목록을 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra lateral del historial: el estado actual (árbol de trabajo limpio o número de archivos sin confirmar) seguido de la lista de confirmaciones con fechas relativas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre latérale de l'historique : l'état actuel (arbre de travail propre ou nombre de fichiers non validés) suivi de la liste des commits avec des dates relatives."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlaufsseitenleiste: der aktuelle Status (sauberer Arbeitsbaum oder Anzahl nicht festgeschriebener Dateien), gefolgt von der Commit-Liste mit relativen Daten."
+          }
         }
       }
     },
@@ -1197,6 +1884,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "查看任意提交或檔案的新增與刪除。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "任意のコミットやファイルの追加と削除を検査します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋이나 파일의 추가 및 삭제를 검사합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inspecciona las adiciones y eliminaciones de cualquier confirmación o archivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inspectez les ajouts et suppressions de n'importe quel commit ou fichier."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfe Hinzufügungen und Löschungen jedes Commits oder jeder Datei."
           }
         }
       }
@@ -1266,6 +1983,36 @@
             "state" : "translated",
             "value" : "LFS:管理儲存庫的大檔案儲存。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS: リポジトリの大容量ファイルストレージを管理します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS: 저장소의 대용량 파일 저장소를 관리합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS: gestiona el almacenamiento de archivos grandes del repositorio."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS : gérez le stockage de fichiers volumineux du dépôt."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "LFS: Verwalte den Speicher für große Dateien des Repositorys."
+          }
         }
       }
     },
@@ -1299,6 +2046,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "管理巢狀儲存庫。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ネストされたリポジトリを管理します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중첩된 저장소를 관리합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestiona repositorios anidados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gérez les dépôts imbriqués."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwalte verschachtelte Repositorys."
           }
         }
       }
@@ -1436,6 +2213,36 @@
             "state" : "translated",
             "value" : "提交後自動推送。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミット後に自動的にプッシュします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋 후 자동으로 푸시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envía las confirmaciones automáticamente tras confirmarlas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poussez les commits automatiquement après validation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pusht Commits nach dem Festschreiben automatisch."
+          }
         }
       }
     },
@@ -1469,6 +2276,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "儲存並還原未提交的變更。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未コミットの変更を保存・復元します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋되지 않은 변경 사항을 저장하고 복원합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarda y restaura los cambios sin confirmar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrez et restaurez les modifications non validées."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichere und stelle nicht festgeschriebene Änderungen wieder her."
           }
         }
       }
@@ -1504,6 +2341,36 @@
             "state" : "translated",
             "value" : "選擇一個提交,在差異視圖中查看其變更。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コミットを選択して差分で変更を表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "커밋을 선택하여 차이에서 변경 사항을 확인하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona una confirmación para ver sus cambios en el diff."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez un commit pour afficher ses modifications dans le diff."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen Commit, um seine Änderungen im Diff anzuzeigen."
+          }
         }
       }
     },
@@ -1537,6 +2404,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "側邊欄頁籤"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバータブ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바 탭"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pestañas de la barra lateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onglets de la barre latérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleisten-Tabs"
           }
         }
       }
@@ -1606,6 +2503,36 @@
             "state" : "translated",
             "value" : "狀態列中的 Stash、.gitignore 與 LFS 快捷入口"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash、.gitignore、LFS のステータスバータイル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash, .gitignore 및 LFS 상태 표시줄 타일"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azulejos de Stash, .gitignore y LFS en la barra de estado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vignettes Stash, .gitignore et LFS dans la barre d'état"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statusleistenkacheln für Stash, .gitignore und LFS"
+          }
         }
       }
     },
@@ -1640,6 +2567,36 @@
             "state" : "translated",
             "value" : "貯藏:保存與復原未提交的變更。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash: 未コミットの変更を保存・復元します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash: 커밋되지 않은 변경 사항을 저장하고 복원합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash: guarda y restaura los cambios sin confirmar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash : enregistrez et restaurez les modifications non validées."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stash: nicht festgeschriebene Änderungen speichern und wiederherstellen."
+          }
         }
       }
     },
@@ -1673,6 +2630,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "子模組:查看與管理儲存庫的子模組。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submodule: リポジトリのサブモジュールを表示・管理します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submodule: 저장소의 하위 모듈을 보고 관리합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submodule: consulta y gestiona los submódulos del repositorio."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submodule : consultez et gérez les sous-modules du dépôt."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Submodule: Untermodule des Repositorys anzeigen und verwalten."
           }
         }
       }
@@ -1742,6 +2729,36 @@
             "state" : "translated",
             "value" : "「AI」按鈕需要已設定的語言模型。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI ボタンには設定済みの言語モデルが必要です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI 버튼에는 구성된 언어 모델이 필요합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El botón de IA requiere un modelo de lenguaje configurado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le bouton IA nécessite un modèle de langage configuré."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die KI-Schaltfläche erfordert ein konfiguriertes Sprachmodell."
+          }
         }
       }
     },
@@ -1775,6 +2792,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本手冊介紹 Git 面板的介面與基本操作:查看提交歷史、檢視變更並進行提交。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは Git パネルのインターフェースと基本操作（コミット履歴の表示、変更の検査、コミット）を説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 설명서에서는 Git 패널의 인터페이스와 기본 작업(커밋 기록 보기, 변경 사항 검사, 커밋)을 설명합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del panel de Git: ver el historial de confirmaciones, inspeccionar cambios y confirmar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du panneau Git : afficher l'historique des commits, inspecter les modifications et valider."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Git-Bereichs: Commit-Verlauf anzeigen, Änderungen prüfen und festschreiben."
           }
         }
       }
@@ -1810,6 +2857,36 @@
             "state" : "translated",
             "value" : "工具"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herramientas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outils"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkzeuge"
+          }
         }
       }
     },
@@ -1843,6 +2920,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "包含六個工具的工局面板"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6 つのユーティリティを備えたツールパネル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6가지 유틸리티가 있는 도구 패널"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de herramientas con seis utilidades"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau d'outils avec six utilitaires"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werkzeugbereich mit sechs Dienstprogrammen"
           }
         }
       }
@@ -1878,6 +2985,36 @@
             "state" : "translated",
             "value" : "工具頁:提供含「貯藏」與「.gitignore」在內的六個工具的分段切換。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールタブ: Stash や .gitignore など 6 つのツールを備えたセグメントスイッチ。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 탭: Stash와 .gitignore를 포함한 6가지 도구가 있는 세그먼트 전환기."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pestaña Herramientas: un conmutador segmentado con seis herramientas, incluidos Stash y .gitignore."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onglet Outils : un commutateur segmenté avec six outils, dont Stash et .gitignore."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tab „Werkzeuge“: ein Segmentumschalter mit sechs Werkzeugen, darunter Stash und .gitignore."
+          }
         }
       }
     },
@@ -1911,6 +3048,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "追蹤並擷取大型檔案。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大容量ファイルを追跡・取得します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대용량 파일을 추적하고 가져옵니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rastrea y descarga archivos grandes."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suivez et récupérez les fichiers volumineux."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Große Dateien verfolgen und abrufen."
           }
         }
       }
@@ -1980,6 +3147,36 @@
             "state" : "translated",
             "value" : "檢視並編輯儲存庫的忽略規則。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リポジトリの無視ルールを表示・編集します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저장소의 무시 규칙을 보고 편집합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consulta y edita las reglas de exclusión del repositorio."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consultez et modifiez les règles d'exclusion du dépôt."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ignorierregeln des Repositorys anzeigen und bearbeiten."
+          }
         }
       }
     },
@@ -2013,6 +3210,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在歷史側欄查看提交歷史;頂部顯示目前工作狀態。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "履歴サイドバーでコミット履歴を表示します。現在の作業状態は上部に表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기록 사이드바에서 커밋 기록을 확인하세요. 현재 작업 상태는 맨 위에 표시됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consulta el historial de confirmaciones en la barra lateral del historial; el estado de trabajo actual aparece arriba."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consultez l'historique des commits dans la barre latérale de l'historique ; l'état de travail actuel s'affiche en haut."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh dir den Commit-Verlauf in der Verlaufsseitenleiste an; der aktuelle Arbeitszustand wird oben angezeigt."
           }
         }
       }
@@ -2048,6 +3275,36 @@
             "state" : "translated",
             "value" : "使用入口"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "場所の確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위치 확인"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dónde encontrarlo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Où le trouver"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo man es findet"
+          }
         }
       }
     },
@@ -2081,6 +3338,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "工作區有未提交的更改"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "作業ツリーに未コミットの変更があります"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작업 트리에 커밋되지 않은 변경 사항이 있습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El árbol de trabajo tiene cambios sin confirmar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'arbre de travail comporte des modifications non validées"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Arbeitsbaum enthält nicht festgeschriebene Änderungen"
           }
         }
       }

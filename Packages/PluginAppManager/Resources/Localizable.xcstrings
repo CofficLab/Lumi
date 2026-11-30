@@ -1,12 +1,8 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {
-
-    },
-    "·" : {
-
-    },
+    "" : {},
+    "·" : {},
     "%lld" : {
       "localizations" : {
         "en" : {
@@ -42,7 +38,38 @@
       }
     },
     "⌫" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌫"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌫"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌫"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌫"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⌫"
+          }
+        }
+      }
     },
     "App Details" : {
       "localizations" : {
@@ -74,6 +101,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "應用程式詳情"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリの詳細"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 세부 정보"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detalles de la app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Détails de l'app"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Details"
           }
         }
       }
@@ -109,6 +166,36 @@
             "state" : "translated",
             "value" : "應用管理器"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリマネージャー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 관리자"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestor de apps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestionnaire d'apps"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Manager"
+          }
         }
       }
     },
@@ -142,6 +229,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "應用程式列表"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリケーション一覧"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "응용 프로그램 목록"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de aplicaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste des applications"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anwendungsliste"
           }
         }
       }
@@ -177,6 +294,36 @@
             "state" : "translated",
             "value" : "應用程式掃描"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリケーションのスキャン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "응용 프로그램 검색"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Búsqueda de aplicaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyse des applications"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anwendungssuche"
+          }
         }
       }
     },
@@ -210,6 +357,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "应用"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps"
           }
         }
       }
@@ -245,6 +422,36 @@
             "state" : "translated",
             "value" : "應用列表"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリリスト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 목록"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de apps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste des apps"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Liste"
+          }
         }
       }
     },
@@ -278,6 +485,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「應用列表」:左側面板列出已安裝的應用,頂部提供搜尋欄與「重新整理」按鈕。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリリスト: 左ペインにインストール済みのアプリが一覧表示され、上部に検索フィールドと更新ボタンがあります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 목록: 왼쪽 창에 설치된 앱이 나열되며 상단에 검색 필드와 새로 고침 버튼이 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de apps: el panel izquierdo enumera las aplicaciones instaladas, con un campo de búsqueda y un botón Actualizar arriba."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste des apps : le volet gauche liste les applications installées, avec un champ de recherche et un bouton Actualiser en haut."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Liste: Der linke Bereich listet installierte Anwendungen auf, oben mit Suchfeld und Aktualisieren-Schaltfläche."
           }
         }
       }
@@ -314,6 +551,36 @@
             "state" : "translated",
             "value" : "确定要删除所选文件吗？此操作无法撤销。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択したファイルを削除してもよろしいですか？この操作は取り消せません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택한 파일을 삭제하시겠습니까? 이 작업은 취소할 수 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Seguro que quieres eliminar los archivos seleccionados? Esta acción no se puede deshacer."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voulez-vous vraiment supprimer les fichiers sélectionnés ? Cette action est irréversible."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Möchtest du die ausgewählten Dateien wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden."
+          }
         }
       }
     },
@@ -347,6 +614,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "自動掃描系統中已安裝的應用程式"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール済みアプリをシステムから自動的にスキャンします"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템에서 설치된 응용 프로그램을 자동으로 검색합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca automáticamente las aplicaciones instaladas en el sistema"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyse automatiquement les applications installées sur le système"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchsucht das System automatisch nach installierten Anwendungen"
           }
         }
       }
@@ -416,6 +713,36 @@
             "state" : "translated",
             "value" : "瀏覽所有已安裝的 macOS 應用程式及詳細資訊"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール済みのすべての macOS アプリを詳細情報付きで閲覧します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치된 모든 macOS 응용 프로그램을 상세 정보와 함께 둘러봅니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explora todas las aplicaciones de macOS instaladas con información detallada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parcourez toutes les applications macOS installées avec des informations détaillées"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchstöbere alle installierten macOS-Anwendungen mit detaillierten Informationen"
+          }
         }
       }
     },
@@ -449,6 +776,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "瀏覽已安裝的 macOS 應用程式。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール済みの macOS アプリを閲覧します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치된 macOS 응용 프로그램을 둘러봅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Explora las aplicaciones de macOS instaladas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parcourez les applications macOS installées."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchstöbere installierte macOS-Anwendungen."
           }
         }
       }
@@ -484,6 +841,36 @@
             "state" : "translated",
             "value" : "建立已安裝應用程式的完整列表"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インストール済みアプリの包括的なリストを構築します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설치된 앱의 포괄적인 목록을 작성합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genera una lista completa de las apps instaladas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Construit une liste complète des apps installées"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellt eine umfassende Liste installierter Apps"
+          }
         }
       }
     },
@@ -518,6 +905,36 @@
             "state" : "translated",
             "value" : "快取管理"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャッシュ管理"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "캐시 관리"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestión de caché"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestion du cache"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cache-Verwaltung"
+          }
         }
       }
     },
@@ -551,6 +968,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "計算應用程式大小和相關快取檔案"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリのサイズと関連キャッシュファイルを計算します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 크기와 관련 캐시 파일을 계산합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calcula el tamaño de la app y los archivos de caché relacionados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calcule la taille de l'app et les fichiers de cache associés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Berechnet App-Größe und zugehörige Cache-Dateien"
           }
         }
       }
@@ -620,6 +1067,36 @@
             "state" : "translated",
             "value" : "點擊應用程式查看詳細資訊"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリをクリックして詳細情報を表示します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱을 클릭하여 자세한 정보를 확인합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en una app para ver información detallada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur une app pour afficher des informations détaillées"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf eine App, um detaillierte Informationen anzuzeigen"
+          }
         }
       }
     },
@@ -653,6 +1130,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "當清單內容過期時,點擊「重新整理」重新掃描。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リストが古いと感じたら、更新をクリックして再スキャンします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "목록이 오래된 것 같으면 새로 고침을 클릭하여 다시 검색하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Actualizar para volver a buscar cuando la lista parezca desactualizada."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Actualiser pour relancer l'analyse si la liste semble obsolète."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf Aktualisieren, um neu zu scannen, wenn die Liste veraltet wirkt."
           }
         }
       }
@@ -688,6 +1195,36 @@
             "state" : "translated",
             "value" : "確認解除安裝"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アンインストールの確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제거 확인"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirmar desinstalación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirmer la désinstallation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deinstallation bestätigen"
+          }
         }
       }
     },
@@ -722,6 +1259,36 @@
             "state" : "translated",
             "value" : "「詳情面板」:顯示所選應用的資訊、相關檔案與快取,並提供「解除安裝所選項」按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細ペイン: 選択したアプリの情報、関連ファイル、キャッシュを表示し、選択項目をアンインストールボタンを提供します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세부 정보 창: 선택한 응용 프로그램의 정보, 관련 파일, 캐시를 표시하고 선택 항목 제거 버튼을 제공합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de detalles: muestra la información de la aplicación seleccionada, sus archivos relacionados y la caché, y ofrece el botón Desinstalar seleccionada."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volet de détails : affiche les informations de l'application sélectionnée, les fichiers associés et le cache, et propose le bouton Désinstaller la sélection."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detailbereich: zeigt die Informationen der ausgewählten Anwendung, zugehörige Dateien und den Cache und bietet die Schaltfläche Auswahl deinstallieren."
+          }
         }
       }
     },
@@ -755,6 +1322,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未能移入廢紙簍：%@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ゴミ箱への移動に失敗しました: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "휴지통으로 이동하지 못했습니다: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo mover a la papelera: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de placer dans la corbeille : %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschieben in den Papierkorb fehlgeschlagen: %@"
           }
         }
       }
@@ -892,6 +1489,36 @@
             "state" : "translated",
             "value" : "未找到應用"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリが見つかりません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "응용 프로그램을 찾을 수 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontraron aplicaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune application trouvée"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Anwendungen gefunden"
+          }
         }
       }
     },
@@ -994,6 +1621,36 @@
             "state" : "translated",
             "value" : "在側邊欄中開啟「應用」分頁。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのアプリタブを開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 앱 탭을 엽니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la pestaña Apps en la barra lateral."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet Apps dans la barre latérale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Tab „Apps“ in der Seitenleiste."
+          }
         }
       }
     },
@@ -1061,6 +1718,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "提供清理應用程式快取的選項"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリキャッシュをクリーンアップするオプションを提供します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 캐시를 정리하는 옵션을 제공합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ofrece opciones para limpiar la caché de apps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Propose des options pour nettoyer le cache des apps"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bietet Optionen zum Bereinigen des App-Caches"
           }
         }
       }
@@ -1131,6 +1818,36 @@
             "state" : "translated",
             "value" : "刪除相關檔案會同時移除該應用的資料,解除安裝前請先查看檔案清單。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "関連ファイルを削除するとアプリのデータも削除されます。アンインストール前にリストを確認してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "관련 파일을 제거하면 응용 프로그램의 데이터도 제거됩니다. 제거 전에 목록을 확인하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar archivos relacionados también elimina los datos de la aplicación; revisa la lista antes de desinstalar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer les fichiers associés supprime aussi les données de l'application ; vérifiez la liste avant de désinstaller."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Entfernen zugehöriger Dateien entfernt auch die Daten der Anwendung; prüfe die Liste vor der Deinstallation."
+          }
         }
       }
     },
@@ -1164,6 +1881,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重新掃描以刷新應用程式列表"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリケーションリストを更新するために再スキャンします"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "응용 프로그램 목록을 새로 고치기 위해 다시 검색합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuelve a buscar para actualizar la lista de aplicaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relancez l'analyse pour actualiser la liste des applications"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scanne erneut, um die Anwendungsliste zu aktualisieren"
           }
         }
       }
@@ -1234,6 +1981,36 @@
             "state" : "translated",
             "value" : "在詳情面板中查看該應用的資訊、相關檔案與快取。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "詳細ペインでアプリの情報、関連ファイル、キャッシュを確認します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세부 정보 창에서 응용 프로그램의 정보, 관련 파일, 캐시를 검토하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa la información de la aplicación, los archivos relacionados y la caché en el panel de detalles."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consultez les informations de l'application, les fichiers associés et le cache dans le volet de détails."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überprüfe die Informationen der Anwendung, zugehörige Dateien und den Cache im Detailbereich."
+          }
         }
       }
     },
@@ -1267,6 +2044,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「行操作」:將滑鼠懸停在清單中的某一列上,會出現「在 Finder 中顯示」與「開啟」。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行の操作: リストの行にカーソルを合わせると、Finder に表示と開くが表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "행 작업: 목록의 행 위로 마우스를 올리면 Finder에서 보기 및 열기가 나타납니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acciones de fila: pasa el cursor sobre una fila de la lista para mostrar Mostrar en Finder y Abrir."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actions de ligne : survolez une ligne de la liste pour afficher Afficher dans le Finder et Ouvrir."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeilenaktionen: Fahre über eine Zeile in der Liste, um „Im Finder zeigen“ und „Öffnen“ anzuzeigen."
           }
         }
       }
@@ -1302,6 +2109,36 @@
             "state" : "translated",
             "value" : "掃描並清理應用程式快取以釋放磁碟空間"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリのキャッシュをスキャンしてクリーンアップし、ディスク容量を空けます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 캐시를 검색하고 정리하여 디스크 공간을 확보합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca y limpia la caché de apps para liberar espacio en disco"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analysez et nettoyez le cache des apps pour libérer de l'espace disque"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Cache scannen und bereinigen, um Speicherplatz freizugeben"
+          }
         }
       }
     },
@@ -1335,6 +2172,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在掃描應用..."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリをスキャン中..."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "응용 프로그램 검색 중..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscando aplicaciones..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyse des applications..."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anwendungen werden gescannt..."
           }
         }
       }
@@ -1370,6 +2237,36 @@
             "state" : "translated",
             "value" : "掃描相關檔案..."
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "関連ファイルをスキャン中..."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "관련 파일 검색 중..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscando archivos relacionados..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyse des fichiers associés..."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zugehörige Dateien werden gescannt..."
+          }
         }
       }
     },
@@ -1403,6 +2300,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "掃描系統 Applications 資料夾及其他位置"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "システムのアプリケーションフォルダとその他の場所をスキャンします"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시스템 응용 프로그램 폴더 및 기타 위치를 검색합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Busca en la carpeta Aplicaciones del sistema y otras ubicaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyse le dossier Applications du système et d'autres emplacements"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durchsucht den Systemordner „Programme“ und andere Speicherorte"
           }
         }
       }
@@ -1439,6 +2366,36 @@
             "state" : "translated",
             "value" : "搜索应用"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを検索"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 검색"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar apps"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher des apps"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps suchen"
+          }
         }
       }
     },
@@ -1473,6 +2430,36 @@
             "state" : "translated",
             "value" : "選擇應用"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを選択"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 선택"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar una app"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner une app"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App auswählen"
+          }
         }
       }
     },
@@ -1506,6 +2493,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已選：%@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択中: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택됨: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionado: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionné : %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgewählt: %@"
           }
         }
       }
@@ -1575,6 +2592,36 @@
             "state" : "translated",
             "value" : "本手冊介紹應用管理器的介面與基本操作:瀏覽已安裝的應用、查看應用詳情以及解除安裝應用。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルではアプリマネージャーのインターフェースと基本操作（インストール済みアプリの閲覧、アプリ詳細の表示、アプリのアンインストール）を説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 설명서에서는 앱 관리자의 인터페이스와 기본 작업(설치된 응용 프로그램 둘러보기, 앱 세부 정보 보기, 응용 프로그램 제거)을 설명합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Gestor de apps: explorar aplicaciones instaladas, ver detalles de las apps y desinstalar aplicaciones."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du Gestionnaire d'apps : parcourir les applications installées, afficher les détails des apps et désinstaller des applications."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des App-Managers: installierte Anwendungen durchsuchen, App-Details anzeigen und Anwendungen deinstallieren."
+          }
         }
       }
     },
@@ -1608,6 +2655,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用技巧"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ヒント"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "팁"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consejos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Astuces"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipps"
           }
         }
       }
@@ -1643,6 +2720,36 @@
             "state" : "translated",
             "value" : "如需移除應用,點擊「解除安裝所選項」並在彈出的對話框中確認。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを削除するには、選択項目をアンインストールをクリックし、ダイアログで確認します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "응용 프로그램을 제거하려면 선택 항목 제거를 클릭하고 대화상자에서 확인하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para eliminar una aplicación, haz clic en Desinstalar seleccionada y confirma en el diálogo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour supprimer une application, cliquez sur Désinstaller la sélection et confirmez dans la boîte de dialogue."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um eine Anwendung zu entfernen, klicke auf Auswahl deinstallieren und bestätige im Dialog."
+          }
         }
       }
     },
@@ -1676,6 +2783,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "嘗試其他搜尋關鍵字"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "他の検索キーワードをお試しください"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다른 검색어를 사용해 보세요"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prueba otras palabras clave de búsqueda"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Essayez d'autres mots-clés"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versuche andere Suchbegriffe"
           }
         }
       }
@@ -1745,6 +2882,36 @@
             "state" : "translated",
             "value" : "解除安裝按鈕"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アンインストールボタン"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제거 버튼"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Botón Desinstalar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bouton Désinstaller"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deinstallieren-Schaltfläche"
+          }
         }
       }
     },
@@ -1780,6 +2947,36 @@
             "state" : "translated",
             "value" : "卸载所选"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択項目をアンインストール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "선택 항목 제거"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desinstalar seleccionada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Désinstaller la sélection"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswahl deinstallieren"
+          }
         }
       }
     },
@@ -1813,6 +3010,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "解除安裝操作無法復原,執行前請仔細確認。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アンインストールは取り消せません。実行前に慎重に確認してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제거는 취소할 수 없습니다. 진행하기 전에 신중히 확인하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La desinstalación no se puede deshacer; confirma con cuidado antes de continuar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La désinstallation est irréversible ; confirmez soigneusement avant de continuer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Deinstallation kann nicht rückgängig gemacht werden; bestätige sorgfältig, bevor du fortfährst."
           }
         }
       }
@@ -1848,6 +3075,36 @@
             "state" : "translated",
             "value" : "未知 Bundle ID"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不明なバンドル ID"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "알 수 없는 번들 ID"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID de paquete desconocido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID de bundle inconnu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannte Bundle-ID"
+          }
         }
       }
     },
@@ -1881,6 +3138,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用「在 Finder 中顯示」在 Finder 中定位該應用,或使用「開啟」啟動該應用。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finder に表示でアプリを Finder に表示するか、開くで起動します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finder에서 보기를 사용하여 Finder에 응용 프로그램을 표시하거나 열기를 사용하여 실행하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa Mostrar en Finder para revelar la aplicación en el Finder, o Abrir para iniciarla."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez Afficher dans le Finder pour révéler l'application dans le Finder, ou Ouvrir pour la lancer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende „Im Finder zeigen“, um die Anwendung im Finder anzuzeigen, oder „Öffnen“, um sie zu starten."
           }
         }
       }
@@ -1916,6 +3203,36 @@
             "state" : "translated",
             "value" : "使用快取管理器釋放磁碟空間"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャッシュマネージャーを使用してディスク容量を空けます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "캐시 관리자를 사용하여 디스크 공간을 확보하세요"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa el gestor de caché para liberar espacio en disco"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez le gestionnaire de cache pour libérer de l'espace disque"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende den Cache-Manager, um Speicherplatz freizugeben"
+          }
         }
       }
     },
@@ -1949,6 +3266,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在搜尋欄中輸入名稱查找應用,或捲動清單並點擊某一應用將其選取。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索フィールドでアプリを探すか、リストをスクロールしてクリックして選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "검색 필드로 응용 프로그램을 찾거나 목록을 스크롤하고 클릭하여 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa el campo de búsqueda para encontrar una aplicación, o desplázate por la lista y haz clic en una para seleccionarla."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez le champ de recherche pour trouver une application, ou faites défiler la liste et cliquez pour en sélectionner une."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende das Suchfeld, um eine Anwendung zu finden, oder scrolle durch die Liste und klicke auf eine, um sie auszuwählen."
           }
         }
       }
@@ -2018,6 +3365,36 @@
             "state" : "translated",
             "value" : "查看每個應用程式的大小、版本和相關檔案"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各アプリのサイズ、バージョン、関連ファイルを表示します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "각 응용 프로그램의 앱 크기, 버전, 관련 파일을 확인합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consulta el tamaño, la versión y los archivos relacionados de cada aplicación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consultez la taille, la version et les fichiers associés de chaque application"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeige App-Größe, Version und zugehörige Dateien für jede Anwendung an"
+          }
         }
       }
     },
@@ -2052,6 +3429,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法確認歸屬——預設不勾選"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所有権未確認 — デフォルトでは選択されません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "소유권 미확인 — 기본적으로 선택되지 않음"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Propiedad no verificada: no se selecciona por defecto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Propriété non vérifiée — non sélectionné par défaut"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigentum unbestätigt – standardmäßig nicht ausgewählt"
           }
         }
       }

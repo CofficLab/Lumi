@@ -69,7 +69,12 @@
             "state" : "translated",
             "value" : "%lld 個檔案有未提交變更"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 個のファイルに未コミットの変更があります" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 %1$lld개에 커밋되지 않은 변경 사항이 있습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld archivos tienen cambios sin confirmar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld fichiers comportent des modifications non validées" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld Dateien haben nicht festgeschriebene Änderungen" } }
       }
     },
     "%lld messages in the last %lld days" : {
@@ -103,7 +108,12 @@
             "state" : "translated",
             "value" : "最近 %2$lld 天有 %1$lld 則訊息"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "過去 %2$lld 日間の %1$lld 件のメッセージ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최근 %2$lld일 동안 %1$lld개 메시지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld mensajes en los últimos %2$lld días" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld messages au cours des %2$lld derniers jours" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld Nachrichten in den letzten %2$lld Tagen" } }
       }
     },
     "%lld messages in the last %lld days · %@ tokens" : {
@@ -137,7 +147,12 @@
             "state" : "translated",
             "value" : "最近 %2$lld 天有 %1$lld 則訊息 · %3$@ tokens"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "過去 %2$lld 日間の %1$lld 件のメッセージ · %3$@ トークン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최근 %2$lld일 동안 %1$lld개 메시지 · %3$@ 토큰" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld mensajes en los últimos %2$lld días · %3$@ tokens" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld messages au cours des %2$lld derniers jours · %3$@ jetons" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld Nachrichten in den letzten %2$lld Tagen · %3$@ Token" } }
       }
     },
     "All projects" : {
@@ -171,7 +186,12 @@
             "state" : "translated",
             "value" : "全部專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべてのプロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모든 프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Todos los proyectos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tous les projets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle Projekte" } }
       }
     },
     "Conversations" : {
@@ -205,7 +225,12 @@
             "state" : "translated",
             "value" : "對話數"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conversaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Conversations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltungen" } }
       }
     },
     "Daily token consumption chart" : {
@@ -239,7 +264,12 @@
             "state" : "translated",
             "value" : "每日 Token 消耗趨勢圖"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "日次トークン消費グラフ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일별 토큰 소비 차트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gráfico diario de consumo de tokens" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Graphique quotidien de consommation de jetons" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Diagramm des täglichen Tokenverbrauchs" } }
       }
     },
     "Failed to Open Project" : {
@@ -273,7 +303,12 @@
             "state" : "translated",
             "value" : "開啟專案失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトを開けませんでした" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트를 열지 못했습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo abrir el proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible d'ouvrir le projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projekt konnte nicht geöffnet werden" } }
       }
     },
     "For 「%@」, what can I help you with?" : {
@@ -307,7 +342,12 @@
             "state" : "translated",
             "value" : "對於 「%@」，我可以幫你做什麼"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "「%@」について、何をお手伝いしましょうか？" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "「%1$@」에 대해 무엇을 도와드릴까요?" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Para «%1$@», ¿en qué puedo ayudarte?" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pour « %1$@ », comment puis-je vous aider ?" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wobei kann ich dir für „%1$@“ helfen?" } }
       }
     },
     "How can I help you today?" : {
@@ -341,7 +381,12 @@
             "state" : "translated",
             "value" : "我可以幫你做什麼？"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "今日はどのようにお手伝いしましょうか？" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "오늘 무엇을 도와드릴까요?" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿En qué puedo ayudarte hoy?" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Comment puis-je vous aider aujourd'hui ?" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wie kann ich dir heute helfen?" } }
       }
     },
     "In this project, %lld messages in the last %lld days" : {
@@ -375,7 +420,12 @@
             "state" : "translated",
             "value" : "本專案最近 %2$lld 天有 %1$lld 則訊息"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このプロジェクトでは、過去 %2$lld 日間で %1$lld 件のメッセージ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 프로젝트에서 최근 %2$lld일 동안 %1$lld개 메시지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En este proyecto, %1$lld mensajes en los últimos %2$lld días" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dans ce projet, %1$lld messages au cours des %2$lld derniers jours" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In diesem Projekt %1$lld Nachrichten in den letzten %2$lld Tagen" } }
       }
     },
     "In this project, %lld messages in the last %lld days · %@ tokens" : {
@@ -409,7 +459,12 @@
             "state" : "translated",
             "value" : "本專案最近 %2$lld 天有 %1$lld 則訊息 · %3$@ tokens"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このプロジェクトでは、過去 %2$lld 日間で %1$lld 件のメッセージ · %3$@ トークン" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 프로젝트에서 최근 %2$lld일 동안 %1$lld개 메시지 · %3$@ 토큰" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En este proyecto, %1$lld mensajes en los últimos %2$lld días · %3$@ tokens" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dans ce projet, %1$lld messages au cours des %2$lld derniers jours · %3$@ jetons" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "In diesem Projekt %1$lld Nachrichten in den letzten %2$lld Tagen · %3$@ Token" } }
       }
     },
     "Indexed %lld files" : {
@@ -443,7 +498,12 @@
             "state" : "translated",
             "value" : "已索引 %lld 個檔案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 個のファイルをインデックス済み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일 %1$lld개 인덱싱됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld archivos indexados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld fichiers indexés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld Dateien indiziert" } }
       }
     },
     "Indexing…" : {
@@ -477,7 +537,12 @@
             "state" : "translated",
             "value" : "正在索引…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "インデックス作成中…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "인덱싱 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Indexando…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Indexation…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird indiziert…" } }
       }
     },
     "Last conversation" : {
@@ -511,7 +576,12 @@
             "state" : "translated",
             "value" : "最近對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最後の会話" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마지막 대화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Última conversación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dernière conversation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letzte Unterhaltung" } }
       }
     },
     "Last time here: %@" : {
@@ -545,7 +615,12 @@
             "state" : "translated",
             "value" : "上次在這裡：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "前回ここに来たのは %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "마지막 방문: %1$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Última vez aquí: %1$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dernière visite : %1$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zuletzt hier: %1$@" } }
       }
     },
     "No messages in this project yet" : {
@@ -579,7 +654,12 @@
             "state" : "translated",
             "value" : "本專案還沒有任何訊息"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このプロジェクトにはまだメッセージがありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 프로젝트에는 아직 메시지가 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aún no hay mensajes en este proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pas encore de messages dans ce projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Noch keine Nachrichten in diesem Projekt" } }
       }
     },
     "OK" : {
@@ -647,7 +727,12 @@
             "state" : "translated",
             "value" : "選擇一個範例，或在下方輸入你的問題。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "例を選ぶか、下に質問を入力してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "예제를 선택하거나 아래에 질문을 입력하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elige un ejemplo o escribe tu pregunta abajo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez un exemple ou saisissez votre question ci-dessous." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle ein Beispiel oder gib unten deine Frage ein." } }
       }
     },
     "Project" : {
@@ -715,7 +800,12 @@
             "state" : "translated",
             "value" : "本專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このプロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Projekt" } }
       }
     }
   },

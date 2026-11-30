@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "讓 Agent 建立一個原型專案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントにプロトタイプの作成を依頼してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트에게 프로토타입 생성을 요청하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pide al agente que cree un prototipo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Demandez à l'agent de créer un prototype." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bitte den Agenten, einen Prototyp zu erstellen." } }
       }
     },
     "Ask the Agent to link a control to another screen, e.g. \"make the primary button go to the detail screen\"." : {
@@ -66,7 +71,12 @@
             "state" : "translated",
             "value" : "讓 Agent 把某個控件連到另一個畫面，例如「讓主按鈕跳到詳情頁」。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントにコントロールを別の画面にリンクするよう依頼します。例:「メインボタンを詳細画面に移動させる」。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트에게 컨트롤을 다른 화면에 연결하도록 요청하세요. 예: \"기본 버튼이 상세 화면으로 이동하도록\"." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pide al agente que vincule un control a otra pantalla, p. ej. «haz que el botón principal vaya a la pantalla de detalle»." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Demandez à l'agent de lier un contrôle à un autre écran, par ex. « faites en sorte que le bouton principal mène à l'écran de détail »." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bitte den Agenten, ein Steuerelement mit einem anderen Bildschirm zu verknüpfen, z. B. „lass den Hauptknopf zum Detailbildschirm führen“." } }
       }
     },
     "Block" : {
@@ -136,7 +146,12 @@
             "state" : "translated",
             "value" : "擷取的 HTML 已截斷；編輯前請讀取目前畫面的 HTML。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "取得した HTML は切り詰められています。編集前に現在の画面 HTML を読み込んでください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "캡처된 HTML은 잘려 있습니다. 편집 전에 현재 화면 HTML을 읽으세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El HTML capturado está truncado; lee el HTML actual de la pantalla antes de editar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le HTML capturé est tronqué ; lisez le HTML actuel de l'écran avant de modifier." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das erfasste HTML ist abgeschnitten; lies das aktuelle Bildschirm-HTML vor dem Bearbeiten." } }
       }
     },
     "Changing the device canvas re-renders existing screens at the new size; check the preview afterwards." : {
@@ -170,7 +185,12 @@
             "state" : "translated",
             "value" : "更換裝置畫板會以新尺寸重新算繪已有畫面，之後請檢查預覽。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デバイスキャンバスを変更すると、既存の画面が新しいサイズで再描画されます。変更後にプレビューを確認してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "기기 캔버스를 변경하면 기존 화면이 새 크기로 다시 렌더링됩니다. 변경 후 미리보기를 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambiar el lienzo del dispositivo vuelve a renderizar las pantallas existentes al nuevo tamaño; comprueba la vista previa después." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Changer le canevas d'appareil réaffiche les écrans existants à la nouvelle taille ; vérifiez l'aperçu ensuite." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Ändern der Geräteleinwand rendert vorhandene Bildschirme in der neuen Größe neu; prüfe danach die Vorschau." } }
       }
     },
     "Chat with the Agent to sketch product prototypes as connected HTML screens." : {
@@ -204,7 +224,12 @@
             "state" : "translated",
             "value" : "和 Agent 聊天，用互相連結的 HTML 畫面勾勒產品原型。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントとチャットして、つながった HTML 画面としてプロダクトのプロトタイプをスケッチします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트와 채팅하여 연결된 HTML 화면으로 제품 프로토타입을 스케치합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Chatea con el agente para esbozar prototipos de producto como pantallas HTML conectadas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Discutez avec l'agent pour esquisser des prototypes de produit sous forme d'écrans HTML connectés." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Chatte mit dem Agenten, um Produktprototypen als verbundene HTML-Bildschirme zu skizzieren." } }
       }
     },
     "Click Export and choose a folder." : {
@@ -238,7 +263,12 @@
             "state" : "translated",
             "value" : "點擊「匯出」並選擇一個資料夾。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き出しをクリックしてフォルダを選択します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "내보내기를 클릭하고 폴더를 선택하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Exportar y elige una carpeta." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Exporter et choisissez un dossier." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke auf Exportieren und wähle einen Ordner." } }
       }
     },
     "Click Refresh in the toolbar if the list or preview looks out of date." : {
@@ -272,7 +302,12 @@
             "state" : "translated",
             "value" : "如果清單或預覽看起來不是最新的，點擊工具列的重新載入。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リストやプレビューが古いと感じたら、ツールバーの更新をクリックしてください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "목록이나 미리보기가 오래된 것 같으면 도구 막대에서 새로 고침을 클릭하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en Actualizar en la barra de herramientas si la lista o la vista previa parecen desactualizadas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez sur Actualiser dans la barre d'outils si la liste ou l'aperçu semble obsolète." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicke in der Symbolleiste auf Aktualisieren, wenn die Liste oder Vorschau veraltet wirkt." } }
       }
     },
     "Connected Screens" : {
@@ -306,7 +341,12 @@
             "state" : "translated",
             "value" : "互相連結的畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "接続された画面" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "연결된 화면" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pantallas conectadas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Écrans connectés" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Verbundene Bildschirme" } }
       }
     },
     "Connecting Screens" : {
@@ -340,7 +380,12 @@
             "state" : "translated",
             "value" : "連接畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面を接続" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면 연결" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo conectar pantallas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Connecter les écrans" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirme verbinden" } }
       }
     },
     "Conversation input is unavailable." : {
@@ -374,7 +419,12 @@
             "state" : "translated",
             "value" : "對話輸入不可用。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話の入力は利用できません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화 입력을 사용할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La entrada de la conversación no está disponible." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La saisie de la conversation n'est pas disponible." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Eingabe der Unterhaltung ist nicht verfügbar." } }
       }
     },
     "Core Capabilities" : {
@@ -442,7 +492,12 @@
             "state" : "translated",
             "value" : "建立原型"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプの作成" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입 만들기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo crear un prototipo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Créer un prototype" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einen Prototyp erstellen" } }
       }
     },
     "Current Element HTML" : {
@@ -477,7 +532,12 @@
             "state" : "translated",
             "value" : "目前元素 HTML"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在の要素の HTML" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 요소 HTML" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "HTML del elemento actual" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "HTML de l'élément actuel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "HTML des aktuellen Elements" } }
       }
     },
     "Delete Prototype" : {
@@ -511,7 +571,12 @@
             "state" : "translated",
             "value" : "刪除原型"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプを削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar prototipo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer le prototype" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototyp löschen" } }
       }
     },
     "Delete Screen" : {
@@ -545,7 +610,12 @@
             "state" : "translated",
             "value" : "刪除畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面を削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar pantalla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer l'écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirm löschen" } }
       }
     },
     "Describe a Screen" : {
@@ -579,7 +649,12 @@
             "state" : "translated",
             "value" : "用語言描述畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面を説明" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면 설명" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo describir una pantalla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Décrire un écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einen Bildschirm beschreiben" } }
       }
     },
     "Describe the screen in words and the Agent writes the layout for you." : {
@@ -613,7 +688,12 @@
             "state" : "translated",
             "value" : "用幾句話描述這個畫面，Agent 會替你寫出佈局。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面を言葉で説明すると、エージェントがレイアウトを書いてくれます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면을 말로 설명하면 에이전트가 레이아웃을 작성해 줍니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Describe la pantalla con palabras y el agente escribirá el diseño por ti." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Décrivez l'écran en mots et l'agent écrit la mise en page pour vous." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beschreibe den Bildschirm mit Worten und der Agent schreibt das Layout für dich." } }
       }
     },
     "Describe your product and the screens you need in the chat." : {
@@ -648,7 +728,12 @@
             "state" : "translated",
             "value" : "在聊天裡描述你的產品和你需要的畫面。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "チャットでプロダクトと必要な画面を説明してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "채팅에서 제품과 필요한 화면을 설명하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Describe tu producto y las pantallas que necesitas en el chat." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Décrivez votre produit et les écrans dont vous avez besoin dans la discussion." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beschreibe dein Produkt und die benötigten Bildschirme im Chat." } }
       }
     },
     "Describe your product and the screens you need, e.g. \"a three-screen checkout flow for a coffee app\"." : {
@@ -682,7 +767,12 @@
             "state" : "translated",
             "value" : "描述你的產品與需要的畫面，例如「一個咖啡 App 的三個畫面結帳流程」。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロダクトと必要な画面を説明します。例:「コーヒーアプリ用の 3 画面のチェックアウトフロー」。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제품과 필요한 화면을 설명하세요. 예: \"커피 앱을 위한 세 화면 결제 흐름\"." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Describe tu producto y las pantallas que necesitas, p. ej. «un flujo de pago de tres pantallas para una app de café»." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Décrivez votre produit et les écrans dont vous avez besoin, par ex. « un parcours de paiement en trois écrans pour une app de café »." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Beschreibe dein Produkt und die benötigten Bildschirme, z. B. „ein dreiseitiger Checkout-Ablauf für eine Kaffee-App“." } }
       }
     },
     "Device" : {
@@ -751,7 +841,12 @@
             "state" : "translated",
             "value" : "每個畫面都是獨立的 HTML 文件；匯入的圖片放在共享的 assets 目錄。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "各画面は単独の HTML ドキュメントです。読み込まれた画像は共有アセットフォルダに保存されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "각 화면은 독립형 HTML 문서이며, 가져온 이미지는 공용 자산 폴더에 저장됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cada pantalla es un documento HTML independiente; las imágenes importadas se guardan en una carpeta de recursos compartida." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chaque écran est un document HTML autonome ; les images importées résident dans un dossier de ressources partagé." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Jeder Bildschirm ist ein eigenständiges HTML-Dokument; importierte Bilder liegen in einem gemeinsamen Ressourcenordner." } }
       }
     },
     "Editing a Screen" : {
@@ -785,7 +880,12 @@
             "state" : "translated",
             "value" : "編輯畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面の編集" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면 편집" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cómo editar una pantalla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Modifier un écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einen Bildschirm bearbeiten" } }
       }
     },
     "Element" : {
@@ -820,7 +920,12 @@
             "state" : "translated",
             "value" : "元素"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "要素" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "요소" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elemento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Élément" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Element" } }
       }
     },
     "Every screen is rendered as a PNG at the device's exact pixel size." : {
@@ -854,7 +959,12 @@
             "state" : "translated",
             "value" : "每個畫面都按裝置的精確像素尺寸算繪為 PNG。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "各画面はデバイスの正確なピクセルサイズで PNG としてレンダリングされます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "각 화면은 기기의 정확한 픽셀 크기로 PNG로 렌더링됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cada pantalla se renderiza como PNG con el tamaño exacto en píxeles del dispositivo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chaque écran est rendu en PNG à la taille exacte en pixels de l'appareil." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Jeder Bildschirm wird als PNG in der exakten Pixelgröße des Geräts gerendert." } }
       }
     },
     "Every screen renders on a real device canvas with exact pixel export." : {
@@ -888,7 +998,12 @@
             "state" : "translated",
             "value" : "每個畫面都在真實裝置畫板上算繪，並按精確像素匯出。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "各画面は実デバイスキャンバス上でレンダリングされ、正確なピクセルで書き出されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "각 화면은 실제 기기 캔버스에서 렌더링되며 정확한 픽셀 크기로 내보냅니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cada pantalla se renderiza en un lienzo de dispositivo real con exportación exacta en píxeles." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chaque écran est rendu sur un canevas d'appareil réel avec export exact au pixel." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Jeder Bildschirm wird auf einer echten Geräteleinwand mit exaktem Pixelexport gerendert." } }
       }
     },
     "Exact Device Canvas" : {
@@ -922,7 +1037,12 @@
             "state" : "translated",
             "value" : "精確的裝置畫板"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "正確なデバイスキャンバス" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정확한 기기 캔버스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lienzo de dispositivo exacto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Canvas d'appareil exact" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Exakte Geräteleinwand" } }
       }
     },
     "Exact Device Export" : {
@@ -957,7 +1077,12 @@
             "state" : "translated",
             "value" : "按裝置精確匯出"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "正確なデバイス書き出し" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정확한 기기 내보내기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Exportación exacta de dispositivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Export exact d'appareil" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Exakter Geräteexport" } }
       }
     },
     "Export" : {
@@ -1026,7 +1151,12 @@
             "state" : "translated",
             "value" : "匯出失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き出しに失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "내보내기 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error de exportación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec de l'exportation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Export fehlgeschlagen" } }
       }
     },
     "Export when the flow reads correctly." : {
@@ -1061,7 +1191,12 @@
             "state" : "translated",
             "value" : "流程讀起來通順後就匯出。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フローが正しく読めるようになったら書き出します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "흐름이 올바르게 읽히면 내보내세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Exporta cuando el flujo se lea correctamente." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Exportez lorsque le parcours se lit correctement." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Exportiere, wenn der Ablauf korrekt lesbar ist." } }
       }
     },
     "Exporting" : {
@@ -1095,7 +1230,12 @@
             "state" : "translated",
             "value" : "匯出"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き出し中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "내보내는 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Exportando" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Exportation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird exportiert" } }
       }
     },
     "Figure 1: Interface layout" : {
@@ -1163,7 +1303,12 @@
             "state" : "translated",
             "value" : "圖 2：右鍵點擊區塊即可修改"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 2: ブロックを右クリックして編集" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 2: 블록을 마우스 오른쪽 버튼으로 클릭하여 편집" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 2: Haz clic derecho en un bloque para editarlo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 2 : Cliquez avec le bouton droit sur un bloc pour le modifier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 2: Rechtsklick auf einen Block, um ihn zu bearbeiten" } }
       }
     },
     "Figure 3: Exported screens in flow order" : {
@@ -1197,7 +1342,12 @@
             "state" : "translated",
             "value" : "圖 3：按流程順序匯出的畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "図 3: フロー順に並んだ書き出し済み画面" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "그림 3: 흐름 순서로 나열된 내보낸 화면" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Figura 3: pantallas exportadas en orden de flujo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Figure 3 : écrans exportés dans l'ordre du parcours" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbildung 3: exportierte Bildschirme in Ablaufreihenfolge" } }
       }
     },
     "File" : {
@@ -1266,7 +1416,12 @@
             "state" : "translated",
             "value" : "檔案按畫面順序與識別命名，因此資料夾本身就是可讀的流程順序。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ファイルは画面順とスラッグで命名されるため、フォルダはフロー順に読めます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "파일은 화면 순서와 슬러그로 이름이 지정되어 폴더가 흐름 순서대로 읽힙니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Los archivos se nombran por orden de pantalla y slug, de modo que la carpeta se lee en orden de flujo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les fichiers sont nommés par ordre d'écran et slug, afin que le dossier se lise dans l'ordre du parcours." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dateien werden nach Bildschirmreihenfolge und Slug benannt, sodass der Ordner in Ablaufreihenfolge lesbar ist." } }
       }
     },
     "Hi-Fi" : {
@@ -1300,7 +1455,12 @@
             "state" : "translated",
             "value" : "高保真"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ハイファイ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하이파이" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Alta fidelidad" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Haute fidélité" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "High-Fidelity" } }
       }
     },
     "HTML" : {
@@ -1334,7 +1494,12 @@
             "state" : "translated",
             "value" : "HTML"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "HTML" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "HTML" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "HTML" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "HTML" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "HTML" } }
       }
     },
     "HTML Source" : {
@@ -1368,7 +1533,12 @@
             "state" : "translated",
             "value" : "HTML 原始碼"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "HTML ソース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "HTML 소스" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Origen HTML" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Source HTML" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "HTML-Quelle" } }
       }
     },
     "In Project" : {
@@ -1402,7 +1572,12 @@
             "state" : "translated",
             "value" : "專案內"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクト内" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 내" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "En el proyecto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Dans le projet" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Im Projekt" } }
       }
     },
     "Interface" : {
@@ -1470,7 +1645,12 @@
             "state" : "translated",
             "value" : "個跳轉"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リンク" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "링크" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "enlaces" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "liens" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Links" } }
       }
     },
     "Links are declared in the HTML and shown as a count in the toolbar." : {
@@ -1504,7 +1684,12 @@
             "state" : "translated",
             "value" : "跳轉在 HTML 中宣告，工具列會顯示目前畫面的跳轉數量。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リンクは HTML 内で宣言され、ツールバーに件数として表示されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "링크는 HTML에 선언되며 도구 모음에 개수로 표시됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Los enlaces se declaran en el HTML y se muestran como un recuento en la barra de herramientas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les liens sont déclarés dans le HTML et affichés sous forme de nombre dans la barre d'outils." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Links werden im HTML deklariert und als Anzahl in der Symbolleiste angezeigt." } }
       }
     },
     "Links that point at a deleted screen are reported by the lint tool." : {
@@ -1538,7 +1723,12 @@
             "state" : "translated",
             "value" : "指向已刪除畫面的跳轉會由驗證工具報出。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "削除された画面を指すリンクは lint ツールによって報告されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "삭제된 화면을 가리키는 링크는 lint 도구에서 보고됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El lint informa de los enlaces que apuntan a una pantalla eliminada." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les liens pointant vers un écran supprimé sont signalés par l'outil de lint." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Auf einen gelöschten Bildschirm verweisende Links werden vom Lint-Tool gemeldet." } }
       }
     },
     "Mode" : {
@@ -1572,7 +1762,12 @@
             "state" : "translated",
             "value" : "模式"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "モード" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모드" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Modo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mode" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Modus" } }
       }
     },
     "No project open means the tools are unavailable." : {
@@ -1606,7 +1801,12 @@
             "state" : "translated",
             "value" : "沒有開啟專案時，這些工具無法使用。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトが開かれていない場合、ツールは利用できません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트가 열려 있지 않으면 도구를 사용할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sin un proyecto abierto, las herramientas no están disponibles." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sans projet ouvert, les outils ne sont pas disponibles." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ohne geöffnetes Projekt sind die Tools nicht verfügbar." } }
       }
     },
     "No screens yet" : {
@@ -1640,7 +1840,12 @@
             "state" : "translated",
             "value" : "還沒有畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面はまだありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아직 화면이 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aún no hay pantallas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pas encore d'écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Noch keine Bildschirme" } }
       }
     },
     "Notes" : {
@@ -1742,7 +1947,12 @@
             "state" : "translated",
             "value" : "開啟一個專案以啟用專案內儲存。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトローカルストレージを有効にするにはプロジェクトを開いてください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 로컬 저장소를 사용하려면 프로젝트를 여세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abre un proyecto para habilitar el almacenamiento local del proyecto." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrez un projet pour activer le stockage local du projet." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Öffne ein Projekt, um den projektspezifischen Speicher zu aktivieren." } }
       }
     },
     "Open the Prototypes tab in the sidebar." : {
@@ -1776,7 +1986,12 @@
             "state" : "translated",
             "value" : "開啟側邊欄的「原型專案」標籤頁。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイドバーのプロトタイプタブを開きます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사이드바에서 프로토타입 탭을 여세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abre la pestaña Prototipos en la barra lateral." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrez l'onglet Prototypes dans la barre latérale." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Öffne den Prototypen-Tab in der Seitenleiste." } }
       }
     },
     "Operation Failed" : {
@@ -1810,7 +2025,12 @@
             "state" : "translated",
             "value" : "操作失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "操作に失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La operación falló" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec de l'opération" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorgang fehlgeschlagen" } }
       }
     },
     "Overview" : {
@@ -1879,7 +2099,12 @@
             "state" : "translated",
             "value" : "請修改這個原型元素，我會在下方補充具體要求。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このプロトタイプ要素を変更してください。下に要求された変更を追加します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 프로토타입 요소를 수정해 주세요. 요청한 변경 사항을 아래에 추가하겠습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Modifica este elemento del prototipo. Añadiré el cambio solicitado abajo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Veuillez modifier cet élément du prototype. J'ajouterai la modification demandée ci-dessous." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bitte ändere dieses Prototyp-Element. Ich füge die gewünschte Änderung unten hinzu." } }
       }
     },
     "Preview" : {
@@ -1947,7 +2172,12 @@
             "state" : "translated",
             "value" : "預覽與迭代"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プレビューと反復" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미리보기 및 반복" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista previa e iteración" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu et itération" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorschau und Iteration" } }
       }
     },
     "Preview: shows the selected screen on the device canvas, scaled to fit." : {
@@ -1981,7 +2211,12 @@
             "state" : "translated",
             "value" : "預覽：在裝置畫板上顯示目前畫面，自動縮放以適應視窗。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プレビュー: 選択した画面をデバイスキャンバス上に収まるよう拡大縮小して表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "미리보기: 선택한 화면을 기기 캔버스에 맞춰 축소하여 표시합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista previa: muestra la pantalla seleccionada en el lienzo del dispositivo, escalada para ajustarse." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu : affiche l'écran sélectionné sur le canevas de l'appareil, mis à l'échelle." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorschau: zeigt den ausgewählten Bildschirm auf der Geräteleinwand, passend skaliert." } }
       }
     },
     "Project" : {
@@ -2050,7 +2285,12 @@
             "state" : "translated",
             "value" : "設計一個產品原型"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "App Store のプロモ画像を作成して" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "App Store 홍보 이미지를 만들어 줘" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Crea una imagen promocional de App Store para mí" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Crée une image promotionnelle App Store pour moi" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erstelle ein App Store-Werbeimage für mich" } }
       }
     },
     "Prototype Designer" : {
@@ -2084,7 +2324,12 @@
             "state" : "translated",
             "value" : "原型設計器"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプデザイナー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입 디자이너" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Diseñador de prototipos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Concepteur de prototypes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototyp-Designer" } }
       }
     },
     "Prototype Element Reference (v1)" : {
@@ -2119,7 +2364,12 @@
             "state" : "translated",
             "value" : "原型元素引用（v1）"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプ要素リファレンス（v1）" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입 요소 참조(v1)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Referencia de elementos de prototipo (v1)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Référence des éléments de prototype (v1)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototyp-Element-Referenz (v1)" } }
       }
     },
     "Prototypes" : {
@@ -2153,7 +2403,12 @@
             "state" : "translated",
             "value" : "原型專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Prototipos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prototypes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototypen" } }
       }
     },
     "Prototypes are stored in the current project's .lumi directory." : {
@@ -2188,7 +2443,12 @@
             "state" : "translated",
             "value" : "原型儲存在目前專案的 .lumi 目錄中。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプは現在のプロジェクトの .lumi ディレクトリに保存されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입은 현재 프로젝트의 .lumi 디렉터리에 저장됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Los prototipos se guardan en el directorio .lumi del proyecto actual." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les prototypes sont stockés dans le répertoire .lumi du projet actuel." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototypen werden im .lumi-Verzeichnis des aktuellen Projekts gespeichert." } }
       }
     },
     "Prototypes are stored with the current project and available only to it." : {
@@ -2223,7 +2483,12 @@
             "state" : "translated",
             "value" : "原型隨目前專案儲存，僅該專案可用。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプは現在のプロジェクトとともに保存され、そのプロジェクトでのみ利用できます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입은 현재 프로젝트와 함께 저장되며 해당 프로젝트에서만 사용할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Los prototipos se guardan con el proyecto actual y solo están disponibles para él." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les prototypes sont stockés avec le projet actuel et ne sont disponibles que pour lui." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototypen werden mit dem aktuellen Projekt gespeichert und sind nur für dieses verfügbar." } }
       }
     },
     "Prototypes live in the project's .lumi/prototype directory." : {
@@ -2258,7 +2523,12 @@
             "state" : "translated",
             "value" : "原型存放在專案的 .lumi/prototype 目錄。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロトタイプはプロジェクトの .lumi/prototype ディレクトリにあります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로토타입은 프로젝트의 .lumi/prototype 디렉터리에 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Los prototipos residen en el directorio .lumi/prototype del proyecto." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les prototypes résident dans le répertoire .lumi/prototype du projet." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototypen liegen im Verzeichnis .lumi/prototype des Projekts." } }
       }
     },
     "Prototypes tab in the sidebar" : {
@@ -2292,7 +2562,12 @@
             "state" : "translated",
             "value" : "側邊欄的「原型專案」標籤頁"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイドバーのプロトタイプタブ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사이드바의 프로토타입 탭" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pestaña Prototipos en la barra lateral" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Onglet Prototypes dans la barre latérale" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prototypen-Tab in der Seitenleiste" } }
       }
     },
     "Refresh" : {
@@ -2361,7 +2636,12 @@
             "state" : "translated",
             "value" : "每個畫面都按裝置的精確像素尺寸算繪為 PNG。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "各画面をデバイスの正確なピクセルサイズの PNG としてレンダリングします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "각 화면을 기기의 정확한 픽셀 크기로 PNG로 렌더링합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Renderiza cada pantalla como PNG con el tamaño exacto en píxeles del dispositivo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rendez chaque écran en PNG à la taille exacte en pixels de l'appareil." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rendere jeden Bildschirm als PNG in der exakten Pixelgröße des Geräts." } }
       }
     },
     "Review the rendered screen in the preview." : {
@@ -2396,7 +2676,12 @@
             "state" : "translated",
             "value" : "在預覽中查看算繪結果。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レンダリングされた画面をプレビューで確認します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "렌더링된 화면을 미리보기에서 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa la pantalla renderizada en la vista previa." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vérifiez l'écran rendu dans l'aperçu." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prüfe den gerenderten Bildschirm in der Vorschau." } }
       }
     },
     "Review the rendered screens in the preview." : {
@@ -2430,7 +2715,12 @@
             "state" : "translated",
             "value" : "在預覽中查看算繪結果。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "レンダリングされた画面をプレビューで確認します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "렌더링된 화면들을 미리보기에서 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Revisa las pantallas renderizadas en la vista previa." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vérifiez les écrans rendus dans l'aperçu." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Prüfe die gerenderten Bildschirme in der Vorschau." } }
       }
     },
     "Right-click a block to edit it" : {
@@ -2465,7 +2755,12 @@
             "state" : "translated",
             "value" : "右鍵點擊區塊即可修改"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブロックを右クリックして編集" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "블록을 마우스 오른쪽 버튼으로 클릭하여 편집" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic derecho en un bloque para editarlo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez avec le bouton droit sur un bloc pour le modifier" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rechtsklick auf einen Block zum Bearbeiten" } }
       }
     },
     "Right-click a region to draft an edit request for that block." : {
@@ -2500,7 +2795,12 @@
             "state" : "translated",
             "value" : "右鍵某個區塊，即可針對它起草修改請求。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "領域を右クリックして、そのブロックの編集リクエストを作成します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "영역을 마우스 오른쪽 버튼으로 클릭하여 해당 블록의 편집 요청 초안을 작성합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic derecho en una región para redactar una solicitud de edición de ese bloque." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez avec le bouton droit sur une zone pour rédiger une demande de modification de ce bloc." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Rechtsklick auf einen Bereich, um eine Bearbeitungsanfrage für diesen Block zu entwerfen." } }
       }
     },
     "Screen" : {
@@ -2535,7 +2835,12 @@
             "state" : "translated",
             "value" : "畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pantalla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirm" } }
       }
     },
     "Screen Title" : {
@@ -2569,7 +2874,12 @@
             "state" : "translated",
             "value" : "畫面標題"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面タイトル" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면 제목" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Título de la pantalla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Titre de l'écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirmtitel" } }
       }
     },
     "screens" : {
@@ -2603,7 +2913,12 @@
             "state" : "translated",
             "value" : "個畫面"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "pantallas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "écrans" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirme" } }
       }
     },
     "Screens are HTML documents. Scripts and remote resources are rejected; ask the Agent to import images into the project instead." : {
@@ -2637,7 +2952,12 @@
             "state" : "translated",
             "value" : "畫面是 HTML 文件。指令碼與遠端資源會被拒絕，圖片請讓 Agent 匯入到專案中。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面は HTML ドキュメントです。スクリプトとリモートリソースは拒否されます。代わりにエージェントに画像をプロジェクトへインポートするよう依頼してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면은 HTML 문서입니다. 스크립트와 원격 리소스는 거부되며, 대신 에이전트에게 이미지를 프로젝트로 가져오도록 요청하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Las pantallas son documentos HTML. Los scripts y recursos remotos se rechazan; pide al agente que importe las imágenes al proyecto en su lugar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les écrans sont des documents HTML. Les scripts et ressources distantes sont rejetés ; demandez plutôt à l'agent d'importer les images dans le projet." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirme sind HTML-Dokumente. Skripte und Remote-Ressourcen werden abgelehnt; bitte den Agenten stattdessen, Bilder in das Projekt zu importieren." } }
       }
     },
     "Screens link to each other so you can read the flow, not just single pictures." : {
@@ -2671,7 +2991,12 @@
             "state" : "translated",
             "value" : "畫面之間互相跳轉，你看到的是流程，而不只是單張圖。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面同士がリンクしているので、単なる画像ではなくフローとして読めます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면들이 서로 연결되어 단순한 그림이 아닌 흐름을 읽을 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Las pantallas se enlazan entre sí para que puedas leer el flujo, no solo imágenes sueltas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les écrans se lient les uns aux autres pour que vous puissiez lire le parcours, pas seulement des images isolées." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirme verlinken einander, sodass du den Ablauf lesen kannst, nicht nur einzelne Bilder." } }
       }
     },
     "Select a screen from the left, or ask the Agent to create a prototype." : {
@@ -2705,7 +3030,12 @@
             "state" : "translated",
             "value" : "從左側選擇一個畫面，或讓 Agent 建立一個原型專案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "左から画面を選択するか、エージェントにプロトタイプの作成を依頼してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "왼쪽에서 화면을 선택하거나 에이전트에게 프로토타입 생성을 요청하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona una pantalla a la izquierda o pide al agente que cree un prototipo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélectionnez un écran à gauche ou demandez à l'agent de créer un prototype." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle links einen Bildschirm aus oder bitte den Agenten, einen Prototyp zu erstellen." } }
       }
     },
     "Selection changed; please try again." : {
@@ -2739,7 +3069,12 @@
             "state" : "translated",
             "value" : "選擇已變更，請重試。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択が変更されました。もう一度お試しください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택이 변경되었습니다. 다시 시도하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La selección cambió; inténtalo de nuevo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La sélection a changé ; veuillez réessayer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Auswahl hat sich geändert; bitte erneut versuchen." } }
       }
     },
     "Selector" : {
@@ -2774,7 +3109,12 @@
             "state" : "translated",
             "value" : "定位"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "セレクター" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택자" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Selector" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sélecteur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Selektor" } }
       }
     },
     "Sent to Conversation" : {
@@ -2808,7 +3148,12 @@
             "state" : "translated",
             "value" : "已發送到對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話に送信しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화로 전송됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviado a la conversación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyé à la conversation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "An Unterhaltung gesendet" } }
       }
     },
     "Sidebar" : {
@@ -2876,7 +3221,12 @@
             "state" : "translated",
             "value" : "側邊欄：目前專案下的原型專案及其畫面。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サイドバー: 現在のプロジェクトのプロトタイププロジェクトとその画面。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사이드바: 현재 프로젝트의 프로토타입 프로젝트와 화면." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra lateral: proyectos de prototipo y sus pantallas del proyecto actual." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre latérale : projets de prototype et leurs écrans pour le projet actuel." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Seitenleiste: Prototyp-Projekte und ihre Bildschirme für das aktuelle Projekt." } }
       }
     },
     "Sketch product prototypes as connected HTML screens." : {
@@ -2910,7 +3260,12 @@
             "state" : "translated",
             "value" : "用互相連結的 HTML 畫面勾勒產品原型。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロダクトのプロトタイプをつながった HTML 画面としてスケッチします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제품 프로토타입을 연결된 HTML 화면으로 스케치합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Esboza prototipos de producto como pantallas HTML conectadas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Esquissez des prototypes de produit sous forme d'écrans HTML connectés." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Skizziere Produktprototypen als verbundene HTML-Bildschirme." } }
       }
     },
     "Small edits are applied as precise text replacements, so unrelated parts stay untouched." : {
@@ -2944,7 +3299,12 @@
             "state" : "translated",
             "value" : "小幅修改以精確文字替換的方式套用，無關部分不受影響。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "小さな編集は正確なテキスト置換として適用されるため、無関係な部分はそのまま残ります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작은 편집은 정확한 텍스트 교체로 적용되어 관련 없는 부분은 그대로 유지됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Las ediciones pequeñas se aplican como reemplazos de texto precisos, por lo que las partes no relacionadas no se tocan." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les petites modifications sont appliquées comme des remplacements de texte précis, si bien que les parties sans rapport restent intactes." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kleine Änderungen werden als präzise Textersetzungen angewendet, sodass unabhängige Teile unberührt bleiben." } }
       }
     },
     "Start" : {
@@ -3012,7 +3372,12 @@
             "state" : "translated",
             "value" : "在對話裡說明改動，例如文案、佈局或配色。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コピー、レイアウト、色など、会話内の状態変化。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "복사, 레이아웃, 색상 등 대화의 상태 변화." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambios de estado en la conversación, como texto, diseño o color." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Changements d'état dans la conversation, tels que le texte, la mise en page ou la couleur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Statusänderungen in der Unterhaltung, etwa Text, Layout oder Farbe." } }
       }
     },
     "Storage" : {
@@ -3080,7 +3445,12 @@
             "state" : "translated",
             "value" : "Agent 會查看每次算繪結果，在對話中迭代佈局。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントは各レンダリングを検査し、会話の中でレイアウトを改良します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트는 각 렌더링을 검사하고 대화에서 레이아웃을 다듬습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El agente inspecciona cada renderizado y refina el diseño en la conversación." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'agent inspecte chaque rendu et affine la mise en page dans la conversation." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Agent prüft jedes Rendering und verfeinert das Layout in der Unterhaltung." } }
       }
     },
     "The Agent picks a device canvas and a visual style, then writes each screen." : {
@@ -3114,7 +3484,12 @@
             "state" : "translated",
             "value" : "Agent 會選定裝置畫板與視覺風格，然後逐個畫面寫出內容。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントはデバイスキャンバスとビジュアルスタイルを選び、各画面を書き上げます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트는 기기 캔버스와 시각 스타일을 선택한 뒤 각 화면을 작성합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El agente elige un lienzo de dispositivo y un estilo visual, luego escribe cada pantalla." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'agent choisit un canevas d'appareil et un style visuel, puis écrit chaque écran." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Agent wählt eine Geräteleinwand und einen visuellen Stil und schreibt dann jeden Bildschirm." } }
       }
     },
     "The Agent picks a device canvas, then writes each screen's HTML." : {
@@ -3149,7 +3524,12 @@
             "state" : "translated",
             "value" : "Agent 會選定裝置畫板，然後逐個畫面寫出 HTML。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エージェントはデバイスキャンバスを選び、各画面の HTML を書き上げます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "에이전트는 기기 캔버스를 선택한 뒤 각 화면의 HTML을 작성합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El agente elige un lienzo de dispositivo y luego escribe el HTML de cada pantalla." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'agent choisit un canevas d'appareil, puis écrit le HTML de chaque écran." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Agent wählt eine Geräteleinwand und schreibt dann das HTML jedes Bildschirms." } }
       }
     },
     "The selected element is too large to add to the conversation." : {
@@ -3184,7 +3564,12 @@
             "state" : "translated",
             "value" : "所選元素過大，無法加入對話。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "選択した要素は大きすぎて会話に追加できません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "선택한 요소가 너무 커서 대화에 추가할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El elemento seleccionado es demasiado grande para añadirlo a la conversación." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'élément sélectionné est trop volumineux pour être ajouté à la conversation." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das ausgewählte Element ist zu groß, um es der Unterhaltung hinzuzufügen." } }
       }
     },
     "This manual covers the interface and basic operations of the Prototype Designer: creating, editing, linking, and exporting product prototype screens." : {
@@ -3218,7 +3603,12 @@
             "state" : "translated",
             "value" : "本手冊介紹原型設計器的介面與基本操作：建立、編輯、連接和匯出產品原型畫面。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このマニュアルでは、プロトタイプデザイナーのインターフェイスと基本操作（プロダクトのプロトタイプ画面の作成、編集、リンク、書き出し）について説明します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 매뉴얼은 프로토타입 디자이너의 인터페이스와 기본 작업(제품 프로토타입 화면 생성, 편집, 연결, 내보내기)을 다룹니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este manual cubre la interfaz y las operaciones básicas del Diseñador de prototipos: crear, editar, enlazar y exportar pantallas de prototipos de producto." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce manuel couvre l'interface et les opérations de base du Concepteur de prototypes : créer, modifier, lier et exporter des écrans de prototype de produit." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Prototyp-Designers: Erstellen, Bearbeiten, Verknüpfen und Exportieren von Produkt-Prototypbildschirmen." } }
       }
     },
     "Toolbar" : {
@@ -3286,7 +3676,12 @@
             "state" : "translated",
             "value" : "工具列：原型風格、裝置畫板、跳轉數量、預覽 / HTML 原始碼切換、重新載入與匯出。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ツールバー: プロトタイプスタイル、デバイスキャンバス、リンク数、プレビュー / HTML ソースの切り替え、更新、書き出し。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "도구 모음: 프로토타입 스타일, 기기 캔버스, 링크 수, 미리보기 / HTML 소스 전환, 새로 고침, 내보내기." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Barra de herramientas: estilo de prototipo, lienzo de dispositivo, recuento de enlaces, conmutador Vista previa / Fuente HTML, Actualizar y Exportar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Barre d'outils : style de prototype, canevas d'appareil, nombre de liens, commutateur Aperçu / Source HTML, Actualiser et Exporter." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Symbolleiste: Prototyp-Stil, Geräteleinwand, Linkanzahl, Umschalter Vorschau / HTML-Quelle, Aktualisieren und Exportieren." } }
       }
     },
     "User Manual" : {
@@ -3354,7 +3749,12 @@
             "state" : "translated",
             "value" : "在哪裡找到它"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "場所の確認" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "위치 확인" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Dónde encontrarlo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Où le trouver" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wo man es findet" } }
       }
     },
     "Wireframe" : {
@@ -3388,7 +3788,12 @@
             "state" : "translated",
             "value" : "線框圖"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ワイヤーフレーム" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "와이어프레임" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Boceto" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Maquette" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wireframe" } }
       }
     },
     "Some files already exist in the destination folder." : {
@@ -3422,7 +3827,12 @@
             "state" : "translated",
             "value" : "目標資料夾中已存在同名檔案。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "宛先フォルダに既に存在するファイルがあります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대상 폴더에 이미 존재하는 파일이 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Algunos archivos ya existen en la carpeta de destino." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Certains fichiers existent déjà dans le dossier de destination." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einige Dateien existieren bereits im Zielordner." } }
       }
     },
     "The following files will be replaced:" : {
@@ -3456,7 +3866,12 @@
             "state" : "translated",
             "value" : "以下檔案將被取代："
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "次のファイルが置き換えられます:" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "다음 파일이 바뀝니다:" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se reemplazarán los siguientes archivos:" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les fichiers suivants seront remplacés :" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Folgende Dateien werden ersetzt:" } }
       }
     },
     "Overwrite" : {

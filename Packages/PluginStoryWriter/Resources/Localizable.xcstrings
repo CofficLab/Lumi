@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "一個用於在 AI 協助下創作故事的兩欄工作台。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 支援で物語を創作する 2 ペインのワークスペース。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 지원으로 이야기를 창작하는 2분할 작업 공간."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un espacio de trabajo de dos paneles para crear historias con asistencia de IA."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un espace de travail à deux volets pour créer des histoires avec l'aide de l'IA."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein zweigeteilter Arbeitsbereich zum Verfassen von Geschichten mit KI-Unterstützung."
+          }
         }
       }
     },
@@ -65,6 +95,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "加入到對話"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャットに追加"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅에 추가"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir al chat"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter au chat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Chat hinzufügen"
           }
         }
       }
@@ -134,6 +194,36 @@
             "state": "translated",
             "value": "章節標題"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章タイトル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "챕터 제목"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Título del capítulo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titre du chapitre"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapiteltitel"
+          }
         }
       }
     },
@@ -167,6 +257,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "章節"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "챕터"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capítulos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chapitres"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitel"
           }
         }
       }
@@ -236,6 +356,36 @@
             "state": "translated",
             "value": "建立一個新故事"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい物語を作成"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 이야기 만들기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear una historia nueva"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créer une nouvelle histoire"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Geschichte erstellen"
+          }
         }
       }
     },
@@ -269,6 +419,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "建立或匯入一個故事以開始。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語を作成またはインポートして開始してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기를 만들거나 가져와서 시작하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea o importa una historia para empezar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créez ou importez une histoire pour commencer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstelle oder importiere eine Geschichte, um zu beginnen."
           }
         }
       }
@@ -372,6 +552,36 @@
             "state": "translated",
             "value": "草稿"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下書き"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "초안"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrador"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brouillon"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entwurf"
+          }
         }
       }
     },
@@ -406,6 +616,36 @@
             "state": "translated",
             "value": "請輸入新章節的標題。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい章のタイトルを入力します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 챕터의 제목을 입력하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce un título para el capítulo nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez un titre pour le nouveau chapitre."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib einen Titel für das neue Kapitel ein."
+          }
         }
       }
     },
@@ -439,6 +679,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "請輸入新故事的標題。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しい物語のタイトルを入力します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 이야기의 제목을 입력하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduce un título para la historia nueva."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisissez un titre pour la nouvelle histoire."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib einen Titel für die neue Geschichte ein."
           }
         }
       }
@@ -508,6 +778,36 @@
             "state": "translated",
             "value": "將故事匯出為 Markdown"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語を Markdown として書き出す"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기를 Markdown으로 내보내기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar la historia como Markdown"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter l'histoire en Markdown"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschichte als Markdown exportieren"
+          }
         }
       }
     },
@@ -541,6 +841,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "將 Markdown 檔案作為新章節匯入"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markdown ファイルを新しい章としてインポート"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markdown 파일을 새 챕터로 가져오기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar un archivo Markdown como capítulo nuevo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importer un fichier Markdown comme nouveau chapitre"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markdown-Datei als neues Kapitel importieren"
           }
         }
       }
@@ -610,6 +940,36 @@
             "state": "translated",
             "value": "最近編輯：%@"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最終編集: %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "마지막 편집: %1$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última edición: %1$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dernière modification : %1$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt bearbeitet: %1$@"
+          }
         }
       }
     },
@@ -678,6 +1038,36 @@
             "state": "translated",
             "value": "新增章節"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規章"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 챕터"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo capítulo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau chapitre"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neues Kapitel"
+          }
         }
       }
     },
@@ -711,6 +1101,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "新增故事"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規物語"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새 이야기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva historia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelle histoire"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Geschichte"
           }
         }
       }
@@ -746,6 +1166,36 @@
             "state": "translated",
             "value": "章節還沒有內容。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章の内容はまだありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 챕터 내용이 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay contenido del capítulo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de contenu de chapitre."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch kein Kapitelinhalt."
+          }
         }
       }
     },
@@ -779,6 +1229,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "未選擇故事"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語が選択されていません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택된 이야기 없음"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay historia seleccionada"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune histoire sélectionnée"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Geschichte ausgewählt"
           }
         }
       }
@@ -814,6 +1294,36 @@
             "state": "translated",
             "value": "統計"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "統計"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "통계"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estadísticas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistiques"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statistiken"
+          }
         }
       }
     },
@@ -847,6 +1357,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "故事大綱"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語のアウトライン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기 개요"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esquema de la historia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plan de l'histoire"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschichtsgliederung"
           }
         }
       }
@@ -882,6 +1422,36 @@
             "state": "translated",
             "value": "故事標題"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語タイトル"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기 제목"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Título de la historia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titre de l'histoire"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschichtetitel"
+          }
         }
       }
     },
@@ -915,6 +1485,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "故事創作"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語ライター"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기 작가"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritor de historias"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rédacteur d'histoires"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschichtenautor"
           }
         }
       }
@@ -950,6 +1550,36 @@
             "state": "translated",
             "value": "簡介"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あらすじ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "줄거리"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinopsis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synopsis"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassung"
+          }
         }
       }
     },
@@ -984,6 +1614,36 @@
             "state": "translated",
             "value": "目標：%lld"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目標: %lld"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "목표: %1$lld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objetivo: %1$lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objectif : %1$lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel: %1$lld"
+          }
         }
       }
     },
@@ -1017,6 +1677,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "字數：%lld"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字数: %lld"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "단어 수: %1$lld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuento de palabras: %1$lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre de mots : %1$lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wortanzahl: %1$lld"
           }
         }
       }
@@ -1120,6 +1810,36 @@
             "state": "translated",
             "value": "本手冊介紹「故事創作」的介面與基本操作:新增或匯入故事、撰寫章節並匯出為 Markdown。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このマニュアルでは、物語ライターのインターフェイスと基本操作（物語の作成とインポート、章の執筆、Markdown としての書き出し）について説明します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 매뉴얼은 이야기 작가의 인터페이스와 기본 작업(이야기 생성 및 가져오기, 챕터 작성, Markdown으로 내보내기)을 다룹니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este manual cubre la interfaz y las operaciones básicas del Escritor de historias: crear e importar historias, escribir capítulos y exportarlos como Markdown."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce manuel couvre l'interface et les opérations de base du Rédacteur d'histoires : créer et importer des histoires, écrire des chapitres et les exporter en Markdown."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Geschichtenautors: Geschichten erstellen und importieren, Kapitel schreiben und als Markdown exportieren."
+          }
         }
       }
     },
@@ -1188,6 +1908,36 @@
             "state": "translated",
             "value": "側邊欄:即「故事大綱」欄,包含故事選擇器、新增故事的「+」按鈕、匯入 Markdown 檔案的按鈕以及章節樹。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバー: 物語選択、新規物語用の + ボタン、Markdown ファイル用のインポートボタン、章ツリーを備えた物語のアウトラインレール。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사이드바: 이야기 선택기, 새 이야기용 + 버튼, Markdown 파일용 가져오기 버튼, 챕터 트리가 있는 이야기 개요 레일."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra lateral: el rail Esquema de la historia con el selector de historias, el botón + para una historia nueva, el botón de importar archivos Markdown y el árbol de capítulos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre latérale : le rail Plan de l'histoire avec le sélecteur d'histoires, le bouton + pour une nouvelle histoire, le bouton d'importation de fichiers Markdown et l'arborescence des chapitres."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seitenleiste: der Rail „Geschichtsgliederung“ mit Geschichtenauswahl, der +-Schaltfläche für eine neue Geschichte, der Import-Schaltfläche für Markdown-Dateien und dem Kapitelbaum."
+          }
         }
       }
     },
@@ -1221,6 +1971,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "故事檢視:顯示故事標題、最近編輯時間、簡介編輯器、統計資訊以及「匯出」與「刪除」按鈕。雙擊標題即可重新命名故事。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語ビュー: 物語タイトル、最終編集時刻、あらすじエディタ、統計、書き出しと削除ボタンを表示します。タイトルをダブルクリックすると物語の名前を変更できます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기 보기: 이야기 제목, 마지막 편집 시각, 줄거리 편집기, 통계, 내보내기 및 삭제 버튼을 표시합니다. 제목을 두 번 클릭하여 이야기 이름을 바꿀 수 있습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista de la historia: muestra el título de la historia, la hora de última edición, un editor de sinopsis, estadísticas y los botones Exportar y Eliminar. Haz doble clic en el título para cambiar el nombre de la historia."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vue de l'histoire : affiche le titre de l'histoire, l'heure de dernière modification, un éditeur de synopsis, des statistiques et les boutons Exporter et Supprimer. Double-cliquez sur le titre pour renommer l'histoire."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschichtenansicht: zeigt den Geschichtetitel, die letzte Bearbeitungszeit, einen Zusammenfassungs-Editor, Statistiken und die Schaltflächen Exportieren und Löschen. Doppelklicke den Titel, um die Geschichte umzubenennen."
           }
         }
       }
@@ -1256,6 +2036,36 @@
             "state": "translated",
             "value": "章節檢視:提供章節標題、正文編輯區,以及顯示字數與目標的底部列。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章ビュー: 章タイトル、執筆エリア、文字数と目標を含むフッターを提供します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "챕터 보기: 챕터 제목, 작성 영역, 단어 수와 목표가 있는 바닥글을 제공합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista del capítulo: ofrece el título del capítulo, un área de escritura y un pie con el recuento de palabras y el objetivo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vue du chapitre : propose le titre du chapitre, une zone d'écriture et un pied de page avec le nombre de mots et l'objectif."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapitelansicht: bietet den Kapiteltitel, einen Schreibbereich und eine Fußzeile mit Wortanzahl und Ziel."
+          }
         }
       }
     },
@@ -1289,6 +2099,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "未選取任何故事時,主區域會顯示空狀態提示。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語が選択されていない場合、メインペインに空の状態のヒントが表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기가 선택되지 않으면 기본 창에 빈 상태 힌트가 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando no hay ninguna historia seleccionada, se muestra una sugerencia de estado vacío en el panel principal."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lorsqu'aucune histoire n'est sélectionnée, une indication d'état vide s'affiche dans le volet principal."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn keine Geschichte ausgewählt ist, wird im Hauptbereich ein Hinweis für den leeren Zustand angezeigt."
           }
         }
       }
@@ -1358,6 +2198,36 @@
             "state": "translated",
             "value": "大綱側欄"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アウトラインサイドバー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개요 사이드바"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra lateral de esquema"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barre latérale du plan"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gliederungsseitenleiste"
+          }
         }
       }
     },
@@ -1391,6 +2261,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "章節編輯區"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章エディタ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "챕터 편집기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor de capítulos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éditeur de chapitres"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapiteleditor"
           }
         }
       }
@@ -1460,6 +2360,36 @@
             "state": "translated",
             "value": "在側邊欄中開啟「故事創作」標籤頁。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバーの物語ライタータブを開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사이드바에서 이야기 작가 탭을 여세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la pestaña Escritor de historias en la barra lateral."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez l'onglet Rédacteur d'histoires dans la barre latérale."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne den Tab „Geschichtenautor“ in der Seitenleiste."
+          }
         }
       }
     },
@@ -1493,6 +2423,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "點擊「+」新增故事並輸入標題,或點擊匯入按鈕將 Markdown 檔案匯入為章節。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+ をクリックして物語を作成してタイトルを入力するか、インポートボタンをクリックして Markdown ファイルを章としてインポートします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+ 를 클릭하여 이야기를 만들고 제목을 입력하거나, 가져오기 버튼을 클릭하여 Markdown 파일을 챕터로 가져오세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en + para crear una historia e introducir su título, o en el botón de importar para importar un archivo Markdown como capítulo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur + pour créer une histoire et saisir son titre, ou sur le bouton d'importation pour importer un fichier Markdown comme chapitre."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf +, um eine Geschichte zu erstellen und ihren Titel einzugeben, oder auf die Import-Schaltfläche, um eine Markdown-Datei als Kapitel zu importieren."
           }
         }
       }
@@ -1528,6 +2488,36 @@
             "state": "translated",
             "value": "在章節樹中新增章節,選取章節即可開始寫作。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "章ツリーで章を追加し、執筆する章を選択します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "챕터 트리에서 챕터를 추가하고 작성할 챕터를 선택하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade capítulos en el árbol de capítulos y selecciona un capítulo para escribir."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez des chapitres dans l'arborescence et sélectionnez un chapitre à rédiger."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge Kapitel im Kapitelbaum hinzu und wähle ein Kapitel zum Schreiben."
+          }
         }
       }
     },
@@ -1561,6 +2551,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "在對話中讓 AI 續寫或潤飾目前章節。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャットで AI に現在の章を続けるか磨き上げるよう依頼します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅에서 AI에게 현재 챕터를 이어서 쓰거나 다듬도록 요청하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pide a la IA en el chat que continúe o pula el capítulo actual."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à l'IA dans la discussion de continuer ou de peaufiner le chapitre actuel."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte die KI im Chat, das aktuelle Kapitel fortzusetzen oder zu polieren."
           }
         }
       }
@@ -1596,6 +2616,36 @@
             "state": "translated",
             "value": "開啟故事檢視,查看簡介與統計資訊。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物語ビューを開いて、あらすじと統計を確認します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이야기 보기를 열어 줄거리와 통계를 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la vista de la historia para revisar la sinopsis y las estadísticas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez la vue de l'histoire pour examiner le synopsis et les statistiques."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne die Geschichtenansicht, um Zusammenfassung und Statistiken zu prüfen."
+          }
         }
       }
     },
@@ -1629,6 +2679,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "點擊「匯出」,將故事儲存為 Markdown 檔案。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き出しをクリックして、物語を Markdown ファイルとして保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "내보내기를 클릭하여 이야기를 Markdown 파일로 저장하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en Exportar para guardar la historia como archivo Markdown."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur Exporter pour enregistrer l'histoire sous forme de fichier Markdown."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf Exportieren, um die Geschichte als Markdown-Datei zu speichern."
           }
         }
       }
@@ -1664,6 +2744,36 @@
             "state": "translated",
             "value": "AI 寫作"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 執筆"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 작성"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escritura con IA"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écriture par IA"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KI-Schreiben"
+          }
         }
       }
     },
@@ -1698,6 +2808,36 @@
             "state": "translated",
             "value": "可讓 AI 撰寫、續寫或潤飾章節。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI に章の執筆、継続、磨き上げを依頼します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI에게 챕터 작성, 이어 쓰기, 다듬기를 요청하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pide a la IA que escriba, continúe o pula un capítulo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à l'IA d'écrire, de continuer ou de peaufiner un chapitre."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte die KI, ein Kapitel zu schreiben, fortzusetzen oder zu polieren."
+          }
         }
       }
     },
@@ -1731,6 +2871,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "可讓 AI 匯入 Markdown 檔案,或將故事匯出為 Markdown。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI に Markdown ファイルのインポートや物語の Markdown としての書き出しを依頼します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI에게 Markdown 파일을 가져오거나 이야기를 Markdown으로 내보내도록 요청하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pide a la IA que importe archivos Markdown o exporte la historia como Markdown."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à l'IA d'importer des fichiers Markdown ou d'exporter l'histoire en Markdown."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte die KI, Markdown-Dateien zu importieren oder die Geschichte als Markdown zu exportieren."
           }
         }
       }
@@ -1800,6 +2970,36 @@
             "state": "translated",
             "value": "寫作過程中請勤於儲存。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執筆中は定期的に作業を保存してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작성하는 동안 작업을 정기적으로 저장하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guarda tu trabajo con regularidad mientras escribes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrez régulièrement votre travail pendant que vous écrivez."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichere deine Arbeit beim Schreiben regelmäßig."
+          }
         }
       }
     },
@@ -1834,6 +3034,36 @@
             "state": "translated",
             "value": "字數目標僅作為參考。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字数の目標は参考値です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "단어 수 목표는 참고용입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El objetivo de recuento de palabras es solo orientativo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'objectif de nombre de mots n'est qu'indicatif."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Wortanzahl-Ziel dient nur als Orientierung."
+          }
         }
       }
     },
@@ -1867,6 +3097,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "总字数"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "総文字数"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "총 단어 수"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de palabras"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total de mots"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wörter insgesamt"
           }
         }
       }

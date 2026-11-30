@@ -68,7 +68,12 @@
             "state" : "translated",
             "value" : "分離 HEAD"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デタッチされた HEAD" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "분리된 HEAD" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "HEAD separado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "HEAD détaché" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Losgelöster HEAD" } }
       }
     },
     "Branches" : {
@@ -103,7 +108,12 @@
             "state" : "translated",
             "value" : "分支列表"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ブランチ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "브랜치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ramas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Branches" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Branches" } }
       }
     },
     "No Branches" : {
@@ -173,7 +183,12 @@
             "state" : "translated",
             "value" : "該儲存庫還沒有任何分支。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このリポジトリにはまだブランチがありません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 저장소에는 아직 브랜치가 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este repositorio aún no tiene ramas." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ce dépôt n'a pas encore de branches." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieses Repository hat noch keine Branches." } }
       }
     },
     "New Branch" : {

@@ -74,7 +74,12 @@
             "state" : "translated",
             "value" : "%lld 個對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 件の会話" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화 %lld개" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "%lld conversaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%lld conversations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%lld Unterhaltungen" } }
       }
     },
     "All projects" : {
@@ -109,7 +114,12 @@
             "state" : "translated",
             "value" : "所有專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべてのプロジェクト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모든 프로젝트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Todos los proyectos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tous les projets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle Projekte" } }
       }
     },
     "Cancel" : {
@@ -179,7 +189,12 @@
             "state" : "translated",
             "value" : "对话"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "チャット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "채팅" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Chats" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Discussions" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Chats" } }
       }
     },
     "Clean up old conversations" : {
@@ -214,7 +229,12 @@
             "state" : "translated",
             "value" : "清理歷史對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "古い会話を整理" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "오래된 대화 정리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpiar conversaciones antiguas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyer les anciennes conversations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alte Unterhaltungen bereinigen" } }
       }
     },
     "Cleaned up %lld conversations" : {
@@ -249,7 +269,12 @@
             "state" : "translated",
             "value" : "已清理 %lld 個對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 件の会話を整理しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화 %lld개를 정리했습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se limpiaron %lld conversaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%lld conversations nettoyées" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "%lld Unterhaltungen bereinigt" } }
       }
     },
     "Cleaning…" : {
@@ -284,7 +309,12 @@
             "state" : "translated",
             "value" : "正在清理…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "整理中…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Limpiando…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nettoyage…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird bereinigt…" } }
       }
     },
     "Conversation statistics" : {
@@ -319,7 +349,12 @@
             "state" : "translated",
             "value" : "對話統計"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話の統計" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화 통계" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Estadísticas de conversaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Statistiques des conversations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltungsstatistiken" } }
       }
     },
     "Conversations from all projects" : {
@@ -354,7 +389,12 @@
             "state" : "translated",
             "value" : "所有專案的對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべてのプロジェクトの会話" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "모든 프로젝트의 대화" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conversaciones de todos los proyectos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Conversations de tous les projets" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltungen aus allen Projekten" } }
       }
     },
     "Conversations older than %lld days will be permanently deleted. This cannot be undone." : {
@@ -389,7 +429,12 @@
             "state" : "translated",
             "value" : "%lld 天前建立的對話將被永久刪除，此操作無法復原。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 日より古い会話は完全に削除されます。この操作は取り消せません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld일보다 오래된 대화는 영구적으로 삭제됩니다. 이 작업은 취소할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Las conversaciones con más de %1$lld días se eliminarán de forma permanente. Esta acción no se puede deshacer." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les conversations de plus de %1$lld jours seront définitivement supprimées. Cette action est irréversible." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltungen, die älter als %1$lld Tage sind, werden dauerhaft gelöscht. Diese Aktion kann nicht rückgängig gemacht werden." } }
       }
     },
     "Daily peak" : {
@@ -424,7 +469,12 @@
             "state" : "translated",
             "value" : "單日峰值"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "1 日のピーク" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "일별 최고치" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pico diario" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pic quotidien" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tageshöchstwert" } }
       }
     },
     "Delete" : {
@@ -494,7 +544,12 @@
             "state" : "translated",
             "value" : "刪除 %lld 天前的對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "%lld 日より古い会話を削除" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld일보다 오래된 대화 삭제" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Eliminar conversaciones con más de %1$lld días" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Supprimer les conversations de plus de %1$lld jours" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltungen löschen, die älter als %1$lld Tage sind" } }
       }
     },
     "Failed to load conversations" : {
@@ -529,7 +584,12 @@
             "state" : "translated",
             "value" : "無法載入對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話を読み込めませんでした" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화를 불러오지 못했습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudieron cargar las conversaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du chargement des conversations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltungen konnten nicht geladen werden" } }
       }
     },
     "Last %lld days" : {
@@ -564,7 +624,12 @@
             "state" : "translated",
             "value" : "近 %lld 天"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "過去 %lld 日" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최근 %1$lld일" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Últimos %1$lld días" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "%1$lld derniers jours" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letzte %1$lld Tage" } }
       }
     },
     "No conversations to clean up" : {
@@ -599,7 +664,12 @@
             "state" : "translated",
             "value" : "沒有可清理的對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "整理する会話はありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "정리할 대화가 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay conversaciones que limpiar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune conversation à nettoyer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Unterhaltungen zum Bereinigen" } }
       }
     },
     "No conversations yet" : {
@@ -634,7 +704,12 @@
             "state" : "translated",
             "value" : "暫無對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話はまだありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아직 대화가 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aún no hay conversaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pas encore de conversations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Noch keine Unterhaltungen" } }
       }
     },
     "Pin" : {
@@ -704,7 +779,12 @@
             "state" : "translated",
             "value" : "專案對話 (%@)"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトの会話（%@）" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트 대화(%@)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conversaciones del proyecto (%@)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Conversations du projet (%@)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Projektunterhaltungen (%@)" } }
       }
     },
     "Projects" : {
@@ -809,7 +889,12 @@
             "state" : "translated",
             "value" : "停止目前對話"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在の会話を停止" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 대화 중지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detener conversación actual" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêter la conversation actuelle" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuelle Unterhaltung stoppen" } }
       }
     },
     "Unpin" : {
@@ -879,7 +964,12 @@
             "state" : "translated",
             "value" : "檢視對話統計"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "会話の統計を表示" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대화 통계 보기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ver estadísticas de conversaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Voir les statistiques des conversations" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unterhaltungsstatistiken anzeigen" } }
       }
     }
   },

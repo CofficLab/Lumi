@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "點擊放大預覽"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "クリックしてプレビューを拡大" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "클릭하여 미리보기 확대" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic para ampliar la vista previa" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cliquez pour agrandir l'aperçu" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klicken, um die Vorschau zu vergrößern" } }
       }
     },
     "Close" : {

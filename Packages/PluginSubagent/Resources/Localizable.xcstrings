@@ -39,7 +39,12 @@
             "state" : "translated",
             "value" : "已取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャンセル済み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "취소됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annulé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abgebrochen" } }
       }
     },
     "Completed" : {
@@ -179,7 +184,12 @@
             "state" : "translated",
             "value" : "已結束"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Finalizado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Terminé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abgeschlossen" } }
       }
     },
     "No subagents in this conversation" : {
@@ -214,7 +224,12 @@
             "state" : "translated",
             "value" : "本會話暫無子代理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この会話にはサブエージェントがいません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 대화에는 하위 에이전트가 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay subagentes en esta conversación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun sous-agent dans cette conversation" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Keine Unteragenten in dieser Unterhaltung" } }
       }
     },
     "Queued" : {
@@ -319,7 +334,12 @@
             "state" : "translated",
             "value" : "正在停止"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "停止中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "중지 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Deteniendo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêt en cours" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wird gestoppt" } }
       }
     },
     "Subagent" : {
@@ -354,7 +374,12 @@
             "state" : "translated",
             "value" : "子代理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サブエージェント" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하위 에이전트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Subagente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sous-agent" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unteragent" } }
       }
     },
     "Subagent task" : {
@@ -389,7 +414,12 @@
             "state" : "translated",
             "value" : "子代理任務"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サブエージェントのタスク" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하위 에이전트 작업" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tarea del subagente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tâche du sous-agent" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unteragenten-Aufgabe" } }
       }
     },
     "Subagents" : {
@@ -424,7 +454,12 @@
             "state" : "translated",
             "value" : "子代理"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "サブエージェント" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "하위 에이전트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Subagentes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sous-agents" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unteragenten" } }
       }
     },
     "Timed out" : {
@@ -459,7 +494,12 @@
             "state" : "translated",
             "value" : "超時"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タイムアウト" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시간 초과" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se agotó el tiempo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Expiré" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeitüberschreitung" } }
       }
     },
     "Tool calls" : {
@@ -494,7 +534,12 @@
             "state" : "translated",
             "value" : "工具調用"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ツール呼び出し" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "도구 호출" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Llamadas a herramientas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Appels d'outils" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tool-Aufrufe" } }
       }
     },
     "Waiting for you" : {
@@ -529,7 +574,12 @@
             "state" : "translated",
             "value" : "等待你的操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "あなたの入力を待っています" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용자 입력 대기 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Esperándote" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En attente de votre réponse" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wartet auf dich" } }
       }
     }
   },

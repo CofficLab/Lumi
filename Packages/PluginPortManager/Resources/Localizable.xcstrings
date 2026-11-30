@@ -32,11 +32,72 @@
             "state" : "translated",
             "value" : "·"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
         }
       }
     },
     "8080" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8080"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8080"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8080"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8080"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8080"
+          }
+        }
+      }
     },
     "Are you sure you want to kill process %@ (PID: %@)?" : {
       "localizations" : {
@@ -44,6 +105,36 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロセス %1$@（PID: %2$@）を強制終了してもよろしいですか？"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로세스 %1$@(PID: %2$@)(을)를 종료하시겠습니까?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Seguro que quieres finalizar el proceso %1$@ (PID: %2$@)?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voulez-vous vraiment arrêter le processus %1$@ (PID : %2$@) ?"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Möchtest du den Prozess %1$@ (PID: %2$@) wirklich beenden?"
           }
         }
       }
@@ -147,6 +238,36 @@
             "state" : "translated",
             "value" : "隨時點擊「重新整理」重新掃描連接埠。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いつでも更新をクリックしてポートを再スキャンできます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언제든지 새로 고침을 클릭하여 포트를 다시 검색할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Actualizar para volver a explorar los puertos en cualquier momento."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Actualiser pour réanalyser les ports à tout moment."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf Aktualisieren, um die Ports jederzeit neu zu scannen."
+          }
         }
       }
     },
@@ -214,6 +335,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "掃描連接埠失敗：%@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポートのスキャンに失敗しました: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포트 검색 실패: %1$@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudieron explorar los puertos: %1$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d'analyser les ports : %1$@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ports konnten nicht gescannt werden: %1$@"
           }
         }
       }
@@ -317,6 +468,36 @@
             "state" : "translated",
             "value" : "結束進程"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロセスを強制終了"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로세스 종료"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizar proceso"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter le processus"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prozess beenden"
+          }
         }
       }
     },
@@ -350,6 +531,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "載入連接埠..."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポートを読み込み中"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포트 로드 중"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando puertos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chargement des ports"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ports werden geladen"
           }
         }
       }
@@ -385,6 +596,36 @@
             "state" : "translated",
             "value" : "没有監聽中的連接埠"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リッスン中のポートはありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수신 대기 포트 없음"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay puertos a la escucha"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun port en écoute"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine lauschenden Ports"
+          }
         }
       }
     },
@@ -418,6 +659,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未發現監聽中的連接埠。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リッスン中のポートが見つかりませんでした。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수신 대기 중인 포트가 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontraron puertos a la escucha."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun port en écoute trouvé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine lauschenden Ports gefunden."
           }
         }
       }
@@ -521,6 +792,36 @@
             "state" : "translated",
             "value" : "列表僅顯示處於監聽狀態的連接埠。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リッスン状態のポートのみが一覧表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수신 대기 상태의 포트만 나열됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solo se enumeran los puertos en estado de escucha."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seuls les ports en état d'écoute sont répertoriés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur Ports im Lauschzustand werden aufgelistet."
+          }
         }
       }
     },
@@ -554,6 +855,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟連接埠管理標籤頁,連接埠列表會自動掃描。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポートマネージャータブを開きます。ポート一覧は自動的にスキャンされます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포트 관리자 탭을 여세요. 포트 목록은 자동으로 검색됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la pestaña Gestor de puertos; la lista de puertos se explora automáticamente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet Gestionnaire de ports ; la liste des ports est analysée automatiquement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Tab „Port-Manager“; die Portliste wird automatisch gescannt."
           }
         }
       }
@@ -624,11 +955,72 @@
             "state" : "translated",
             "value" : "PID 4013"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID 4013"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID 4013"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID 4013"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID 4013"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID 4013"
+          }
         }
       }
     },
     "PID: %@" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID: %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID: %1$@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID: %1$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID : %1$@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID: %1$@"
+          }
+        }
+      }
     },
     "Port List" : {
       "localizations" : {
@@ -660,6 +1052,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "連接埠列表"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポート一覧"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포트 목록"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de puertos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste des ports"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portliste"
           }
         }
       }
@@ -695,6 +1117,36 @@
             "state" : "translated",
             "value" : "「連接埠列表」:每個監聽連接埠一張卡片,顯示連接埠號、程序名稱、位址、PID 徽章和使用者,右側為結束程序按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポート一覧: リッスン中のポートごとに 1 枚のカードで、ポート番号、プロセス名、アドレス、PID バッジ、ユーザーを表示し、右側に終了ボタンがあります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포트 목록: 수신 대기 포트마다 하나의 카드로 포트 번호, 프로세스 이름, 주소, PID 배지, 사용자를 표시하며 오른쪽에 종료 버튼이 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de puertos: una tarjeta por cada puerto a la escucha, que muestra el número de puerto, el nombre del proceso, la dirección, la insignia de PID y el usuario, con un botón de terminar a la derecha."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste des ports : une carte par port en écoute, affichant le numéro de port, le nom du processus, l'adresse, le badge PID et l'utilisateur, avec un bouton d'arrêt à droite."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portliste: eine Karte pro lauschendem Port mit Portnummer, Prozessname, Adresse, PID-Abzeichen und Benutzer sowie einer Beenden-Schaltfläche rechts."
+          }
         }
       }
     },
@@ -728,6 +1180,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "連接埠管理"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポートマネージャー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포트 관리자"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestor de puertos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestionnaire de ports"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Port-Manager"
           }
         }
       }
@@ -797,6 +1279,36 @@
             "state" : "translated",
             "value" : "搜尋連接埠、PID 或進程名"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ポート、PID、またはプロセス名を検索"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포트, PID 또는 프로세스 이름 검색"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar puerto, PID o nombre de proceso"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher un port, un PID ou un nom de processus"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Port, PID oder Prozessnamen suchen"
+          }
         }
       }
     },
@@ -830,6 +1342,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "結束程序可能遺失未儲存的資料,確認前請先檢查。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロセスを終了すると未保存のデータが失われる可能性があります。確認してから実行してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로세스를 종료하면 저장되지 않은 데이터가 손실될 수 있으니 확인 후 진행하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizar un proceso puede provocar la pérdida de datos sin guardar; compruébalo antes de confirmar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L'arrêt d'un processus peut entraîner la perte de données non enregistrées ; vérifiez avant de confirmer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Beenden eines Prozesses kann ungespeicherte Daten verlieren lassen; prüfe dies vor dem Bestätigen."
           }
         }
       }
@@ -865,6 +1407,36 @@
             "state" : "translated",
             "value" : "此操作将强制终止進程，可能会导致数据丢失。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この操作はプロセスを強制終了し、データ損失につながる可能性があります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 작업은 프로세스를 강제 종료하며 데이터 손실이 발생할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta acción finalizará el proceso por la fuerza, lo que puede provocar pérdida de datos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette action force l'arrêt du processus, ce qui peut entraîner une perte de données."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Aktion beendet den Prozess gewaltsam, was zu Datenverlust führen kann."
+          }
         }
       }
     },
@@ -899,6 +1471,36 @@
             "state" : "translated",
             "value" : "本手冊介紹連接埠管理的介面與基本操作:掃描本機監聽連接埠、篩選列表,以及結束程序。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは、ポートマネージャーのインターフェイスと基本操作（ローカルのリッスンポートのスキャン、一覧の絞り込み、プロセスの終了）について説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 매뉴얼은 포트 관리자의 인터페이스와 기본 작업(로컬 수신 대기 포트 검색, 목록 필터링, 프로세스 종료)을 다룹니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Gestor de puertos: explorar los puertos locales a la escucha, filtrar la lista y finalizar procesos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du Gestionnaire de ports : analyser les ports en écoute locaux, filtrer la liste et arrêter des processus."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Port-Managers: lokale lauschende Ports scannen, die Liste filtern und Prozesse beenden."
+          }
         }
       }
     },
@@ -932,6 +1534,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "要結束某個程序,點擊其卡片右側的按鈕,並在彈出的對話框中確認。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロセスを終了するには、カードの右側のボタンをクリックし、ダイアログで確認します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로세스를 종료하려면 카드 오른쪽의 버튼을 클릭하고 대화상자에서 확인하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Para finalizar un proceso, haz clic en el botón a la derecha de su tarjeta y confirma en el diálogo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pour arrêter un processus, cliquez sur le bouton à droite de sa carte et confirmez dans la boîte de dialogue."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um einen Prozess zu beenden, klicke auf die Schaltfläche rechts neben seiner Karte und bestätige im Dialog."
           }
         }
       }
@@ -1001,6 +1633,36 @@
             "state" : "translated",
             "value" : "工具列:搜尋框和「重新整理」按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバー: 検索フィールドと更新ボタン。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 모음: 검색 필드와 새로 고침 버튼."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de herramientas: el campo de búsqueda y el botón Actualizar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'outils : le champ de recherche et le bouton Actualiser."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbolleiste: das Suchfeld und die Schaltfläche Aktualisieren."
+          }
         }
       }
     },
@@ -1034,6 +1696,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在搜尋框中輸入,按連接埠號、PID 或程序名稱篩選列表。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "検索フィールドに入力して、ポート番号、PID、またはプロセス名で一覧を絞り込みます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "검색 필드에 입력하여 포트 번호, PID 또는 프로세스 이름으로 목록을 필터링하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escribe en el campo de búsqueda para filtrar la lista por número de puerto, PID o nombre de proceso."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisissez dans le champ de recherche pour filtrer la liste par numéro de port, PID ou nom de processus."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib im Suchfeld ein, um die Liste nach Portnummer, PID oder Prozessnamen zu filtern."
           }
         }
       }
@@ -1136,6 +1828,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未發現監聽連接埠時,列表位置顯示空狀態。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リッスン中のポートが見つからない場合、一覧の代わりに空の状態が表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "수신 대기 포트가 없으면 목록 대신 빈 상태가 표시됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuando no se encuentran puertos a la escucha, se muestra un estado vacío en lugar de la lista."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lorsqu'aucun port en écoute n'est trouvé, un état vide s'affiche à la place de la liste."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn keine lauschenden Ports gefunden werden, wird anstelle der Liste ein leerer Zustand angezeigt."
           }
         }
       }

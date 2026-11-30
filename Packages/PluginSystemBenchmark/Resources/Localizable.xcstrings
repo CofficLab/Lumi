@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "專注於本機性能的測速報告。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "この Mac に特化したローカルパフォーマンスレポート。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 Mac에 대한 로컬 성능 보고서." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Un informe de rendimiento local centrado en este Mac." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Un rapport de performances local pour ce Mac." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ein fokussierter lokaler Leistungsbericht für diesen Mac." } }
       }
     },
     "About this test" : {
@@ -66,7 +71,12 @@
             "state" : "translated",
             "value" : "測試說明"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このテストについて" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 테스트 정보" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Acerca de esta prueba" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "À propos de ce test" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Info zu diesem Test" } }
       }
     },
     "Benchmark cancelled" : {
@@ -100,7 +110,12 @@
             "state" : "translated",
             "value" : "測速已取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ベンチマークはキャンセルされました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "벤치마크 취소됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Prueba de rendimiento cancelada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Benchmark annulé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benchmark abgebrochen" } }
       }
     },
     "Benchmark failed" : {
@@ -134,7 +149,12 @@
             "state" : "translated",
             "value" : "測速失敗"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ベンチマークに失敗しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "벤치마크 실패" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La prueba de rendimiento falló" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec du benchmark" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benchmark fehlgeschlagen" } }
       }
     },
     "Benchmark result chart" : {
@@ -168,7 +188,12 @@
             "state" : "translated",
             "value" : "測速結果圖表"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ベンチマーク結果グラフ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "벤치마크 결과 차트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gráfico de resultados de la prueba" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Graphique des résultats du benchmark" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benchmark-Ergebnisdiagramm" } }
       }
     },
     "Benchmark suite" : {
@@ -202,7 +227,12 @@
             "state" : "translated",
             "value" : "測速項目"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ベンチマークスイート" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "벤치마크 모음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conjunto de pruebas de rendimiento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Suite de benchmarks" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benchmark-Suite" } }
       }
     },
     "Cancel" : {
@@ -321,7 +351,12 @@
             "state" : "translated",
             "value" : "CPU 計算"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CPU 演算" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CPU 연산" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cálculo de CPU" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Calcul CPU" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "CPU-Berechnung" } }
       }
     },
     "CPU, memory bandwidth, and sequential disk throughput" : {
@@ -355,7 +390,12 @@
             "state" : "translated",
             "value" : "CPU、內存帶寬和磁盤順序讀寫"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CPU、メモリ帯域幅、シーケンシャルディスクスループット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CPU, 메모리 대역폭, 순차 디스크 처리량" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "CPU, ancho de banda de memoria y rendimiento de disco secuencial" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "CPU, bande passante mémoire et débit disque séquentiel" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "CPU, Speicherbandbreite und sequenzieller Festplattendurchsatz" } }
       }
     },
     "Disk" : {
@@ -423,7 +463,12 @@
             "state" : "translated",
             "value" : "磁盤吞吐"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスクスループット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 처리량" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rendimiento de disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Débit disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Festplattendurchsatz" } }
       }
     },
     "Disk Throughput" : {
@@ -458,7 +503,12 @@
             "state" : "translated",
             "value" : "磁盤吞吐"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスクスループット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 처리량" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rendimiento de disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Débit disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Festplattendurchsatz" } }
       }
     },
     "Finished" : {
@@ -492,7 +542,12 @@
             "state" : "translated",
             "value" : "已完成"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Finalizado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Terminé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abgeschlossen" } }
       }
     },
     "Fixed integer workload measured as operations per second." : {
@@ -526,7 +581,12 @@
             "state" : "translated",
             "value" : "通過固定整數負載測量每秒操作數。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "1 秒あたりの操作数で測定される固定整数ワークロード。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "초당 작업 수로 측정되는 고정 정수 워크로드." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Carga de enteros fija medida como operaciones por segundo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Charge d'entiers fixe mesurée en opérations par seconde." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Feste Ganzzahl-Workload, gemessen in Operationen pro Sekunde." } }
       }
     },
     "Latest result" : {
@@ -560,7 +620,12 @@
             "state" : "translated",
             "value" : "最近結果"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最新の結果" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최신 결과" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resultado más reciente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Résultat le plus récent" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letztes Ergebnis" } }
       }
     },
     "Latest Result" : {
@@ -595,7 +660,12 @@
             "state" : "translated",
             "value" : "最近結果"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最新の結果" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최신 결과" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Resultado más reciente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Résultat le plus récent" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Letztes Ergebnis" } }
       }
     },
     "Measure CPU compute, memory bandwidth, and sequential disk throughput." : {
@@ -630,7 +700,12 @@
             "state" : "translated",
             "value" : "測量 CPU 計算、內存帶寬和磁盤順序讀寫速度。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CPU 演算、メモリ帯域幅、シーケンシャルディスクスループットを測定します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CPU 연산, 메모리 대역폭, 순차 디스크 처리량을 측정합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mide el cálculo de CPU, el ancho de banda de memoria y el rendimiento de disco secuencial." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mesurez le calcul CPU, la bande passante mémoire et le débit disque séquentiel." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Misst CPU-Berechnung, Speicherbandbreite und sequenziellen Festplattendurchsatz." } }
       }
     },
     "Measure local CPU, memory, and disk performance." : {
@@ -664,7 +739,12 @@
             "state" : "translated",
             "value" : "測量本機 CPU、內存和磁盤性能。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ローカルの CPU、メモリ、ディスクのパフォーマンスを測定します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "로컬 CPU, 메모리, 디스크 성능을 측정합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mide el rendimiento local de CPU, memoria y disco." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mesurez les performances locales du processeur, de la mémoire et du disque." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Misst die lokale CPU-, Speicher- und Festplattenleistung." } }
       }
     },
     "Measured" : {
@@ -698,7 +778,12 @@
             "state" : "translated",
             "value" : "已測量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "測定値" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "측정됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Medido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mesuré" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gemessen" } }
       }
     },
     "Memory" : {
@@ -766,7 +851,12 @@
             "state" : "translated",
             "value" : "內存帶寬"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリ帯域幅" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리 대역폭" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ancho de banda de memoria" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bande passante mémoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speicherbandbreite" } }
       }
     },
     "Memory Bandwidth" : {
@@ -801,7 +891,12 @@
             "state" : "translated",
             "value" : "內存帶寬"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリ帯域幅" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리 대역폭" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ancho de banda de memoria" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bande passante mémoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speicherbandbreite" } }
       }
     },
     "Multi Core" : {
@@ -836,7 +931,12 @@
             "state" : "translated",
             "value" : "多核"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "マルチコア" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "멀티 코어" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Multinúcleo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Multicœur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mehrkern" } }
       }
     },
     "Network testing is intentionally not included in this version." : {
@@ -870,7 +970,12 @@
             "state" : "translated",
             "value" : "當前版本暫不包含網絡測速。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ネットワークテストはこのバージョンには意図的に含まれていません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "네트워크 테스트는 이 버전에 의도적으로 포함되지 않았습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Las pruebas de red no se incluyen intencionadamente en esta versión." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les tests réseau ne sont volontairement pas inclus dans cette version." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Netzwerktests sind in dieser Version bewusst nicht enthalten." } }
       }
     },
     "No benchmark yet" : {
@@ -904,7 +1009,12 @@
             "state" : "translated",
             "value" : "尚未測速"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ベンチマークはまだありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아직 벤치마크가 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aún no hay prueba de rendimiento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pas encore de benchmark" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Noch kein Benchmark" } }
       }
     },
     "Pending" : {
@@ -938,7 +1048,12 @@
             "state" : "translated",
             "value" : "待測試"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保留中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대기 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pendiente" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "En attente" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ausstehend" } }
       }
     },
     "Preparing" : {
@@ -1007,7 +1122,12 @@
             "state" : "translated",
             "value" : "讀取"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "読み取り" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "읽기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lectura" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lecture" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lesen" } }
       }
     },
     "Ready" : {
@@ -1075,7 +1195,12 @@
             "state" : "translated",
             "value" : "準備測試"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テスト準備完了" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "테스트 준비 완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Listo para probar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Prêt pour le test" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bereit zum Testen" } }
       }
     },
     "Relative throughput" : {
@@ -1109,7 +1234,12 @@
             "state" : "translated",
             "value" : "相對吞吐量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "相対スループット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "상대 처리량" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Rendimiento relativo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Débit relatif" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Relativer Durchsatz" } }
       }
     },
     "Run a test to see the measured throughput for this Mac." : {
@@ -1143,7 +1273,12 @@
             "state" : "translated",
             "value" : "運行測試以查看這台 Mac 的實際吞吐量。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テストを実行して、この Mac の測定スループットを確認します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "테스트를 실행하여 이 Mac의 측정 처리량을 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ejecuta una prueba para ver el rendimiento medido de este Mac." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Exécutez un test pour voir le débit mesuré de ce Mac." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Führe einen Test aus, um den gemessenen Durchsatz dieses Macs zu sehen." } }
       }
     },
     "Running" : {
@@ -1211,7 +1346,12 @@
             "state" : "translated",
             "value" : "對臨時文件進行順序讀寫，完成後自動刪除。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一時ファイルに対するシーケンシャル I/O。ファイルはその後削除されます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "임시 파일에 대한 순차 I/O. 파일은 이후 제거됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "E/S secuencial sobre un archivo temporal; el archivo se elimina después." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "E/S séquentielle sur un fichier temporaire ; le fichier est supprimé ensuite." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sequenzielle E/A auf eine temporäre Datei; die Datei wird danach entfernt." } }
       }
     },
     "Sequential write, copy, and read passes over a fixed buffer." : {
@@ -1245,7 +1385,12 @@
             "state" : "translated",
             "value" : "在固定緩衝區上進行順序寫入、複製和讀取。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "固定バッファに対するシーケンシャル書き込み、コピー、読み込みのパス。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "고정 버퍼에 대한 순차 쓰기, 복사, 읽기 단계." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pasadas secuenciales de escritura, copia y lectura sobre un búfer fijo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Passes séquentielles d'écriture, de copie et de lecture sur un tampon fixe." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sequenzielle Schreib-, Kopier- und Lesedurchläufe auf einen festen Puffer." } }
       }
     },
     "Single Core" : {
@@ -1280,7 +1425,12 @@
             "state" : "translated",
             "value" : "單核"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "シングルコア" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "단일 코어" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Un solo núcleo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mono-cœur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Einzelkern" } }
       }
     },
     "Start Benchmark" : {
@@ -1314,7 +1464,12 @@
             "state" : "translated",
             "value" : "開始測速"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ベンチマークを開始" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "벤치마크 시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar prueba de rendimiento" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrer le benchmark" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Benchmark starten" } }
       }
     },
     "Start Test" : {
@@ -1349,7 +1504,12 @@
             "state" : "translated",
             "value" : "開始測速"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テストを開始" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "테스트 시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar prueba" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrer le test" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Test starten" } }
       }
     },
     "System Benchmark" : {
@@ -1383,7 +1543,12 @@
             "state" : "translated",
             "value" : "系統測速"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システムベンチマーク" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 벤치마크" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Prueba de rendimiento del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Benchmark système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systembenchmark" } }
       }
     },
     "Test cancelled" : {
@@ -1418,7 +1583,12 @@
             "state" : "translated",
             "value" : "測速已取消"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テストはキャンセルされました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "테스트 취소됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Prueba cancelada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Test annulé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Test abgebrochen" } }
       }
     },
     "Testing CPU" : {
@@ -1452,7 +1622,12 @@
             "state" : "translated",
             "value" : "正在測試 CPU"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "CPU をテスト中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "CPU 테스트 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Probando CPU" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Test du processeur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "CPU wird getestet" } }
       }
     },
     "Testing Disk" : {
@@ -1486,7 +1661,12 @@
             "state" : "translated",
             "value" : "正在測試磁盤"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ディスクをテスト中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "디스크 테스트 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Probando disco" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Test du disque" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Festplatte wird getestet" } }
       }
     },
     "Testing Memory" : {
@@ -1520,7 +1700,12 @@
             "state" : "translated",
             "value" : "正在測試內存"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "メモリをテスト中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "메모리 테스트 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Probando memoria" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Test de la mémoire" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Arbeitsspeicher wird getestet" } }
       }
     },
     "Tests run locally and do not use the network. Disk tests use a temporary file that is removed after the test." : {
@@ -1555,7 +1740,12 @@
             "state" : "translated",
             "value" : "測試全部在本地運行，不使用網絡。磁盤測試使用臨時文件，完成後會刪除。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テストはローカルで実行され、ネットワークを使用しません。ディスクテストはテスト後に削除される一時ファイルを使用します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "테스트는 로컬에서 실행되며 네트워크를 사용하지 않습니다. 디스크 테스트는 테스트 후 제거되는 임시 파일을 사용합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Las pruebas se ejecutan localmente y no usan la red. Las pruebas de disco usan un archivo temporal que se elimina tras la prueba." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Les tests s'exécutent localement et n'utilisent pas le réseau. Les tests de disque utilisent un fichier temporaire supprimé après le test." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Tests laufen lokal und nutzen kein Netzwerk. Festplattentests verwenden eine temporäre Datei, die nach dem Test entfernt wird." } }
       }
     },
     "The test runs locally and can be cancelled at any stage." : {
@@ -1589,7 +1779,12 @@
             "state" : "translated",
             "value" : "測試在本地運行，可隨時取消。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テストはローカルで実行され、どの段階でもキャンセルできます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "테스트는 로컬에서 실행되며 어느 단계에서든 취소할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La prueba se ejecuta localmente y se puede cancelar en cualquier etapa." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le test s'exécute localement et peut être annulé à tout moment." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Test läuft lokal und kann in jeder Phase abgebrochen werden." } }
       }
     },
     "The test was cancelled before it finished." : {
@@ -1623,7 +1818,12 @@
             "state" : "translated",
             "value" : "測試在完成前被取消。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テストは完了前にキャンセルされました。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "테스트가 완료되기 전에 취소되었습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La prueba se canceló antes de terminar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le test a été annulé avant de se terminer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Test wurde vor dem Abschluss abgebrochen." } }
       }
     },
     "Write" : {
@@ -1658,7 +1858,12 @@
             "state" : "translated",
             "value" : "寫入"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "書き込み" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "쓰기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Escritura" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Écriture" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schreiben" } }
       }
     }
   },

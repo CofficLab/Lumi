@@ -8,12 +8,40 @@
             "state" : "new",
             "value" : "%1$@ · %2$lld×%3$lld"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld×%3$lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld×%3$lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld×%3$lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld×%3$lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · %2$lld×%3$lld"
+          }
         }
       }
     },
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "%lld %@ · %@" : {
       "localizations" : {
         "en" : {
@@ -21,11 +49,72 @@
             "state" : "new",
             "value" : "%1$lld %2$@ · %3$@"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld %2$@ · %3$@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld %2$@ · %3$@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld %2$@ · %3$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld %2$@ · %3$@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld %2$@ · %3$@"
+          }
         }
       }
     },
     "12345678" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12345678"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12345678"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12345678"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12345678"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12345678"
+          }
+        }
+      }
     },
     "Add Language" : {
       "localizations" : {
@@ -57,6 +146,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "添加語言"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語を追加"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 추가"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añadir idioma"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter une langue"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprache hinzufügen"
           }
         }
       }
@@ -92,6 +211,36 @@
             "state" : "translated",
             "value" : "新增語言"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語の追加"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 추가 중"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adición de idiomas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajout de langues"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprachen hinzufügen"
+          }
         }
       }
     },
@@ -125,6 +274,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "通過 Agent 生成 HTML 宣傳圖，並按 App Store 精確尺寸導出。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正確な App Store 書き出しサイズの、エージェント生成 HTML プロモーションアートワーク。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "정확한 App Store 내보내기 크기의 에이전트 생성 HTML 홍보 이미지."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obra promocional HTML generada por el agente con tamaños de exportación exactos de App Store."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Illustration promotionnelle HTML générée par l'agent avec des tailles d'exportation App Store exactes."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentengenerierte HTML-Werbegrafik mit exakten App Store-Exportgrößen."
           }
         }
       }
@@ -160,11 +339,72 @@
             "state" : "translated",
             "value" : "应用"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP"
+          }
         }
       }
     },
     "APP STORE" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP STORE"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP STORE"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP STORE"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP STORE"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "APP STORE"
+          }
+        }
+      }
     },
     "App Store Promo Designer" : {
       "localizations" : {
@@ -196,6 +436,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "App Store 推廣圖設計器"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store プロモデザイナー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store 프로모 디자이너"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseñador de promociones de App Store"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concepteur de promotions App Store"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store-Promo-Designer"
           }
         }
       }
@@ -231,6 +501,36 @@
             "state" : "translated",
             "value" : "請讓 Agent 創建一個宣傳圖任務。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントにプロモーションアートワークタスクの作成を依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트에게 홍보 이미지 작업 생성을 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide al agente que cree una tarea de obra promocional."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'agent de créer une tâche d'illustration promotionnelle."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte den Agenten, eine Werbegrafik-Aufgabe zu erstellen."
+          }
         }
       }
     },
@@ -264,6 +564,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯出前建議讓 AI 檢查宣傳圖,並按建議修改。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出す前に AI に画像をレビューさせ、提案を適用してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내보내기 전에 AI에게 이미지를 검토하게 하고 제안을 적용하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide a la IA que revise la imagen y aplique sus sugerencias antes de exportar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'IA de réviser l'image et d'appliquer ses suggestions avant l'exportation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte die KI, das Bild zu prüfen und ihre Vorschläge vor dem Export anzuwenden."
           }
         }
       }
@@ -299,6 +629,36 @@
             "state" : "translated",
             "value" : "讓 AI 為新語言翻譯並調整文案。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しい言語向けにコピーを翻訳・適応するよう AI に依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 언어에 맞게 카피를 번역하고 조정하도록 AI에게 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide a la IA que traduzca y adapte el texto al nuevo idioma."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'IA de traduire et d'adapter le texte pour la nouvelle langue."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte die KI, den Text für die neue Sprache zu übersetzen und anzupassen."
+          }
         }
       }
     },
@@ -332,6 +692,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在語言選擇器中選擇「新增語言」。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "言語ピッカーから言語を追加を選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "언어 선택기에서 언어 추가를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige Añadir idioma en el selector de idioma."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez Ajouter une langue dans le sélecteur de langue."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle im Sprachauswahlfeld die Option „Sprache hinzufügen“."
           }
         }
       }
@@ -367,6 +757,36 @@
             "state" : "translated",
             "value" : "點按「匯出」,並選擇儲存資料夾。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出しをクリックしてフォルダを選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내보내기를 클릭하고 폴더를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Exportar y elige una carpeta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Exporter et choisissez un dossier."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf Exportieren und wähle einen Ordner."
+          }
         }
       }
     },
@@ -400,6 +820,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "列表或預覽未更新時,點按工具列中的「重新整理」。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "リストやプレビューが古いと感じたら、ツールバーの更新をクリックしてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "목록이나 미리보기가 오래된 것 같으면 도구 막대에서 새로 고침을 클릭하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en Actualizar en la barra de herramientas si la lista o la vista previa parecen desactualizadas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Actualiser dans la barre d'outils si la liste ou l'aperçu semble obsolète."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke in der Symbolleiste auf Aktualisieren, wenn die Liste oder Vorschau veraltet wirkt."
           }
         }
       }
@@ -469,6 +919,36 @@
             "state" : "translated",
             "value" : "製作 App Store 推廣圖與宣傳素材。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store のプロモ画像とマーケティングアセットを作成します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store 홍보 이미지와 마케팅 애셋을 만듭니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea imágenes promocionales y recursos de marketing para el App Store."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez des images promotionnelles et des éléments marketing pour l'App Store."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle App Store-Werbeimages und Marketing-Assets."
+          }
         }
       }
     },
@@ -502,6 +982,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "根據自然語言需求生成推廣圖。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自然言語のブリーフからプロモ画像を作成します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자연어 브리프로 홍보 이미지를 만듭니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea imágenes promocionales a partir de un brief en lenguaje natural."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez des images promotionnelles à partir d'un brief en langage naturel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle Werbeimages aus einem Briefing in natürlicher Sprache."
           }
         }
       }
@@ -537,6 +1047,36 @@
             "state" : "translated",
             "value" : "建立宣傳圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロモ画像の作成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "홍보 이미지 만들기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear una imagen promocional"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer une image promotionnelle"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Werbeimage erstellen"
+          }
         }
       }
     },
@@ -570,6 +1110,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "刪除圖片"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像を削除"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이미지 삭제"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar imagen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer l'image"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild löschen"
           }
         }
       }
@@ -605,6 +1175,36 @@
             "state" : "translated",
             "value" : "刪除任務"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "タスクを削除"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "작업 삭제"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar tarea"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer la tâche"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufgabe löschen"
+          }
         }
       }
     },
@@ -638,6 +1238,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "显示"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ディスプレイ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "디스플레이"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pantalla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écran"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeige"
           }
         }
       }
@@ -673,6 +1303,36 @@
             "state" : "translated",
             "value" : "修改內容"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コンテンツの編集"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "콘텐츠 편집"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edición de contenido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modification du contenu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inhalt bearbeiten"
+          }
         }
       }
     },
@@ -707,6 +1367,36 @@
             "state" : "translated",
             "value" : "精确导出尺寸"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正確な書き出しサイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "정확한 내보내기 크기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaños de exportación exactos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tailles d'exportation exactes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exakte Exportgrößen"
+          }
         }
       }
     },
@@ -740,6 +1430,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "精確尺寸"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正確なサイズ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "정확한 크기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaños exactos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tailles exactes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exakte Größen"
           }
         }
       }
@@ -809,6 +1529,36 @@
             "state" : "translated",
             "value" : "導出失敗"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出しに失敗しました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내보내기 실패"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error de exportación"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Échec de l'exportation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export fehlgeschlagen"
+          }
         }
       }
     },
@@ -842,6 +1592,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "匯出"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出し中"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내보내는 중"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportando"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportation"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird exportiert"
           }
         }
       }
@@ -911,6 +1691,36 @@
             "state" : "translated",
             "value" : "圖 2 右鍵點按區塊即可修改"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図 2: ブロックを右クリックして編集"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그림 2: 블록을 마우스 오른쪽 버튼으로 클릭하여 편집"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 2: Haz clic derecho en un bloque para editarlo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figure 2 : Cliquez avec le bouton droit sur un bloc pour le modifier"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbildung 2: Rechtsklick auf einen Block, um ihn zu bearbeiten"
+          }
         }
       }
     },
@@ -945,6 +1755,36 @@
             "state" : "translated",
             "value" : "圖 3 按語言分組的匯出結果"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "図 3: 言語別にグループ化された書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "그림 3: 언어별로 그룹화된 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figura 3: Exportaciones agrupadas por idioma"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Figure 3 : Exportations regroupées par langue"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbildung 3: Exporte nach Sprache gruppiert"
+          }
         }
       }
     },
@@ -975,6 +1815,36 @@
           }
         },
         "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML"
+          }
+        },
+        "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML"
@@ -1014,6 +1884,36 @@
             "state" : "translated",
             "value" : "HTML 源码"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML ソース"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML 소스"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Origen HTML"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source HTML"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML-Quelle"
+          }
         }
       }
     },
@@ -1047,6 +1947,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "張圖片"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이미지"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "imágenes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "images"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilder"
           }
         }
       }
@@ -1082,6 +2012,36 @@
             "state" : "translated",
             "value" : "圖片將按所選尺寸匯出為 PNG,並按語言分資料夾存放。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像は選択したサイズの PNG として書き出され、言語別のフォルダにグループ化されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이미지는 선택한 크기의 PNG로 내보내지며 언어별 폴더로 그룹화됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las imágenes se exportan como PNG del tamaño seleccionado, agrupadas en carpetas por idioma."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les images sont exportées en PNG à la taille sélectionnée, regroupées en dossiers par langue."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilder werden als PNG in der gewählten Größe exportiert und nach Sprache in Ordner gruppiert."
+          }
         }
       }
     },
@@ -1115,6 +2075,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預覽模式下,右鍵點按標題或截圖區域,可快速生成對應區塊的修改請求。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビューモードでは、見出しまたはスクリーンショット領域を右クリックして、そのブロックの編集リクエストを下書きできます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리보기 모드에서는 제목이나 스크린샷 영역을 마우스 오른쪽 버튼으로 클릭하여 해당 블록의 편집 요청을 작성할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En el modo Vista previa, haz clic derecho en el titular o en el área de captura para redactar una solicitud de edición de ese bloque."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En mode Aperçu, cliquez avec le bouton droit sur le titre ou la zone de capture pour rédiger une demande de modification de ce bloc."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Vorschaumodus kannst du mit der rechten Maustaste auf die Überschrift oder den Screenshot-Bereich klicken, um eine Änderungsanfrage für diesen Block zu verfassen."
           }
         }
       }
@@ -1150,6 +2140,36 @@
             "state" : "new",
             "value" : "項目內"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクト内"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 내"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En el proyecto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans le projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Projekt"
+          }
         }
       }
     },
@@ -1184,6 +2204,36 @@
             "state" : "translated",
             "value" : "專案內:保存在目前的專案中,僅該專案可用。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクト内: 現在のプロジェクトとともに保存され、そのプロジェクトでのみ利用できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 내: 현재 프로젝트와 함께 저장되며 해당 프로젝트에서만 사용할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En el proyecto: se guarda con el proyecto actual y solo está disponible para él."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans le projet : stocké avec le projet actuel et disponible uniquement pour celui-ci."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Projekt: wird mit dem aktuellen Projekt gespeichert und ist nur für dieses verfügbar."
+          }
         }
       }
     },
@@ -1217,6 +2267,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每張推廣圖都有獨立的多語言版本。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "各アートワークの独立したローカライズ版。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모든 이미지의 독립적인 현지화 버전."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versiones localizadas independientes de cada obra."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versions localisées indépendantes de chaque illustration."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unabhängige lokalisierte Versionen jedes Artworks."
           }
         }
       }
@@ -1286,6 +2366,36 @@
             "state" : "translated",
             "value" : "模式"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "モード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모드"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mode"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modus"
+          }
         }
       }
     },
@@ -1320,6 +2430,36 @@
             "state" : "translated",
             "value" : "多語言"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "多言語"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다국어"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multilingüe"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multilingue"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrsprachig"
+          }
         }
       }
     },
@@ -1353,6 +2493,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "還沒有圖片"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "画像はまだありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아직 이미지가 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay imágenes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore d'images"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Bilder"
           }
         }
       }
@@ -1457,6 +2627,36 @@
             "state" : "new",
             "value" : "打開項目以啓用項目本地存儲。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトローカルストレージを有効にするにはプロジェクトを開いてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 로컬 저장소를 사용하려면 프로젝트를 여세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre un proyecto para habilitar el almacenamiento local del proyecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez un projet pour activer le stockage local du projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne ein Projekt, um den projektspezifischen Speicher zu aktivieren."
+          }
         }
       }
     },
@@ -1490,6 +2690,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開啟側邊欄中的「宣傳圖」標籤。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのプロモデザイナータブを開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 프로모 디자이너 탭을 엽니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la pestaña del diseñador de promociones en la barra lateral."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet du concepteur de promotions dans la barre latérale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Tab „Promo-Designer“ in der Seitenleiste."
           }
         }
       }
@@ -1559,6 +2789,36 @@
             "state" : "translated",
             "value" : "插件存儲不可用。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プラグインストレージを利用できません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "플러그인 저장소를 사용할 수 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El almacenamiento del complemento no está disponible."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le stockage de l'extension est indisponible."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Plugin-Speicher ist nicht verfügbar."
+          }
         }
       }
     },
@@ -1627,6 +2887,36 @@
             "state" : "translated",
             "value" : "預覽語言"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビュー言語"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리보기 언어"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idioma de vista previa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langue de l'aperçu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschausprache"
+          }
         }
       }
     },
@@ -1660,6 +2950,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預覽區:按所選裝置尺寸顯示宣傳圖效果。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プレビュー: 選択したディスプレイサイズで画像を表示します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "미리보기: 선택한 디스플레이 크기로 이미지를 표시합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vista previa: muestra la imagen en el tamaño de pantalla seleccionado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu : affiche l'image à la taille d'écran sélectionnée."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschau: zeigt das Bild in der ausgewählten Anzeigegröße."
           }
         }
       }
@@ -1695,11 +3015,72 @@
             "state" : "translated",
             "value" : "宣傳圖中的產品截圖需由您提供,可讓 AI 匯入。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "製品のスクリーンショットはご自身で用意してください。AI にインポートを依頼できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제품 스크린샷은 직접 제공해야 합니다. AI에게 가져오기를 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las capturas del producto debe proporcionarlas tú; pide a la IA que las importe."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les captures d'écran du produit doivent être fournies par vous ; demandez à l'IA de les importer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Produkt-Screenshots musst du selbst bereitstellen; bitte die KI, sie zu importieren."
+          }
         }
       }
     },
     "PROMO" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロモ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로모"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PROMO"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PROMO"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PROMO"
+          }
+        }
+      }
     },
     "Promo Artwork" : {
       "localizations" : {
@@ -1731,6 +3112,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "推廣圖"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロモアートワーク"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로모 이미지"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obra promocional"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Illustration promotionnelle"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werbegrafik"
           }
         }
       }
@@ -1766,6 +3177,36 @@
             "state" : "translated",
             "value" : "側邊欄中的推廣圖標籤頁"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのプロモタブ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 프로모 탭"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pestaña Promo en la barra lateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onglet Promo dans la barre latérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tab „Promo“ in der Seitenleiste"
+          }
         }
       }
     },
@@ -1799,6 +3240,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "宣傳圖"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロモタスク"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로모 작업"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tareas promocionales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tâches promo"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Promo-Aufgaben"
           }
         }
       }
@@ -1834,6 +3305,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "幫我建立一張 App Store 宣傳圖"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store のプロモ画像を作成して"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store 홍보 이미지를 만들어 줘"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea una imagen promocional de App Store para mí"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crée une image promotionnelle App Store pour moi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle ein App Store-Werbeimage für mich"
           }
         }
       }
@@ -1903,6 +3404,36 @@
             "state" : "translated",
             "value" : "按精確的 App Store 顯示尺寸渲染。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正確な App Store ディスプレイサイズでレンダリングします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "정확한 App Store 디스플레이 크기로 렌더링합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renderiza con los tamaños de pantalla exactos de App Store."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rendu aux tailles d'écran App Store exactes."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rendere in exakten App Store-Anzeigegrößen."
+          }
         }
       }
     },
@@ -1936,6 +3467,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在預覽區檢視產生的宣傳圖。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "生成された画像をプレビューで確認します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "생성된 이미지를 미리보기에서 확인하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa la imagen generada en la vista previa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consultez l'image générée dans l'aperçu."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfe das erzeugte Bild in der Vorschau."
           }
         }
       }
@@ -1971,6 +3532,36 @@
             "state" : "translated",
             "value" : "在工具列選擇裝置尺寸。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバーでディスプレイサイズを選択します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 막대에서 디스플레이 크기를 선택하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona un tamaño de pantalla en la barra de herramientas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez une taille d'écran dans la barre d'outils."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle in der Symbolleiste eine Anzeigegröße."
+          }
         }
       }
     },
@@ -2005,6 +3596,36 @@
             "state" : "translated",
             "value" : "請從左側選擇一個任務，或讓 Agent 創建一個宣傳圖任務。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左からタスクを選択するか、エージェントにプロモーションアートワークタスクの作成を依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽에서 작업을 선택하거나 에이전트에게 홍보 이미지 작업 생성을 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona una tarea a la izquierda o pide al agente que cree una tarea de obra promocional."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez une tâche à gauche ou demandez à l'agent de créer une tâche d'illustration promotionnelle."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle links eine Aufgabe oder bitte den Agenten, eine Werbegrafik-Aufgabe zu erstellen."
+          }
         }
       }
     },
@@ -2038,6 +3659,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "資深設計評審"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "シニアデザインレビュー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시니어 디자인 리뷰"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisión de diseño sénior"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revue de design senior"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senior-Design-Review"
           }
         }
       }
@@ -2107,6 +3758,36 @@
             "state" : "translated",
             "value" : "側邊欄:目前專案的任務列表。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバー: 現在のプロジェクトのタスクリスト。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바: 현재 프로젝트의 작업 목록."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra lateral: la lista de tareas del proyecto actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre latérale : la liste des tâches du projet actuel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste: die Aufgabenliste des aktuellen Projekts."
+          }
         }
       }
     },
@@ -2140,6 +3821,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在對話中說明修改要求,如文案、配色或版面配置。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "コピー、色、レイアウトなど、会話の中で状態を変更します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "카피, 색상, 레이아웃 등 대화에서 상태를 변경합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los cambios de estado en la conversación, como texto, colores o diseño."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les changements d'état dans la conversation, comme le texte, les couleurs ou la mise en page."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zustandsänderungen im Gespräch, etwa Text, Farben oder Layout."
           }
         }
       }
@@ -2209,6 +3920,36 @@
             "state" : "translated",
             "value" : "結構化評審意見與具體修改建議。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "具体的な修正提案を伴う構造化された批評。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구체적인 수정 제안이 포함된 구조화된 비평."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crítica estructurada con sugerencias de revisión concretas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Critique structurée avec des suggestions de révision concrètes."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strukturierte Kritik mit konkreten Änderungsvorschlägen."
+          }
         }
       }
     },
@@ -2242,6 +3983,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本手冊介紹 App Store 宣傳圖設計器的介面與基本操作,包括建立、修改、多語言與匯出宣傳截圖。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは App Store プロモデザイナーのインターフェースと基本操作（プロモスクリーンショットの作成、編集、ローカライズ、書き出し）を説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 설명서에서는 App Store 프로모 디자이너의 인터페이스와 기본 작업(프로모 스크린샷 생성, 편집, 현지화, 내보내기)을 설명합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas del Diseñador de promociones de App Store: crear, editar, localizar y exportar capturas promocionales."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base du Concepteur de promotions App Store : créer, modifier, localiser et exporter des captures promotionnelles."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des App Store-Promo-Designers: Promo-Screenshots erstellen, bearbeiten, lokalisieren und exportieren."
           }
         }
       }
@@ -2311,6 +4082,36 @@
             "state" : "translated",
             "value" : "工具列:語言選擇器、裝置尺寸選擇器、「預覽 / HTML 原始碼」切換、重新整理與匯出按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ツールバー: 言語ピッカー、ディスプレイサイズピッカー、プレビュー / HTML ソースの切り替え、更新、書き出し。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "도구 막대: 언어 선택기, 디스플레이 크기 선택기, 미리보기 / HTML 소스 전환, 새로 고침, 내보내기."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de herramientas: selector de idioma, selector de tamaño de pantalla, conmutador Vista previa / Origen HTML, Actualizar y Exportar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'outils : sélecteur de langue, sélecteur de taille d'écran, commutateur Aperçu / Source HTML, Actualiser et Exporter."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbolleiste: Sprachauswahl, Anzeigegrößenauswahl, Umschalter Vorschau / HTML-Quelle, Aktualisieren und Exportieren."
+          }
         }
       }
     },
@@ -2379,6 +4180,36 @@
             "state" : "translated",
             "value" : "使用入口"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "場所の確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위치 확인"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dónde encontrarlo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Où le trouver"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo man es findet"
+          }
         }
       }
     },
@@ -2412,6 +4243,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "可用尺寸：iPhone 6.7\"（1290×2796）、iPhone 6.5\"（1284×2778）、iPhone 6.1\"（1170×2532）、iPhone 5.8\"（1125×2436）、iPad Pro 12.9\"（2048×2732）、iPad Pro 11\"（1668×2388）以及 Desktop（1280×800）。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能なサイズ: iPhone 6.7\"（1290×2796）、iPhone 6.5\"（1284×2778）、iPhone 6.1\"（1170×2532）、iPhone 5.8\"（1125×2436）、iPad Pro 12.9\"（2048×2732）、iPad Pro 11\"（1668×2388）、デスクトップ（1280×800）。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 가능한 크기: iPhone 6.7\"(1290×2796), iPhone 6.5\"(1284×2778), iPhone 6.1\"(1170×2532), iPhone 5.8\"(1125×2436), iPad Pro 12.9\"(2048×2732), iPad Pro 11\"(1668×2388), 데스크톱(1280×800)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaños disponibles: iPhone 6.7\" (1290×2796), iPhone 6.5\" (1284×2778), iPhone 6.1\" (1170×2532), iPhone 5.8\" (1125×2436), iPad Pro 12.9\" (2048×2732), iPad Pro 11\" (1668×2388) y Escritorio (1280×800)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tailles disponibles : iPhone 6.7\" (1290×2796), iPhone 6.5\" (1284×2778), iPhone 6.1\" (1170×2532), iPhone 5.8\" (1125×2436), iPad Pro 12.9\" (2048×2732), iPad Pro 11\" (1668×2388) et Ordinateur (1280×800)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfügbare Größen: iPhone 6.7\" (1290×2796), iPhone 6.5\" (1284×2778), iPhone 6.1\" (1170×2532), iPhone 5.8\" (1125×2436), iPad Pro 12.9\" (2048×2732), iPad Pro 11\" (1668×2388) und Desktop (1280×800)."
           }
         }
       }

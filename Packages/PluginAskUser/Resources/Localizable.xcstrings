@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "问题不能为空"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "質問は必須で、空にできません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "질문은 필수이며 비워 둘 수 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La pregunta es obligatoria y no puede estar vacía" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La question est obligatoire et ne peut pas être vide" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Frage ist erforderlich und darf nicht leer sein." } }
       }
     },
     "Type your answer…" : {
@@ -68,7 +73,12 @@
             "state" : "translated",
             "value" : "輸入回答…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "回答を入力…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "답변을 입력하세요…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Escribe tu respuesta…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Saisissez votre réponse…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gib deine Antwort ein…" } }
       }
     }
   },

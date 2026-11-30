@@ -1,14 +1,74 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "%lld rules" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個のルール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "규칙 %1$lld개"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld reglas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld règles"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld Regeln"
+          }
+        }
+      }
     },
     "%lld 个可用规则" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能なルール %lld 個"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 가능한 규칙 %1$lld개"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld reglas disponibles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld règles disponibles"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld verfügbare Regeln"
+          }
+        }
+      }
     },
     "Absolute path to the project directory containing .lumi/rules folder." : {
       "extractionState" : "stale",
@@ -41,6 +101,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "包含 .lumi/rules 檔案夾的項目目錄的絕對路徑。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".lumi/rules フォルダを含むプロジェクトディレクトリへの絶対パス。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".lumi/rules 폴더가 포함된 프로젝트 디렉터리의 절대 경로."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ruta absoluta al directorio del proyecto que contiene la carpeta .lumi/rules."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chemin absolu du répertoire du projet contenant le dossier .lumi/rules."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Absoluter Pfad zum Projektverzeichnis mit dem Ordner .lumi/rules."
           }
         }
       }
@@ -76,6 +166,36 @@
             "state" : "translated",
             "value" : "Agent 規則"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントルール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 규칙"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reglas del agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Règles de l'agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentenregeln"
+          }
         }
       }
     },
@@ -109,6 +229,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在項目的 .lumi/rules 目錄中創建新的規則文檔。文檔將創建為 Markdown 檔案，包含指定的標題和內容。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトの .lumi/rules ディレクトリに新しいルールドキュメントを作成します。ドキュメントは指定されたタイトルと内容で Markdown ファイルとして作成されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트의 .lumi/rules 디렉터리에 새 규칙 문서를 만듭니다. 문서는 지정된 제목과 내용으로 Markdown 파일로 생성됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea un documento de reglas nuevo en el directorio .lumi/rules de un proyecto. El documento se creará como archivo Markdown con el título y el contenido especificados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez un nouveau document de règles dans le répertoire .lumi/rules d'un projet. Le document sera créé sous forme de fichier Markdown avec le titre et le contenu spécifiés."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle ein neues Regeldokument im Verzeichnis .lumi/rules eines Projekts. Das Dokument wird als Markdown-Datei mit dem angegebenen Titel und Inhalt erstellt."
           }
         }
       }
@@ -144,6 +294,36 @@
             "state" : "translated",
             "value" : "列出項目 .lumi/rules 目錄中的所有規則文檔。返回每個規則文檔的元數據，包括檔案名、標題、描述、檔案大小和修改日期。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトの .lumi/rules ディレクトリ内のすべてのルールドキュメントを一覧表示します。各ルールドキュメントのファイル名、タイトル、説明、ファイルサイズ、更新日時などのメタデータを返します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트의 .lumi/rules 디렉터리에 있는 모든 규칙 문서를 나열합니다. 각 규칙 문서의 파일 이름, 제목, 설명, 파일 크기, 수정 날짜 등 메타데이터를 반환합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista todos los documentos de reglas del directorio .lumi/rules de un proyecto. Devuelve metadatos que incluyen el nombre de archivo, el título, la descripción, el tamaño y la fecha de modificación de cada documento."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Répertorie tous les documents de règles du répertoire .lumi/rules d'un projet. Renvoie des métadonnées comprenant le nom de fichier, le titre, la description, la taille et la date de modification de chaque document."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listet alle Regeldokumente im Verzeichnis .lumi/rules eines Projekts auf. Gibt Metadaten wie Dateiname, Titel, Beschreibung, Dateigröße und Änderungsdatum für jedes Regeldokument zurück."
+          }
         }
       }
     },
@@ -177,6 +357,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "返回的最大規則數量（默認：全部）。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返すルールの最大数（デフォルト: すべて）。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "반환할 최대 규칙 수(기본값: 전체)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Número máximo de reglas que devolver (predeterminado: todas)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nombre maximal de règles à renvoyer (par défaut : toutes)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximale Anzahl zurückzugebender Regeln (Standard: alle)."
           }
         }
       }
@@ -212,6 +422,36 @@
             "state" : "translated",
             "value" : "尚无项目"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトはまだありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아직 프로젝트가 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay proyectos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore de projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Projekte"
+          }
         }
       }
     },
@@ -245,6 +485,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無規則"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルールなし"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "규칙 없음"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin reglas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune règle"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Regeln"
           }
         }
       }
@@ -280,6 +550,36 @@
             "state" : "translated",
             "value" : "當前項目沒有可用規則。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のプロジェクトで利用できるルールはありません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 프로젝트에서 사용할 수 있는 규칙이 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay reglas disponibles para el proyecto actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune règle disponible pour le projet actuel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für das aktuelle Projekt sind keine Regeln verfügbar."
+          }
         }
       }
     },
@@ -314,6 +614,36 @@
             "state" : "translated",
             "value" : "尚无规则"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルールはまだありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아직 규칙이 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay reglas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore de règles"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Regeln"
+          }
         }
       }
     },
@@ -347,6 +677,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "打开规则目录"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルールディレクトリを開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "규칙 디렉터리 열기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir directorio de reglas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le répertoire des règles"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regelverzeichnis öffnen"
           }
         }
       }
@@ -417,6 +777,36 @@
             "state" : "translated",
             "value" : "規則"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "규칙"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reglas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Règles"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regeln"
+          }
         }
       }
     },
@@ -485,6 +875,36 @@
             "state" : "translated",
             "value" : "选择一个项目"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトを選択"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 선택"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar un proyecto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner un projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekt auswählen"
+          }
         }
       }
     },
@@ -518,6 +938,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "規則文檔的內容，採用 Markdown 格式。如果為空，將只創建標題。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown 形式のルール文書の内容です。空の場合、タイトル見出しのみが作成されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown 형식의 규칙 문서 내용입니다. 비어 있으면 제목 제목만 생성됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El contenido del documento de reglas en formato Markdown. Si está vacío, solo se creará el encabezado del título."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le contenu du document de règles au format Markdown. S'il est vide, seul le titre d'en-tête sera créé."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Inhalt des Regeldokuments im Markdown-Format. Wenn er leer ist, wird nur die Titelüberschrift erstellt."
           }
         }
       }
@@ -553,6 +1003,36 @@
             "state" : "translated",
             "value" : "新規則文檔的檔案名（不含 .md 擴展名，將自動添加）。使用 kebab-case 或 snake_case 命名約定。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新しいルール文書のファイル名（.md 拡張子は不要、自動的に付加されます）。kebab-case または snake_case の命名規則を使用してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 규칙 문서의 파일 이름(.md 확장자는 자동으로 추가되므로 제외). kebab-case 또는 snake_case 명명 규칙을 사용하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El nombre de archivo del nuevo documento de reglas (sin la extensión .md, que se añade automáticamente). Usa la convención kebab-case o snake_case."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le nom de fichier du nouveau document de règles (sans l'extension .md, ajoutée automatiquement). Utilisez la convention kebab-case ou snake_case."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Dateiname für das neue Regeldokument (ohne .md-Erweiterung, sie wird automatisch hinzugefügt). Verwende die Namenskonvention kebab-case oder snake_case."
+          }
         }
       }
     },
@@ -586,6 +1066,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "規則文檔的標題（將添加為一級標題）。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルール文書のタイトル（レベル 1 見出しとして追加されます）。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "규칙 문서의 제목(수준 1 제목으로 추가됩니다)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El título del documento de reglas (se añadirá como encabezado de nivel 1)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le titre du document de règles (ajouté comme titre de niveau 1)."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Titel des Regeldokuments (wird als Überschrift der Ebene 1 hinzugefügt)."
           }
         }
       }
@@ -621,11 +1131,72 @@
             "state" : "translated",
             "value" : "查看并管理 .lumi/rules 目录下的规则文档"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".lumi/rules ディレクトリ内のルール文書を表示・管理します"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ".lumi/rules 디렉터리의 규칙 문서를 보고 관리합니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ver y gestionar los documentos de reglas en el directorio .lumi/rules"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher et gérer les documents de règles dans le répertoire .lumi/rules"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regeldokumente im Verzeichnis .lumi/rules anzeigen und verwalten"
+          }
         }
       }
     },
     "无可用规则" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "利用可能なルールがありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사용 가능한 규칙이 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay reglas disponibles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune règle disponible"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Regeln verfügbar"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

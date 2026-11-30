@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "正在重試（%lld/%lld）：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再試行中（%1$lld/%2$lld）: %3$@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "재시도 중(%1$lld/%2$lld): %3$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reintentando (%1$lld/%2$lld): %3$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Nouvelle tentative (%1$lld/%2$lld) : %3$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erneuter Versuch (%1$lld/%2$lld): %3$@" } }
       }
     }
   },

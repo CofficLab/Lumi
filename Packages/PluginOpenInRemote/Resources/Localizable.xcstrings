@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "在瀏覽器中開啟遠端儲存庫"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモートリポジトリを開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원격 저장소 열기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir repositorio remoto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir le dépôt distant"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote-Repository öffnen"
+          }
         }
       }
     },
@@ -65,6 +95,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "在預設瀏覽器中開啟專案的遠端儲存庫。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトブラウザでプロジェクトのリモートリポジトリを開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 브라우저에서 프로젝트의 원격 저장소를 엽니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre el repositorio remoto del proyecto en el navegador predeterminado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez le dépôt distant du projet dans le navigateur par défaut."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne das Remote-Repository des Projekts im Standardbrowser."
           }
         }
       }
@@ -100,6 +160,36 @@
             "state": "translated",
             "value": "無法開啟遠端儲存庫"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモートリポジトリを開けません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원격 저장소를 열 수 없습니다"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el repositorio remoto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ouvrir le dépôt distant"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote-Repository kann nicht geöffnet werden"
+          }
         }
       }
     },
@@ -134,6 +224,36 @@
             "state": "translated",
             "value": "找不到該專案的遠端儲存庫網址。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このプロジェクトのリモートリポジトリ URL が見つかりませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 프로젝트의 원격 저장소 URL을 찾을 수 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró ninguna URL de repositorio remoto para este proyecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune URL de dépôt distant n'a été trouvée pour ce projet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für dieses Projekt wurde keine Remote-Repository-URL gefunden."
+          }
         }
       }
     },
@@ -167,6 +287,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "無法開啟預設瀏覽器。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトブラウザを開けませんでした。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 브라우저를 열 수 없습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo abrir el navegador predeterminado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le navigateur par défaut n'a pas pu être ouvert."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Standardbrowser konnte nicht geöffnet werden."
           }
         }
       }
@@ -372,6 +522,36 @@
             "state": "translated",
             "value": "繼續在 Lumi 中工作，同時在網頁上檢視目前儲存庫的遠端網址。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Web で現在のリポジトリのリモートを表示しながら、Lumi で作業を続けられます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹에서 현재 저장소의 원격을 보면서 Lumi에서 계속 작업할 수 있습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sigue trabajando en Lumi mientras ves el remoto del repositorio actual en la web."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuez à travailler dans Lumi tout en consultant le dépôt distant du référentiel actuel sur le web."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbeite weiter in Lumi, während du das Remote des aktuellen Repositorys im Web ansiehst."
+          }
         }
       }
     },
@@ -440,6 +620,36 @@
             "state": "translated",
             "value": "Agent 工具"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 도구"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramienta del agente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outil d'agent"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agenten-Tool"
+          }
         }
       }
     },
@@ -473,6 +683,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "權限風險"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "権限リスク"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "권한 위험"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riesgo de permiso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risque d'autorisation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berechtigungsrisiko"
           }
         }
       }
@@ -576,6 +816,36 @@
             "state": "translated",
             "value": "未提供路徑時，使用目前開啟的專案作為預設目標。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パスが指定されていない場合、開いているプロジェクトをデフォルトのターゲットとして使用します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경로가 지정되지 않은 경우 열린 프로젝트를 기본 대상으로 사용합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa el proyecto abierto como destino predeterminado cuando no se proporciona una ruta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilise le projet ouvert comme cible par défaut lorsqu'aucun chemin n'est fourni."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendet das geöffnete Projekt als Standardziel, wenn kein Pfad angegeben wird."
+          }
         }
       }
     },
@@ -609,6 +879,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "辨識遠端網址"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモート URL 対応"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원격 URL 인식"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatible con URL remota"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compatible URL distante"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote-URL-fähig"
           }
         }
       }
@@ -644,6 +944,36 @@
             "state": "translated",
             "value": "讀取 origin 遠端網址，並把 SSH 與 HTTPS 網址轉換為網頁連結。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "origin リモートを読み取り、SSH および HTTPS アドレスを Web リンクに変換します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "origin 원격을 읽고 SSH 및 HTTPS 주소를 웹 링크로 변환합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee el remoto origin y convierte las direcciones SSH y HTTPS en enlaces web."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lit le distant origin et convertit les adresses SSH et HTTPS en liens web."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liest das origin-Remote und wandelt SSH- und HTTPS-Adressen in Weblinks um."
+          }
         }
       }
     },
@@ -678,6 +1008,36 @@
             "state": "translated",
             "value": "低風險操作"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低リスク操作"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "낮은 위험 작업"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acción de bajo riesgo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action à faible risque"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktion mit geringem Risiko"
+          }
         }
       }
     },
@@ -711,6 +1071,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "只讀取遠端網址，並要求系統開啟瀏覽器。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモートアドレスを読み取り、システムにブラウザを開くよう要求するだけです。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원격 주소만 읽고 시스템에 브라우저 열기를 요청합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo lee la dirección remota y pide al sistema que abra el navegador."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lit uniquement l'adresse distante et demande au système d'ouvrir le navigateur."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liest nur die Remote-Adresse und fordert das System auf, den Browser zu öffnen."
           }
         }
       }
@@ -780,6 +1170,36 @@
             "state": "translated",
             "value": "選擇目標"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターゲットを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대상 선택"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir un destino"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir une cible"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel auswählen"
+          }
         }
       }
     },
@@ -813,6 +1233,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "讓 Agent 開啟目前專案，或提供絕對路徑。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントに現在のプロジェクトを開くよう依頼するか、絶対パスを指定します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트에게 현재 프로젝트를 열도록 요청하거나 절대 경로를 제공하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pide al agente que abra el proyecto actual o proporciona una ruta absoluta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à l'agent d'ouvrir le projet actuel, ou fournissez un chemin absolu."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte den Agenten, das aktuelle Projekt zu öffnen, oder gib einen absoluten Pfad an."
           }
         }
       }
@@ -848,6 +1298,36 @@
             "state": "translated",
             "value": "讀取遠端網址"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモートアドレスを読み取る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원격 주소 읽기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer la dirección remota"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire l'adresse distante"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote-Adresse lesen"
+          }
         }
       }
     },
@@ -881,6 +1361,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "外掛讀取該 Git 儲存庫的 origin 遠端網址。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プラグインは Git リポジトリの origin リモート URL を読み取ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "플러그인은 Git 저장소의 origin 원격 URL을 읽습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El plugin lee la URL del remoto origin del repositorio Git."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le plug-in lit l'URL du distant origin du dépôt Git."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Plugin liest die origin-Remote-URL des Git-Repositorys."
           }
         }
       }
@@ -916,6 +1426,36 @@
             "state": "translated",
             "value": "回到網頁繼續"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Web で続行"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹에서 계속"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar en la web"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer sur le web"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Web fortsetzen"
+          }
         }
       }
     },
@@ -949,6 +1489,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "儲存庫頁面會在預設瀏覽器中開啟。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リポジトリのページがデフォルトブラウザで開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장소 페이지가 기본 브라우저에서 열립니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La página del repositorio se abre en tu navegador predeterminado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La page du dépôt s'ouvre dans votre navigateur par défaut."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Repository-Seite öffnet sich in deinem Standardbrowser."
           }
         }
       }
@@ -1052,6 +1622,36 @@
             "state": "translated",
             "value": "本手冊介紹「在瀏覽器中開啟遠端儲存庫」外掛，它會在預設瀏覽器中開啟目前專案的遠端儲存庫。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このマニュアルでは、現在のプロジェクトのリモートリポジトリをデフォルトブラウザで開く Open In Remote プラグインについて説明します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 매뉴얼은 현재 프로젝트의 원격 저장소를 기본 브라우저에서 여는 Open In Remote 플러그인을 다룹니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este manual cubre el plugin Open In Remote, que abre el repositorio remoto del proyecto actual en el navegador predeterminado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce manuel couvre le plug-in Open In Remote, qui ouvre le dépôt distant du projet actuel dans votre navigateur par défaut."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Handbuch behandelt das Plugin Open In Remote, das das Remote-Repository des aktuellen Projekts im Standardbrowser öffnet."
+          }
         }
       }
     },
@@ -1086,6 +1686,36 @@
             "state": "translated",
             "value": "Agent 工具"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 도구"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramienta del agente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outil d'agent"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agenten-Tool"
+          }
         }
       }
     },
@@ -1096,7 +1726,8 @@
             "state": "translated",
             "value": "Tool name: `open_in_remote` — invoke this tool in the chat to open a remote repository."
           }
-        },        "zh-Hans": {
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "工具名：`open_in_remote` —— 在对话中调用该工具即可打开远程仓库。"
@@ -1118,6 +1749,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "工具名稱：`open_in_remote` —— 在對話中呼叫該工具即可開啟遠端儲存庫。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール名: `open_in_remote` — チャットでこのツールを呼び出してリモートリポジトリを開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "도구 이름: `open_in_remote` — 채팅에서 이 도구를 호출하여 원격 저장소를 엽니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre de la herramienta: `open_in_remote` — invoca esta herramienta en el chat para abrir un repositorio remoto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom de l'outil : `open_in_remote` — invoquez cet outil dans la discussion pour ouvrir un dépôt distant."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tool-Name: `open_in_remote` – rufe dieses Tool im Chat auf, um ein Remote-Repository zu öffnen."
           }
         }
       }
@@ -1153,6 +1814,36 @@
             "state": "translated",
             "value": "預設目標：Lumi 中的目前專案。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトのターゲット: Lumi 内の現在のプロジェクト。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 대상: Lumi의 현재 프로젝트."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Destino predeterminado: el proyecto actual en Lumi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cible par défaut : le projet actuel dans Lumi."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardziel: das aktuelle Projekt in Lumi."
+          }
         }
       }
     },
@@ -1186,6 +1877,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "可選參數：絕對路徑，用於開啟其他專案。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オプション引数: 別のプロジェクトを開くための絶対パス。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택 인수: 다른 프로젝트를 열기 위한 절대 경로."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argumento opcional: una ruta absoluta para abrir otro proyecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argument facultatif : un chemin absolu pour ouvrir un autre projet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionales Argument: ein absoluter Pfad, um ein anderes Projekt zu öffnen."
           }
         }
       }
@@ -1255,6 +1976,36 @@
             "state": "translated",
             "value": "讓 AI 開啟目前專案的遠端儲存庫。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI に現在のプロジェクトのリモートリポジトリを開くよう依頼します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI에게 현재 프로젝트의 원격 저장소를 열도록 요청합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pide a la IA que abra el repositorio remoto del proyecto actual."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à l'IA d'ouvrir le dépôt distant du projet actuel."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte die KI, das Remote-Repository des aktuellen Projekts zu öffnen."
+          }
         }
       }
     },
@@ -1288,6 +2039,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "可選地提供指定路徑，以開啟其他儲存庫。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "必要に応じて、別のリポジトリを開くための特定のパスを指定します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필요한 경우 다른 저장소를 열 특정 경로를 제공하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcionalmente, indica una ruta específica para abrir otro repositorio."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournissez éventuellement un chemin spécifique pour ouvrir un autre dépôt."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib optional einen bestimmten Pfad an, um ein anderes Repository zu öffnen."
           }
         }
       }
@@ -1323,6 +2104,36 @@
             "state": "translated",
             "value": "外掛讀取 origin 遠端網址，並把它轉換為網頁連結。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プラグインは origin リモートアドレスを読み取り、Web リンクに変換します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "플러그인은 origin 원격 주소를 읽고 웹 링크로 변환합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El plugin lee la dirección remota origin y la convierte en un enlace web."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le plug-in lit l'adresse distante origin et la convertit en lien web."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Plugin liest die origin-Remote-Adresse und wandelt sie in einen Weblink um."
+          }
         }
       }
     },
@@ -1356,6 +2167,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "儲存庫頁面會直接在預設瀏覽器中開啟。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リポジトリのページがデフォルトブラウザで直接開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장소 페이지가 기본 브라우저에서 바로 열립니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La página del repositorio se abre directamente en tu navegador predeterminado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La page du dépôt s'ouvre directement dans votre navigateur par défaut."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Repository-Seite öffnet sich direkt in deinem Standardbrowser."
           }
         }
       }
@@ -1425,6 +2266,36 @@
             "state": "translated",
             "value": "專案必須是 Git 儲存庫，且 origin 遠端網址指向網頁託管服務。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトは、Web ホストを指す origin リモートを持つ Git リポジトリである必要があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트는 웹 호스트를 가리키는 origin 원격이 있는 Git 저장소여야 합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El proyecto debe ser un repositorio Git con un remoto origin que apunte a un host web."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le projet doit être un dépôt Git avec un distant origin pointant vers un hôte web."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Projekt muss ein Git-Repository mit einem origin-Remote sein, das auf einen Web-Host verweist."
+          }
         }
       }
     },
@@ -1458,6 +2329,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "這是一個低風險操作 —— 它只讀取遠端網址並開啟瀏覽器。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "これは低リスクの操作です。リモートアドレスを読み取り、ブラウザを開くだけです。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이것은 낮은 위험의 작업입니다. 원격 주소를 읽고 브라우저를 열 뿐입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta es una acción de bajo riesgo: solo lee la dirección remota y abre el navegador."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il s'agit d'une action à faible risque : elle ne fait que lire l'adresse distante et ouvrir le navigateur."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dies ist eine Aktion mit geringem Risiko – sie liest nur die Remote-Adresse und öffnet den Browser."
           }
         }
       }

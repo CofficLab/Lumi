@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "搜索网络获取实时信息。使用该工具查找最新资讯、新闻或特定数据。注意：某些 AI 模型（如 Qwen）通常要求配合 web_fetch 或 web_extractor 一起使用。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リアルタイム情報を Web で検索します。このツールを使用して、インターネットから最新情報、ニュース、特定のデータを検索します。注: 一部の AI モデル（Qwen など）では、このツールを web_fetch や web_extractor と併用する必要があることがよくあります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "실시간 정보를 웹에서 검색합니다. 이 도구를 사용하여 인터넷에서 최신 정보, 뉴스 또는 특정 데이터를 찾습니다. 참고: 일부 AI 모델(예: Qwen)에서는 이 도구를 web_fetch 또는 web_extractor와 함께 사용해야 하는 경우가 많습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busca información en tiempo real en la web. Usa esta herramienta para encontrar información actual, noticias o datos específicos de internet. Nota: algunos modelos de IA (p. ej., Qwen) suelen requerir usar esta herramienta junto con web_fetch o web_extractor."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherchez des informations en temps réel sur le web. Utilisez cet outil pour trouver des informations actuelles, des actualités ou des données spécifiques sur Internet. Remarque : certains modèles d'IA (par ex. Qwen) exigent souvent l'utilisation de cet outil avec web_fetch ou web_extractor."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche im Web nach Echtzeitinformationen. Verwende dieses Tool, um aktuelle Informationen, Nachrichten oder bestimmte Daten aus dem Internet zu finden. Hinweis: Bei einigen KI-Modellen (z. B. Qwen) muss dieses Tool oft zusammen mit web_fetch oder web_extractor verwendet werden."
+          }
         }
       }
     },
@@ -65,6 +95,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "网页搜索"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebSearch"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebSearch"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebSearch"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebSearch"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebSearch"
           }
         }
       }

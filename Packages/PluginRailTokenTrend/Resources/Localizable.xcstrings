@@ -32,7 +32,12 @@
             "state" : "translated",
             "value" : "30天：%@"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "30日: %@" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "30일: %1$@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "30 d: %1$@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "30 j : %1$@" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "30 T.: %1$@" } }
       }
     },
     "No token usage yet" : {
@@ -66,7 +71,12 @@
             "state" : "translated",
             "value" : "暫無 token 用量"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "トークン使用量はまだありません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아직 토큰 사용량이 없습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aún no hay uso de tokens" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pas encore d'utilisation de jetons" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Noch keine Token-Nutzung" } }
       }
     },
     "Token Trend" : {
@@ -100,7 +110,12 @@
             "state" : "translated",
             "value" : "Token 趨勢"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "トークントレンド" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "토큰 추세" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tendencia de tokens" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tendance des jetons" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Token-Trend" } }
       }
     },
     "Token usage trend chart" : {
@@ -134,7 +149,12 @@
             "state" : "translated",
             "value" : "Token 用量趨勢圖"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "トークン使用量の推移グラフ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "토큰 사용량 추세 차트" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Gráfico de tendencia de uso de tokens" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Graphique de tendance d'utilisation des jetons" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Trenddiagramm der Token-Nutzung" } }
       }
     }
   },

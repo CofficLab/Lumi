@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : "{permission}權限已授予"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{permission} の権限が付与されました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{permission} 권한이 부여되었습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permiso de {permission} concedido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Autorisation {permission} accordée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "{permission}-Berechtigung erteilt" } }
       }
     },
     "{permission} permission is required" : {
@@ -69,7 +74,12 @@
             "state" : "translated",
             "value" : "需要{permission}權限"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{permission} の権限が必要です" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{permission} 권한이 필요합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se requiere el permiso de {permission}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'autorisation {permission} est requise" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "{permission}-Berechtigung ist erforderlich" } }
       }
     },
     "{progress} · Please pause mouse and keyboard use. Your input pauses Lumi. Press ⌘⇧Esc to stop." : {
@@ -103,7 +113,12 @@
             "state" : "translated",
             "value" : "{progress} · 請暫時不要使用滑鼠和鍵盤。你開始操作時，Lumi 會暫停。按 ⌘⇧Esc 停止。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{progress} · マウスとキーボードの使用を一時停止してください。入力すると Lumi は一時停止します。停止するには ⌘⇧Esc を押してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{progress} · 마우스와 키보드 사용을 잠시 멈춰 주세요. 입력하면 Lumi가 일시 중지됩니다. 중지하려면 ⌘⇧Esc를 누르세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "{progress} · Pausa el uso del ratón y el teclado. Tu entrada pausa Lumi. Pulsa ⌘⇧Esc para detener." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "{progress} · Veuillez suspendre l'utilisation de la souris et du clavier. Votre saisie met Lumi en pause. Appuyez sur ⌘⇧Esc pour arrêter." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "{progress} · Bitte pausiere Maus- und Tastaturnutzung. Deine Eingabe pausiert Lumi. Drücke ⌘⇧Esc zum Beenden." } }
       }
     },
     "A macOS input event could not be created." : {
@@ -137,7 +152,12 @@
             "state" : "translated",
             "value" : "無法建立 macOS 輸入事件。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "macOS の入力イベントを作成できませんでした。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "macOS 입력 이벤트를 생성할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo crear un evento de entrada de macOS." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de créer un événement d'entrée macOS." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ein macOS-Eingabeereignis konnte nicht erstellt werden." } }
       }
     },
     "Access to {app} is granted for this task only. Ask again in another conversation." : {
@@ -171,7 +191,12 @@
             "state" : "translated",
             "value" : "本次任務內允許存取 {app}。換一個對話時需要重新申請。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{app} へのアクセスはこのタスクに限り許可されています。別の会話では再度確認してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{app}에 대한 접근은 이 작업에만 허용됩니다. 다른 대화에서 다시 요청하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El acceso a {app} solo se concede para esta tarea. Vuelve a solicitarlo en otra conversación." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'accès à {app} n'est accordé que pour cette tâche. Redemandez-le dans une autre conversation." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Zugriff auf {app} wird nur für diese Aufgabe gewährt. Frage in einer anderen Unterhaltung erneut." } }
       }
     },
     "Accessibility" : {
@@ -205,7 +230,12 @@
             "state" : "translated",
             "value" : "輔助功能"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アクセシビリティ" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "손쉬운 사용" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Accesibilidad" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Accessibilité" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bedienungshilfen" } }
       }
     },
     "Accessibility permission is required. Open Lumi Settings > Computer Use." : {
@@ -239,7 +269,12 @@
             "state" : "translated",
             "value" : "需要輔助功能權限。請開啟 Lumi 設定 > Computer Use。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アクセシビリティ権限が必要です。Lumi 設定 > コンピュータ操作を開いてください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "손쉬운 사용 권한이 필요합니다. Lumi 설정 > 컴퓨터 조작을 여세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se requiere permiso de accesibilidad. Abre Ajustes de Lumi > Uso del ordenador." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'autorisation d'accessibilité est requise. Ouvrez Réglages de Lumi > Utilisation de l'ordinateur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bedienungshilfen-Berechtigung erforderlich. Öffne Lumi-Einstellungen > Computerbedienung." } }
       }
     },
     "Allow and Continue" : {
@@ -273,7 +308,12 @@
             "state" : "translated",
             "value" : "允許並繼續"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "許可して続行" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "허용하고 계속" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permitir y continuar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Autoriser et continuer" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erlauben und fortfahren" } }
       }
     },
     "Allow for This Task" : {
@@ -307,7 +347,12 @@
             "state" : "translated",
             "value" : "本任務內允許"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このタスクで許可" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 작업에 허용" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permitir para esta tarea" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Autoriser pour cette tâche" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Für diese Aufgabe erlauben" } }
       }
     },
     "Allow Lumi to operate your computer?" : {
@@ -341,7 +386,12 @@
             "state" : "translated",
             "value" : "允許 Lumi 操作電腦？"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi にコンピュータの操作を許可しますか？" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi가 컴퓨터를 조작하도록 허용하시겠습니까?" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Permitir que Lumi use tu ordenador?" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Autoriser Lumi à utiliser votre ordinateur ?" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi erlauben, deinen Computer zu bedienen?" } }
       }
     },
     "Allows Lumi to capture the selected application window." : {
@@ -375,7 +425,12 @@
             "state" : "translated",
             "value" : "允許 Lumi 擷取所選應用程式的視窗。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi が選択したアプリケーションウィンドウをキャプチャできるようにします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi가 선택한 응용 프로그램 창을 캡처할 수 있게 합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permite a Lumi capturar la ventana de la aplicación seleccionada." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Permet à Lumi de capturer la fenêtre de l'application sélectionnée." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erlaubt Lumi, das Fenster der ausgewählten Anwendung zu erfassen." } }
       }
     },
     "Allows Lumi to click, type, scroll, and navigate." : {
@@ -409,7 +464,12 @@
             "state" : "translated",
             "value" : "允許 Lumi 點擊、輸入、捲動與導覽。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi がクリック、入力、スクロール、ナビゲートできるようにします。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi가 클릭, 입력, 스크롤, 탐색할 수 있게 합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permite a Lumi hacer clic, escribir, desplazarse y navegar." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Permet à Lumi de cliquer, saisir, faire défiler et naviguer." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erlaubt Lumi, zu klicken, zu tippen, zu scrollen und zu navigieren." } }
       }
     },
     "Computer operation finished" : {
@@ -443,7 +503,12 @@
             "state" : "translated",
             "value" : "電腦操作已結束"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータ操作が完了しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터 조작 완료" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operación del ordenador finalizada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opération ordinateur terminée" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Computerbedienung abgeschlossen" } }
       }
     },
     "Computer operation paused" : {
@@ -477,7 +542,12 @@
             "state" : "translated",
             "value" : "電腦操作已暫停"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータ操作を一時停止しました" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터 조작 일시 중지됨" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operación del ordenador en pausa" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Opération ordinateur en pause" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Computerbedienung pausiert" } }
       }
     },
     "Computer Use" : {
@@ -511,7 +581,12 @@
             "state" : "translated",
             "value" : "Computer Use"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータ操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터 조작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Uso del ordenador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utilisation de l'ordinateur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Computerbedienung" } }
       }
     },
     "Computer Use requires a model that supports both vision and tools. Select a compatible model and try again." : {
@@ -545,7 +620,12 @@
             "state" : "translated",
             "value" : "Computer Use 需要使用同時支援視覺與工具的模型。請選擇相容的模型後重試。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータ操作には視覚とツールの両方をサポートするモデルが必要です。互換性のあるモデルを選択して再試行してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터 조작에는 시각과 도구를 모두 지원하는 모델이 필요합니다. 호환되는 모델을 선택하고 다시 시도하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El uso del ordenador requiere un modelo compatible con visión y herramientas. Selecciona un modelo compatible e inténtalo de nuevo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'utilisation de l'ordinateur nécessite un modèle prenant en charge la vision et les outils. Sélectionnez un modèle compatible et réessayez." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Computerbedienung erfordert ein Modell, das sowohl Vision als auch Tools unterstützt. Wähle ein kompatibles Modell und versuche es erneut." } }
       }
     },
     "Continue Operation" : {
@@ -579,7 +659,12 @@
             "state" : "translated",
             "value" : "繼續操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "操作を続行" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "조작 계속" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Continuar operación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Continuer l'opération" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bedienung fortsetzen" } }
       }
     },
     "Control of {app} requires the user's approval." : {
@@ -614,7 +699,12 @@
             "state" : "translated",
             "value" : "控制 {app} 需要使用者批准。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{app} の制御にはユーザーの承認が必要です。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{app} 제어에는 사용자의 승인이 필요합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El control de {app} requiere la aprobación del usuario." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le contrôle de {app} nécessite l'approbation de l'utilisateur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Steuerung von {app} erfordert die Zustimmung des Benutzers." } }
       }
     },
     "Deny" : {
@@ -682,7 +772,12 @@
             "state" : "translated",
             "value" : "建立電腦控制授權請求失敗。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータ操作の承認リクエストを作成できませんでした。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터 조작 승인 요청을 생성하지 못했습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo crear la solicitud de autorización de uso del ordenador." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de créer la demande d'autorisation d'utilisation de l'ordinateur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Autorisierungsanfrage für die Computerbedienung konnte nicht erstellt werden." } }
       }
     },
     "Grant Access" : {
@@ -716,7 +811,12 @@
             "state" : "translated",
             "value" : "授予權限"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アクセスを許可" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "접근 허용" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Conceder acceso" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Accorder l'accès" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zugriff gewähren" } }
       }
     },
     "Grant system permissions so Lumi can see and operate application windows." : {
@@ -750,7 +850,12 @@
             "state" : "translated",
             "value" : "授予系統權限，讓 Lumi 能夠檢視並操作應用程式視窗。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi がアプリケーションウィンドウを表示・操作できるようにシステム権限を付与します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi가 응용 프로그램 창을 보고 조작할 수 있도록 시스템 권한을 부여합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Concede permisos del sistema para que Lumi pueda ver y operar ventanas de aplicaciones." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Accordez les autorisations système pour que Lumi puisse voir et utiliser les fenêtres des applications." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Erteile Systemberechtigungen, damit Lumi Anwendungsfenster sehen und bedienen kann." } }
       }
     },
     "Invalid Computer Use arguments: {message}" : {
@@ -784,7 +889,12 @@
             "state" : "translated",
             "value" : "Computer Use 參數無效：{message}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータ操作の引数が無効です: {message}" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터 조작 인수가 잘못되었습니다: {message}" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Argumentos de uso del ordenador no válidos: {message}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arguments d'utilisation de l'ordinateur non valides : {message}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ungültige Argumente für die Computerbedienung: {message}" } }
       }
     },
     "Lumi asks you to pause while it operates. Your input pauses the operation." : {
@@ -819,7 +929,12 @@
             "state" : "translated",
             "value" : "Lumi 操作時會提示你暫時等待。你開始使用滑鼠或鍵盤時，操作會暫停。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi は操作中に一時停止を求めます。入力すると操作は一時停止します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi는 조작하는 동안 잠시 멈출 것을 요청합니다. 입력하면 조작이 일시 중지됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lumi te pide que pauses mientras opera. Tu entrada pausa la operación." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lumi vous demande de faire une pause pendant qu'il opère. Votre saisie met l'opération en pause." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi bittet dich, während der Bedienung zu pausieren. Deine Eingabe pausiert die Bedienung." } }
       }
     },
     "Lumi is controlling {app}" : {
@@ -853,7 +968,12 @@
             "state" : "translated",
             "value" : "Lumi 正在接管 {app}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi が {app} を操作しています" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi가 {app}을(를) 제어하고 있습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lumi está controlando {app}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lumi contrôle {app}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi steuert {app}" } }
       }
     },
     "Lumi is operating {app}" : {
@@ -887,7 +1007,12 @@
             "state" : "translated",
             "value" : "Lumi 正在操作 {app}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi が {app} を操作中です" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi가 {app}을(를) 조작하고 있습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lumi está operando {app}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lumi utilise {app}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi bedient {app}" } }
       }
     },
     "Lumi wants to use {app}" : {
@@ -922,7 +1047,12 @@
             "state" : "translated",
             "value" : "Lumi 想要使用 {app}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi が {app} を使用しようとしています" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi가 {app}을(를) 사용하려고 합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Lumi quiere usar {app}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lumi souhaite utiliser {app}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi möchte {app} verwenden" } }
       }
     },
     "No matching on-screen application window was found." : {
@@ -956,7 +1086,12 @@
             "state" : "translated",
             "value" : "未找到相符的螢幕應用程式視窗。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "一致する画面上のアプリケーションウィンドウが見つかりませんでした。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면에서 일치하는 응용 프로그램 창을 찾을 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontró ninguna ventana de aplicación coincidente en pantalla." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucune fenêtre d'application correspondante n'a été trouvée à l'écran." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kein passendes Anwendungsfenster auf dem Bildschirm gefunden." } }
       }
     },
     "Not Now" : {
@@ -1024,7 +1159,12 @@
             "state" : "translated",
             "value" : "開啟 Lumi 設定"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Lumi 設定を開く" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Lumi 설정 열기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir Ajustes de Lumi" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Ouvrir les Réglages de Lumi" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Lumi-Einstellungen öffnen" } }
       }
     },
     "Open System Settings" : {
@@ -1092,7 +1232,12 @@
             "state" : "translated",
             "value" : "操作應用程式控制項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリケーション制御を操作" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "응용 프로그램 제어 조작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Operar control de aplicaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Utiliser le contrôle d'application" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Anwendungssteuerung bedienen" } }
       }
     },
     "Permission granted. You can retry this operation." : {
@@ -1126,7 +1271,12 @@
             "state" : "translated",
             "value" : "權限已授予，可以重試此操作。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "権限が付与されました。この操作を再試行できます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "권한이 부여되었습니다. 이 작업을 다시 시도할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permiso concedido. Puedes reintentar esta operación." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Autorisation accordée. Vous pouvez réessayer cette opération." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Berechtigung erteilt. Du kannst diesen Vorgang erneut versuchen." } }
       }
     },
     "Preparing to operate {app}" : {
@@ -1160,7 +1310,12 @@
             "state" : "translated",
             "value" : "即將操作 {app}"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{app} の操作を準備中" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{app} 조작 준비 중" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Preparando para operar {app}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Préparation de l'utilisation de {app}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "{app} wird zur Bedienung vorbereitet" } }
       }
     },
     "Read Application Controls" : {
@@ -1194,7 +1349,12 @@
             "state" : "translated",
             "value" : "讀取應用程式控制項"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "アプリケーション制御を読み取り" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "응용 프로그램 제어 읽기" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Leer controles de aplicaciones" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lire les contrôles d'application" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Anwendungssteuerung lesen" } }
       }
     },
     "Screen Recording" : {
@@ -1228,7 +1388,12 @@
             "state" : "translated",
             "value" : "螢幕錄製"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面収録" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면 기록" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Grabación de pantalla" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrement de l'écran" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirmaufnahme" } }
       }
     },
     "Screen Recording permission is required. Open Lumi Settings > Computer Use." : {
@@ -1262,7 +1427,12 @@
             "state" : "translated",
             "value" : "需要螢幕錄製權限。請開啟 Lumi 設定 > Computer Use。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "画面収録権限が必要です。Lumi 設定 > コンピュータ操作を開いてください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "화면 기록 권한이 필요합니다. Lumi 설정 > 컴퓨터 조작을 여세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se requiere permiso de grabación de pantalla. Abre Ajustes de Lumi > Uso del ordenador." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'autorisation d'enregistrement de l'écran est requise. Ouvrez Réglages de Lumi > Utilisation de l'ordinateur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bildschirmaufnahme-Berechtigung erforderlich. Öffne Lumi-Einstellungen > Computerbedienung." } }
       }
     },
     "Starting in {seconds} seconds" : {
@@ -1296,7 +1466,12 @@
             "state" : "translated",
             "value" : "{seconds} 秒後開始"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "{seconds} 秒後に開始" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{seconds}초 후 시작" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Comienza en {seconds} segundos" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Démarrage dans {seconds} secondes" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Startet in {seconds} Sekunden" } }
       }
     },
     "Step {current} of {total}" : {
@@ -1330,7 +1505,12 @@
             "state" : "translated",
             "value" : "正在執行第 {current}/{total} 步"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ステップ {current} / {total}" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "{total}단계 중 {current}단계" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Paso {current} de {total}" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Étape {current} sur {total}" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Schritt {current} von {total}" } }
       }
     },
     "Stop Operation" : {
@@ -1364,7 +1544,12 @@
             "state" : "translated",
             "value" : "停止操作"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "操作を停止" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "조작 중지" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detener operación" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arrêter l'opération" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bedienung stoppen" } }
       }
     },
     "Submitted: waiting to continue…" : {
@@ -1398,7 +1583,12 @@
             "state" : "translated",
             "value" : "已提交：等待繼續執行…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "送信済み: 続行待ち…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "제출됨: 계속 대기 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Enviado: esperando para continuar…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Envoyé : en attente de continuation…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gesendet: warte auf Fortsetzung…" } }
       }
     },
     "System Permissions" : {
@@ -1432,7 +1622,12 @@
             "state" : "translated",
             "value" : "系統權限"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム権限" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "시스템 권한" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Permisos del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Autorisations système" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systemberechtigungen" } }
       }
     },
     "The observation does not exist. Call computer_observe again." : {
@@ -1466,7 +1661,12 @@
             "state" : "translated",
             "value" : "該觀察結果不存在。請再次呼叫 computer_observe。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "観察が存在しません。computer_observe を再度呼び出してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "관찰이 존재하지 않습니다. computer_observe를 다시 호출하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La observación no existe. Vuelve a llamar a computer_observe." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'observation n'existe pas. Appelez à nouveau computer_observe." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Beobachtung existiert nicht. Rufe computer_observe erneut auf." } }
       }
     },
     "The target window changed since the screenshot was captured. Call computer_observe again." : {
@@ -1500,7 +1700,12 @@
             "state" : "translated",
             "value" : "截圖擷取後目標視窗已變更。請再次呼叫 computer_observe。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "スクリーンショット撮影後にターゲットウィンドウが変更されました。computer_observe を再度呼び出してください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "스크린샷을 캡처한 후 대상 창이 변경되었습니다. computer_observe를 다시 호출하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La ventana de destino cambió desde que se capturó la captura de pantalla. Vuelve a llamar a computer_observe." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La fenêtre cible a changé depuis la capture d'écran. Appelez à nouveau computer_observe." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Zielfenster hat sich seit der Aufnahme des Screenshots geändert. Rufe computer_observe erneut auf." } }
       }
     },
     "The target window could not be captured." : {
@@ -1534,7 +1739,12 @@
             "state" : "translated",
             "value" : "無法擷取目標視窗。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ターゲットウィンドウをキャプチャできませんでした。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "대상 창을 캡처할 수 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se pudo capturar la ventana de destino." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La fenêtre cible n'a pas pu être capturée." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Das Zielfenster konnte nicht erfasst werden." } }
       }
     },
     "The user denied Computer Use access to {app}. Do not retry this application in this task." : {
@@ -1569,7 +1779,12 @@
             "state" : "translated",
             "value" : "使用者拒絕了 Lumi 對 {app} 的電腦控制權限。本次任務中不要再嘗試該應用程式。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ユーザーが {app} へのコンピュータ操作アクセスを拒否しました。このタスクではこのアプリケーションを再試行しないでください。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "사용자가 {app}에 대한 컴퓨터 조작 접근을 거부했습니다. 이 작업에서 이 응용 프로그램을 다시 시도하지 마세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El usuario denegó el acceso de uso del ordenador a {app}. No reintentes esta aplicación en esta tarea." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'utilisateur a refusé l'accès d'utilisation de l'ordinateur à {app}. Ne réessayez pas cette application dans cette tâche." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Benutzer hat den Zugriff der Computerbedienung auf {app} verweigert. Versuche diese Anwendung in dieser Aufgabe nicht erneut." } }
       }
     },
     "This step uses your mouse and keyboard. Permission is remembered for this app. You can stop at any time." : {
@@ -1603,7 +1818,12 @@
             "state" : "translated",
             "value" : "此步驟需要使用目前電腦的滑鼠和鍵盤。允許後會記住此應用程式；你可以隨時停止。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "このステップではマウスとキーボードを使用します。権限はこのアプリに対して記憶されます。いつでも停止できます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "이 단계에서는 마우스와 키보드를 사용합니다. 권한은 이 앱에 대해 기억됩니다. 언제든지 중지할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Este paso usa tu ratón y teclado. El permiso se recuerda para esta app. Puedes detenerte en cualquier momento." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Cette étape utilise votre souris et votre clavier. L'autorisation est mémorisée pour cette app. Vous pouvez arrêter à tout moment." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Dieser Schritt verwendet Maus und Tastatur. Die Berechtigung wird für diese App gespeichert. Du kannst jederzeit stoppen." } }
       }
     },
     "Typing into a secure text field is blocked." : {
@@ -1637,7 +1857,12 @@
             "state" : "translated",
             "value" : "已阻擋在安全的文字輸入框中鍵入。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "セキュアテキストフィールドへの入力はブロックされています。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "보안 텍스트 필드에 입력하는 것은 차단됩니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Se bloquea la escritura en un campo de texto seguro." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "La saisie dans un champ de texte sécurisé est bloquée." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Die Eingabe in ein sicheres Textfeld ist blockiert." } }
       }
     },
     "Unknown application." : {
@@ -1671,7 +1896,12 @@
             "state" : "translated",
             "value" : "無法辨識的應用程式。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "不明なアプリケーションです。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "알 수 없는 응용 프로그램입니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aplicación desconocida." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Application inconnue." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Unbekannte Anwendung." } }
       }
     },
     "You can use your computer." : {
@@ -1705,7 +1935,12 @@
             "state" : "translated",
             "value" : "你可以繼續使用電腦。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータを使用できます。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터를 사용할 수 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Puedes usar tu ordenador." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vous pouvez utiliser votre ordinateur." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Du kannst deinen Computer verwenden." } }
       }
     },
     "You can use your computer. Continuing checks the screen again without replaying earlier clicks." : {
@@ -1739,7 +1974,12 @@
             "state" : "translated",
             "value" : "你可以繼續使用電腦。選擇繼續後，Lumi 會重新檢查介面，不會重播之前的點擊。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コンピュータを使用できます。続行すると、以前のクリックを再生せずに画面を再確認します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "컴퓨터를 사용할 수 있습니다. 계속하면 이전 클릭을 재생하지 않고 화면을 다시 확인합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Puedes usar tu ordenador. Continuar vuelve a comprobar la pantalla sin repetir los clics anteriores." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Vous pouvez utiliser votre ordinateur. Continuer vérifie à nouveau l'écran sans rejouer les clics précédents." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Du kannst deinen Computer verwenden. Fortfahren prüft den Bildschirm erneut, ohne frühere Klicks zu wiederholen." } }
       }
     }
   },

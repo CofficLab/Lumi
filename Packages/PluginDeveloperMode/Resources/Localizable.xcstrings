@@ -33,7 +33,12 @@
             "state" : "translated",
             "value" : "開發者模式"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開発者モード" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개발자 모드" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Modo de desarrollador" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mode développeur" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entwicklermodus" } }
       }
     },
     "DEV" : {
@@ -44,7 +49,12 @@
             "state" : "translated",
             "value" : "DEV"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "DEV" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "DEV" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "DEV" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "DEV" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "DEV" } }
       }
     },
     "Developer mode is enabled" : {
@@ -79,7 +89,12 @@
             "state" : "translated",
             "value" : "開發者模式已開啟"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開発者モードが有効です" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개발자 모드가 활성화되었습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El modo de desarrollador está activado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le mode développeur est activé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Entwicklermodus ist aktiviert" } }
       }
     },
     "Developer mode is disabled" : {
@@ -114,7 +129,12 @@
             "state" : "translated",
             "value" : "開發者模式已關閉"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "開発者モードが無効です" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "개발자 모드가 비활성화되었습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El modo de desarrollador está desactivado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le mode développeur est désactivé" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Entwicklermodus ist deaktiviert" } }
       }
     }
   },

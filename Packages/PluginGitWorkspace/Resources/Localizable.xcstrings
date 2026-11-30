@@ -103,7 +103,12 @@
             "state" : "translated",
             "value" : "選擇一個專案以檢視其 Git 歷史和工作區。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトを選択して Git 履歴と作業ツリーを表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트를 선택하여 Git 기록과 작업 트리를 확인하세요." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elige un proyecto para ver su historial de Git y árbol de trabajo." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez un projet pour afficher son historique Git et son arbre de travail." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle ein Projekt, um seinen Git-Verlauf und Arbeitsbaum anzuzeigen." } }
       }
     },
     "Detached HEAD" : {
@@ -137,7 +142,12 @@
             "state" : "translated",
             "value" : "分離 HEAD"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "デタッチされた HEAD" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "분리된 HEAD" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "HEAD separado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "HEAD détaché" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Losgelöster HEAD" } }
       }
     },
     "Git Workspace" : {
@@ -171,7 +181,12 @@
             "state" : "translated",
             "value" : "Git 工作區"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Git ワークスペース" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Git 작업 공간" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Espacio de trabajo de Git" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Espace de travail Git" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Git-Arbeitsbereich" } }
       }
     },
     "Loading Git status…" : {
@@ -205,7 +220,12 @@
             "state" : "translated",
             "value" : "正在載入 Git 狀態…"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Git ステータスを読み込み中…" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Git 상태 로드 중…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cargando estado de Git…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Chargement de l'état Git…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Git-Status wird geladen…" } }
       }
     },
     "No commits yet." : {
@@ -239,7 +259,12 @@
             "state" : "translated",
             "value" : "暫無提交。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "コミットはまだありません。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "아직 커밋이 없습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aún no hay confirmaciones." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pas encore de commits." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Noch keine Commits." } }
       }
     },
     "No project selected" : {
@@ -273,7 +298,12 @@
             "state" : "translated",
             "value" : "未選擇專案"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "プロジェクトが選択されていません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "프로젝트가 선택되지 않음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ningún proyecto seleccionado" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aucun projet sélectionné" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kein Projekt ausgewählt" } }
       }
     },
     "None" : {
@@ -341,7 +371,12 @@
             "state" : "translated",
             "value" : "最近提交"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "最近のコミット" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "최근 커밋" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Confirmaciones recientes" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Commits récents" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Aktuelle Commits" } }
       }
     },
     "Refresh" : {
@@ -545,7 +580,12 @@
             "state" : "translated",
             "value" : "無法載入 Git"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Git を読み込めません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Git을 불러올 수 없음" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "No se puede cargar Git" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Impossible de charger Git" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Git kann nicht geladen werden" } }
       }
     },
     "View the current project's commit history and working tree status." : {
@@ -579,7 +619,12 @@
             "state" : "translated",
             "value" : "檢視當前專案的提交歷史和工作區狀態。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "現在のプロジェクトのコミット履歴と作業ツリーの状態を表示します。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "현재 프로젝트의 커밋 기록과 작업 트리 상태를 확인합니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Consulta el historial de confirmaciones y el estado del árbol de trabajo del proyecto actual." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Consultez l'historique des commits et l'état de l'arbre de travail du projet actuel." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeige den Commit-Verlauf und den Arbeitsbaum-Status des aktuellen Projekts an." } }
       }
     },
     "Working Tree" : {
@@ -613,7 +658,12 @@
             "state" : "translated",
             "value" : "工作區"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "作業ツリー" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 트리" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Árbol de trabajo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Arbre de travail" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Arbeitsbaum" } }
       }
     },
     "Working tree is clean" : {
@@ -647,7 +697,12 @@
             "state" : "translated",
             "value" : "工作區是乾淨的"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "作業ツリーはクリーンです" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "작업 트리가 깨끗합니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El árbol de trabajo está limpio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "L'arbre de travail est propre" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Der Arbeitsbaum ist sauber" } }
       }
     }
   },

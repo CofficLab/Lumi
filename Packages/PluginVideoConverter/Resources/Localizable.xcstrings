@@ -66,6 +66,36 @@
             "state": "translated",
             "value": "AVI / MKV"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AVI / MKV"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AVI / MKV"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AVI / MKV"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AVI / MKV"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AVI / MKV"
+          }
         }
       }
     },
@@ -168,6 +198,36 @@
             "state": "translated",
             "value": "在轉換日誌中查看結果。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果は変換ログで確認してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "결과는 변환 로그를 확인하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulta el registro de conversión para ver el resultado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consultez le journal de conversion pour le résultat."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfe das Konvertierungsprotokoll für das Ergebnis."
+          }
         }
       }
     },
@@ -201,6 +261,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "選擇輸出格式。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力形式を選択します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출력 형식을 선택하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige el formato de salida."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez le format de sortie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle das Ausgabeformat."
           }
         }
       }
@@ -270,6 +360,36 @@
             "state": "translated",
             "value": "點擊「轉換」並等待進度完成,也可點擊「取消」中止。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変換をクリックして進行状況が完了するのを待つか、キャンセルをクリックして中止します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변환을 클릭하고 진행률이 끝날 때까지 기다리거나 취소를 클릭하여 중단하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en Convertir y espera a que termine el progreso, o haz clic en Cancelar para abortar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur Convertir et attendez la fin de la progression, ou cliquez sur Annuler pour abandonner."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf Konvertieren und warte, bis der Fortschritt abgeschlossen ist, oder klicke auf Abbrechen, um abzubrechen."
+          }
         }
       }
     },
@@ -303,6 +423,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "轉換已取消。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変換はキャンセルされました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변환이 취소되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversión cancelada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversion annulée."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konvertierung abgebrochen."
           }
         }
       }
@@ -338,6 +488,36 @@
             "state": "translated",
             "value": "轉換完成！"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変換が完了しました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변환이 완료되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Conversión completada!"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversion terminée !"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konvertierung abgeschlossen!"
+          }
         }
       }
     },
@@ -371,6 +551,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "轉換耗時取決於影片的長度與大小。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変換時間は動画の長さとサイズによって異なります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변환 시간은 동영상의 길이와 크기에 따라 달라집니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El tiempo de conversión depende de la duración y el tamaño del vídeo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La durée de conversion dépend de la longueur et de la taille de la vidéo."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Konvertierungszeit hängt von Länge und Größe des Videos ab."
           }
         }
       }
@@ -406,6 +616,36 @@
             "state": "translated",
             "value": "轉換"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変換"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변환"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convertir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convertir"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konvertieren"
+          }
         }
       }
     },
@@ -439,6 +679,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在轉換 %1$@ → %2$@..."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ → %@ に変換中..."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ → %2$@ 변환 중..."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convirtiendo %1$@ → %2$@..."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversion de %1$@ → %2$@..."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konvertiere %1$@ → %2$@..."
           }
         }
       }
@@ -474,6 +744,36 @@
             "state": "translated",
             "value": "將影片檔案拖放到此處"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここに動画ファイルをドラッグ＆ドロップ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "여기에 동영상 파일을 드래그 앤 드롭"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrastra y suelta un archivo de vídeo aquí"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glissez-déposez un fichier vidéo ici"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videodatei hierher ziehen und ablegen"
+          }
         }
       }
     },
@@ -507,6 +807,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "將影片檔案拖入拖放區,或點擊瀏覽並選擇檔案。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動画ファイルをドロップゾーンにドラッグするか、クリックして参照し、選択します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동영상 파일을 드롭 영역으로 드래그하거나 클릭하여 찾아 선택하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrastra un archivo de vídeo a la zona de colocación o haz clic para examinar y seleccionar uno."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faites glisser un fichier vidéo dans la zone de dépôt, ou cliquez pour parcourir et en sélectionner un."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziehe eine Videodatei in die Ablagezone oder klicke, um eine auszuwählen."
           }
         }
       }
@@ -542,6 +872,36 @@
             "state": "translated",
             "value": "拖放區"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ドロップゾーン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "드롭 영역"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona de colocación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone de dépôt"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ablagezone"
+          }
         }
       }
     },
@@ -575,6 +935,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "拖放區:將影片檔案拖入其中,或點擊瀏覽檔案;選取檔案後會顯示檔名、大小以及「清除」按鈕。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ドロップゾーン: 動画ファイルをドラッグするかクリックして参照します。選択したファイルは名前、サイズ、クリアボタンを表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "드롭 영역: 동영상 파일을 드래그하거나 클릭하여 찾습니다. 선택한 파일은 이름, 크기, 지우기 버튼을 표시합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona de colocación: arrastra un archivo de vídeo o haz clic para examinar; el archivo seleccionado muestra su nombre, tamaño y un botón Limpiar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone de dépôt : faites glisser un fichier vidéo ou cliquez pour parcourir ; le fichier sélectionné affiche son nom, sa taille et un bouton Effacer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ablagezone: Ziehe eine Videodatei darauf oder klicke zum Durchsuchen; die ausgewählte Datei zeigt Name, Größe und eine Schaltfläche „Leeren“."
           }
         }
       }
@@ -610,6 +1000,36 @@
             "state": "translated",
             "value": "轉換過程中會顯示帶百分比的進度條以及「取消」按鈕。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変換中は、パーセント付きの進行状況バーとキャンセルボタンが表示されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변환하는 동안 백분율이 포함된 진행률 표시줄과 취소 버튼이 표시됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durante la conversión, se muestra una barra de progreso con el porcentaje y un botón Cancelar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant la conversion, une barre de progression avec le pourcentage et un bouton Annuler s'affichent."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Während der Konvertierung werden eine Fortschrittsleiste mit Prozentangabe und eine Abbrechen-Schaltfläche angezeigt."
+          }
         }
       }
     },
@@ -643,6 +1063,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "錯誤：%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エラー: %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오류: %1$@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error: %1$@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreur : %1$@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler: %1$@"
           }
         }
       }
@@ -678,6 +1128,36 @@
             "state": "translated",
             "value": "FFmpeg 退出，錯誤代碼 %lld。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg がエラーコード %lld で終了しました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg가 오류 코드 %1$lld(으)로 종료되었습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg terminó con el código de error %1$lld."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg s'est arrêté avec le code d'erreur %1$lld."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg wurde mit Fehlercode %1$lld beendet."
+          }
         }
       }
     },
@@ -711,6 +1191,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "找不到 FFmpeg。請透過 `brew install ffmpeg` 安裝。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg が見つかりません。`brew install ffmpeg` でインストールしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg를 찾을 수 없습니다. `brew install ffmpeg`로 설치하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró FFmpeg. Instálalo con `brew install ffmpeg`."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg introuvable. Veuillez l'installer via `brew install ffmpeg`."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FFmpeg nicht gefunden. Bitte via `brew install ffmpeg` installieren."
           }
         }
       }
@@ -814,6 +1324,36 @@
             "state": "translated",
             "value": "格式選擇與轉換按鈕"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "形式選択と変換ボタン"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "형식 선택기 및 변환 버튼"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selector de formato y botón Convertir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélecteur de format et bouton Convertir"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format-Auswahl und Konvertieren-Schaltfläche"
+          }
         }
       }
     },
@@ -844,6 +1384,36 @@
           }
         },
         "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "GIF"
@@ -881,6 +1451,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "GIF 格式僅適合短片段。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF 出力は短いクリップに最適です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF 출력은 짧은 클립에 가장 적합합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La salida GIF es ideal para clips cortos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La sortie GIF convient mieux aux clips courts."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GIF-Ausgabe eignet sich am besten für kurze Clips."
           }
         }
       }
@@ -950,6 +1550,36 @@
             "state": "translated",
             "value": "日誌"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "로그"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protokoll"
+          }
         }
       }
     },
@@ -980,6 +1610,36 @@
           }
         },
         "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP4 / MOV"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP4 / MOV"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP4 / MOV"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP4 / MOV"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MP4 / MOV"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "MP4 / MOV"
@@ -1052,6 +1712,36 @@
             "state": "translated",
             "value": "在側邊欄中開啟「影片轉換器」標籤頁。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイドバーの動画変換タブを開きます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사이드바에서 동영상 변환 탭을 여세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la pestaña Convertidor de vídeo en la barra lateral."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez l'onglet Convertisseur vidéo dans la barre latérale."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne den Tab „Videokonverter“ in der Seitenleiste."
+          }
         }
       }
     },
@@ -1086,6 +1776,36 @@
             "state": "translated",
             "value": "或點擊瀏覽"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "またはクリックして参照"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "또는 클릭하여 찾아보기"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "o haz clic para explorar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ou cliquez pour parcourir"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "oder klicken zum Durchsuchen"
+          }
         }
       }
     },
@@ -1119,6 +1839,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "輸出格式"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力形式"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "출력 형식"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formato de salida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format de sortie"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgabeformat"
           }
         }
       }
@@ -1188,6 +1938,36 @@
             "state": "translated",
             "value": "設定卡片:包含「輸出格式」選擇(MP4、MOV、MKV、AVI、WebM、GIF)與「轉換」按鈕。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定カード: 出力形式の選択（MP4、MOV、MKV、AVI、WebM、GIF）と変換ボタン。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 카드: 출력 형식 선택기(MP4, MOV, MKV, AVI, WebM, GIF)와 변환 버튼."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjeta de ajustes: el selector de formato de salida (MP4, MOV, MKV, AVI, WebM, GIF) y el botón Convertir."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte de réglages : le sélecteur de format de sortie (MP4, MOV, MKV, AVI, WebM, GIF) et le bouton Convertir."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungskarte: die Ausgabeformat-Auswahl (MP4, MOV, MKV, AVI, WebM, GIF) und die Konvertieren-Schaltfläche."
+          }
         }
       }
     },
@@ -1222,6 +2002,36 @@
             "state": "translated",
             "value": "下方的轉換日誌會記錄每次操作。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下の変換ログに各操作が記録されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아래 변환 로그에 각 작업이 기록됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El registro de conversión de abajo registra cada operación."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le journal de conversion ci-dessous enregistre chaque opération."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Konvertierungsprotokoll unten zeichnet jeden Vorgang auf."
+          }
         }
       }
     },
@@ -1255,6 +2065,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "本手冊介紹「影片轉換器」的介面與基本操作:選擇影片檔案、選擇輸出格式並執行轉換。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このマニュアルでは、動画変換のインターフェイスと基本操作（動画ファイルの選択、出力形式の選択、変換）について説明します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 매뉴얼은 동영상 변환의 인터페이스와 기본 작업(동영상 파일 선택, 출력 형식 선택, 변환)을 다룹니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este manual cubre la interfaz y las operaciones básicas del Convertidor de vídeo: seleccionar archivos de vídeo, elegir un formato de salida y convertirlos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce manuel couvre l'interface et les opérations de base du Convertisseur vidéo : sélectionner des fichiers vidéo, choisir un format de sortie et les convertir."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge des Videokonverters: Videodateien auswählen, ein Ausgabeformat wählen und sie konvertieren."
           }
         }
       }
@@ -1323,6 +2163,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "影片轉換器"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動画変換"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동영상 변환"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convertidor de vídeo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convertisseur vidéo"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videokonverter"
           }
         }
       }

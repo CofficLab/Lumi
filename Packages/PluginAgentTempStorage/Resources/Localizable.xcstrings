@@ -32,6 +32,36 @@
             "state": "translated",
             "value": "Agent Temp Storage"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェント一時ストレージ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 임시 저장소"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almacenamiento temporal del agente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stockage temporaire de l'agent"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temporärer Agentenspeicher"
+          }
         }
       }
     },
@@ -65,6 +95,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "List files in the agent temp storage directory with paths and modification times."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェント一時ストレージディレクトリ内のファイルをパスと更新日時付きで一覧表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 임시 저장소 디렉터리의 파일을 경로 및 수정 시간과 함께 나열합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista los archivos del directorio de almacenamiento temporal del agente con rutas y fechas de modificación."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste les fichiers du répertoire de stockage temporaire de l'agent avec chemins et dates de modification."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listet die Dateien im temporären Agentenspeicher mit Pfaden und Änderungszeiten auf."
           }
         }
       }
@@ -100,6 +160,36 @@
             "state": "translated",
             "value": "Read UTF-8 text from a file in the agent temp storage directory."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェント一時ストレージディレクトリ内のファイルから UTF-8 テキストを読み取ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 임시 저장소 디렉터리의 파일에서 UTF-8 텍스트를 읽습니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee texto UTF-8 de un archivo del directorio de almacenamiento temporal del agente."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lit du texte UTF-8 depuis un fichier du répertoire de stockage temporaire de l'agent."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liest UTF-8-Text aus einer Datei im temporären Agentenspeicher."
+          }
         }
       }
     },
@@ -133,6 +223,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェント一時ストレージディレクトリに UTF-8 テキストを書き込みます。ファイルは保存期間（デフォルト 7 日）後に自動削除されます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 임시 저장소 디렉터리에 UTF-8 텍스트를 작성합니다. 파일은 보존 기간(기본 7일)이 지나면 자동 삭제됩니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe texto UTF-8 en el directorio de almacenamiento temporal del agente. Los archivos se eliminan automáticamente tras el periodo de retención (7 días por defecto)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrit du texte UTF-8 dans le répertoire de stockage temporaire de l'agent. Les fichiers sont supprimés automatiquement après la période de rétention (7 jours par défaut)."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreibt UTF-8-Text in den temporären Agentenspeicher. Dateien werden nach der Aufbewahrungsfrist (standardmäßig 7 Tage) automatisch gelöscht."
           }
         }
       }

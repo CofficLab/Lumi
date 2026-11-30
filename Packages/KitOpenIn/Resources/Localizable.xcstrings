@@ -66,6 +66,36 @@
             "state": "translated",
             "value": "Agent 工具"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 도구"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramienta del agente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outil d'agent"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agenten-Tool"
+          }
         }
       }
     },
@@ -100,6 +130,36 @@
             "state": "translated",
             "value": "Agent 工具"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントツール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 도구"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herramienta del agente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outil d'agent"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agenten-Tool"
+          }
         }
       }
     },
@@ -133,6 +193,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "權限風險"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "権限リスク"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "권한 위험"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riesgo de permiso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risque d'autorisation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berechtigungsrisiko"
           }
         }
       }
@@ -201,6 +291,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "將當前項目或指定絕對路徑發送到外部應用，同時在 Lumi 中保留項目。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のプロジェクトまたは特定の絶対パスを外部アプリケーションに送りながら、プロジェクトを Lumi 内に保持します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 프로젝트 또는 특정 절대 경로를 외부 애플리케이션으로 보내면서 프로젝트를 Lumi에 유지합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantén el proyecto en Lumi mientras envías el proyecto actual o una ruta absoluta específica a la aplicación externa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gardez le projet dans Lumi tout en envoyant le projet actuel ou un chemin absolu spécifique à l'application externe."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behalte das Projekt in Lumi, während du das aktuelle Projekt oder einen bestimmten absoluten Pfad an die externe Anwendung sendest."
           }
         }
       }
@@ -304,6 +424,36 @@
             "state": "translated",
             "value": "未提供路徑時，默認使用當前打開的項目。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パスが指定されていない場合、開いているプロジェクトをデフォルトのターゲットとして使用します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "경로가 지정되지 않은 경우 열린 프로젝트를 기본 대상으로 사용합니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa el proyecto abierto como destino predeterminado cuando no se proporciona una ruta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilise le projet ouvert comme cible par défaut lorsqu'aucun chemin n'est fourni."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendet das geöffnete Projekt als Standardziel, wenn kein Pfad angegeben wird."
+          }
         }
       }
     },
@@ -337,6 +487,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "指定路徑"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明示的なパス"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "명시적 경로"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rutas explícitas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chemins explicites"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explizite Pfade"
           }
         }
       }
@@ -372,6 +552,36 @@
             "state": "translated",
             "value": "需要打開其他項目或文件夾時，可接受絕對路徑。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "別のプロジェクトやフォルダを開く必要がある場合は、絶対パスを受け付けます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다른 프로젝트나 폴더를 열어야 할 때 절대 경로를 받아들입니다."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acepta una ruta absoluta cuando necesitas abrir otro proyecto o carpeta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accepte un chemin absolu lorsque vous devez ouvrir un autre projet ou dossier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Akzeptiert einen absoluten Pfad, wenn du ein anderes Projekt oder einen anderen Ordner öffnen möchtest."
+          }
         }
       }
     },
@@ -405,6 +615,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "低風險操作"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低リスク操作"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "낮은 위험 작업"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acción de bajo riesgo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action à faible risque"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktion mit geringem Risiko"
           }
         }
       }
@@ -474,6 +714,36 @@
             "state": "translated",
             "value": "選擇目標"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターゲットを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "대상 선택"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir un destino"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir une cible"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel auswählen"
+          }
         }
       }
     },
@@ -507,6 +777,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "讓 Agent 打開當前項目，或提供絕對路徑。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントに現在のプロジェクトを開くよう依頼するか、絶対パスを指定します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트에게 현재 프로젝트를 열도록 요청하거나 절대 경로를 제공하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pide al agente que abra el proyecto actual o proporciona una ruta absoluta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à l'agent d'ouvrir le projet actuel, ou fournissez un chemin absolu."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte den Agenten, das aktuelle Projekt zu öffnen, oder gib einen absoluten Pfad an."
           }
         }
       }
@@ -542,6 +842,36 @@
             "state": "translated",
             "value": "解析應用"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリケーションを解決"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "애플리케이션 확인"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resolver la aplicación"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Résoudre l'application"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anwendung auflösen"
+          }
         }
       }
     },
@@ -575,6 +905,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "在上下文中繼續"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コンテキスト内で続行"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "컨텍스트에서 계속"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar en contexto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer dans le contexte"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Kontext fortfahren"
           }
         }
       }
@@ -678,6 +1038,36 @@
             "state": "translated",
             "value": "默認目標：Lumi 中的當前項目。"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトのターゲット: Lumi 内の現在のプロジェクト。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 대상: Lumi의 현재 프로젝트."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Destino predeterminado: el proyecto actual en Lumi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cible par défaut : le projet actuel dans Lumi."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardziel: das aktuelle Projekt in Lumi."
+          }
         }
       }
     },
@@ -711,6 +1101,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "可選參數：用於打開其他項目或文件夾的絕對路徑。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オプション引数: 別のプロジェクトやフォルダを開くための絶対パス。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택 인수: 다른 프로젝트나 폴더를 열기 위한 절대 경로."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argumento opcional: una ruta absoluta para abrir otro proyecto o carpeta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argument facultatif : un chemin absolu pour ouvrir un autre projet ou dossier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionales Argument: ein absoluter Pfad, um ein anderes Projekt oder einen anderen Ordner zu öffnen."
           }
         }
       }
@@ -779,6 +1199,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "可選：提供特定路徑以打開其他文件夾。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "必要に応じて、別のフォルダを開くための特定のパスを指定します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "필요한 경우 다른 폴더를 열 특정 경로를 제공하세요."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opcionalmente, indica una ruta específica para abrir otra carpeta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournissez éventuellement un chemin spécifique pour ouvrir un autre dossier."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib optional einen bestimmten Pfad an, um einen anderen Ordner zu öffnen."
           }
         }
       }

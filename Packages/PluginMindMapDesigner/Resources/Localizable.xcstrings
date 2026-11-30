@@ -1,11 +1,40 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {
-
-    },
+    "" : {},
     "%lld nodes" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個のノード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드 %1$lld개"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld nodos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld nœuds"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld Knoten"
+          }
+        }
+      }
     },
     "A native SwiftUI mind map editor. Grow trees with agent tools in chat or edit directly on the canvas." : {
       "localizations" : {
@@ -37,6 +66,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "原生 SwiftUI 思維導圖編輯器。可在聊天中用 Agent 工具生長思維樹，或直接在畫布上編輯。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ネイティブな SwiftUI マインドマップエディタ。チャットのエージェントツールでツリーを成長させるか、キャンバス上で直接編集します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 SwiftUI 마인드맵 편집기입니다. 채팅에서 에이전트 도구로 트리를 키우거나 캔버스에서 직접 편집하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un editor de mapas mentales nativo de SwiftUI. Haz crecer árboles con herramientas del agente en el chat o edita directamente en el lienzo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un éditeur de cartes mentales SwiftUI natif. Développez des arborescences avec les outils de l'agent dans la discussion ou modifiez directement sur le canevas."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein nativer SwiftUI-Mindmap-Editor. Erweitere Bäume mit Agenten-Tools im Chat oder bearbeite direkt auf der Leinwand."
           }
         }
       }
@@ -72,6 +131,36 @@
             "state" : "translated",
             "value" : "Agent 驅動"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェント駆動"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 기반"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impulsado por agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piloté par l'agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentengesteuert"
+          }
         }
       }
     },
@@ -105,6 +194,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Agent 工具"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントツール"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 도구"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herramientas del agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outils de l'agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentenwerkzeuge"
           }
         }
       }
@@ -141,6 +260,36 @@
             "state" : "translated",
             "value" : "Agent 驅動導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェント駆動のマップ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트 기반 맵"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapas impulsados por el agente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cartes pilotées par l'agent"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agentengesteuerte Maps"
+          }
         }
       }
     },
@@ -175,6 +324,36 @@
             "state" : "translated",
             "value" : "在聊天中讓 Agent 創建導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャットでエージェントに依頼"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "채팅에서 에이전트에게 요청"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pregunta al agente en el chat"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'agent dans la discussion"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frage den Agenten im Chat"
+          }
         }
       }
     },
@@ -208,6 +387,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "讓 Agent 創建一個思維導圖。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "エージェントにマインドマップの作成を依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "에이전트에게 마인드맵 생성을 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pide al agente que cree un mapa mental."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à l'agent de créer une carte mentale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte den Agenten, eine Mindmap zu erstellen."
           }
         }
       }
@@ -277,6 +486,36 @@
             "state" : "translated",
             "value" : "雙側"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "両側"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "양방향"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilatéral"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilateral"
+          }
         }
       }
     },
@@ -310,6 +549,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "雙側樹"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "両側ツリー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "양방향 트리"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Árbol bilateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arborescence bilatérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilateraler Baum"
           }
         }
       }
@@ -345,6 +614,36 @@
             "state" : "translated",
             "value" : "底部工具欄：將當前思維導圖導出為 Markdown 或 JSON。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下部バー: 現在のマインドマップを Markdown または JSON として書き出します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "하단 막대: 현재 마인드맵을 Markdown 또는 JSON으로 내보냅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra inferior: exporta el mapa mental actual como Markdown o JSON."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre inférieure : exportez la carte mentale actuelle en Markdown ou JSON."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untere Leiste: exportiere die aktuelle Mindmap als Markdown oder JSON."
+          }
         }
       }
     },
@@ -378,6 +677,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "畫布"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンバス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "캔버스"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lienzo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canvas"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leinwand"
           }
         }
       }
@@ -414,6 +743,36 @@
             "state" : "translated",
             "value" : "畫布編輯"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンバス編集"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "캔버스 편집"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edición en lienzo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Édition sur canevas"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leinwandbearbeitung"
+          }
         }
       }
     },
@@ -447,6 +806,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "畫布：顯示當前思維導圖的節點；點擊節點即可選中，再次點擊可在原位編輯文字。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンバス: 現在のマインドマップのノードを表示します。ノードをクリックして選択し、もう一度クリックするとテキストをインラインで編集できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "캔버스: 현재 마인드맵의 노드를 표시합니다. 노드를 클릭하여 선택하고, 다시 클릭하면 텍스트를 인라인으로 편집할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lienzo: muestra los nodos del mapa mental actual; haz clic en un nodo para seleccionarlo y de nuevo para editar su texto en línea."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canvas : affiche les nœuds de la carte mentale actuelle ; cliquez sur un nœud pour le sélectionner, puis à nouveau pour modifier son texte en ligne."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leinwand: zeigt die Knoten der aktuellen Mindmap; klicke auf einen Knoten, um ihn auszuwählen, und erneut, um seinen Text inline zu bearbeiten."
           }
         }
       }
@@ -482,6 +871,36 @@
             "state" : "translated",
             "value" : "中心主題"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "中心トピック"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "중심 주제"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tema central"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sujet central"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zentrales Thema"
+          }
         }
       }
     },
@@ -515,6 +934,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "子節點"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "子"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "하위"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hijo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enfant"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unterknoten"
           }
         }
       }
@@ -550,6 +999,36 @@
             "state" : "translated",
             "value" : "點擊節點選中；再次點擊即可輸入文字。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードをクリックして選択し、もう一度クリックして入力するとテキストを置き換えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드를 클릭하여 선택하고, 다시 클릭한 후 입력하여 텍스트를 바꾸세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en un nodo para seleccionarlo; vuelve a hacer clic y escribe para reemplazar el texto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur un nœud pour le sélectionner ; cliquez à nouveau et tapez pour remplacer le texte."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicke auf einen Knoten, um ihn auszuwählen; klicke erneut und tippe, um den Text zu ersetzen."
+          }
         }
       }
     },
@@ -584,6 +1063,36 @@
             "state" : "translated",
             "value" : "點擊節點選中，再次點擊原位編輯文字。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "クリックで選択、もう一度クリックでノードテキストをインライン編集。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클릭하여 선택하고 다시 클릭하여 노드 텍스트를 인라인으로 편집합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic para seleccionar, haz clic de nuevo para editar el texto del nodo en línea."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez pour sélectionner, cliquez à nouveau pour modifier le texte du nœud en ligne."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken zum Auswählen, erneut klicken, um den Knotentext inline zu bearbeiten."
+          }
         }
       }
     },
@@ -617,6 +1126,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "折疊"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "折りたたむ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "접기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contraer"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réduire"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einklappen"
           }
         }
       }
@@ -686,6 +1225,36 @@
             "state" : "translated",
             "value" : "在對話中根據主題創建思維導圖。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話のトピックからマインドマップを作成します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화의 주제로 마인드맵을 만듭니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea un mapa mental a partir de un tema en la conversación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez une carte mentale à partir d'un sujet de la conversation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle eine Mindmap aus einem Thema in der Unterhaltung."
+          }
         }
       }
     },
@@ -720,6 +1289,36 @@
             "state" : "translated",
             "value" : "建立並編輯心智圖。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップを作成・編集します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵을 만들고 편집합니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea y edita mapas mentales."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez et modifiez des cartes mentales."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle und bearbeite Mindmaps."
+          }
         }
       }
     },
@@ -753,6 +1352,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在聊天中用自然語言創建與生長導圖。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チャットの自然言語からマップを作成・成長させます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "채팅의 자연어로 맵을 만들고 키웁니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea y haz crecer mapas a partir de lenguaje natural en el chat."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez et développez des cartes à partir du langage naturel dans la discussion."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstelle und erweitere Maps aus natürlicher Sprache im Chat."
           }
         }
       }
@@ -789,6 +1418,36 @@
             "state" : "translated",
             "value" : "創建思維導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップを作成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵 만들기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear mapa mental"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer une carte mentale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmap erstellen"
+          }
         }
       }
     },
@@ -823,6 +1482,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "創建思維導圖"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップの作成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵 만들기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cómo crear un mapa mental"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer une carte mentale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Mindmap erstellen"
           }
         }
       }
@@ -892,6 +1581,36 @@
             "state" : "translated",
             "value" : "刪除當前思維導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在のマインドマップを削除"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "현재 마인드맵 삭제"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar mapa mental actual"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer la carte mentale actuelle"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelle Mindmap löschen"
+          }
         }
       }
     },
@@ -927,6 +1646,36 @@
             "state" : "translated",
             "value" : "在對話中描述一個主題、規劃問題或 Markdown 大綱。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "会話でトピック、計画の問題、または Markdown アウトラインを説明してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대화에서 주제, 계획 문제 또는 Markdown 개요를 설명하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Describe un tema, un problema de planificación o un esquema Markdown en la conversación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Décrivez un sujet, un problème de planification ou un plan Markdown dans la conversation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschreibe ein Thema, ein Planungsproblem oder eine Markdown-Gliederung in der Unterhaltung."
+          }
         }
       }
     },
@@ -960,6 +1709,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "向下"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아래"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abajo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bas"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach unten"
           }
         }
       }
@@ -995,6 +1774,36 @@
             "state" : "translated",
             "value" : "編輯節點並導出當前思維導圖。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードを編集し、現在のマインドマップを書き出します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드를 편집하고 현재 마인드맵을 내보냅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edita nodos y exporta el mapa mental actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifiez les nœuds et exportez la carte mentale actuelle."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knoten bearbeiten und die aktuelle Mindmap exportieren."
+          }
         }
       }
     },
@@ -1028,6 +1837,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "展開"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "展開"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "펼치기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expandir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Développer"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausklappen"
           }
         }
       }
@@ -1063,6 +1902,36 @@
             "state" : "translated",
             "value" : "導出"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "exportar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "exporter"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "exportieren"
+          }
         }
       }
     },
@@ -1097,6 +1966,36 @@
             "state" : "translated",
             "value" : "導出 JSON"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JSON を書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JSON 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportar JSON"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporter en JSON"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JSON exportieren"
+          }
         }
       }
     },
@@ -1130,6 +2029,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "導出 Markdown"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown を書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportar Markdown"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporter en Markdown"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown exportieren"
           }
         }
       }
@@ -1199,6 +2128,36 @@
             "state" : "translated",
             "value" : "導入與導出"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "インポートと書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가져오기 및 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importar y exportar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importer et exporter"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importieren und exportieren"
+          }
         }
       }
     },
@@ -1232,6 +2191,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "將大綱(如 Markdown 列表)導入為思維導圖。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown リストなどのアウトラインをマインドマップにインポートします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown 목록 같은 개요를 마인드맵으로 가져옵니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa un esquema, como una lista Markdown, a un mapa mental."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importez un plan, comme une liste Markdown, dans une carte mentale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiere eine Gliederung, etwa eine Markdown-Liste, in eine Mindmap."
           }
         }
       }
@@ -1267,6 +2256,36 @@
             "state" : "translated",
             "value" : "導入大綱；導出 Markdown 或 JSON。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アウトラインをインポートし、Markdown または JSON として書き出します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "개요를 가져오고 Markdown 또는 JSON으로 내보냅니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa esquemas; exporta como Markdown o JSON."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importez des plans ; exportez en Markdown ou JSON."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiere Gliederungen; exportiere als Markdown oder JSON."
+          }
         }
       }
     },
@@ -1300,6 +2319,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "項目內"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクト内"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 내"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En el proyecto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dans le projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Projekt"
           }
         }
       }
@@ -1355,7 +2404,38 @@
       }
     },
     "MAP" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マップ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "맵"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAPA"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CARTE"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAP"
+          }
+        }
+      }
     },
     "Markdown export" : {
       "extractionState" : "stale",
@@ -1388,6 +2468,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "導出 Markdown"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown 書き出し"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown 내보내기"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportación a Markdown"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export Markdown"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown-Export"
           }
         }
       }
@@ -1423,11 +2533,72 @@
             "state" : "translated",
             "value" : "思維導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapa mental"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carte mentale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmap"
+          }
         }
       }
     },
     "MIND MAP" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MAPA MENTAL"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CARTE MENTALE"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MINDMAP"
+          }
+        }
+      }
     },
     "Mind Map Designer" : {
       "localizations" : {
@@ -1459,6 +2630,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "心智圖設計器"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップデザイナー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵 디자이너"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseñador de mapas mentales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concepteur de cartes mentales"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmap-Designer"
           }
         }
       }
@@ -1493,6 +2694,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "思維導圖"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapas mentales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cartes mentales"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmaps"
           }
         }
       }
@@ -1529,6 +2760,36 @@
             "state" : "translated",
             "value" : "思維導圖按項目組織。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップはプロジェクトごとに整理されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵은 프로젝트별로 정리됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los mapas mentales se organizan por proyecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les cartes mentales sont organisées par projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmaps werden nach Projekt organisiert."
+          }
         }
       }
     },
@@ -1562,6 +2823,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "思維導圖保存在當前項目的 `.lumi/mind-map` 中。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップは現在のプロジェクトの `.lumi/mind-map` に保存されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵은 현재 프로젝트의 `.lumi/mind-map`에 저장됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los mapas mentales se guardan en el proyecto actual en `.lumi/mind-map`."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les cartes mentales sont stockées dans le projet actuel sous `.lumi/mind-map`."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmaps werden im aktuellen Projekt unter `.lumi/mind-map` gespeichert."
           }
         }
       }
@@ -1598,6 +2889,36 @@
             "state" : "translated",
             "value" : "思維導圖保存在當前項目中。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップは現在のプロジェクトに保存されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵은 현재 프로젝트에 저장됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los mapas mentales se guardan en el proyecto actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les cartes mentales sont stockées dans le projet actuel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmaps werden im aktuellen Projekt gespeichert."
+          }
         }
       }
     },
@@ -1632,6 +2953,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "思維導圖保存在當前項目的 .lumi 文件夾中。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップは現在のプロジェクトの .lumi フォルダに保存されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵은 현재 프로젝트의 .lumi 폴더에 저장됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los mapas mentales se guardan en la carpeta .lumi del proyecto actual."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les cartes mentales sont stockées dans le dossier .lumi du projet actuel."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmaps werden im .lumi-Ordner des aktuellen Projekts gespeichert."
           }
         }
       }
@@ -1668,6 +3019,36 @@
             "state" : "translated",
             "value" : "思維導圖隨當前項目保存，僅在該項目中可用。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップは現在のプロジェクトとともに保存され、そのプロジェクトでのみ利用できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵은 현재 프로젝트와 함께 저장되며 해당 프로젝트에서만 사용할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los mapas mentales se guardan con el proyecto actual y solo están disponibles para él."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les cartes mentales sont stockées avec le projet actuel et ne sont disponibles que pour lui."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmaps werden mit dem aktuellen Projekt gespeichert und sind nur für dieses verfügbar."
+          }
         }
       }
     },
@@ -1701,6 +3082,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "側邊欄中的「思維導圖」標籤頁"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのマインドマップタブ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바의 마인드맵 탭"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pestaña Mapas mentales en la barra lateral"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Onglet Cartes mentales dans la barre latérale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmaps-Tab in der Seitenleiste"
           }
         }
       }
@@ -1736,6 +3147,36 @@
             "state" : "translated",
             "value" : "自由移動、折疊與修剪節點。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードの移動、折りたたみ、削除を自由に行えます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드를 자유롭게 이동하고 접고 정리할 수 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mueve, contrae y poda nodos libremente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacez, repliez et élaguez les nœuds librement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knoten frei verschieben, einklappen und ausdünnen."
+          }
         }
       }
     },
@@ -1769,6 +3210,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "原生畫布"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ネイティブキャンバス"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본 캔버스"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lienzo nativo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canvas natif"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nativer Canvas"
           }
         }
       }
@@ -1873,6 +3344,36 @@
             "state" : "translated",
             "value" : "新思維導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規マインドマップ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 마인드맵"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuevo mapa mental"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouvelle carte mentale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Mindmap"
+          }
         }
       }
     },
@@ -1907,6 +3408,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "新節點"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "新規ノード"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "새 노드"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuevo nodo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveau nœud"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neuer Knoten"
           }
         }
       }
@@ -1943,6 +3474,36 @@
             "state" : "translated",
             "value" : "還沒有思維導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップはまだありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아직 마인드맵이 없습니다"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no hay mapas mentales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pas encore de carte mentale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Mindmap"
+          }
         }
       }
     },
@@ -1976,6 +3537,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "節點操作條"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードアクションバー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드 작업 막대"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de acciones del nodo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'actions du nœud"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knotenaktionsleiste"
           }
         }
       }
@@ -2011,6 +3602,36 @@
             "state" : "translated",
             "value" : "節點操作條：選中節點後出現在底部，提供「子節點」「同級」「展開」/「折疊」與「刪除」。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードアクションバー: ノードを選択すると下部に表示され、子、兄弟、展開 / 折りたたみ、削除を提供します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드 작업 막대: 노드를 선택하면 하단에 표시되며 하위, 형제, 펼치기 / 접기, 삭제 기능이 있습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra de acciones del nodo: aparece en la parte inferior al seleccionar un nodo, con Hijo, Hermano, Expandir / Contraer y Eliminar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre d'actions du nœud : apparaît en bas lorsqu'un nœud est sélectionné, avec Enfant, Frère, Développer / Réduire et Supprimer."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knotenaktionsleiste: erscheint unten, wenn ein Knoten ausgewählt ist, mit Unterknoten, Geschwister, Erweitern / Einklappen und Löschen."
+          }
         }
       }
     },
@@ -2044,6 +3665,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "节点文本"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードテキスト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드 텍스트"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texto del nodo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texte du nœud"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knotentext"
           }
         }
       }
@@ -2113,6 +3764,36 @@
             "state" : "translated",
             "value" : "打開一個項目以啓用項目內存儲。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトローカルストレージを有効にするにはプロジェクトを開いてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 로컬 저장소를 사용하려면 프로젝트를 여세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre un proyecto para habilitar el almacenamiento local del proyecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez un projet pour activer le stockage local du projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne ein Projekt, um den projektspezifischen Speicher zu aktivieren."
+          }
         }
       }
     },
@@ -2146,6 +3827,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在側邊欄中打開「思維導圖」標籤頁。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サイドバーのマインドマップタブを開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사이드바에서 마인드맵 탭을 여세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la pestaña Mapas mentales en la barra lateral."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrez l'onglet Cartes mentales dans la barre latérale."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne den Mindmaps-Tab in der Seitenleiste."
           }
         }
       }
@@ -2249,6 +3960,36 @@
             "state" : "translated",
             "value" : "項目內存儲"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトストレージ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 저장소"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Almacenamiento del proyecto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stockage du projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektspeicher"
+          }
         }
       }
     },
@@ -2283,6 +4024,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "項目內存儲位置。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトの保存場所。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 저장 위치."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ubicación de almacenamiento del proyecto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emplacement de stockage du projet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speicherort des Projekts."
           }
         }
       }
@@ -2319,6 +4090,36 @@
             "state" : "translated",
             "value" : "項目內存儲"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロジェクトローカルストレージ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로젝트 로컬 저장소"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Almacenamiento local del proyecto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stockage local au projet"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektlokaler Speicher"
+          }
         }
       }
     },
@@ -2354,6 +4155,36 @@
             "state" : "translated",
             "value" : "側欄「思維導圖」：項目文檔列表（每行顯示節點數量）與新建按鈕。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レールのマインドマップ: プロジェクトのドキュメント一覧（各行にノード数が表示されます）と新規ボタン。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "레일의 마인드맵: 프로젝트 문서 목록(각 행에 노드 수가 표시됨)과 새로 만들기 버튼."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rail de mapas mentales: la lista de documentos del proyecto (cada fila muestra su número de nodos) y el botón Nuevo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rail Cartes mentales : la liste des documents du projet (chaque ligne affiche son nombre de nœuds) et le bouton Nouveau."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rail-Mindmaps: die Dokumentliste des Projekts (jede Zeile zeigt die Knotenanzahl) und die Schaltfläche „Neu“."
+          }
         }
       }
     },
@@ -2387,6 +4218,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "重組結構"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再編成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "재구성"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reorganizar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réorganiser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu organisieren"
           }
         }
       }
@@ -2423,6 +4284,36 @@
             "state" : "translated",
             "value" : "重置縮放"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ズームをリセット"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "확대/축소 초기화"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restablecer zoom"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser le zoom"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom zurücksetzen"
+          }
         }
       }
     },
@@ -2458,6 +4349,36 @@
             "state" : "translated",
             "value" : "檢查並擴展分支。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ブランチを確認して成長させます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가지들을 검토하고 확장하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revisa y haz crecer las ramas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Examinez et développez les branches."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Branchen prüfen und erweitern."
+          }
         }
       }
     },
@@ -2491,6 +4412,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "向右"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "右"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오른쪽"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derecha"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Droite"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechts"
           }
         }
       }
@@ -2527,6 +4478,36 @@
             "state" : "translated",
             "value" : "作用域"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "スコープ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "범위"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "alcance"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "portée"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geltungsbereich"
+          }
         }
       }
     },
@@ -2560,6 +4541,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請從左側選擇一個思維導圖，或讓 Agent 創建一個。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "左からマインドマップを選択するか、エージェントに作成を依頼してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "왼쪽에서 마인드맵을 선택하거나 에이전트에게 생성을 요청하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona un mapa mental a la izquierda o pide al agente que cree uno."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez une carte mentale à gauche ou demandez à l'agent d'en créer une."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle links eine Mindmap aus oder bitte den Agenten, eine zu erstellen."
           }
         }
       }
@@ -2596,6 +4607,36 @@
             "state" : "translated",
             "value" : "選擇節點來添加子節點或兄弟節點，也可以直接編輯文字。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードを選択して子や兄弟を追加するか、テキストをインラインで編集します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드를 선택하여 하위 또는 형제를 추가하거나 텍스트를 인라인으로 편집하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona un nodo para añadir un hijo o hermano, o edita su texto en línea."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez un nœud pour ajouter un enfant ou un frère, ou modifiez son texte en ligne."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle einen Knoten, um einen Unter- oder Geschwisterknoten hinzuzufügen oder seinen Text inline zu bearbeiten."
+          }
         }
       }
     },
@@ -2631,6 +4672,36 @@
             "state" : "translated",
             "value" : "選擇思維導圖"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップを選択"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵 선택"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar mapa mental"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner une carte mentale"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindmap auswählen"
+          }
         }
       }
     },
@@ -2664,6 +4735,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同級"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "兄弟"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "형제"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hermano"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frère"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschwister"
           }
         }
       }
@@ -2699,6 +4800,36 @@
             "state" : "translated",
             "value" : "存儲"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ストレージ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저장소"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "almacenamiento"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "stockage"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speicher"
+          }
         }
       }
     },
@@ -2732,6 +4863,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "根節點無法刪除；如需刪除，請從頂欄或側欄列表刪除整張導圖。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ルートノードは削除できません。代わりに上部バーまたはレール一覧からマップ全体を削除してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "루트 노드는 삭제할 수 없습니다. 대신 상단 막대나 레일 목록에서 맵 전체를 삭제하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El nodo raíz no se puede eliminar; elimina todo el mapa desde la barra superior o la lista del rail."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le nœud racine ne peut pas être supprimé ; supprimez plutôt toute la carte depuis la barre supérieure ou la liste du rail."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Wurzelknoten kann nicht gelöscht werden; lösche stattdessen die gesamte Map über die obere Leiste oder die Rail-Liste."
           }
         }
       }
@@ -2767,6 +4928,36 @@
             "state" : "translated",
             "value" : "本手冊介紹「思維導圖」的界面與基本操作：在畫布上創建、編輯與組織思維導圖。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このマニュアルでは、マインドマップのインターフェイスと基本操作（キャンバス上でのマインドマップの作成、編集、整理）について説明します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 매뉴얼은 마인드맵의 인터페이스와 기본 작업(캔버스에서 마인드맵 생성, 편집, 정리)을 다룹니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este manual cubre la interfaz y las operaciones básicas de Mind Map: crear, editar y organizar mapas mentales en un lienzo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce manuel couvre l'interface et les opérations de base de Mind Map : créer, modifier et organiser des cartes mentales sur un canevas."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Handbuch behandelt die Oberfläche und die grundlegenden Vorgänge von Mind Map: Mindmaps auf einer Leinwand erstellen, bearbeiten und organisieren."
+          }
         }
       }
     },
@@ -2800,6 +4991,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "整齊佈局"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "整ったレイアウト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "정돈된 레이아웃"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseño ordenado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disposition rangée"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufgeräumtes Layout"
           }
         }
       }
@@ -2835,6 +5056,36 @@
             "state" : "translated",
             "value" : "頂欄"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上部バー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상단 막대"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra superior"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre supérieure"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obere Leiste"
+          }
         }
       }
     },
@@ -2868,6 +5119,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "頂欄：項目名稱、當前思維導圖和刪除操作。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "上部バー: プロジェクト名、現在のマインドマップ、削除アクション。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "상단 막대: 프로젝트 이름, 현재 마인드맵, 삭제 작업."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barra superior: el nombre del proyecto, el mapa mental actual y la acción de eliminar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre supérieure : le nom du projet, la carte mentale actuelle et l'action de suppression."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obere Leiste: der Projektname, die aktuelle Mindmap und die Löschaktion."
           }
         }
       }
@@ -2903,6 +5184,36 @@
             "state" : "translated",
             "value" : "雙側平衡樹佈局，自動重排。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自動で再配置される両側バランスツリーレイアウト。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자동으로 재배치되는 양측 균형 트리 레이아웃."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diseño de árbol equilibrado de dos lados que se redistribuye automáticamente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disposition en arbre équilibré à deux côtés qui se réajuste automatiquement."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beidseitiges ausgewogenes Baumlayout, das automatisch neu umfließt."
+          }
         }
       }
     },
@@ -2936,6 +5247,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用節點操作條中的「子節點」與「同級」添加子節點或同級節點。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ノードアクションバーの子と兄弟を使用して、子ノードまたは兄弟ノードを追加します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "노드 작업 막대의 하위와 형제를 사용하여 하위 노드나 형제 노드를 추가하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa Hijo y Hermano en la barra de acciones del nodo para añadir un nodo hijo o un nodo hermano."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez Enfant et Frère dans la barre d'actions du nœud pour ajouter un nœud enfant ou un nœud frère."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende Unterknoten und Geschwister in der Knotenaktionsleiste, um einen Unter- oder Geschwisterknoten hinzuzufügen."
           }
         }
       }
@@ -2971,6 +5312,36 @@
             "state" : "translated",
             "value" : "使用「刪除」刪除所選節點；使用頂欄的刪除按鈕刪除整張導圖。"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "削除を使用して選択したノードを削除します。上部バーのゴミ箱ボタンを使用してマップ全体を削除します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "삭제를 사용하여 선택한 노드를 제거하고, 상단 막대의 휴지통 버튼을 사용하여 맵 전체를 삭제하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa Eliminar para quitar el nodo seleccionado; usa el botón de papelera en la barra superior para eliminar todo el mapa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez Supprimer pour retirer le nœud sélectionné ; utilisez le bouton corbeille dans la barre supérieure pour supprimer toute la carte."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende Löschen, um den ausgewählten Knoten zu entfernen; verwende die Papierkorb-Schaltfläche in der oberen Leiste, um die gesamte Map zu löschen."
+          }
         }
       }
     },
@@ -3004,6 +5375,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用「展開」/「折疊」展開或折疊子節點，使用縮放控制調整畫布大小。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "展開 / 折りたたみを使用してノードの子を表示・非表示にし、ズームコントロールでキャンバスを拡大縮小します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "펼치기 / 접기를 사용하여 노드의 하위를 표시하거나 숨기고, 확대/축소 컨트롤로 캔버스를 확대/축소하세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa Expandir / Contraer para mostrar u ocultar los hijos de un nodo y los controles de zoom para ampliar el lienzo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez Développer / Réduire pour afficher ou masquer les enfants d'un nœud, et les contrôles de zoom pour zoomer sur le canevas."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende Erweitern / Einklappen, um die Kinder eines Knotens ein- oder auszublenden, und die Zoom-Steuerelemente zum Zoomen der Leinwand."
           }
         }
       }
@@ -3039,6 +5440,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用底部工具欄導出 Markdown 或 JSON。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下部ツールバーを使用して Markdown または JSON を書き出します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "하단 도구 모음을 사용하여 Markdown 또는 JSON으로 내보내세요."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa la barra de herramientas inferior para exportar Markdown o JSON."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez la barre d'outils inférieure pour exporter en Markdown ou JSON."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwende die untere Symbolleiste, um als Markdown oder JSON zu exportieren."
           }
         }
       }
@@ -3108,6 +5539,36 @@
             "state" : "translated",
             "value" : "讓 AI 做什麼"
           }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI に依頼する内容"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI에게 요청할 내용"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qué pedirle a la IA"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce qu'il faut demander à l'IA"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was man der KI sagen sollte"
+          }
         }
       }
     },
@@ -3141,6 +5602,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用入口"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "場所の確認"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위치 확인"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dónde encontrarlo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Où le trouver"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo man es findet"
           }
         }
       }
@@ -3176,6 +5667,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "沒有導圖時，畫布顯示空狀態及創建按鈕。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "マインドマップがない場合、キャンバスには作成ボタン付きの空の状態が表示されます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "마인드맵이 없으면 캔버스에 만들기 버튼이 있는 빈 상태가 표시됩니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin mapa mental, el lienzo muestra un estado vacío con un botón de creación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sans carte mentale, le canevas affiche un état vide avec un bouton de création."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Mindmap zeigt die Leinwand einen leeren Zustand mit einer Erstellen-Schaltfläche."
           }
         }
       }

@@ -1,15 +1,9 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {
-
-    },
-    "·" : {
-
-    },
-    "#" : {
-
-    },
+    "" : {},
+    "·" : {},
+    "#" : {},
     "%@ %@" : {
       "localizations" : {
         "en" : {
@@ -20,9 +14,7 @@
         }
       }
     },
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "%lld %@" : {
       "localizations" : {
         "en" : {
@@ -34,11 +26,40 @@
       }
     },
     "%lld structure changes" : {
-
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 件の構成変更"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "구조 변경 %lld건"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld cambios de estructura"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld modifications de structure"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld Strukturänderungen"
+          }
+        }
+      }
     },
-    "+" : {
-
-    },
+    "+" : {},
     "Add Column" : {
       "localizations" : {
         "en" : {

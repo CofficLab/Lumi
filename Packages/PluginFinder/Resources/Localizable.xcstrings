@@ -35,7 +35,12 @@
             "state" : "translated",
             "value" : "Finder"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Finder" } }
       }
     },
     "Show a folder card in the chat. The card has a button that opens the folder in Finder." : {
@@ -69,7 +74,12 @@
             "state" : "translated",
             "value" : "在聊天中顯示一個資料夾卡片，卡片上的按鈕可在 Finder 中開啟該資料夾。"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "チャットにフォルダカードを表示します。カードには Finder でフォルダを開くボタンがあります。" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "채팅에 폴더 카드를 표시합니다. 카드에는 Finder에서 폴더를 여는 버튼이 있습니다." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Muestra una tarjeta de carpeta en el chat. La tarjeta tiene un botón que abre la carpeta en el Finder." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Affiche une carte de dossier dans la discussion. La carte propose un bouton qui ouvre le dossier dans le Finder." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Zeigt eine Ordnerkarte im Chat an. Die Karte hat eine Schaltfläche, die den Ordner im Finder öffnet." } }
       }
     },
     "Open in Finder" : {
@@ -171,7 +181,12 @@
             "state" : "translated",
             "value" : "資料夾不存在"
           }
-        }
+        },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フォルダが存在しません" } },
+        "ko" : { "stringUnit" : { "state" : "translated", "value" : "폴더가 존재하지 않습니다" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "La carpeta no existe" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le dossier n'existe pas" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ordner existiert nicht" } }
       }
     }
   },
