@@ -147,7 +147,7 @@ private struct FailedView: View {
                     .foregroundStyle(.secondary)
                 // 内核在卸载前已停止且无法在进程内重建：必须明确告知用户
                 // 退出后重启，而不是恢复一个服务全部失效的空壳窗口（#304）。
-                Text("核心服务已停止，请退出后重新打开 Lumi。")
+                Text(pluginLocalization.string("核心服务已停止，请退出后重新打开 Lumi。"))
                     .font(.appBody)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
