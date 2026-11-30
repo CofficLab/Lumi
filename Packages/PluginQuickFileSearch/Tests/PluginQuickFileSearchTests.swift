@@ -383,9 +383,13 @@ private final class RecordingProjectObserverHandle: ProjectProvidingObserverHand
         for (language, expectedValue) in expectedTranslations {
             #expect(translations[language] == expectedValue, "Preserved \(language) mismatch for '\(key)'")
         }
-        let resolved = pluginLocalization.string(key)
+        let resolved = pluginLocalization.string(key, locale: Locale(identifier: "en"))
         #expect(!resolved.isEmpty)
         #expect(resolved == key)
+        // 显式 zh-Hans 查询应与目录译文一致（不依赖机器语言）。
+        let hansValue = try #require(translations["zh-Hans"], "Missing zh-Hans for '\(key)'")
+        let resolvedHans = pluginLocalization.string(key, locale: Locale(identifier: "zh-Hans"))
+        #expect(resolvedHans == hansValue)
     }
 
     let legacyChineseKeys = ["搜索文件...", "正在索引文件...", "未找到匹配文件"]
