@@ -123,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiLocalization.git",
       "state" : {
-        "revision" : "51d858eddd98e25b240685039960d8796c2aaaac",
-        "version" : "1.0.4"
+        "revision" : "4de9f5e8bec81979242d38d95fe086f83730ec7f",
+        "version" : "1.0.5"
       }
     },
     {
