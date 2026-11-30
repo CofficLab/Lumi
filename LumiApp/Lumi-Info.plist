@@ -38,7 +38,12 @@
 		<string>zh-Hant</string>
 		<string>zh-HK</string>
 		<string>zh-TW</string>
-	</array>
+	
+		<string>ja</string>
+		<string>ko</string>
+		<string>es</string>
+		<string>fr</string>
+		<string>de</string></array>
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>

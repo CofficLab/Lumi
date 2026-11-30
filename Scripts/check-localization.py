@@ -5,9 +5,9 @@
   1. 每个 String Catalog 的 `sourceLanguage` 必须是 `en`。
   2. 英文译文（`en`）不得仍是中文 —— 否则英文系统会显示中文。
   3. `Package.swift` 的 `defaultLocalization` 必须声明为 `en`（资源 bundle 的回退语言）。
-  4. 各 App / 扩展的 `CFBundleLocalizations` 必须声明完整的 5 种语言。
+  4. 各 App / 扩展的 `CFBundleLocalizations` 必须声明 `LANGS` 中的全部语言。
   5. `project.xcproj` 的 development 必须是 `en`，supported 必须覆盖除 `en`
-     之外的 4 种语言（`en` 由 development 保证，Xcode 不重复列入 knownRegions）。
+     之外的全部语言（`en` 由 development 保证，Xcode 不重复列入 knownRegions）。
   6. UI 构造器（`Text` / `Button` / `Label` / `Window` / `.help` 等）的首参
      不得直接写中文字符串字面量 —— 必须走本地化 helper 或主 bundle 的英文 key。
 
@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LANGS = ["en", "zh-Hans", "zh-Hant", "zh-HK", "zh-TW"]
+LANGS = ["en", "zh-Hans", "zh-Hant", "zh-HK", "zh-TW", "ja", "ko", "es", "fr", "de"]
 CJK = re.compile(r"[\u4e00-\u9fff]")
 SKIP_DIRS = {"build", "SourcePackages", "temp", ".build", "Tests", "Vendor", "DerivedData"}
 SCAN_ROOTS = [
@@ -153,7 +153,7 @@ def main():
             print(item)
         print(f"\n{len(errors)} localization issue(s) found.", file=sys.stderr)
         return 1
-    print("Localization check passed: English default + 5 supported languages.")
+    print(f"Localization check passed: English default + {len(LANGS) - 1} supported languages.")
     return 0
 
 
