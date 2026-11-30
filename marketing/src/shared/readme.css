@@ -1,0 +1,129 @@
+/* Lumi README hero — 1400 × 700 CSS px, rendered at 2× (2800 × 1400).
+   Reuses poster.css for the dark identity and the mac window chrome. */
+
+body.readme {
+  position: relative;
+  width: 1400px;
+  height: 700px;
+  overflow: hidden;
+  font-family: var(--c-sans);
+  color: var(--c-text);
+  background: #0d0e13;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+.readme .glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(46% 58% at 74% 26%, rgba(124, 111, 255, 0.18), rgba(124, 111, 255, 0) 70%),
+    radial-gradient(40% 48% at 18% 96%, rgba(124, 111, 255, 0.10), rgba(124, 111, 255, 0) 70%);
+}
+
+/* ===================== Copy ===================== */
+
+.copy {
+  position: absolute;
+  left: 72px;
+  top: 88px;
+  width: 460px;
+  z-index: 4;
+}
+
+.copy .rule { margin-top: 26px; }
+
+.copy h1 {
+  margin-top: 22px;
+  font-size: 46px;
+  line-height: 1.16;
+  font-weight: 800;
+  letter-spacing: 0.004em;
+  color: #fff;
+}
+
+.copy .sub {
+  margin-top: 18px;
+  max-width: 436px;
+  font-size: 16px;
+  line-height: 1.68;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.platform-chips {
+  display: flex;
+  gap: 9px;
+  margin-top: 28px;
+}
+
+.pchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #cfd3de;
+}
+
+.pchip i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--c-accent);
+}
+
+/* ===================== Tagline ===================== */
+
+.tagline {
+  position: absolute;
+  left: 72px;
+  bottom: 66px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13.5px;
+  letter-spacing: 0.01em;
+  color: var(--c-muted);
+  z-index: 4;
+}
+
+.tagline::before {
+  content: "";
+  width: 3px;
+  height: 17px;
+  border-radius: 2px;
+  background: var(--c-accent);
+}
+
+/* ===================== Window slot ===================== */
+
+.window-slot {
+  position: absolute;
+  left: 512px;
+  top: 152px;
+  width: 816px;
+  height: 420px;
+  z-index: 2;
+}
+
+.window-slot .window-scale {
+  width: 1344px;
+  height: 662px;
+  transform: scale(0.6072);
+  transform-origin: top left;
+}
+
+.window-slot .mac-window {
+  width: 1344px;
+  height: 662px;
+  border-radius: 20px;
+  box-shadow:
+    0 46px 100px rgba(0, 0, 0, 0.58),
+    0 0 100px rgba(124, 111, 255, 0.16);
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440">
+<title>Lumi — Consulta los datos de la app sin salir de Lumi</title>
+<link rel="stylesheet" href="../../shared/poster.css">
+</head>
+<body class="poster es">
+<div class="bg"></div>
+
+<div class="header">
+  <div class="brand-row">
+    <img class="app-icon" src="../../assets/lumi-icon.png" alt="">
+    <span class="app-name">Lumi</span>
+    <span class="tag">Base de datos</span>
+  </div>
+  <div class="rule"></div>
+  <h1>Consulta los datos de la app<br>sin salir de Lumi</h1>
+  <div class="sub">Gestiona conexiones, escribe SQL y revisa tablas de resultados en el mismo banco de trabajo de escritorio.</div>
+</div>
+
+<div class="window-area">
+  <div class="mac-window" id="app"></div>
+</div>
+
+<script src="../../shared/mac.js"></script>
+<script>renderLumi({ lang: 'es', view: 'database' });</script>
+</body>
+</html>
