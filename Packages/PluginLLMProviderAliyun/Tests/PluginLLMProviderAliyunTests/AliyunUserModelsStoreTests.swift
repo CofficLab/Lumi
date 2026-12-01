@@ -61,6 +61,49 @@ struct AliyunUserModelsStoreTests {
         #expect(editable.userDefinedModelIDs == ["glm-4.7", "my-private-model"])
     }
 
+    @Test("TokenPlan 用户模型覆盖同 id 内置模型并追加新模型")
+    func tokenPlanMergesUserModels() throws {
+        let store = AliyunUserModelsStore()
+        let provider = AliyunTokenPlanProvider(apiService: VendorAPIService(), userModelsStore: store)
+        let builtInCount = provider.providerInfo.models.count
+
+        try store.add(LLMModelInfo(id: "glm-5.2", displayName: "Overridden GLM"))
+        try store.add(LLMModelInfo(id: "my-private-model"))
+
+        #expect(provider.availableModels.count == builtInCount + 1)
+        #expect(provider.availableModels.first { $0.id == "glm-5.2" }?.displayName == "Overridden GLM")
+        #expect(provider.availableModels.contains { $0.id == "my-private-model" })
+        #expect(provider.userDefinedModelIDs == ["glm-5.2", "my-private-model"])
+    }
+
+    /// 两个套餐共用同一插件数据目录，只能靠文件名隔离；共用一份文件时
+    /// 任一边保存自定义模型都会静默覆盖另一边。
+    @Test("TokenPlan 与 CodingPlan 的用户模型文件互不覆盖")
+    func tokenPlanAndCodingPlanStoreFilesAreIsolated() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("aliyun-user-models-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let codingStore = AliyunUserModelsStore(directory: directory)
+        let tokenStore = AliyunUserModelsStore(
+            directory: directory,
+            fileName: AliyunUserModelsStore.tokenPlanFileName
+        )
+
+        try codingStore.add(LLMModelInfo(id: "coding-model"))
+        try tokenStore.add(LLMModelInfo(id: "token-model"))
+
+        #expect(codingStore.ids == ["coding-model"])
+        #expect(tokenStore.ids == ["token-model"])
+        #expect(AliyunUserModelsStore(directory: directory).ids == ["coding-model"])
+        #expect(
+            AliyunUserModelsStore(
+                directory: directory,
+                fileName: AliyunUserModelsStore.tokenPlanFileName
+            ).ids == ["token-model"]
+        )
+    }
+
     @Test("空模型 id 被拒绝")
     func rejectsEmptyModelID() {
         let store = AliyunUserModelsStore()

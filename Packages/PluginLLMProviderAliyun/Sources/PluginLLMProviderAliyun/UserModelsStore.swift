@@ -4,10 +4,11 @@ import KitLLM
 import LumiLoggingKit
 import ProviderStorage
 
-/// 阿里云 CodingPlan 用户自定义模型列表存储。
+/// 阿里云供应商用户自定义模型列表存储（CodingPlan / TokenPlan 各一份）。
 ///
-/// 落盘位置：`<pluginID>/custom-models.json`，与远程模型快照彼此独立，
-/// 不会被任何模型刷新流程覆盖。
+/// 落盘位置：`<pluginID>/<fileName>`，与远程模型快照彼此独立，
+/// 不会被任何模型刷新流程覆盖。两个套餐共用同一插件目录，因此必须靠
+/// 文件名隔离，否则任一边保存自定义模型都会覆盖另一边。
 ///
 /// 失败策略：
 /// - 磁盘内容损坏时只记日志并返回空列表，不删除文件（下次成功写入自然覆盖）；
@@ -20,7 +21,10 @@ final class AliyunUserModelsStore: SuperLog, @unchecked Sendable {
     )
     nonisolated static let emoji = "☁️"
 
-    private static let fileName = "custom-models.json"
+    /// CodingPlan 的用户模型文件名。
+    static let defaultFileName = "custom-models.json"
+    /// TokenPlan 的用户模型文件名（与 CodingPlan 隔离）。
+    static let tokenPlanFileName = "custom-models-tokenplan.json"
 
     private struct FilePayload: Codable {
         var schemaVersion: Int = 1
@@ -46,15 +50,19 @@ final class AliyunUserModelsStore: SuperLog, @unchecked Sendable {
     }
 
     private let lock = NSLock()
+    private let fileName: String
     private var fileURL: URL?
     private var memory: FilePayload?
 
     /// 未绑定目录的纯内存实例（供测试与 storage 缺失时降级）。
-    init() {}
+    init(fileName: String = AliyunUserModelsStore.defaultFileName) {
+        self.fileName = fileName
+    }
 
     /// 绑定到指定目录的实例。
-    init(directory: URL) {
-        fileURL = directory.appendingPathComponent(Self.fileName, isDirectory: false)
+    init(directory: URL, fileName: String = AliyunUserModelsStore.defaultFileName) {
+        self.fileName = fileName
+        fileURL = directory.appendingPathComponent(fileName, isDirectory: false)
     }
 
     /// 用内核存储能力完成绑定（`onBoot` 中调用一次）。
@@ -65,7 +73,7 @@ final class AliyunUserModelsStore: SuperLog, @unchecked Sendable {
             return
         }
         let root = storage.pluginDataDirectory(for: AliyunProviderPlugin.staticPluginID)
-        fileURL = root.appendingPathComponent(Self.fileName, isDirectory: false)
+        fileURL = root.appendingPathComponent(fileName, isDirectory: false)
     }
 
     // MARK: - Reads
@@ -154,7 +162,7 @@ final class AliyunUserModelsStore: SuperLog, @unchecked Sendable {
         payload.schemaVersion = 1
         let data = try JSONEncoder().encode(payload)
         let directory = fileURL.deletingLastPathComponent()
-        let temporaryURL = directory.appendingPathComponent("\(Self.fileName).tmp", isDirectory: false)
+        let temporaryURL = directory.appendingPathComponent("\(fileName).tmp", isDirectory: false)
         do {
             try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
             try data.write(to: temporaryURL, options: .atomic)

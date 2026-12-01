@@ -41,7 +41,9 @@ public final class AliyunProviderPlugin: SuperPlugin, SuperLog {
 
         let codingPlan = AliyunProvider(apiService: apiService)
         codingPlan.configureUserModels(storage: storage)
-        let providers: [any SuperLLMProvider] = [codingPlan, AliyunTokenPlanProvider(apiService: apiService)]
+        let tokenPlan = AliyunTokenPlanProvider(apiService: apiService)
+        tokenPlan.configureUserModels(storage: storage)
+        let providers: [any SuperLLMProvider] = [codingPlan, tokenPlan]
         for provider in providers {
             if Self.verbose {
                 let typeName = String(describing: type(of: provider))
