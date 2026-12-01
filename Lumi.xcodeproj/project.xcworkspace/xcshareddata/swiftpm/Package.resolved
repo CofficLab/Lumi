@@ -92,6 +92,15 @@
       }
     },
     {
+      "identity" : "lumichat",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiChat.git",
+      "state" : {
+        "revision" : "315b06b2d6eb35e98a065667d390c5e167e9937b",
+        "version" : "1.6.0"
+      }
+    },
+    {
       "identity" : "lumifactory",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
@@ -178,6 +187,15 @@
       "location" : "https://github.com/lumi-softworks/LumiKitTreeSitterGrammars.git",
       "state" : {
         "revision" : "af10f9d192bb02ed574ec55d6d0dd3e177356950",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "lumikitusermodels",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitUserModels.git",
+      "state" : {
+        "revision" : "6f0a0722dca75f6afa724898c4a95a7307aa1bee",
         "version" : "1.0.0"
       }
     },

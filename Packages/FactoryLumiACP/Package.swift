@@ -42,8 +42,7 @@ let package = Package(
         .package(path: "../PluginToolManager"),
         .package(path: "../PluginAgentLoop"),
         .package(path: "../PluginAgentLoopRetry"),
-        // Local checkout override: user-editable model list in PluginModelSelector.
-        .package(path: "../../../../Lumi-Softworks/LumiChat"),
+        .package(url: "https://github.com/lumi-softworks/LumiChat.git", from: "1.6.0"),
         .package(path: "../PluginConversationManager"),
         .package(path: "../PluginMessageManager"),
         .package(path: "../PluginConversationPendingMessage"),

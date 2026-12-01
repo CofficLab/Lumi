@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiKernel.git", from: "1.1.1"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderLLMManager.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiKitLLM.git", from: "1.0.1"),
-        .package(path: "../../../../Lumi-Softworks/LumiKitUserModels"),
+        .package(url: "https://github.com/lumi-softworks/LumiKitUserModels.git", from: "1.0.0"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.2"),
     ],
     targets: [

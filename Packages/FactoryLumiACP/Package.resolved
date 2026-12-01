@@ -1,5 +1,5 @@
 {
-  "originHash" : "7c6dc7a887be5b241fc13958da038de5ea7d5ee5136f417b3fa363832bc57f06",
+  "originHash" : "ead42631a7185366b022d8f3cffdad6d2d159da99888d85e508df9121dccb3d0",
   "pins" : [
     {
       "identity" : "beautiful-mermaid-swift",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "caf5033eec73a5419875463d00acfe68156e5cdf",
-        "version" : "1.5.1"
+        "revision" : "315b06b2d6eb35e98a065667d390c5e167e9937b",
+        "version" : "1.6.0"
       }
     },
     {
@@ -115,6 +115,15 @@
       "location" : "https://github.com/lumi-softworks/LumiKitTreeSitterGrammars.git",
       "state" : {
         "revision" : "af10f9d192bb02ed574ec55d6d0dd3e177356950",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "lumikitusermodels",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitUserModels.git",
+      "state" : {
+        "revision" : "6f0a0722dca75f6afa724898c4a95a7307aa1bee",
         "version" : "1.0.0"
       }
     },
