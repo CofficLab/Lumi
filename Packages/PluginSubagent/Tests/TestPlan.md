@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）、面向模型的树清单工具 `list_subagents`（#1328 Task 3）。当前测试覆盖 53 条用例。
+PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）、面向模型的树清单工具 `list_subagents`（#1328 Task 3）、树内同伴消息工具 `send_subagent_message`（#1328 Task 4）。当前测试覆盖 61 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 7 个，用例总数: 53
+测试文件: 8 个，用例总数: 61
 
 核心组件（源码目录）:
 - `SubagentConversationBridge.swift`
@@ -13,6 +13,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - `SubagentIdentity.swift`
 - `SubagentRegistry.swift`
 - `ListSubagentsTool.swift`
+- `SendSubagentMessageTool.swift`
 - `SubagentPlugin.swift`
 - `SubagentActivityViewModel.swift`
 - `Models/SubagentTimeline.swift`
@@ -32,6 +33,8 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - `SubagentRegistryError`
 - `SubagentRegistry`
 - `ListSubagentsTool`
+- `SendSubagentMessageTool`
+- `AgentMessageProvenance`
 - `SubagentPlugin`
 - `SubagentActivityViewModel`
 - `SubagentTimeline`
@@ -48,6 +51,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - **RunSubagentName**（6 条）：由 `explicitNamePersistsInCard`、`duplicateNameRejected`、`duplicateRejectedAfterRelaunch`、`concurrentDelegationsGetDistinctNames` 等用例锁定。`run_subagent` 的 `name` 参数在生产存储链路上生效：名字写进卡片载荷；同会话重名（含新工具实例只靠持久化载荷识别）抛 `ToolExecutionError`；缺省名按派发顺序分配 `agent-N`；非法名不创建子会话。
 - **SubagentRegistry**（9 条）：由 `membersDerivedFromJobsAndPayloads`、`leadResolvesToTreeRoot`、`deletedChildIsNotAddressable`、`foreignTreeMembersAreNotVisible` 等用例锁定。树沿 `parentConversationID` 上溯，`lead` 恒指向根；成员必须同时有带名字的卡片载荷、配对的 `run_subagent` Job 与仍挂在根下的子会话；别的树、已删除子会话、缺名旧卡片、悬空载荷都不可寻址；同树重名解析报歧义；注册表无缓存，重建结果一致。
 - **ListSubagents**（8 条）：由 `listsMembersWithLiveFields`、`availabilityFollowsJobLifecycle`、`otherTreesAreNotListed`、`unavailableConversationThrows` 等用例锁定。`list_subagents` 把注册表派生的树渲染成面向模型的紧凑表：每行含名字、Job 状态、耗时、可用方式与任务标签；非终态标 `contactable`、终态标 `resumable`；耗时从 `startedAt`（未开始取 `createdAt`）算到 `completedAt`（运行中算到当前时刻，终态缺 `completedAt` 退回 `updatedAt`）；只列当前树，别树成员不可见；空树返回空结果文案；上下文会话不存在时抛 `ToolExecutionError`。
+- **SendSubagentMessage**（8 条）：由 `queuesMessageIntoChildConversation`、`childCanMessageSiblingAndLead`、`foreignTreeTargetRejected`、`childToolTableAllowsMessagingAndExcludesDelegation` 等用例锁定。目标按名字限定在当前树内（父→子、子→兄弟、子→`lead`）；消息以 `role == .user` 立即写入目标会话，正文带「来自同伴、非用户」的包装，`metadata` 键 `lumi.agentMessage.senderName` 与 `lumi.agentMessage.senderConversationID` 记录来源；工具只返回受理回执（消息 ID），不启动回合、不返回回复；未知/跨树/已删除/自身目标与空参数抛 `ToolExecutionError`；工具声明只读并发能力，子会话只读过滤放行消息工具而 `run_subagent` 仍被排除。
 
 ## 测试用例清单
 
@@ -108,26 +112,35 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 | 52 | ListSubagents | 尚未开始的队列成员从创建时间起计时 | queued 成员无 startedAt，时间源为创建后 30s | executeResult | 行含 queued、30s 与 contactable | P2 | ✅ 已覆盖 | `queuedMemberElapsedCountsFromCreation` |
 | 53 | ListSubagents | 工具声明的名字、只读能力与 schema 形状 | 真实会话存储与工具管理器替身 | 读取 name/executionCapability/schema/description | name 为 list_subagents、parallelReadOnly、schema type 为 object，描述含 lead/contactable/resumable | P2 | ✅ 已覆盖 | `toolShape` |
 
-> 说明：全部 **53 条场景**已在本包 `swift test` 中实跑通过。
+| 54 | SendSubagentMessage | 消息以用户角色与来源元数据队列进子会话并返回受理回执 | 根下 running 子代理 explorer | 向 explorer 发送消息 | 子会话新增 1 条 user 消息，包装含 not from your user，metadata 记 lead 与根会话 ID；回执含消息 ID；无助手消息 | P0 | ✅ 已覆盖 | `queuesMessageIntoChildConversation` |
+| 55 | SendSubagentMessage | 子代理可给兄弟与 lead 发消息，来源标为发送者 | 根下 explorer 与 writer | 从 explorer 分别发给 writer 与 lead | 两条消息的 senderName 均为 explorer，各自落在目标会话 | P0 | ✅ 已覆盖 | `childCanMessageSiblingAndLead` |
+| 56 | SendSubagentMessage | 未知名字抛 ToolExecutionError 且不写入任何会话 | 根下 explorer | 发给 ghost | 抛 executionFailed，理由含 No subagent named；无消息写入 | P1 | ✅ 已覆盖 | `unknownTargetThrows` |
+| 57 | SendSubagentMessage | 其他树的成员不能被寻址 | 两棵独立树各有一个成员 | A 树发给 bravo | 抛 executionFailed；bravo 会话无消息 | P0 | ✅ 已覆盖 | `foreignTreeTargetRejected` |
+| 58 | SendSubagentMessage | 已删除的子会话不是可投递目标 | 删除子会话并等待库行消失 | 发给 explorer | 抛 executionFailed，理由含 No subagent named | P1 | ✅ 已覆盖 | `deletedTargetIsRejected` |
+| 59 | SendSubagentMessage | 把消息发给自己被拒绝 | 根会话与子会话 | 根发 lead、子发自身名字 | 均抛 executionFailed，理由含 itself | P1 | ✅ 已覆盖 | `selfTargetRejected` |
+| 60 | SendSubagentMessage | 空 to 或空 message 被拒绝 | 根下 explorer | 发送空白参数 | 抛 executionFailed，理由含 Missing or empty；无消息写入 | P2 | ✅ 已覆盖 | `missingArgumentsRejected` |
+| 61 | SendSubagentMessage | 子会话工具表放行消息工具，仍排除委托与副作用工具 | 四个工具：委托替身、消息工具、只读工具、副作用工具 | SubagentToolPolicy.childTools | 消息工具与只读保留；run_subagent 与副作用被排除 | P0 | ✅ 已覆盖 | `childToolTableAllowsMessagingAndExcludesDelegation` |
+
+> 说明：全部 **61 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 18 / 18
-- P1: 已覆盖 29 / 29
-- P2: 已覆盖 6 / 6
-- **合计: 53 / 53**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 22 / 22
+- P1: 已覆盖 32 / 32
+- P2: 已覆盖 7 / 7
+- **合计: 61 / 61**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（18 条）
-- **P1**: 其余功能性用例（29 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（6 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（22 条）
+- **P1**: 其余功能性用例（32 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（7 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 53 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 61 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
