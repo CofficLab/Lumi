@@ -168,4 +168,60 @@ struct MessageManagerReadScopeTests {
         #expect(readPlain.renderKind == nil)
         #expect(!MessageTimelineEvent.isTimelineEvent(readPlain))
     }
+
+    /// 推理强度切换事件（#1325）与 Finder 卡片同属界面事件。
+    ///
+    /// 它只靠 `renderKind` + `lumi.timelineEvent` 标记进入窄读取，
+    /// `from`/`to` 原始码留在完整读取里给渲染器用。一旦窄读取丢了标记，
+    /// 这条系统消息会被当作普通历史发给模型。
+    @Test("推理强度切换事件：LLM 路径保留标记，完整读取保留 from/to")
+    func llmPathKeepsReasoningEffortMarker() async throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("MessageManagerReasoningEffort-\(UUID().uuidString)", isDirectory: true)
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let store = try MessageStore(databaseRootURL: directory)
+        let conversationID = UUID()
+
+        let switched = Message(
+            conversationID: conversationID,
+            role: .system,
+            content: "推理强度：高 → 最高",
+            metadata: [
+                MessageTimelineEvent.metadataKey: MessageTimelineEvent.reasoningEffortChanged,
+                MessageTimelineEvent.reasoningEffortFromKey: "high",
+                MessageTimelineEvent.reasoningEffortToKey: "max",
+            ],
+            renderKind: MessageTimelineEvent.reasoningEffortChangedRenderKind,
+            preferredRendererID: "core-reasoning-effort-changed"
+        )
+        try store.insertMessage(switched)
+
+        let manager = MessageManager(store: store, dataDirectory: directory)
+        let llm = await manager.messagesForLLM(in: conversationID)
+
+        let readSwitched = try #require(llm.first { $0.id == switched.id })
+        #expect(readSwitched.renderKind == MessageTimelineEvent.reasoningEffortChangedRenderKind)
+        #expect(
+            readSwitched.metadata[MessageTimelineEvent.metadataKey]
+                == MessageTimelineEvent.reasoningEffortChanged
+        )
+        #expect(MessageTimelineEvent.isTimelineEvent(readSwitched))
+        #expect(
+            readSwitched.metadata[MessageTimelineEvent.reasoningEffortFromKey] == nil,
+            "窄读取不应物化仅渲染器需要的 from 原始码"
+        )
+        #expect(
+            readSwitched.metadata[MessageTimelineEvent.reasoningEffortToKey] == nil,
+            "窄读取不应物化仅渲染器需要的 to 原始码"
+        )
+
+        // 时间线渲染器走完整读取，from/to 必须还在。
+        let full = try #require(
+            store.fetchMessages(conversationId: conversationID).first { $0.id == switched.id }
+        )
+        #expect(full.metadata[MessageTimelineEvent.reasoningEffortFromKey] == "high")
+        #expect(full.metadata[MessageTimelineEvent.reasoningEffortToKey] == "max")
+        #expect(full.preferredRendererID == "core-reasoning-effort-changed")
+    }
 }
