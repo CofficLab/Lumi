@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）、面向模型的树清单工具 `list_subagents`（#1328 Task 3）、树内同伴消息工具 `send_subagent_message`（#1328 Task 4）。当前测试覆盖 61 条用例。
+PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）、面向模型的树清单工具 `list_subagents`（#1328 Task 3）、树内同伴消息工具 `send_subagent_message`（#1328 Task 4）及其 followup 投递协调器 `SubagentInboxCoordinator`（#1328 Task 5）。当前测试覆盖 72 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 8 个，用例总数: 61
+测试文件: 9 个，用例总数: 72
 
 核心组件（源码目录）:
 - `SubagentConversationBridge.swift`
@@ -14,6 +14,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - `SubagentRegistry.swift`
 - `ListSubagentsTool.swift`
 - `SendSubagentMessageTool.swift`
+- `SubagentInboxCoordinator.swift`
 - `SubagentPlugin.swift`
 - `SubagentActivityViewModel.swift`
 - `Models/SubagentTimeline.swift`
@@ -35,6 +36,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - `ListSubagentsTool`
 - `SendSubagentMessageTool`
 - `AgentMessageProvenance`
+- `SubagentInboxCoordinator`
 - `SubagentPlugin`
 - `SubagentActivityViewModel`
 - `SubagentTimeline`
@@ -51,7 +53,8 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - **RunSubagentName**（6 条）：由 `explicitNamePersistsInCard`、`duplicateNameRejected`、`duplicateRejectedAfterRelaunch`、`concurrentDelegationsGetDistinctNames` 等用例锁定。`run_subagent` 的 `name` 参数在生产存储链路上生效：名字写进卡片载荷；同会话重名（含新工具实例只靠持久化载荷识别）抛 `ToolExecutionError`；缺省名按派发顺序分配 `agent-N`；非法名不创建子会话。
 - **SubagentRegistry**（9 条）：由 `membersDerivedFromJobsAndPayloads`、`leadResolvesToTreeRoot`、`deletedChildIsNotAddressable`、`foreignTreeMembersAreNotVisible` 等用例锁定。树沿 `parentConversationID` 上溯，`lead` 恒指向根；成员必须同时有带名字的卡片载荷、配对的 `run_subagent` Job 与仍挂在根下的子会话；别的树、已删除子会话、缺名旧卡片、悬空载荷都不可寻址；同树重名解析报歧义；注册表无缓存，重建结果一致。
 - **ListSubagents**（8 条）：由 `listsMembersWithLiveFields`、`availabilityFollowsJobLifecycle`、`otherTreesAreNotListed`、`unavailableConversationThrows` 等用例锁定。`list_subagents` 把注册表派生的树渲染成面向模型的紧凑表：每行含名字、Job 状态、耗时、可用方式与任务标签；非终态标 `contactable`、终态标 `resumable`；耗时从 `startedAt`（未开始取 `createdAt`）算到 `completedAt`（运行中算到当前时刻，终态缺 `completedAt` 退回 `updatedAt`）；只列当前树，别树成员不可见；空树返回空结果文案；上下文会话不存在时抛 `ToolExecutionError`。
-- **SendSubagentMessage**（8 条）：由 `queuesMessageIntoChildConversation`、`childCanMessageSiblingAndLead`、`foreignTreeTargetRejected`、`childToolTableAllowsMessagingAndExcludesDelegation` 等用例锁定。目标按名字限定在当前树内（父→子、子→兄弟、子→`lead`）；消息以 `role == .user` 立即写入目标会话，正文带「来自同伴、非用户」的包装，`metadata` 键 `lumi.agentMessage.senderName` 与 `lumi.agentMessage.senderConversationID` 记录来源；工具只返回受理回执（消息 ID），不启动回合、不返回回复；未知/跨树/已删除/自身目标与空参数抛 `ToolExecutionError`；工具声明只读并发能力，子会话只读过滤放行消息工具而 `run_subagent` 仍被排除。
+- **SendSubagentMessage**（12 条）：由 `queuesMessageIntoChildConversation`、`childCanMessageSiblingAndLead`、`foreignTreeTargetRejected`、`childToolTableAllowsMessagingAndExcludesDelegation`、`followupModeStartsTurnForIdleChild`、`queueModeNeverStartsTurn` 等用例锁定。目标按名字限定在当前树内（父→子、子→兄弟、子→`lead`）；消息以 `role == .user` 立即写入目标会话，正文带「来自同伴、非用户」的包装，`metadata` 键 `lumi.agentMessage.senderName` 与 `lumi.agentMessage.senderConversationID` 记录来源；`mode` 缺省为 `queue`（只排队、不启动回合），`followup` 额外把递交交给投递协调器；工具只返回受理回执（消息 ID）、不返回回复；未知/跨树/已删除/自身目标、空参数、未知 mode 与缺协调器的 followup 抛 `ToolExecutionError`；工具声明只读并发能力，子会话只读过滤放行消息工具而 `run_subagent` 仍被排除。
+- **SubagentInboxCoordinator**（7 条）：由 `followupToIdleChildStartsTurn`、`followupToRunningChildWaitsForTurnEnd`、`duplicateDeliveryGuard`、`idleNonSuppressedTargetDefersToAutoReply` 等用例锁定。空闲且被自动回复抑制的子会话收到 followup 立即显式起回合；目标忙时排队，等 completed/failed/cancelled 终态后只起一次（挂起不是终态，不排空）；空闲且未抑制的用户可见会话交给既有消息观察者唤醒，协调器不重复起回合；重复终态事件与重复排队的同一消息 ID 只投递一次；`stop()` 撤回观察者并丢弃队列。
 
 ## 测试用例清单
 
@@ -121,21 +124,33 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 | 60 | SendSubagentMessage | 空 to 或空 message 被拒绝 | 根下 explorer | 发送空白参数 | 抛 executionFailed，理由含 Missing or empty；无消息写入 | P2 | ✅ 已覆盖 | `missingArgumentsRejected` |
 | 61 | SendSubagentMessage | 子会话工具表放行消息工具，仍排除委托与副作用工具 | 四个工具：委托替身、消息工具、只读工具、副作用工具 | SubagentToolPolicy.childTools | 消息工具与只读保留；run_subagent 与副作用被排除 | P0 | ✅ 已覆盖 | `childToolTableAllowsMessagingAndExcludesDelegation` |
 
-> 说明：全部 **61 条场景**已在本包 `swift test` 中实跑通过。
+| 62 | SubagentInboxCoordinator | 空闲且被抑制的子会话收到 followup 立即起回合 | 子会话抑制自动回复、无运行回合 | scheduleFollowup | 协调器显式 runTurn 一次；队列清空 | P0 | ✅ 已覆盖 | `followupToIdleChildStartsTurn` |
+| 63 | SubagentInboxCoordinator | 目标回合运行中时 followup 排队，终态后才起新回合 | 子会话运行中 | scheduleFollowup 后发送 completed 事件 | 期间不启动；终态后 runTurn 一次，队列清空 | P0 | ✅ 已覆盖 | `followupToRunningChildWaitsForTurnEnd` |
+| 64 | SubagentInboxCoordinator | 重复终态事件与重复排队的同一消息只投递一次 | 子会话运行中，同一消息 ID 排两次 | 发送首终态后追加 cancelled 与 completed 事件 | 队列只留一条；全程 runTurn 仅一次 | P0 | ✅ 已覆盖 | `duplicateDeliveryGuard` |
+| 65 | SubagentInboxCoordinator | 忙碌的父会话在回合结束后排空 followup | 父会话未抑制、运行中 | scheduleFollowup 后发送 completed 事件 | 期间排队不启动；终态后 runTurn 一次 | P1 | ✅ 已覆盖 | `busyParentQueuesAndDrains` |
+| 66 | SubagentInboxCoordinator | 空闲且未抑制的目标交给既有自动回复，不重复起回合 | 父会话空闲、未抑制 | scheduleFollowup | 协调器不调用 runTurn，队列为空 | P1 | ✅ 已覆盖 | `idleNonSuppressedTargetDefersToAutoReply` |
+| 67 | SubagentInboxCoordinator | 被取消的回合结束后仍投递一次，之后不再重复 | 子会话运行中 | 发送 cancelled 终态后再发 completed | 首次终态后 runTurn 一次；后续事件不重复 | P1 | ✅ 已覆盖 | `cancelledTurnDrainsPendingOnce` |
+| 68 | SubagentInboxCoordinator | stop 后撤回观察者并丢弃排队消息 | 子会话运行中且有排队消息 | stop 后发送 completed 事件 | 队列清空；不再启动回合 | P2 | ✅ 已覆盖 | `stopDropsQueueAndObserver` |
+| 69 | SendSubagentMessage | followup 模式给空闲子会话起回合并返回 followup 回执 | 根下 completed 子代理，抑制自动回复，注入协调器与 AgentLoop 替身 | mode=followup 发送 | 回执含 Followup mode；替身收到一次 runTurn；消息写入子会话 | P0 | ✅ 已覆盖 | `followupModeStartsTurnForIdleChild` |
+| 70 | SendSubagentMessage | 缺省 queue 模式永不启动回合 | 同上但不传 mode | 发送消息 | 回执含 Queue mode；无 runTurn；消息照常写入 | P0 | ✅ 已覆盖 | `queueModeNeverStartsTurn` |
+| 71 | SendSubagentMessage | followup 缺少协调器时抛错且不写入目标会话 | 未注入协调器 | mode=followup 发送 | 抛 executionFailed，理由含 coordinator；子会话无消息 | P1 | ✅ 已覆盖 | `followupWithoutCoordinatorThrows` |
+| 72 | SendSubagentMessage | 未知 mode 被拒绝 | 注入协调器 | mode=later 发送 | 抛 executionFailed，理由含 mode 与 "later"；子会话无消息 | P2 | ✅ 已覆盖 | `invalidModeRejected` |
+
+> 说明：全部 **72 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 22 / 22
-- P1: 已覆盖 32 / 32
-- P2: 已覆盖 7 / 7
-- **合计: 61 / 61**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 27 / 27
+- P1: 已覆盖 36 / 36
+- P2: 已覆盖 9 / 9
+- **合计: 72 / 72**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（22 条）
-- **P1**: 其余功能性用例（32 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（7 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（27 条）
+- **P1**: 其余功能性用例（36 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（9 条）
 
 ## 跨平台说明
 

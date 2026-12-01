@@ -2,6 +2,7 @@ import Foundation
 import KitAgentTool
 import ProviderAgentLoop
 import ProviderConversation
+import ProviderLifecycleHooks
 import ProviderMessage
 import ProviderToolManager
 import Testing
@@ -226,6 +227,108 @@ struct SendSubagentMessageToolTests {
         #expect(fixture.messages.messages(for: explorer).isEmpty)
     }
 
+    @Test("followup 模式给空闲子会话起回合并返回 followup 回执")
+    func followupModeStartsTurnForIdleChild() async throws {
+        let fixture = try makeFixture()
+        defer { fixture.cleanup() }
+        let rootID = try await fixture.makeConversation(title: "Root")
+        let explorer = try await fixture.seedDelegation(
+            rootID: rootID, label: "Explore", name: "explorer", jobID: "job-1", status: .completed
+        )
+        fixture.loop.suppressed.insert(explorer)
+        let coordinator = SubagentInboxCoordinator(agentLoop: fixture.loop)
+        defer { coordinator.stop() }
+
+        let result = try await fixture.executeTool(
+            conversationID: rootID,
+            arguments: ["to": "explorer", "message": "Wake up, plan changed.", "mode": "followup"],
+            coordinator: coordinator
+        )
+
+        #expect(result.isError == false)
+        #expect(result.content.contains("Followup mode"))
+        try await fixture.waitUntil { fixture.loop.runTurnCalls == [explorer] }
+        #expect(fixture.messages.messages(for: explorer).count == 1)
+    }
+
+    @Test("缺省 queue 模式永不启动回合")
+    func queueModeNeverStartsTurn() async throws {
+        let fixture = try makeFixture()
+        defer { fixture.cleanup() }
+        let rootID = try await fixture.makeConversation(title: "Root")
+        let explorer = try await fixture.seedDelegation(
+            rootID: rootID, label: "Explore", name: "explorer", jobID: "job-1", status: .completed
+        )
+        fixture.loop.suppressed.insert(explorer)
+        let coordinator = SubagentInboxCoordinator(agentLoop: fixture.loop)
+        defer { coordinator.stop() }
+
+        let result = try await fixture.executeTool(
+            conversationID: rootID,
+            arguments: ["to": "explorer", "message": "Note for your next turn."],
+            coordinator: coordinator
+        )
+
+        #expect(result.content.contains("Queue mode"))
+        try await Task.sleep(nanoseconds: 50_000_000)
+        #expect(fixture.loop.runTurnCalls.isEmpty)
+        #expect(fixture.messages.messages(for: explorer).count == 1)
+    }
+
+    @Test("followup 缺少协调器时抛错且不写入目标会话")
+    func followupWithoutCoordinatorThrows() async throws {
+        let fixture = try makeFixture()
+        defer { fixture.cleanup() }
+        let rootID = try await fixture.makeConversation(title: "Root")
+        let explorer = try await fixture.seedDelegation(
+            rootID: rootID, label: "Explore", name: "explorer", jobID: "job-1", status: .completed
+        )
+
+        do {
+            _ = try await fixture.executeTool(
+                conversationID: rootID,
+                arguments: ["to": "explorer", "message": "Hello.", "mode": "followup"]
+            )
+            Issue.record("expected ToolExecutionError when the coordinator is missing")
+        } catch let error as ToolExecutionError {
+            guard case .executionFailed(_, let reason) = error else {
+                Issue.record("unexpected error shape: \(error)")
+                return
+            }
+            #expect(reason.contains("coordinator"))
+        }
+        #expect(fixture.messages.messages(for: explorer).isEmpty)
+    }
+
+    @Test("未知 mode 被拒绝")
+    func invalidModeRejected() async throws {
+        let fixture = try makeFixture()
+        defer { fixture.cleanup() }
+        let rootID = try await fixture.makeConversation(title: "Root")
+        let explorer = try await fixture.seedDelegation(
+            rootID: rootID, label: "Explore", name: "explorer", jobID: "job-1", status: .completed
+        )
+        let coordinator = SubagentInboxCoordinator(agentLoop: fixture.loop)
+        defer { coordinator.stop() }
+
+        do {
+            _ = try await fixture.executeTool(
+                conversationID: rootID,
+                arguments: ["to": "explorer", "message": "Hello.", "mode": "later"],
+                coordinator: coordinator
+            )
+            Issue.record("expected ToolExecutionError for an invalid mode")
+        } catch let error as ToolExecutionError {
+            guard case .executionFailed(_, let reason) = error else {
+                Issue.record("unexpected error shape: \(error)")
+                return
+            }
+            #expect(reason.contains("mode"))
+            #expect(reason.contains("\"later\""))
+        }
+        #expect(fixture.messages.messages(for: explorer).isEmpty)
+    }
+
     @Test("子会话工具表放行消息工具，仍排除委托与副作用工具")
     func childToolTableAllowsMessagingAndExcludesDelegation() throws {
         let fixture = try makeFixture()
@@ -258,6 +361,7 @@ struct SendSubagentMessageToolTests {
         let manager: ConversationManager
         let messages: DefaultMessageManager
         let toolManager: SendToolManagerSpy
+        let loop: SendLoopSpy
 
         func makeConversation(title: String, parentID: UUID? = nil) async throws -> UUID {
             try await manager.createConversationAndWait(
@@ -298,12 +402,14 @@ struct SendSubagentMessageToolTests {
 
         func executeTool(
             conversationID: UUID,
-            arguments: [String: String]
+            arguments: [String: String],
+            coordinator: SubagentInboxCoordinator? = nil
         ) async throws -> ToolCallResult {
             let tool = SendSubagentMessageTool(
                 conversations: manager,
                 messages: messages,
-                toolManager: toolManager
+                toolManager: toolManager,
+                coordinator: coordinator
             )
             var parsed: [String: ToolArgument] = [:]
             for (key, value) in arguments {
@@ -350,9 +456,44 @@ struct SendSubagentMessageToolTests {
             store: store,
             manager: manager,
             messages: messages,
-            toolManager: SendToolManagerSpy()
+            toolManager: SendToolManagerSpy(),
+            loop: SendLoopSpy()
         )
     }
+}
+
+@MainActor
+private final class SendLoopSpy: AgentLoopProviding {
+    var running: Set<UUID> = []
+    var suppressed: Set<UUID> = []
+    var runTurnCalls: [UUID] = []
+
+    func runTurn(in conversationID: UUID) async throws -> AgentLoopOutcome {
+        runTurnCalls.append(conversationID)
+        return .completed
+    }
+    func resumeTurn(
+        in conversationID: UUID,
+        request: AgentTurnResumeRequest
+    ) async throws -> AgentLoopOutcome { .completed }
+    func cancelTurn(in conversationID: UUID) {}
+    func state(for conversationID: UUID) -> AgentLoopState {
+        running.contains(conversationID) ? .running : .idle
+    }
+    func suspension(for conversationID: UUID) -> AgentLoopSuspension? { nil }
+    func isRunning(for conversationID: UUID) -> Bool { running.contains(conversationID) }
+    func currentTurnID(for conversationID: UUID) -> UUID? { nil }
+    func isAutoReplySuppressed(for conversationID: UUID) -> Bool {
+        suppressed.contains(conversationID)
+    }
+    func setAutoReplySuppressed(_ suppressed: Bool, for conversationID: UUID) {
+        if suppressed {
+            self.suppressed.insert(conversationID)
+        } else {
+            self.suppressed.remove(conversationID)
+        }
+    }
+    func setLifecycleHooks(_ hooks: (any LifecycleHooksProviding)?) {}
 }
 
 // MARK: - Stubs
