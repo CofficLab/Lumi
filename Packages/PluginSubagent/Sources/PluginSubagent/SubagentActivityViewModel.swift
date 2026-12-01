@@ -224,6 +224,26 @@ final class SubagentActivityViewModel: ObservableObject {
         return description
     }
 
+    /// 工具栏行标题：树内名字优先，旧卡片与载荷缺席时回退到任务标签。
+    func rowTitle(for job: ToolJob) -> String {
+        name(for: job) ?? label(for: job)
+    }
+
+    /// 胶囊色调（#1328 Task 8）：失败红 > 等待用户橙 > 运行中高亮 > 空闲。
+    enum IndicatorTone: Equatable, Sendable {
+        case idle
+        case running
+        case waiting
+        case failure
+    }
+
+    var indicatorTone: IndicatorTone {
+        if jobs.contains(where: isFailed) { return .failure }
+        if jobs.contains(where: { $0.status == .waitingForUser }) { return .waiting }
+        if !activeSubagents.isEmpty { return .running }
+        return .idle
+    }
+
     func statusTitle(for job: ToolJob) -> String {
         statusTitle(for: job.status)
     }

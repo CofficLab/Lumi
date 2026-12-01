@@ -3,9 +3,8 @@ import SwiftUI
 
 /// ChatToolbar 上的子代理运行指示器：胶囊按钮 + 弹层。
 ///
-/// 视觉风格对齐 `GitChatToolbarButton`：图标 + 计数徽标，accentColor 高亮。
-/// 仅当当前会话存在未终态的 `run_subagent` Job 时占位，无活动时渲染
-/// EmptyView，不占用工具栏空间。
+/// 视觉风格对齐 `GitChatToolbarButton`：图标 + 计数徽标，颜色随注意力状态
+/// 变化——运行中为强调色，有子代理等待用户为橙色，有失败为红色（#1328 Task 8）。
 struct SubagentActivityToolbarButton: View {
     @ObservedObject var viewModel: SubagentActivityViewModel
     @State private var isPopoverPresented = false
@@ -41,19 +40,27 @@ struct SubagentActivityToolbarButton: View {
                 .monospacedDigit()
                 .contentTransition(.numericText())
         }
-        .foregroundColor(Color.accentColor)
+        .foregroundColor(toneColor)
         .padding(.horizontal, 6)
         .padding(.vertical, 3)
         .background(
-            Color.accentColor.opacity(0.22),
+            toneColor.opacity(0.22),
             in: RoundedRectangle(cornerRadius: 5, style: .continuous)
         )
+    }
+
+    private var toneColor: Color {
+        switch viewModel.indicatorTone {
+        case .failure: return .red
+        case .waiting: return .orange
+        case .running, .idle: return .accentColor
+        }
     }
 }
 
 /// ChatToolbar 弹层：当前会话的子代理委托列表。
 ///
-/// 运行中的委托在前（状态 + 实时耗时），最近结束的紧随其后供回看。
+/// 顺序按注意力排：等待用户与失败在前，运行中其次，最近结束的收尾（#1328 Task 8）。
 struct SubagentActivityPopoverView: View {
     @ObservedObject var viewModel: SubagentActivityViewModel
 
@@ -75,17 +82,34 @@ struct SubagentActivityPopoverView: View {
                 if viewModel.jobs.isEmpty {
                     emptyState
                 } else {
-                    if !viewModel.activeSubagents.isEmpty {
-                        section(title: pluginLocalization.string("Running")) {
-                            ForEach(viewModel.activeSubagents) { job in
+                    if !viewModel.attentionSubagents.isEmpty {
+                        section(
+                            title: pluginLocalization.string("Needs attention"),
+                            tint: .orange
+                        ) {
+                            ForEach(viewModel.attentionSubagents) { job in
                                 SubagentActivityRow(job: job, viewModel: viewModel)
                             }
                         }
                     }
 
-                    if !viewModel.finishedSubagents.isEmpty {
-                        section(title: pluginLocalization.string("Finished"), secondary: true) {
-                            ForEach(viewModel.finishedSubagents) { job in
+                    if !viewModel.runningSubagents.isEmpty {
+                        section(
+                            title: pluginLocalization.string("Running"),
+                            tint: .accentColor
+                        ) {
+                            ForEach(viewModel.runningSubagents) { job in
+                                SubagentActivityRow(job: job, viewModel: viewModel)
+                            }
+                        }
+                    }
+
+                    if !viewModel.recentlyFinishedSubagents.isEmpty {
+                        section(
+                            title: pluginLocalization.string("Finished"),
+                            tint: .secondary
+                        ) {
+                            ForEach(viewModel.recentlyFinishedSubagents) { job in
                                 SubagentActivityRow(job: job, viewModel: viewModel)
                             }
                         }
@@ -108,13 +132,13 @@ struct SubagentActivityPopoverView: View {
 
     private func section<Content: View>(
         title: String,
-        secondary: Bool = false,
+        tint: Color,
         @ViewBuilder content: () -> Content
     ) -> some View {
         VStack(alignment: .leading, spacing: 7) {
             Text(title)
                 .font(.caption.weight(.semibold))
-                .foregroundStyle(secondary ? Color.secondary : Color.accentColor)
+                .foregroundStyle(tint)
                 .textCase(.uppercase)
             VStack(spacing: 1) {
                 content()
@@ -132,18 +156,14 @@ private struct SubagentActivityRow: View {
             statusIcon
                 .frame(width: 16)
             VStack(alignment: .leading, spacing: 3) {
-                Text(viewModel.label(for: job))
+                Text(viewModel.rowTitle(for: job))
                     .font(.system(size: 12, weight: .medium))
                     .lineLimit(2)
-                HStack(spacing: 5) {
-                    Text(viewModel.statusTitle(for: job))
-                    if let duration = viewModel.elapsedDuration(for: job) {
-                        Text("·")
-                        Text(viewModel.formatDuration(duration))
-                    }
+                statusLine
+                if let tool = viewModel.currentTool(for: job) {
+                    currentToolLine(tool)
                 }
-                .font(.caption2)
-                .foregroundStyle(.secondary)
+                metricsLine
                 if let progress = job.latestProgress?.message, !progress.isEmpty, !job.status.isTerminal {
                     Text(progress)
                         .font(.caption2)
@@ -155,6 +175,60 @@ private struct SubagentActivityRow: View {
         }
         .padding(.vertical, 7)
         .contentShape(Rectangle())
+    }
+
+    private var statusLine: some View {
+        HStack(spacing: 5) {
+            Text(viewModel.statusTitle(for: job))
+            if let duration = viewModel.elapsedDuration(for: job) {
+                Text("·")
+                Text(viewModel.formatDuration(duration))
+            }
+        }
+        .font(.caption2)
+        .foregroundStyle(.secondary)
+    }
+
+    private func currentToolLine(_ tool: String) -> some View {
+        HStack(spacing: 4) {
+            Image(systemName: "wrench.and.screwdriver")
+                .font(.system(size: 9, weight: .medium))
+            Text(tool)
+                .font(.system(size: 10, design: .monospaced))
+                .lineLimit(1)
+        }
+        .foregroundStyle(.secondary)
+        .help(pluginLocalization.string("Current tool"))
+    }
+
+    private var metricsLine: some View {
+        HStack(spacing: 10) {
+            metric(
+                icon: "hammer",
+                value: viewModel.completedToolCount(for: job),
+                help: pluginLocalization.string("Tool calls")
+            )
+
+            let pending = viewModel.pendingMessageCount(for: job)
+            if pending > 0 {
+                metric(
+                    icon: "envelope.badge",
+                    value: pending,
+                    help: pluginLocalization.string("Pending messages")
+                )
+            }
+        }
+        .font(.caption2.monospacedDigit())
+        .foregroundStyle(.secondary)
+    }
+
+    private func metric(icon: String, value: Int, help: String) -> some View {
+        HStack(spacing: 3) {
+            Image(systemName: icon)
+                .font(.system(size: 9, weight: .medium))
+            Text("\(value)")
+        }
+        .help(help)
     }
 
     @ViewBuilder

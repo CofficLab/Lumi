@@ -441,6 +441,89 @@ struct SubagentActivityViewModelTests {
         viewModel.cancel()
     }
 
+    // MARK: - 工具栏展示（#1328 Task 8）
+
+    @Test("胶囊色调：失败优先于等待用户，等待用户优先于运行中")
+    func indicatorTonePrioritizesFailure() {
+        let conversationID = UUID()
+        let conversations = StubConversationManager()
+        conversations.selectedConversationID = conversationID
+        let toolManager = StubToolManager()
+        let viewModel = makeViewModel(conversations: conversations, toolManager: toolManager)
+
+        let running = makeJob(id: "running", conversationID: conversationID, status: .running)
+        let waiting = makeJob(id: "waiting", conversationID: conversationID, status: .waitingForUser)
+        toolManager.emit(.started(running))
+        toolManager.emit(.waitingForUser(waiting))
+        #expect(viewModel.indicatorTone == .waiting)
+
+        let failed = makeJob(id: "failed", conversationID: conversationID, status: .failed)
+        toolManager.emit(.failed(
+            jobID: failed.id, result: ToolCallResult(content: ""), snapshot: failed
+        ))
+        #expect(viewModel.indicatorTone == .failure)
+        viewModel.cancel()
+    }
+
+    @Test("胶囊色调：有运行中为运行色，全部结束后为空闲色")
+    func indicatorToneFollowsRunningAndIdle() {
+        let conversationID = UUID()
+        let conversations = StubConversationManager()
+        conversations.selectedConversationID = conversationID
+        let toolManager = StubToolManager()
+        let viewModel = makeViewModel(conversations: conversations, toolManager: toolManager)
+        #expect(viewModel.indicatorTone == .idle)
+
+        let job = makeJob(id: "sub-1", conversationID: conversationID, status: .running)
+        toolManager.emit(.started(job))
+        #expect(viewModel.indicatorTone == .running)
+
+        let done = makeJob(id: "sub-1", conversationID: conversationID, status: .completed)
+        toolManager.emit(.completed(
+            jobID: done.id, result: ToolCallResult(content: "ok"), snapshot: done
+        ))
+        #expect(viewModel.indicatorTone == .idle)
+        viewModel.cancel()
+    }
+
+    @Test("行标题优先使用树内名字，回退到任务标签")
+    func rowTitlePrefersTreeName() {
+        let conversationID = UUID()
+        let messages = DefaultMessageManager()
+        insertDelegationCard(
+            into: messages,
+            conversationID: conversationID,
+            jobID: "named",
+            childID: UUID(),
+            name: "explorer"
+        )
+        let conversations = StubConversationManager()
+        conversations.selectedConversationID = conversationID
+        let toolManager = StubToolManager()
+        let viewModel = makeViewModel(
+            conversations: conversations, toolManager: toolManager, messages: messages
+        )
+
+        let named = makeJob(
+            id: "named",
+            conversationID: conversationID,
+            status: .running,
+            arguments: #"{"description":"调查调用点"}"#
+        )
+        let unnamed = makeJob(
+            id: "unnamed",
+            conversationID: conversationID,
+            status: .running,
+            arguments: #"{"description":"整理结论"}"#
+        )
+        toolManager.emit(.started(named))
+        toolManager.emit(.started(unnamed))
+
+        #expect(viewModel.rowTitle(for: named) == "explorer")
+        #expect(viewModel.rowTitle(for: unnamed) == "整理结论")
+        viewModel.cancel()
+    }
+
     // MARK: - Helpers
 
     private func makeViewModel(
