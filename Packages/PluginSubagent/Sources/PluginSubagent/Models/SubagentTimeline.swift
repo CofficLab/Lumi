@@ -52,13 +52,15 @@ public enum SubagentTimeline {
     ///
     /// 非卡片消息与未带名字的旧载荷会被跳过；这是重启后唯一的名字真源。
     public static func childNames(in messages: [Message]) -> Set<String> {
-        var names: Set<String> = []
-        for message in messages where MessageTimelineEvent.isSubagentDelegation(message) {
-            if let name = decodePayload(from: message.metadata)?.name {
-                names.insert(name)
-            }
+        Set(payloads(in: messages).compactMap(\.name))
+    }
+
+    /// 按消息顺序提取全部卡片载荷；非卡片消息与损坏载荷被跳过。
+    public static func payloads(in messages: [Message]) -> [Payload] {
+        messages.compactMap { message in
+            guard MessageTimelineEvent.isSubagentDelegation(message) else { return nil }
+            return decodePayload(from: message.metadata)
         }
-        return names
     }
 
     /// 构造一条子代理委托卡片时间线消息。

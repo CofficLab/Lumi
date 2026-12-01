@@ -2,15 +2,16 @@
 
 ## 包概述
 
-PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）。当前测试覆盖 36 条用例。
+PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）。当前测试覆盖 45 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 5 个，用例总数: 36
+测试文件: 6 个，用例总数: 45
 
 核心组件（源码目录）:
 - `SubagentConversationBridge.swift`
 - `RunSubagentTool.swift`
 - `SubagentIdentity.swift`
+- `SubagentRegistry.swift`
 - `SubagentPlugin.swift`
 - `SubagentActivityViewModel.swift`
 - `Models/SubagentTimeline.swift`
@@ -27,6 +28,8 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - `SubagentNamePolicy`
 - `SubagentNameAllocator`
 - `RunSubagentTool`
+- `SubagentRegistryError`
+- `SubagentRegistry`
 - `SubagentPlugin`
 - `SubagentActivityViewModel`
 - `SubagentTimeline`
@@ -41,6 +44,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - **SubagentTimeline**（6 条）：由 `payloadRoundTrip`、`corruptedPayloadDecodesToNil`、`messageShape`、`payloadCarriesName`、`legacyPayloadDecodesWithoutName`、`childNamesScansCards` 锁定。卡片载荷除标识（label、父/子会话 ID、jobID）外还持久化树内名字（#1328），旧载荷缺 `name` 时解码为 nil；`childNames(in:)` 只从卡片消息收集名字，非卡片消息与无名字旧载荷被跳过；损坏载荷解码为 nil 走回退视图；卡片消息被 `isTimelineEvent` 排除出 LLM 上下文。
 - **SubagentIdentity**（9 条）：由 `validNames`、`invalidNames`、`defaultNaming`、`duplicatesRejected`、`concurrentDefaultsGetDistinctNames` 等用例锁定。名字 3-32 位、小写字母开头、仅小写字母/数字/连字符，`lead` 为根保留名；默认名从 `agent-1` 起跳过已占用序号；分配器内存占用挡住同回合并发默认名撞车，名字空间按父会话隔离，显式重名（内存或已持久化）与非法名被拒绝，释放后可复用。
 - **RunSubagentName**（6 条）：由 `explicitNamePersistsInCard`、`duplicateNameRejected`、`duplicateRejectedAfterRelaunch`、`concurrentDelegationsGetDistinctNames` 等用例锁定。`run_subagent` 的 `name` 参数在生产存储链路上生效：名字写进卡片载荷；同会话重名（含新工具实例只靠持久化载荷识别）抛 `ToolExecutionError`；缺省名按派发顺序分配 `agent-N`；非法名不创建子会话。
+- **SubagentRegistry**（9 条）：由 `membersDerivedFromJobsAndPayloads`、`leadResolvesToTreeRoot`、`deletedChildIsNotAddressable`、`foreignTreeMembersAreNotVisible` 等用例锁定。树沿 `parentConversationID` 上溯，`lead` 恒指向根；成员必须同时有带名字的卡片载荷、配对的 `run_subagent` Job 与仍挂在根下的子会话；别的树、已删除子会话、缺名旧卡片、悬空载荷都不可寻址；同树重名解析报歧义；注册表无缓存，重建结果一致。
 
 ## 测试用例清单
 
@@ -82,27 +86,36 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 | 34 | RunSubagentName | 缺省名字按 agent-N 递增分配并写入载荷 | 同一工具连续两次缺省派发 | 读取卡片载荷 | 名字依次为 agent-1、agent-2 | P1 | ✅ 已覆盖 | `defaultNamesIncrement` |
 | 35 | RunSubagentName | 同一回合并发的缺省委托拿到互不相同的默认名 | 同一工具并发两次缺省派发 | 读取卡片载荷 | 名字集合为 agent-1/agent-2 | P0 | ✅ 已覆盖 | `concurrentDelegationsGetDistinctNames` |
 | 36 | RunSubagentName | 非法名字被拒绝且不创建子会话 | 请求名 Agent | 派发 | 抛 executionFailed，理由含 Invalid subagent name；无卡片、无子会话 | P1 | ✅ 已覆盖 | `invalidNameRejected` |
+| 37 | SubagentRegistry | 从 Job 与载荷派生成员：名字、子会话、Job、标签、状态 | 根会话下两条完整委托 | members(inTreeOf:) | 两个成员，字段与 Job/载荷一致 | P1 | ✅ 已覆盖 | `membersDerivedFromJobsAndPayloads` |
+| 38 | SubagentRegistry | lead 恒指向树的根，从根或任一子会话解析结果一致 | 根 + 一个子会话 | 分别从根与子会话解析 lead | 均返回 .lead(根) | P1 | ✅ 已覆盖 | `leadResolvesToTreeRoot` |
+| 39 | SubagentRegistry | 同一棵树内从任意成员出发都能按名字解析到成员 | 根 + 两个子会话 | 从根与两个子会话解析 explorer | 均解析到同一成员 | P1 | ✅ 已覆盖 | `nameResolvesWithinTreeFromAnyMember` |
+| 40 | SubagentRegistry | 其他树的成员不能按名字解析进本树 | 两棵独立树各有一个成员 | 在本树解析另一棵树的名字 | 抛 unknownName；members 只含本树成员 | P0 | ✅ 已覆盖 | `foreignTreeMembersAreNotVisible` |
+| 41 | SubagentRegistry | 已删除的子会话不再是可寻址成员 | 子会话已删除并等待库行消失 | members 与 resolve | 成员为空；解析抛 unknownName | P0 | ✅ 已覆盖 | `deletedChildIsNotAddressable` |
+| 42 | SubagentRegistry | 缺名旧卡片、缺 Job 的悬空载荷、缺载荷的 Job 都不是可寻址成员 | 混合三种残缺条目与一条完整条目 | members(inTreeOf:) | 只返回完整条目 | P1 | ✅ 已覆盖 | `legacyAndUnpairedEntriesAreSkipped` |
+| 43 | SubagentRegistry | 同树内重名（脏数据）解析时报歧义 | 两条同名字的有效委托 | members 与 resolve | 成员为 2；解析抛 ambiguousName | P1 | ✅ 已覆盖 | `ambiguousDuplicateNamesAreRejected` |
+| 44 | SubagentRegistry | 不存在的会话上溯时报 conversationNotFound | 随机 UUID | treeRoot(for:) | 抛 conversationNotFound | P1 | ✅ 已覆盖 | `missingConversationIsRejected` |
+| 45 | SubagentRegistry | 注册表不持有缓存，重启后从同一份持久化数据重建 | 同一存储上先后两个注册表实例 | 分别解析同一名字 | 两次结果一致 | P1 | ✅ 已覆盖 | `rebuiltRegistryUsesOnlyDurableData` |
 
-> 说明：全部 **36 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **45 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 15 / 15
-- P1: 已覆盖 18 / 18
+- P0: 已覆盖 17 / 17
+- P1: 已覆盖 25 / 25
 - P2: 已覆盖 3 / 3
-- **合计: 36 / 36**（仅表示清单场景，非源码覆盖率）
+- **合计: 45 / 45**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（15 条）
-- **P1**: 其余功能性用例（18 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（17 条）
+- **P1**: 其余功能性用例（25 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 36 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 45 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
