@@ -121,7 +121,7 @@
     {
       "identity" : "lumikitagenttool",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/lumi-softworks/KitAgentTool.git",
+      "location" : "https://github.com/lumi-softworks/LumiKitAgentTool.git",
       "state" : {
         "revision" : "10ee6b1eb97f6479543bf2d55e02abd4939c7a30",
         "version" : "1.0.7"
@@ -490,7 +490,7 @@
     {
       "identity" : "lumiprovidertoolmanager",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/lumi-softworks/ProviderToolManager.git",
+      "location" : "https://github.com/lumi-softworks/LumiProviderToolManager.git",
       "state" : {
         "revision" : "dbe3c018888904fd83252a5831e55fe98655ffc2",
         "version" : "1.0.5"
