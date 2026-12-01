@@ -23,6 +23,9 @@ import ProviderToolManager
 /// 子回合在非结构化 Task 里跑——父回合取消不得级联到它。结论写进登记表
 /// 的输出文件，复用 #1307 的完成通知链路（空闲唤醒 / 忙时排空）送回父会话。
 ///
+/// 名字（#1328 Task 1）：可选 `name` 在父会话内唯一，缺省按 `agent-N`
+/// 递增分配；分配结果随卡片载荷持久化，重启后由载荷还原并继续参与重名校验。
+///
 /// 失败一律 `throw ToolExecutionError`，由 ToolExecutionManager 标记 isError。
 public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
     public static let toolName = SubagentToolPolicy.delegationToolName
@@ -51,13 +54,18 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
     /// 以便显式停止时级联取消子回合。
     private let onBackgroundTaskStarted: (@MainActor (String, UUID) -> Void)?
 
+    /// 树内名字分配器（#1328 Task 1）：内存占用挡住同回合并发默认名撞车。
+    private let nameAllocator: SubagentNameAllocator
+
+    @MainActor
     public init(
         conversations: any ConversationManaging,
         messages: any MessageManaging,
         agentLoop: any AgentLoopProviding,
         toolManager: any ToolManagerProviding,
         backgroundRegistryProvider: @escaping @MainActor @Sendable () -> BackgroundTaskRegistry? = { nil },
-        onBackgroundTaskStarted: (@MainActor (String, UUID) -> Void)? = nil
+        onBackgroundTaskStarted: (@MainActor (String, UUID) -> Void)? = nil,
+        nameAllocator: SubagentNameAllocator? = nil
     ) {
         self.conversations = conversations
         self.messages = messages
@@ -65,6 +73,7 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
         self.toolManager = toolManager
         self.backgroundRegistryProvider = backgroundRegistryProvider
         self.onBackgroundTaskStarted = onBackgroundTaskStarted
+        self.nameAllocator = nameAllocator ?? SubagentNameAllocator()
     }
 
     public func description(for language: LanguagePreference) -> String {
@@ -82,6 +91,11 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
         so include all needed context (paths, constraints, expected output). Ask for conclusions, \
         not file dumps. The subagent only has read-only tools and cannot edit files or run \
         side-effecting commands.
+
+        Optionally set name to a stable handle for this subagent: 3-32 characters of lowercase \
+        letters, digits, or hyphens, starting with a letter. It must be unique among this \
+        conversation's subagents; when omitted the tool assigns agent-1, agent-2, ... The \
+        conversation root is addressable as "lead".
 
         For long-running tasks, set run_in_background to true: the call returns immediately with a \
         background task ID, and you are notified with the conclusion when the subagent finishes. \
@@ -101,6 +115,11 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
                 "description": [
                     "type": "string",
                     "description": "A short 3-5 word label for the delegation, shown in the timeline.",
+                ],
+                "name": [
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]{2,31}$",
+                    "description": "Optional stable name for this subagent: 3-32 lowercase letters, digits, or hyphens, starting with a letter; unique among this conversation's subagents. Defaults to agent-1, agent-2, ...",
                 ],
                 "max_characters": [
                     "type": "integer",
@@ -172,27 +191,70 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
             )
         }
 
+        let name = try allocateName(
+            requested: Self.string(from: arguments, key: "name"),
+            context: context
+        )
+
         if (arguments["run_in_background"]?.value as? Bool) == true {
             return try await runInBackground(
                 context: context,
                 task: task,
                 label: label,
+                name: name,
                 conclusionLimit: conclusionLimit
             )
         }
 
         let bridge = SubagentConversationBridge(conversations: conversations)
-        let childID = try await bridge.createChildConversation(
-            parentID: context.conversationID,
-            description: label
-        )
-        insertTimelineCard(context: context, label: label, childID: childID)
+        let childID: UUID
+        do {
+            childID = try await bridge.createChildConversation(
+                parentID: context.conversationID,
+                description: label
+            )
+        } catch {
+            nameAllocator.release(name, parentConversationID: context.conversationID)
+            throw error
+        }
+        insertTimelineCard(context: context, label: label, childID: childID, name: name)
         let conclusion = try await runChildTurn(
             childID: childID,
             task: task,
             conclusionLimit: conclusionLimit
         )
         return ToolCallResult(content: conclusion)
+    }
+
+    /// 解析名字：显式名字校验后占用，缺省时分配 `agent-N`；失败抛工具错误。
+    @MainActor
+    private func allocateName(
+        requested: String?,
+        context: ToolExecutionContext
+    ) throws -> String {
+        let persisted = SubagentTimeline.childNames(
+            in: messages.messages(for: context.conversationID)
+        )
+        do {
+            return try nameAllocator.allocate(
+                requested: requested,
+                parentConversationID: context.conversationID,
+                persistedNames: persisted
+            )
+        } catch let error as SubagentNameError {
+            switch error {
+            case .invalid(let name):
+                throw ToolExecutionError.executionFailed(
+                    toolName: Self.toolName,
+                    reason: "Invalid subagent name \"\(name)\": use 3-32 lowercase letters, digits, or hyphens, starting with a letter; \"\(SubagentNamePolicy.rootName)\" is reserved for the conversation root."
+                )
+            case .duplicate(let name):
+                throw ToolExecutionError.executionFailed(
+                    toolName: Self.toolName,
+                    reason: "A subagent named \"\(name)\" already exists in this conversation; choose a different name."
+                )
+            }
+        }
     }
 
     /// 后台路径：登记进程内任务后立即返回，子回合在非结构化 Task 里跑完。
@@ -205,6 +267,7 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
         context: ToolExecutionContext,
         task: String,
         label: String,
+        name: String,
         conclusionLimit: Int
     ) async throws -> ToolCallResult {
         guard let registry = backgroundRegistryProvider() else {
@@ -215,11 +278,17 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
         }
 
         let bridge = SubagentConversationBridge(conversations: conversations)
-        let childID = try await bridge.createChildConversation(
-            parentID: context.conversationID,
-            description: label
-        )
-        insertTimelineCard(context: context, label: label, childID: childID)
+        let childID: UUID
+        do {
+            childID = try await bridge.createChildConversation(
+                parentID: context.conversationID,
+                description: label
+            )
+        } catch {
+            nameAllocator.release(name, parentConversationID: context.conversationID)
+            throw error
+        }
+        insertTimelineCard(context: context, label: label, childID: childID, name: name)
         let taskID = await registry.allocateTaskID()
         let record = await registry.adoptInProcess(
             taskID: taskID,
@@ -268,13 +337,15 @@ public struct RunSubagentTool: SuperAgentTool, @unchecked Sendable {
     private func insertTimelineCard(
         context: ToolExecutionContext,
         label: String,
-        childID: UUID
+        childID: UUID,
+        name: String
     ) {
         let payload = SubagentTimeline.Payload(
             label: label,
             parentConversationID: context.conversationID,
             childConversationID: childID,
-            jobID: context.jobID
+            jobID: context.jobID,
+            name: name
         )
         messages.insertMessage(
             SubagentTimeline.message(

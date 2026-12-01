@@ -909,6 +909,132 @@ struct SubagentEndToEndTests {
         #expect(job.status.isTerminal)
     }
 
+    // MARK: - 同伴通信（#1328 Task 6）
+
+    @Test("父派发 A 与 B，A 在 B 运行中发消息，B 下一回合读到且父只收结论")
+    func peerMessageReachesNextChildTurn() async throws {
+        let stub = ScriptedLLMManager()
+        let alphaTask = "Alpha: find where the parser lives."
+        let betaTask = "Beta: refactor the parser module."
+        let body = "Beta: the parser lives in Parser.swift; do not rename it."
+        let alphaConclusion = "Alpha conclusion: the parser is in Parser.swift."
+        let betaConclusion = "Beta conclusion: parser untouched."
+
+        let sendArguments = try JSONSerialization.data(withJSONObject: [
+            "to": "beta",
+            "message": body,
+            "mode": "followup",
+        ] as [String: Any])
+        stub.scriptQueues[alphaTask] = [
+            .toolCalls([LLMToolCall(
+                id: "call-send-beta",
+                name: "send_subagent_message",
+                arguments: String(decoding: sendArguments, as: UTF8.self)
+            )]),
+            .text(alphaConclusion),
+        ]
+        stub.scripts[betaTask] = .text(betaConclusion)
+        // B 的第一个回合跑得够久，让 A 的消息在 B 运行中送达。
+        stub.delays[betaTask] = 1.5
+        let kernel = try makeKernel(stub: stub)
+
+        let conversations = try #require(kernel.resolveProvider((any ConversationManaging).self))
+        let toolManager = try #require(kernel.resolveProvider((any ToolManagerProviding).self))
+        let messages = try #require(kernel.resolveProvider((any MessageManaging).self))
+        let betaPromptMatched: @MainActor (LLMRequest) -> Bool = {
+            $0.messages.last(where: { $0.role == .user })?.content == betaTask
+        }
+        let parentID = try await conversations.createConversationAndWait(
+            title: "Parent", projectPath: nil, modelID: nil, parentConversationID: nil
+        )
+
+        // 先派发 B 并等它真正开跑，再派发 A——保证 A 的消息命中运行中的 B。
+        async let betaResult = runSubagent(
+            toolManager: toolManager,
+            task: betaTask,
+            description: "Beta task",
+            conversationID: parentID,
+            extraArguments: ["name": "beta"]
+        )
+        let betaStartDeadline = Date().addingTimeInterval(10)
+        while Date() < betaStartDeadline,
+              !stub.requests.contains(where: betaPromptMatched) {
+            try await Task.sleep(nanoseconds: 20_000_000)
+        }
+        #expect(stub.requests.contains(where: betaPromptMatched))
+
+        async let alphaResult = runSubagent(
+            toolManager: toolManager,
+            task: alphaTask,
+            description: "Alpha task",
+            conversationID: parentID,
+            extraArguments: ["name": "alpha"]
+        )
+        let alpha = try await alphaResult
+        // A 完成时 B 的第一个回合仍在跑：消息确实是「运行中送达」。
+        #expect(stub.intervals[betaTask]?.end == nil)
+        let beta = try await betaResult
+
+        // 父只收结论：两条工具结果都不含同伴正文与来源包装。
+        #expect(alpha.isError == false)
+        #expect(alpha.content.contains(alphaConclusion))
+        #expect(beta.isError == false)
+        #expect(beta.content.contains(betaConclusion))
+        for result in [alpha, beta] {
+            #expect(!result.content.contains(body))
+            #expect(!result.content.contains("not from your user"))
+        }
+
+        // B 的下一回合由协调器在第一个回合结束后起跑，上下文含 A 的消息。
+        let envelopePrefix = "[Agent message from \"alpha\""
+        let followupDeadline = Date().addingTimeInterval(10)
+        var followupRequest: LLMRequest?
+        while Date() < followupDeadline {
+            if let request = stub.requests.first(where: {
+                $0.messages.last(where: { $0.role == .user })?.content.hasPrefix(envelopePrefix) == true
+            }) {
+                followupRequest = request
+                break
+            }
+            try await Task.sleep(nanoseconds: 50_000_000)
+        }
+        let request = try #require(followupRequest)
+        #expect(request.messages.contains(where: { $0.role == .user && $0.content == betaTask }))
+        #expect(request.messages.contains(where: {
+            $0.role == .assistant && $0.content.contains(betaConclusion)
+        }))
+        let envelope = try #require(
+            request.messages.last(where: { $0.role == .user })?.content
+        )
+        #expect(envelope.contains(body))
+
+        // 消息本体落在 B 的转录里，带同伴来源元数据；父会话不含该包装。
+        let all = await conversations.fetchConversationPage(
+            limit: 100, beforeUpdatedAt: nil, beforeID: nil, includingChildConversations: true
+        )
+        let betaConversation = try #require(
+            all.first(where: { $0.parentConversationID == parentID && $0.title == "Beta task" })
+        )
+        let delivered = try #require(
+            messages.messages(for: betaConversation.id).first(where: {
+                $0.metadata[AgentMessageProvenance.senderNameKey] == "alpha"
+            })
+        )
+        #expect(delivered.role == .user)
+        #expect(delivered.content.contains(body))
+        #expect((delivered.metadata[AgentMessageProvenance.senderConversationIDKey] ?? "").isEmpty == false)
+        #expect(messages.messages(for: parentID).allSatisfy {
+            !$0.content.contains("not from your user")
+        })
+
+        // 恰好一次：不再出现第二个 followup 回合。
+        try await Task.sleep(nanoseconds: 300_000_000)
+        let followupCount = stub.requests.filter {
+            $0.messages.last(where: { $0.role == .user })?.content.hasPrefix(envelopePrefix) == true
+        }.count
+        #expect(followupCount == 1)
+    }
+
     // MARK: - Helpers
 
     /// 后台完成通知的 metadata 标记（与 BackgroundTaskNotification 的约定一致）。

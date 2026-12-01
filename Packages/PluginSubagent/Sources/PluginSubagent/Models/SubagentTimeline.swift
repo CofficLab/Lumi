@@ -30,17 +30,36 @@ public enum SubagentTimeline {
         public let childConversationID: UUID
         /// 父会话里 run_subagent 的 ToolJob ID：卡片据此读状态与耗时。
         public let jobID: String
+        /// 树内可寻址名字（#1328）；加名字之前的旧卡片为 nil。
+        public let name: String?
 
         public init(
             label: String,
             parentConversationID: UUID,
             childConversationID: UUID,
-            jobID: String
+            jobID: String,
+            name: String? = nil
         ) {
             self.label = label
             self.parentConversationID = parentConversationID
             self.childConversationID = childConversationID
             self.jobID = jobID
+            self.name = name
+        }
+    }
+
+    /// 收集父会话里已落库的子代理名字，供重名校验与默认名分配。
+    ///
+    /// 非卡片消息与未带名字的旧载荷会被跳过；这是重启后唯一的名字真源。
+    public static func childNames(in messages: [Message]) -> Set<String> {
+        Set(payloads(in: messages).compactMap(\.name))
+    }
+
+    /// 按消息顺序提取全部卡片载荷；非卡片消息与损坏载荷被跳过。
+    public static func payloads(in messages: [Message]) -> [Payload] {
+        messages.compactMap { message in
+            guard MessageTimelineEvent.isSubagentDelegation(message) else { return nil }
+            return decodePayload(from: message.metadata)
         }
     }
 

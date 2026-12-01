@@ -1,6 +1,7 @@
 import Combine
 import Foundation
 import ProviderConversation
+import ProviderMessage
 import ProviderToolManager
 
 /// 观察当前会话中 `run_subagent` Job 的运行状态，驱动 ChatToolbar 徽标与弹层。
@@ -8,6 +9,14 @@ import ProviderToolManager
 /// 数据流与 ToolActivity 的 ViewModel 同构：订阅 ToolManagerProviding 的
 /// Job 事件流与会话切换，只保留本插件工具的 Job。事件回调写回 `jobs`
 /// 前比对当前选中会话与工具名，旧会话晚到事件、其他工具的事件都不会污染状态。
+///
+/// ## 分组与派生信息（#1328 Task 7）
+///
+/// - 注意力分组：等待用户回答、失败/超时的任务单列一组（等待用户排最前），
+///   工具栏胶囊据此变色、弹层据此置顶（Task 8）。
+/// - 子会话派生信息：委托卡片的载荷（父会话消息）提供名字与子会话；
+///   当前工具、已完成工具数与待投递消息数分别来自子会话的 Job 列表与
+///   投递协调器。载荷在每次刷新与 Job 事件时重建，不额外持有持久化状态。
 @MainActor
 final class SubagentActivityViewModel: ObservableObject {
     @Published private(set) var jobs: [ToolJob] = []
@@ -19,7 +28,13 @@ final class SubagentActivityViewModel: ObservableObject {
 
     private let conversations: any ConversationManaging
     private let toolManager: any ToolManagerProviding
+    /// 委托卡片消息来源：缺席时名字与子会话派生信息显示为空。
+    private let messages: (any MessageManaging)?
+    /// 待投递消息来源：缺席时待投递数恒为 0。
+    private let inbox: SubagentInboxCoordinator?
     private let dateProvider: () -> Date
+    /// jobID → 委托卡片载荷（名字与子会话）。
+    private var payloadsByJobID: [String: SubagentTimeline.Payload] = [:]
     private var tickTask: Task<Void, Never>?
     private var selectedConversationObserver: (any SelectedConversationObserverHandle)?
     private var jobObserver: (any ToolJobObserverHandle)?
@@ -27,10 +42,14 @@ final class SubagentActivityViewModel: ObservableObject {
     init(
         conversations: any ConversationManaging,
         toolManager: any ToolManagerProviding,
+        messages: (any MessageManaging)? = nil,
+        inbox: SubagentInboxCoordinator? = nil,
         dateProvider: @escaping () -> Date = Date.init
     ) {
         self.conversations = conversations
         self.toolManager = toolManager
+        self.messages = messages
+        self.inbox = inbox
         self.dateProvider = dateProvider
         self.now = dateProvider()
 
@@ -79,14 +98,97 @@ final class SubagentActivityViewModel: ObservableObject {
     }
 
     func refresh() {
-        if let conversationID = conversations.selectedConversationID {
+        let conversationID = conversations.selectedConversationID
+        if let conversationID {
             jobs = toolManager.jobs(forConversationID: conversationID).filter {
                 $0.toolCall.name == RunSubagentTool.toolName
             }
         } else {
             jobs = []
         }
+        rebuildPayloads(conversationID: conversationID)
         syncTicking()
+    }
+
+    // MARK: - 注意力分组（#1328 Task 7）
+
+    /// 需要用户介入：等待回答、失败或超时（含「完成但结果报错」）。
+    func needsAttention(_ job: ToolJob) -> Bool {
+        if job.status == .waitingForUser { return true }
+        return isFailed(job)
+    }
+
+    /// 需要用户介入的任务：等待用户的排最前，其余按创建时间。
+    var attentionSubagents: [ToolJob] {
+        jobs.filter(needsAttention).sorted { lhs, rhs in
+            let lhsRank = lhs.status == .waitingForUser ? 0 : 1
+            let rhsRank = rhs.status == .waitingForUser ? 0 : 1
+            if lhsRank != rhsRank { return lhsRank < rhsRank }
+            if lhs.createdAt != rhs.createdAt { return lhs.createdAt < rhs.createdAt }
+            return lhs.id < rhs.id
+        }
+    }
+
+    var attentionCount: Int { attentionSubagents.count }
+
+    /// 运行中、且不需要用户介入的任务。
+    var runningSubagents: [ToolJob] {
+        jobs.filter { !$0.status.isTerminal && !needsAttention($0) }
+    }
+
+    /// 已结束且不需要用户介入的任务，最近结束的在前。
+    var recentlyFinishedSubagents: [ToolJob] {
+        finishedSubagents.filter { !needsAttention($0) }
+    }
+
+    // MARK: - 子会话派生信息（#1328 Task 7）
+
+    /// 树内名字：来自委托卡片载荷；旧卡片或载荷缺席时为 nil。
+    func name(for job: ToolJob) -> String? {
+        payload(for: job)?.name
+    }
+
+    /// 子会话 ID：来自委托卡片载荷。
+    func childConversationID(for job: ToolJob) -> UUID? {
+        payload(for: job)?.childConversationID
+    }
+
+    /// 子会话当前正在执行的工具：最近一条未终态的 Job。
+    func currentTool(for job: ToolJob) -> String? {
+        guard let childID = childConversationID(for: job) else { return nil }
+        return toolManager.jobs(forConversationID: childID)
+            .last(where: { !$0.status.isTerminal })?
+            .toolCall.name
+    }
+
+    /// 子会话已完成的工具调用数。
+    func completedToolCount(for job: ToolJob) -> Int {
+        guard let childID = childConversationID(for: job) else { return 0 }
+        return toolManager.jobs(forConversationID: childID).filter { $0.status.isTerminal }.count
+    }
+
+    /// 子会话待投递的同伴消息数（来自投递协调器；协调器缺席时为 0）。
+    func pendingMessageCount(for job: ToolJob) -> Int {
+        guard let childID = childConversationID(for: job) else { return 0 }
+        return inbox?.pendingCount(for: childID) ?? 0
+    }
+
+    private func payload(for job: ToolJob) -> SubagentTimeline.Payload? {
+        payloadsByJobID[job.id]
+    }
+
+    /// 从父会话的委托卡片消息重建「jobID → 载荷」映射。
+    private func rebuildPayloads(conversationID: UUID?) {
+        guard let conversationID, let messages else {
+            payloadsByJobID = [:]
+            return
+        }
+        var payloads: [String: SubagentTimeline.Payload] = [:]
+        for message in messages.messages(for: conversationID) {
+            guard let payload = SubagentTimeline.decodePayload(from: message.metadata) else { continue }
+            payloads[payload.jobID] = payload
+        }
+        payloadsByJobID = payloads
     }
 
     /// 推进一次「当前时间」。定时器每秒调用；测试注入固定时钟后也可直接调用。
@@ -120,6 +222,26 @@ final class SubagentActivityViewModel: ObservableObject {
             return pluginLocalization.string("Subagent task")
         }
         return description
+    }
+
+    /// 工具栏行标题：树内名字优先，旧卡片与载荷缺席时回退到任务标签。
+    func rowTitle(for job: ToolJob) -> String {
+        name(for: job) ?? label(for: job)
+    }
+
+    /// 胶囊色调（#1328 Task 8）：失败红 > 等待用户橙 > 运行中高亮 > 空闲。
+    enum IndicatorTone: Equatable, Sendable {
+        case idle
+        case running
+        case waiting
+        case failure
+    }
+
+    var indicatorTone: IndicatorTone {
+        if jobs.contains(where: isFailed) { return .failure }
+        if jobs.contains(where: { $0.status == .waitingForUser }) { return .waiting }
+        if !activeSubagents.isEmpty { return .running }
+        return .idle
     }
 
     func statusTitle(for job: ToolJob) -> String {
@@ -210,6 +332,7 @@ final class SubagentActivityViewModel: ObservableObject {
             }
             return $0.id < $1.id
         }
+        rebuildPayloads(conversationID: snapshot.conversationID)
         syncTicking()
     }
 }

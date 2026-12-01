@@ -57,6 +57,9 @@ public final class SubagentPlugin: SuperPlugin {
 
     private weak var agentLoop: (any AgentLoopProviding)?
 
+    /// followup 投递协调器（#1328 Task 5）。
+    private var inboxCoordinator: SubagentInboxCoordinator?
+
     public init() {}
 
     public func onBoot(kernel: KernelCoreContainer) throws {
@@ -91,6 +94,8 @@ public final class SubagentPlugin: SuperPlugin {
 
         isRegistered = true
         self.agentLoop = agentLoop
+        let inboxCoordinator = SubagentInboxCoordinator(agentLoop: agentLoop)
+        self.inboxCoordinator = inboxCoordinator
 
         // 后台模式复用 #1307 的登记表；缺席时工具仍注册，后台调用显式失败。
         let registry = kernel.resolveProvider(BackgroundTaskRegistry.self)
@@ -122,7 +127,32 @@ public final class SubagentPlugin: SuperPlugin {
             pluginID: id
         )
 
-        registerToolbarItem(kernel: kernel, conversations: conversations, toolManager: toolManager)
+        toolManager.add(
+            ListSubagentsTool(
+                conversations: conversations,
+                messages: messages,
+                toolManager: toolManager
+            ),
+            pluginID: id
+        )
+
+        toolManager.add(
+            SendSubagentMessageTool(
+                conversations: conversations,
+                messages: messages,
+                toolManager: toolManager,
+                coordinator: inboxCoordinator
+            ),
+            pluginID: id
+        )
+
+        registerToolbarItem(
+            kernel: kernel,
+            conversations: conversations,
+            toolManager: toolManager,
+            messages: messages,
+            inboxCoordinator: inboxCoordinator
+        )
         registerCardRenderer(kernel: kernel, toolManager: toolManager)
     }
 
@@ -142,7 +172,9 @@ public final class SubagentPlugin: SuperPlugin {
     private func registerToolbarItem(
         kernel: KernelCoreContainer,
         conversations: any ConversationManaging,
-        toolManager: any ToolManagerProviding
+        toolManager: any ToolManagerProviding,
+        messages: any MessageManaging,
+        inboxCoordinator: SubagentInboxCoordinator
     ) {
         guard let chat = kernel.resolveProvider((any ChatSectionProviding).self) else {
             Self.logger.error("ChatSectionProviding not found; subagent toolbar item skipped")
@@ -151,7 +183,9 @@ public final class SubagentPlugin: SuperPlugin {
 
         let viewModel = SubagentActivityViewModel(
             conversations: conversations,
-            toolManager: toolManager
+            toolManager: toolManager,
+            messages: messages,
+            inbox: inboxCoordinator
         )
         activityViewModel = viewModel
 
@@ -202,9 +236,15 @@ public final class SubagentPlugin: SuperPlugin {
             .removeBarItem(id: "\(id).toolbar")
         activityViewModel?.cancel()
         activityViewModel = nil
+        inboxCoordinator?.stop()
+        inboxCoordinator = nil
         kernel.resolveProvider((any MessageRenderingProviding).self)?
             .unregister(id: SubagentTimeline.rendererID)
         kernel.resolveProvider((any ToolManagerProviding).self)?
             .remove(id: RunSubagentTool.toolName)
+        kernel.resolveProvider((any ToolManagerProviding).self)?
+            .remove(id: ListSubagentsTool.toolName)
+        kernel.resolveProvider((any ToolManagerProviding).self)?
+            .remove(id: SendSubagentMessageTool.toolName)
     }
 }
