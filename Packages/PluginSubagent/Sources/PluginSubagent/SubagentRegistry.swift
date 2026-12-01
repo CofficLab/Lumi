@@ -38,6 +38,10 @@ public final class SubagentRegistry {
         public let label: String
         public let status: ToolJobStatus
         public let createdAt: Date
+        /// Job 开始/结束时刻：`list_subagents` 据此报告耗时（#1328 Task 3）。
+        public let startedAt: Date?
+        public let completedAt: Date?
+        public let updatedAt: Date
     }
 
     /// 解析结果：根会话（`lead`）或某个子代理成员。
@@ -138,7 +142,10 @@ public final class SubagentRegistry {
                     jobID: job.id,
                     label: payload.label,
                     status: job.status,
-                    createdAt: job.createdAt
+                    createdAt: job.createdAt,
+                    startedAt: job.startedAt,
+                    completedAt: job.completedAt,
+                    updatedAt: job.updatedAt
                 )
             )
         }

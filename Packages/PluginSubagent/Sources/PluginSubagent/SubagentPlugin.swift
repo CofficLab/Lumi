@@ -122,6 +122,15 @@ public final class SubagentPlugin: SuperPlugin {
             pluginID: id
         )
 
+        toolManager.add(
+            ListSubagentsTool(
+                conversations: conversations,
+                messages: messages,
+                toolManager: toolManager
+            ),
+            pluginID: id
+        )
+
         registerToolbarItem(kernel: kernel, conversations: conversations, toolManager: toolManager)
         registerCardRenderer(kernel: kernel, toolManager: toolManager)
     }
@@ -206,5 +215,7 @@ public final class SubagentPlugin: SuperPlugin {
             .unregister(id: SubagentTimeline.rendererID)
         kernel.resolveProvider((any ToolManagerProviding).self)?
             .remove(id: RunSubagentTool.toolName)
+        kernel.resolveProvider((any ToolManagerProviding).self)?
+            .remove(id: ListSubagentsTool.toolName)
     }
 }

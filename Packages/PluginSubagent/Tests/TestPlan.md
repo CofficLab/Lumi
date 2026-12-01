@@ -2,16 +2,17 @@
 
 ## 包概述
 
-PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）。当前测试覆盖 45 条用例。
+PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）、面向模型的树清单工具 `list_subagents`（#1328 Task 3）。当前测试覆盖 53 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 6 个，用例总数: 45
+测试文件: 7 个，用例总数: 53
 
 核心组件（源码目录）:
 - `SubagentConversationBridge.swift`
 - `RunSubagentTool.swift`
 - `SubagentIdentity.swift`
 - `SubagentRegistry.swift`
+- `ListSubagentsTool.swift`
 - `SubagentPlugin.swift`
 - `SubagentActivityViewModel.swift`
 - `Models/SubagentTimeline.swift`
@@ -30,6 +31,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - `RunSubagentTool`
 - `SubagentRegistryError`
 - `SubagentRegistry`
+- `ListSubagentsTool`
 - `SubagentPlugin`
 - `SubagentActivityViewModel`
 - `SubagentTimeline`
@@ -45,6 +47,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 - **SubagentIdentity**（9 条）：由 `validNames`、`invalidNames`、`defaultNaming`、`duplicatesRejected`、`concurrentDefaultsGetDistinctNames` 等用例锁定。名字 3-32 位、小写字母开头、仅小写字母/数字/连字符，`lead` 为根保留名；默认名从 `agent-1` 起跳过已占用序号；分配器内存占用挡住同回合并发默认名撞车，名字空间按父会话隔离，显式重名（内存或已持久化）与非法名被拒绝，释放后可复用。
 - **RunSubagentName**（6 条）：由 `explicitNamePersistsInCard`、`duplicateNameRejected`、`duplicateRejectedAfterRelaunch`、`concurrentDelegationsGetDistinctNames` 等用例锁定。`run_subagent` 的 `name` 参数在生产存储链路上生效：名字写进卡片载荷；同会话重名（含新工具实例只靠持久化载荷识别）抛 `ToolExecutionError`；缺省名按派发顺序分配 `agent-N`；非法名不创建子会话。
 - **SubagentRegistry**（9 条）：由 `membersDerivedFromJobsAndPayloads`、`leadResolvesToTreeRoot`、`deletedChildIsNotAddressable`、`foreignTreeMembersAreNotVisible` 等用例锁定。树沿 `parentConversationID` 上溯，`lead` 恒指向根；成员必须同时有带名字的卡片载荷、配对的 `run_subagent` Job 与仍挂在根下的子会话；别的树、已删除子会话、缺名旧卡片、悬空载荷都不可寻址；同树重名解析报歧义；注册表无缓存，重建结果一致。
+- **ListSubagents**（8 条）：由 `listsMembersWithLiveFields`、`availabilityFollowsJobLifecycle`、`otherTreesAreNotListed`、`unavailableConversationThrows` 等用例锁定。`list_subagents` 把注册表派生的树渲染成面向模型的紧凑表：每行含名字、Job 状态、耗时、可用方式与任务标签；非终态标 `contactable`、终态标 `resumable`；耗时从 `startedAt`（未开始取 `createdAt`）算到 `completedAt`（运行中算到当前时刻，终态缺 `completedAt` 退回 `updatedAt`）；只列当前树，别树成员不可见；空树返回空结果文案；上下文会话不存在时抛 `ToolExecutionError`。
 
 ## 测试用例清单
 
@@ -96,26 +99,35 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 | 44 | SubagentRegistry | 不存在的会话上溯时报 conversationNotFound | 随机 UUID | treeRoot(for:) | 抛 conversationNotFound | P1 | ✅ 已覆盖 | `missingConversationIsRejected` |
 | 45 | SubagentRegistry | 注册表不持有缓存，重启后从同一份持久化数据重建 | 同一存储上先后两个注册表实例 | 分别解析同一名字 | 两次结果一致 | P1 | ✅ 已覆盖 | `rebuiltRegistryUsesOnlyDurableData` |
 
-> 说明：全部 **45 条场景**已在本包 `swift test` 中实跑通过。
+| 46 | ListSubagents | 列出树内每个子代理的名字、状态、耗时、可用方式与任务标签 | 根下 running 与 completed 两条委托，注入固定时间源 | executeResult | 两行齐全；running 行含 2m 14s 与 contactable；completed 行含 1m 06s 与 resumable；标签保留 | P1 | ✅ 已覆盖 | `listsMembersWithLiveFields` |
+| 47 | ListSubagents | 可用方式跟随 Job 生命周期 | 根下 queued/waitingForUser/failed/cancelled/timedOut 五个成员 | executeResult | 非终态标 contactable，终态标 resumable | P1 | ✅ 已覆盖 | `availabilityFollowsJobLifecycle` |
+| 48 | ListSubagents | 空树返回空结果文案并指向 run_subagent | 无子代理的根会话 | executeResult | 正文以 No subagents 开头并含 run_subagent | P2 | ✅ 已覆盖 | `emptyTreeReturnsNoSubagentsMessage` |
+| 49 | ListSubagents | 从任一子会话调用都列出整棵树 | 根会话 + 一个子会话 | 以子会话为上下文 executeResult | 表头 root: lead，含 explorer 行 | P1 | ✅ 已覆盖 | `listsWholeTreeFromChildConversation` |
+| 50 | ListSubagents | 其他树的成员不出现在本树清单 | 两棵独立树各有一个成员 | 在 A 树 executeResult | 只有 alpha 行，不含 bravo | P0 | ✅ 已覆盖 | `otherTreesAreNotListed` |
+| 51 | ListSubagents | 上下文会话不存在时抛 ToolExecutionError | 随机 UUID 会话 | executeResult | 抛 executionFailed，理由含 no longer available | P1 | ✅ 已覆盖 | `unavailableConversationThrows` |
+| 52 | ListSubagents | 尚未开始的队列成员从创建时间起计时 | queued 成员无 startedAt，时间源为创建后 30s | executeResult | 行含 queued、30s 与 contactable | P2 | ✅ 已覆盖 | `queuedMemberElapsedCountsFromCreation` |
+| 53 | ListSubagents | 工具声明的名字、只读能力与 schema 形状 | 真实会话存储与工具管理器替身 | 读取 name/executionCapability/schema/description | name 为 list_subagents、parallelReadOnly、schema type 为 object，描述含 lead/contactable/resumable | P2 | ✅ 已覆盖 | `toolShape` |
+
+> 说明：全部 **53 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 17 / 17
-- P1: 已覆盖 25 / 25
-- P2: 已覆盖 3 / 3
-- **合计: 45 / 45**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 18 / 18
+- P1: 已覆盖 29 / 29
+- P2: 已覆盖 6 / 6
+- **合计: 53 / 53**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（17 条）
-- **P1**: 其余功能性用例（25 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（18 条）
+- **P1**: 其余功能性用例（29 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（6 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 45 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 53 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
