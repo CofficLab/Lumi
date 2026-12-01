@@ -146,7 +146,13 @@ public final class SubagentPlugin: SuperPlugin {
             pluginID: id
         )
 
-        registerToolbarItem(kernel: kernel, conversations: conversations, toolManager: toolManager)
+        registerToolbarItem(
+            kernel: kernel,
+            conversations: conversations,
+            toolManager: toolManager,
+            messages: messages,
+            inboxCoordinator: inboxCoordinator
+        )
         registerCardRenderer(kernel: kernel, toolManager: toolManager)
     }
 
@@ -166,7 +172,9 @@ public final class SubagentPlugin: SuperPlugin {
     private func registerToolbarItem(
         kernel: KernelCoreContainer,
         conversations: any ConversationManaging,
-        toolManager: any ToolManagerProviding
+        toolManager: any ToolManagerProviding,
+        messages: any MessageManaging,
+        inboxCoordinator: SubagentInboxCoordinator
     ) {
         guard let chat = kernel.resolveProvider((any ChatSectionProviding).self) else {
             Self.logger.error("ChatSectionProviding not found; subagent toolbar item skipped")
@@ -175,7 +183,9 @@ public final class SubagentPlugin: SuperPlugin {
 
         let viewModel = SubagentActivityViewModel(
             conversations: conversations,
-            toolManager: toolManager
+            toolManager: toolManager,
+            messages: messages,
+            inbox: inboxCoordinator
         )
         activityViewModel = viewModel
 

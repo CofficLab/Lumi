@@ -47,7 +47,7 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 按测试模块归纳，改动对应模块时须保持既有断言成立:
 
 - **SubagentChildConversation**（7 条）：由 `childIsHiddenFromListAndKeepsSelection`、`childInheritsParentProjectModelAndAutomation`、`unboundParentDoesNotBindChildToCurrentProject` 等用例锁定。子会话以 `parentConversationID` 标记归属：不进入会话列表缓存、不改变选中、不发 `.created`；继承父会话的项目绑定（含「明确不绑定」，不得回退当前项目）、模型与自动化等级；消息与父会话完全隔离；删除父会话时连带取消回合、清消息、删工具记录、删库行。
-- **SubagentActivityViewModel**（8 条）：由 `onlySubagentJobsCountTowardBadge`、`staleEventsAfterConversationSwitchAreDropped`、`tickingFollowsActiveJobsAndSilentDurationAdvances` 等用例锁定。只有当前选中会话的 `run_subagent` Job 计入徽标；其他会话与切换后的晚到事件不得写回状态；运行中驱动计时、全部终态后停止（ToolActivity #960 同款回归）。
+- **SubagentActivityViewModel**（13 条）：由 `onlySubagentJobsCountTowardBadge`、`staleEventsAfterConversationSwitchAreDropped`、`tickingFollowsActiveJobsAndSilentDurationAdvances`、`attentionGroupingSplitsJobs` 等用例锁定。只有当前选中会话的 `run_subagent` Job 计入徽标；其他会话与切换后的晚到事件不得写回状态；运行中驱动计时、全部终态后停止（ToolActivity #960 同款回归）。注意力分组把等待用户排最前、失败类紧随；子会话派生信息（名字、当前工具、已完成工具数、待投递数）分别取自委托卡片载荷、子会话 Job 与投递协调器。
 - **SubagentTimeline**（6 条）：由 `payloadRoundTrip`、`corruptedPayloadDecodesToNil`、`messageShape`、`payloadCarriesName`、`legacyPayloadDecodesWithoutName`、`childNamesScansCards` 锁定。卡片载荷除标识（label、父/子会话 ID、jobID）外还持久化树内名字（#1328），旧载荷缺 `name` 时解码为 nil；`childNames(in:)` 只从卡片消息收集名字，非卡片消息与无名字旧载荷被跳过；损坏载荷解码为 nil 走回退视图；卡片消息被 `isTimelineEvent` 排除出 LLM 上下文。
 - **SubagentIdentity**（9 条）：由 `validNames`、`invalidNames`、`defaultNaming`、`duplicatesRejected`、`concurrentDefaultsGetDistinctNames` 等用例锁定。名字 3-32 位、小写字母开头、仅小写字母/数字/连字符，`lead` 为根保留名；默认名从 `agent-1` 起跳过已占用序号；分配器内存占用挡住同回合并发默认名撞车，名字空间按父会话隔离，显式重名（内存或已持久化）与非法名被拒绝，释放后可复用。
 - **RunSubagentName**（6 条）：由 `explicitNamePersistsInCard`、`duplicateNameRejected`、`duplicateRejectedAfterRelaunch`、`concurrentDelegationsGetDistinctNames` 等用例锁定。`run_subagent` 的 `name` 参数在生产存储链路上生效：名字写进卡片载荷；同会话重名（含新工具实例只靠持久化载荷识别）抛 `ToolExecutionError`；缺省名按派发顺序分配 `agent-N`；非法名不创建子会话。
@@ -135,22 +135,27 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 | 70 | SendSubagentMessage | 缺省 queue 模式永不启动回合 | 同上但不传 mode | 发送消息 | 回执含 Queue mode；无 runTurn；消息照常写入 | P0 | ✅ 已覆盖 | `queueModeNeverStartsTurn` |
 | 71 | SendSubagentMessage | followup 缺少协调器时抛错且不写入目标会话 | 未注入协调器 | mode=followup 发送 | 抛 executionFailed，理由含 coordinator；子会话无消息 | P1 | ✅ 已覆盖 | `followupWithoutCoordinatorThrows` |
 | 72 | SendSubagentMessage | 未知 mode 被拒绝 | 注入协调器 | mode=later 发送 | 抛 executionFailed，理由含 mode 与 "later"；子会话无消息 | P2 | ✅ 已覆盖 | `invalidModeRejected` |
+| 73 | SubagentActivityViewModel | 注意力分组：等待用户与失败优先，运行与已结束分开 | 六个 Job：等待用户、failed、isError 的 completed、running、cancelled、completed | 查询 attentionSubagents / runningSubagents / recentlyFinishedSubagents | 等待用户即使创建更晚也排最前；失败类紧随；运行与正常结束分列 | P0 | ✅ 已覆盖 | `attentionGroupingSplitsJobs` |
+| 74 | SubagentActivityViewModel | 当前工具与已完成工具数来自子会话 Job | 父会话委托卡片指向子会话；子会话有已完成 read_file 与运行中 grep | 查询 currentTool 与 completedToolCount | currentTool 为 grep；completedToolCount 为 1 | P0 | ✅ 已覆盖 | `currentToolAndCompletedCountComeFromChildJobs` |
+| 75 | SubagentActivityViewModel | 待投递消息数来自投递协调器 | 真实协调器，子会话运行中且抑制自动回复；投递一条 followup | 查询 pendingMessageCount | 返回 1 | P1 | ✅ 已覆盖 | `pendingMessageCountReadsCoordinator` |
+| 76 | SubagentActivityViewModel | 名字取自委托卡片载荷，旧卡片缺 name 时为 nil | 一张有名卡片、一张旧格式卡片 | 查询 name(for:) | 新卡片取载荷名字；旧卡片为 nil | P1 | ✅ 已覆盖 | `nameFollowsCardPayload` |
+| 77 | SubagentActivityViewModel | 无卡片载荷时子会话派生信息安全为空 | 父会话只有普通消息与 Job | 查询 name/currentTool/completedToolCount/pendingMessageCount | 全部返回空值与 0，不崩溃 | P2 | ✅ 已覆盖 | `missingPayloadYieldsEmptyDerivedInfo` |
 
-> 说明：全部 **72 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **77 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 27 / 27
-- P1: 已覆盖 36 / 36
-- P2: 已覆盖 9 / 9
-- **合计: 72 / 72**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 29 / 29
+- P1: 已覆盖 38 / 38
+- P2: 已覆盖 10 / 10
+- **合计: 77 / 77**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（27 条）
-- **P1**: 其余功能性用例（36 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（9 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（29 条）
+- **P1**: 其余功能性用例（38 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（10 条）
 
 ## 跨平台说明
 
