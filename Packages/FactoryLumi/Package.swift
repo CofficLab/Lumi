@@ -53,7 +53,8 @@ let package = Package(
         .package(path: "../PluginActivityHeatmap"),
         .package(path: "../PluginRailTokenTrend"),
         .package(path: "../PluginChatPanel"),
-        .package(url: "https://github.com/lumi-softworks/LumiChat.git", from: "1.4.2"),
+        // Local checkout override: user-editable model list in PluginModelSelector.
+        .package(path: "../../../../Lumi-Softworks/LumiChat"),
         .package(path: "../PluginConversationPendingMessage"),
         .package(path: "../PluginConversationResume"),
         .package(path: "../PluginAskUser"),
