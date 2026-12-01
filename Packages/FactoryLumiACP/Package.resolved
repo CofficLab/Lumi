@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
       "state" : {
-        "revision" : "accfdc90cbc79ad529be092d770190f0fbfb5785",
-        "version" : "1.7.10"
+        "revision" : "a47314517d33af5c9107984499bc50825826226b",
+        "version" : "1.7.11"
       }
     },
     {
@@ -313,7 +313,7 @@
       "location" : "https://github.com/lumi-softworks/LumiUI.git",
       "state" : {
         "revision" : "a6189c4512cc9cd99a5f077a112302a4011bbdb6",
-        "version" : "1.19.4"
+        "version" : "1.21.0"
       }
     },
     {
@@ -375,8 +375,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-collections.git",
       "state" : {
-        "revision" : "88754449ab766a739610b660e117762115fabc9c",
-        "version" : "1.7.6"
+        "revision" : "1fafba0208bc3daf47ecd707fc41d2f40c4337e7",
+        "version" : "1.7.7"
       }
     },
     {
