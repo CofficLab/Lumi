@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）、面向模型的树清单工具 `list_subagents`（#1328 Task 3）、树内同伴消息工具 `send_subagent_message`（#1328 Task 4）及其 followup 投递协调器 `SubagentInboxCoordinator`（#1328 Task 5）。当前测试覆盖 72 条用例。
+PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）、派生注册表（#1328 Task 2）、面向模型的树清单工具 `list_subagents`（#1328 Task 3）、树内同伴消息工具 `send_subagent_message`（#1328 Task 4）及其 followup 投递协调器 `SubagentInboxCoordinator`（#1328 Task 5）。当前测试覆盖 82 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 9 个，用例总数: 72
+测试文件: 10 个，用例总数: 82
 
 核心组件（源码目录）:
 - `SubagentConversationBridge.swift`
@@ -143,27 +143,29 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 | 78 | SubagentActivityViewModel | 胶囊色调：失败优先于等待用户，等待用户优先于运行中 | 运行中 + 等待用户，再加一个 failed | 查询 indicatorTone | 先为 waiting（橙）；出现失败后为 failure（红） | P0 | ✅ 已覆盖 | `indicatorTonePrioritizesFailure` |
 | 79 | SubagentActivityViewModel | 胶囊色调：有运行中为运行色，全部结束后为空闲色 | 无 Job → 运行中 → 完成 | 查询 indicatorTone | 依次为 idle、running、idle | P1 | ✅ 已覆盖 | `indicatorToneFollowsRunningAndIdle` |
 | 80 | SubagentActivityViewModel | 行标题优先使用树内名字，回退到任务标签 | 一张有名卡片、一个无卡片 Job | 查询 rowTitle(for:) | 有名字取树内名字；无名字取 description 标签 | P1 | ✅ 已覆盖 | `rowTitlePrefersTreeName` |
+| 81 | SubagentToolbarLocalization | 工具栏新增文案在全部语言下均可解析，不回退为英文 key | 3 个键 × 20 种语言 | pluginLocalization.string(locale:) | 非空；非英文语言不等于英文 key | P1 | ✅ 已覆盖 | `toolbarKeysResolveInAllLanguages` |
+| 82 | SubagentToolbarLocalization | 工具栏新增文案在中文下返回中文文本 | 3 个键，zh-Hans | pluginLocalization.string(locale:) | 均含汉字 | P1 | ✅ 已覆盖 | `toolbarKeysLocalizeToChinese` |
 
-> 说明：全部 **80 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **82 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
 - P0: 已覆盖 30 / 30
-- P1: 已覆盖 40 / 40
+- P1: 已覆盖 42 / 42
 - P2: 已覆盖 10 / 10
-- **合计: 80 / 80**（仅表示清单场景，非源码覆盖率）
+- **合计: 82 / 82**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
 - **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（30 条）
-- **P1**: 其余功能性用例（40 条）
+- **P1**: 其余功能性用例（42 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（10 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 61 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 82 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
