@@ -2,14 +2,15 @@
 
 ## 包概述
 
-PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片。当前测试覆盖 18 条用例。
+PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道、`run_subagent` 工具、工具栏活动指示器与委托时间线卡片；子代理名字与树内寻址身份（#1328 Task 1）。当前测试覆盖 36 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 3 个，用例总数: 18
+测试文件: 5 个，用例总数: 36
 
 核心组件（源码目录）:
 - `SubagentConversationBridge.swift`
 - `RunSubagentTool.swift`
+- `SubagentIdentity.swift`
 - `SubagentPlugin.swift`
 - `SubagentActivityViewModel.swift`
 - `Models/SubagentTimeline.swift`
@@ -22,6 +23,9 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 
 - `SubagentConversationError`
 - `SubagentConversationBridge`
+- `SubagentNameError`
+- `SubagentNamePolicy`
+- `SubagentNameAllocator`
 - `RunSubagentTool`
 - `SubagentPlugin`
 - `SubagentActivityViewModel`
@@ -34,7 +38,9 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 
 - **SubagentChildConversation**（7 条）：由 `childIsHiddenFromListAndKeepsSelection`、`childInheritsParentProjectModelAndAutomation`、`unboundParentDoesNotBindChildToCurrentProject` 等用例锁定。子会话以 `parentConversationID` 标记归属：不进入会话列表缓存、不改变选中、不发 `.created`；继承父会话的项目绑定（含「明确不绑定」，不得回退当前项目）、模型与自动化等级；消息与父会话完全隔离；删除父会话时连带取消回合、清消息、删工具记录、删库行。
 - **SubagentActivityViewModel**（8 条）：由 `onlySubagentJobsCountTowardBadge`、`staleEventsAfterConversationSwitchAreDropped`、`tickingFollowsActiveJobsAndSilentDurationAdvances` 等用例锁定。只有当前选中会话的 `run_subagent` Job 计入徽标；其他会话与切换后的晚到事件不得写回状态；运行中驱动计时、全部终态后停止（ToolActivity #960 同款回归）。
-- **SubagentTimeline**（3 条）：由 `payloadRoundTrip`、`corruptedPayloadDecodesToNil`、`messageShape` 锁定。卡片载荷只存标识（label、父/子会话 ID、jobID），经 metadata 编解码往返一致；损坏载荷解码为 nil 走回退视图；卡片消息为系统角色、携带渲染标识且被 `isTimelineEvent` 排除出 LLM 上下文。
+- **SubagentTimeline**（6 条）：由 `payloadRoundTrip`、`corruptedPayloadDecodesToNil`、`messageShape`、`payloadCarriesName`、`legacyPayloadDecodesWithoutName`、`childNamesScansCards` 锁定。卡片载荷除标识（label、父/子会话 ID、jobID）外还持久化树内名字（#1328），旧载荷缺 `name` 时解码为 nil；`childNames(in:)` 只从卡片消息收集名字，非卡片消息与无名字旧载荷被跳过；损坏载荷解码为 nil 走回退视图；卡片消息被 `isTimelineEvent` 排除出 LLM 上下文。
+- **SubagentIdentity**（9 条）：由 `validNames`、`invalidNames`、`defaultNaming`、`duplicatesRejected`、`concurrentDefaultsGetDistinctNames` 等用例锁定。名字 3-32 位、小写字母开头、仅小写字母/数字/连字符，`lead` 为根保留名；默认名从 `agent-1` 起跳过已占用序号；分配器内存占用挡住同回合并发默认名撞车，名字空间按父会话隔离，显式重名（内存或已持久化）与非法名被拒绝，释放后可复用。
+- **RunSubagentName**（6 条）：由 `explicitNamePersistsInCard`、`duplicateNameRejected`、`duplicateRejectedAfterRelaunch`、`concurrentDelegationsGetDistinctNames` 等用例锁定。`run_subagent` 的 `name` 参数在生产存储链路上生效：名字写进卡片载荷；同会话重名（含新工具实例只靠持久化载荷识别）抛 `ToolExecutionError`；缺省名按派发顺序分配 `agent-N`；非法名不创建子会话。
 
 ## 测试用例清单
 
@@ -58,27 +64,45 @@ PluginSubagent 的实现包：子代理委托（#1313）的隐藏子会话管道
 | 16 | SubagentTimeline | 卡片载荷可编码进 metadata 并原样解码 | 构造含 label、父/子会话 ID、jobID 的载荷 | metadata 编码后解码 | 解码载荷与原始载荷相等 | P1 | ✅ 已覆盖 | `payloadRoundTrip` |
 | 17 | SubagentTimeline | 损坏或缺失的载荷解码为 nil 而不崩溃 | metadata 为空或非法 JSON | decodePayload | 返回 nil，渲染走回退视图 | P0 | ✅ 已覆盖 | `corruptedPayloadDecodesToNil` |
 | 18 | SubagentTimeline | 时间线卡片消息携带系统角色、渲染标识与载荷 | 构造载荷 | 生成卡片消息 | role 为 system；renderKind/preferredRendererID 指向子代理渲染器；isTimelineEvent 为真；正文含 label | P1 | ✅ 已覆盖 | `messageShape` |
+| 19 | SubagentIdentity | 合法名字：小写字母开头、字母/数字/连字符、3-32 位 | 6 个合法样例（含 32 位边界） | isValid | 全部为真 | P1 | ✅ 已覆盖 | `validNames` |
+| 20 | SubagentIdentity | 非法名字：长度、大小写、字符集与根保留名 | 过短/过长/大写/下划线/数字开头/连字符开头/点号/lead/带空白 | isValid | 全部为假 | P1 | ✅ 已覆盖 | `invalidNames` |
+| 21 | SubagentIdentity | 默认名从 agent-1 起，跳过已占用的序号 | 空集、占 1、占 2、占 1/2/4 | defaultName | 依次得 agent-1、agent-2、agent-1、agent-3 | P1 | ✅ 已覆盖 | `defaultNaming` |
+| 22 | SubagentIdentity | 同一父会话的连续默认分配互不相同 | 同一分配器、同一父会话 | 连续两次缺省分配 | 得 agent-1 与 agent-2 | P0 | ✅ 已覆盖 | `concurrentDefaultsGetDistinctNames` |
+| 23 | SubagentIdentity | 不同父会话的名字空间互不影响 | 分配器，两个父会话 | 两个父会话各分配 explorer | 同名均被接受 | P1 | ✅ 已覆盖 | `nameSpacesArePerParent` |
+| 24 | SubagentIdentity | 显式重名（内存占用或已持久化载荷）被拒绝 | 已占用 explorer；持久化集合含 researcher | 再分配同名 | 抛 duplicate | P0 | ✅ 已覆盖 | `duplicatesRejected` |
+| 25 | SubagentIdentity | 非法显式名字被拒绝 | 请求名 Agent | 分配 | 抛 invalid("Agent") | P1 | ✅ 已覆盖 | `invalidRequestedRejected` |
+| 26 | SubagentIdentity | 显式名字去首尾空白后再校验与占用 | 请求名两侧带空格 | 分配 | 返回 explorer | P2 | ✅ 已覆盖 | `requestedNameIsTrimmed` |
+| 27 | SubagentIdentity | 释放占用后可重新分配同名 | 已占用 explorer | release 后重新分配 | 返回 explorer | P2 | ✅ 已覆盖 | `releaseFreesName` |
+| 28 | SubagentTimeline | 名字随卡片载荷编码与解码往返 | 载荷含 name=explorer | metadata 编码后解码 | 解码载荷与原始相等，name 为 explorer | P1 | ✅ 已覆盖 | `payloadCarriesName` |
+| 29 | SubagentTimeline | 旧卡片载荷（无 name 字段）重启解码为 nil | 手写旧格式 JSON | decodePayload | 载荷可解码且 name 为 nil | P1 | ✅ 已覆盖 | `legacyPayloadDecodesWithoutName` |
+| 30 | SubagentTimeline | 从父会话消息收集已落箱子代理名字，忽略非卡片消息与无名字旧载荷 | 两张有名卡片、一张旧卡片、一条普通消息 | childNames | 只返回两个名字 | P1 | ✅ 已覆盖 | `childNamesScansCards` |
+| 31 | RunSubagentName | 显式名字随委托卡片载荷持久化 | 真实会话存储 + 真实消息管理器 | 执行 name=explorer 的委托 | 载荷 name 为 explorer，label 保留；结论正常返回 | P1 | ✅ 已覆盖 | `explicitNamePersistsInCard` |
+| 32 | RunSubagentName | 同一父会话内重名被拒绝，抛出 ToolExecutionError | 已成功派发 explorer | 再次派发 explorer | 抛 executionFailed，理由含 already exists；只有一张卡片 | P0 | ✅ 已覆盖 | `duplicateNameRejected` |
+| 33 | RunSubagentName | 重启后的新工具实例仍按持久化载荷拒绝重名 | 新工具实例（内存占用为空） | 派发同名 explorer | 抛 executionFailed，理由含 already exists | P0 | ✅ 已覆盖 | `duplicateRejectedAfterRelaunch` |
+| 34 | RunSubagentName | 缺省名字按 agent-N 递增分配并写入载荷 | 同一工具连续两次缺省派发 | 读取卡片载荷 | 名字依次为 agent-1、agent-2 | P1 | ✅ 已覆盖 | `defaultNamesIncrement` |
+| 35 | RunSubagentName | 同一回合并发的缺省委托拿到互不相同的默认名 | 同一工具并发两次缺省派发 | 读取卡片载荷 | 名字集合为 agent-1/agent-2 | P0 | ✅ 已覆盖 | `concurrentDelegationsGetDistinctNames` |
+| 36 | RunSubagentName | 非法名字被拒绝且不创建子会话 | 请求名 Agent | 派发 | 抛 executionFailed，理由含 Invalid subagent name；无卡片、无子会话 | P1 | ✅ 已覆盖 | `invalidNameRejected` |
 
-> 说明：全部 **18 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **36 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 10 / 10
-- P1: 已覆盖 7 / 7
-- P2: 已覆盖 1 / 1
-- **合计: 18 / 18**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 15 / 15
+- P1: 已覆盖 18 / 18
+- P2: 已覆盖 3 / 3
+- **合计: 36 / 36**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（10 条）
-- **P1**: 其余功能性用例（7 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（1 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得等失效类信号的用例（15 条）
+- **P1**: 其余功能性用例（18 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 18 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 36 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
