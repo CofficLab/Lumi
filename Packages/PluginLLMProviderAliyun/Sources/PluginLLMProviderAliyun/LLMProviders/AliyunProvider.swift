@@ -27,6 +27,8 @@ public final class AliyunProvider: VendorLLMProvider {
                 ],
                 websiteURL: URL(string: "https://www.aliyun.com/product/bailian")!,
                 apiFormat: .anthropic,
+                // 沿用历史槽位以保留已配置的 Key。Token Plan 使用自己的
+                // `DevAssistant_ApiKey_AliyunTokenPlan`，两者不再共用。
                 apiKeyStorageKey: "DevAssistant_ApiKey_Aliyun"
             ),
             apiService: apiService

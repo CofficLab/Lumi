@@ -36,7 +36,11 @@ public final class AliyunTokenPlanProvider: VendorLLMProvider {
                 ],
                 websiteURL: URL(string: "https://www.aliyun.com/product/bailian")!,
                 apiFormat: .anthropic,
-                apiKeyStorageKey: "DevAssistant_ApiKey_Aliyun"
+                // Token Plan 与 Coding Plan 是两套独立的计费套餐，各自的 Key
+                // 不能共用同一个 Keychain 槽位：`apiKeyStorageKey` 只按
+                // service + account 寻址，与 provider id 无关，共用时在任一
+                // 边保存 Key 都会覆盖另一边。
+                apiKeyStorageKey: "DevAssistant_ApiKey_AliyunTokenPlan"
             ),
             apiService: apiService
         )
