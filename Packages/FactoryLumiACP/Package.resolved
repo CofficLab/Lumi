@@ -1,5 +1,5 @@
 {
-  "originHash" : "ac428eed4c15eb49c965f0ad136acd9063eb69b1a74d57b256f1b0c5634a4932",
+  "originHash" : "5bdb8c82a78e50c0abf63becb516a34d43c15754314a0f6c9eee474aa426972a",
   "pins" : [
     {
       "identity" : "beautiful-mermaid-swift",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "fca5beb229964969aee2d094eaab43ca20646a6d",
-        "version" : "1.7.1"
+        "revision" : "1a4a8489003d9066855779f2ccee33650cea09da",
+        "version" : "1.7.2"
       }
     },
     {
