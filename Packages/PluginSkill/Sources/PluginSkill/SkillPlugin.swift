@@ -231,7 +231,14 @@ struct SkillChatToolbarView: View {
             )
         }
         .buttonStyle(.plain)
-        .help(Text(viewModel.skills.isEmpty ? "无可用技能" : "\(viewModel.skills.count) 个可用技能"))
+        .help(Text(
+            viewModel.skills.isEmpty
+                ? pluginLocalization.string("No skills available")
+                : String(
+                    format: pluginLocalization.count("%lld available skill", "%lld available skills", for: viewModel.skills.count),
+                    Int64(viewModel.skills.count)
+                )
+        ))
         .popover(isPresented: $isPopoverPresented, arrowEdge: .bottom) {
             SkillListView(skills: viewModel.skills)
                 .frame(width: 320)
