@@ -13,8 +13,8 @@ INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.utilities
 INFOPLIST_KEY_NSHumanReadableCopyright = © 2026 Coffic
 INFOPLIST_FILE = LumiApp/Lumi-Info.plist
 
-// 图标
-ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+// 图标（Debug 用带 DEV 角标的图标，与正式版区分）
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIconDebug
 ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor
 
 // 沙盒：关闭；网络出站放行
