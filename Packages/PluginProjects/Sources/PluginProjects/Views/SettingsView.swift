@@ -1,7 +1,6 @@
 import AppKit
 import Foundation
 import LumiUI
-import ProviderSettingView
 import SwiftUI
 
 /// Projects 设置视图。
@@ -11,15 +10,29 @@ import SwiftUI
 @MainActor
 public struct SettingsView: View {
     @ObservedObject private var viewModel: ProjectsViewModel
+    @StateObject private var indexingViewModel: ProjectRAGIndexingViewModel
     @LumiTheme private var theme
 
     @State private var selectedProjectPath: String?
     @State private var didSeedSelection = false
-    private let projectDetailSections: [ProjectDetailSectionItem]
 
-    public init(viewModel: ProjectsViewModel, projectDetailSections: [ProjectDetailSectionItem] = []) {
+    public init(viewModel: ProjectsViewModel) {
+        self.init(
+            viewModel: viewModel,
+            indexingCapability: nil
+        )
+    }
+
+    init(
+        viewModel: ProjectsViewModel,
+        indexingCapability: ProjectRAGIndexingCapability?
+    ) {
         self._viewModel = ObservedObject(wrappedValue: viewModel)
-        self.projectDetailSections = projectDetailSections
+        self._indexingViewModel = StateObject(
+            wrappedValue: ProjectRAGIndexingViewModel(
+                capability: indexingCapability ?? ProjectRAGIndexingCapability(providerResolver: { nil })
+            )
+        )
     }
 
     private var projects: [ProjectEntry] {
@@ -184,6 +197,10 @@ public struct SettingsView: View {
         if let project = selectedProject {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
+                    if indexingViewModel.isAvailable {
+                        ProjectRAGIndexingSection(viewModel: indexingViewModel)
+                    }
+
                     AppSettingSection(
                         title: pluginLocalization.string("Overview"),
                         titleAlignment: .leading
@@ -242,9 +259,6 @@ public struct SettingsView: View {
                     }
 
                     openedFilesSection(for: project)
-                    ForEach(projectDetailSections) { section in
-                        section.makeView(project.path)
-                    }
                 }
                 .padding(22)
                 .frame(maxWidth: .infinity, alignment: .topLeading)
