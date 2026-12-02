@@ -16,6 +16,8 @@ public struct SettingsView: View {
     @State private var selectedProjectPath: String?
     @State private var didSeedSelection = false
 
+    private let indexingCapability: ProjectRAGIndexingCapability
+
     public init(viewModel: ProjectsViewModel) {
         self.init(
             viewModel: viewModel,
@@ -28,10 +30,10 @@ public struct SettingsView: View {
         indexingCapability: ProjectRAGIndexingCapability?
     ) {
         self._viewModel = ObservedObject(wrappedValue: viewModel)
+        let capability = indexingCapability ?? ProjectRAGIndexingCapability(providerResolver: { nil })
+        self.indexingCapability = capability
         self._indexingViewModel = StateObject(
-            wrappedValue: ProjectRAGIndexingViewModel(
-                capability: indexingCapability ?? ProjectRAGIndexingCapability(providerResolver: { nil })
-            )
+            wrappedValue: ProjectRAGIndexingViewModel(capability: capability)
         )
     }
 
@@ -83,6 +85,9 @@ public struct SettingsView: View {
         }
         .task {
             viewModel.startObservingOpenedFiles()
+            // RAG Provider 的可用性在此刷新：构造视图时它可能尚未注册，
+            // 而开关区块的渲染条件依赖 isAvailable。
+            await indexingViewModel.load()
         }
         .onAppear { seedSelectionIfNeeded() }
         .onChange(of: projectPaths) { _ in syncSelectionAfterProjectChange() }
@@ -256,6 +261,14 @@ public struct SettingsView: View {
                                 value: viewModel.currentProject?.path == project.path ? pluginLocalization.string("Current Project") : pluginLocalization.string("Not Selected")
                             )
                         }
+                    }
+
+                    // RAG 索引状态区块
+                    if indexingViewModel.isAvailable {
+                        ProjectRAGIndexStatusSection(
+                            projectPath: project.path,
+                            capability: indexingCapability
+                        )
                     }
 
                     openedFilesSection(for: project)
