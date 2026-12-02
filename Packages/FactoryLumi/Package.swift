@@ -53,7 +53,7 @@ let package = Package(
         .package(path: "../PluginActivityHeatmap"),
         .package(path: "../PluginRailTokenTrend"),
         .package(path: "../PluginChatPanel"),
-        .package(url: "https://github.com/lumi-softworks/LumiChat.git", from: "1.7.2"),
+        .package(url: "https://github.com/lumi-softworks/LumiChat.git", from: "1.7.3"),
         .package(path: "../PluginConversationPendingMessage"),
         .package(path: "../PluginConversationResume"),
         .package(path: "../PluginAskUser"),
@@ -179,7 +179,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git", from: "1.0.0"),
         .package(path: "../ProviderWebServer"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git", from: "1.0.0"),
-        .package(url: "https://github.com/lumi-softworks/LumiProviderLLMContext.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderLLMContext.git", from: "1.1.0"),
         .package(path: "../ProviderExternalFile"),
     ],
     targets: [
