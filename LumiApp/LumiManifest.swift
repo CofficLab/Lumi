@@ -70,6 +70,7 @@ enum LumiAssembly {
             makeMainView: { kernel in
                 DefaultViewFactory.shellMainView(kernel: kernel)
             },
+            makeLoadingBrandOverlay: { AnyView(LumiLoadingBrandMark()) },
             features: HostFeatures(
                 statusBar: HostStatusBarConfiguration(
                     statusViewHeight: 20,
