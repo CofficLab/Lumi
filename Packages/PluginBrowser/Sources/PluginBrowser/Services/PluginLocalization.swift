@@ -22,6 +22,12 @@ extension PluginLocalization {
 /// 工具描述是 LLM 的「说明书」，中英文都要准确；写死英文会让中文用户在
 /// 工具列表里看到混杂的英文。
 enum BrowserToolText {
+    /// Resolve an arbitrary catalog key with an explicit language preference.
+    /// Test seam; production call sites use the named helpers below.
+    static func text(_ key: String, language: LanguagePreference) -> String {
+        pluginLocalization.string(key, for: language)
+    }
+
     // MARK: - 工具描述
 
     static func openDescription(_ language: LanguagePreference) -> String {
@@ -241,34 +247,34 @@ enum BrowserToolText {
     // MARK: - 操作描述（面向用户）
 
     static func displayOpen(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("打开网页", for: language)
+        pluginLocalization.string("Open web page", for: language)
     }
 
     static func displaySnapshot(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("读取网页结构", for: language)
+        pluginLocalization.string("Read page structure", for: language)
     }
 
     static func displayFind(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("查找网页元素", for: language)
+        pluginLocalization.string("Find page element", for: language)
     }
 
     static func displayRead(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("读取网页内容", for: language)
+        pluginLocalization.string("Read page content", for: language)
     }
 
     static func displayStatus(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("查看当前网页地址", for: language)
+        pluginLocalization.string("View current page URL", for: language)
     }
 
     static func displayScreenshot(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("截取网页画面", for: language)
+        pluginLocalization.string("Capture page screenshot", for: language)
     }
 
     static func displayFullPageScreenshot(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("截取整页网页", for: language)
+        pluginLocalization.string("Capture full-page screenshot", for: language)
     }
 
     static func displayEvaluate(_ language: LanguagePreference) -> String {
-        pluginLocalization.string("执行网页脚本", for: language)
+        pluginLocalization.string("Run page script", for: language)
     }
 }

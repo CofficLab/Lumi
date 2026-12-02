@@ -40,24 +40,38 @@ public struct BrowserInteractTool: SuperAgentTool {
     public func displayDescription(for arguments: [String: ToolArgument]) -> String {
         let rawAction = arguments["action"]?.value as? String ?? ""
         let element = arguments["element_ref"]?.value as? String
+        let unknownElement = pluginLocalization.string("element", for: .current)
+        let unknownMenu = pluginLocalization.string("menu", for: .current)
         guard let action = BrowserInteractionAction(rawValue: rawAction) else {
-            return "网页操作：\(rawAction)"
+            return String(format: pluginLocalization.string("Page interaction: %@", for: .current), rawAction)
         }
         switch action {
         case .scroll:
             let direction = arguments["text"]?.value as? String ?? ""
-            return "滚动网页\(direction.isEmpty ? "" : "（\(direction)）")"
+            if direction.isEmpty {
+                return pluginLocalization.string("Scroll page", for: .current)
+            }
+            return String(format: pluginLocalization.string("Scroll page (%@)", for: .current), direction)
         case .fill, .type:
             let text = arguments["text"]?.value as? String ?? ""
-            return "网页\(action.displayName)：\(element ?? "元素") → \(text)"
+            return String(
+                format: pluginLocalization.string("Page %@: %@ → %@", for: .current),
+                action.displayName, element ?? unknownElement, text
+            )
         case .select:
             let text = arguments["text"]?.value as? String ?? ""
-            return "网页选择：\(element ?? "下拉框") → \(text)"
+            return String(
+                format: pluginLocalization.string("Page select: %@ → %@", for: .current),
+                element ?? unknownMenu, text
+            )
         case .press:
             let key = arguments["text"]?.value as? String ?? ""
-            return "网页按键：\(key)"
+            return String(format: pluginLocalization.string("Page key: %@", for: .current), key)
         default:
-            return "网页\(action.displayName)：\(element ?? "元素")"
+            return String(
+                format: pluginLocalization.string("Page %@: %@", for: .current),
+                action.displayName, element ?? unknownElement
+            )
         }
     }
 

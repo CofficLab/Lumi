@@ -122,15 +122,6 @@ enum BrowserNavigationAction: String, CaseIterable, Sendable {
     case forward
     case reload
     case goto
-
-    var displayName: String {
-        switch self {
-        case .back: return "后退"
-        case .forward: return "前进"
-        case .reload: return "刷新"
-        case .goto: return "跳转"
-        }
-    }
 }
 
 extension BrowserSession {
