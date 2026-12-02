@@ -244,12 +244,12 @@ struct BrewPackageRow: View {
                     }
 
                     HStack(spacing: 8) {
-                        Text(pluginLocalization.string("Version: \(package.version)"))
+                        Text(String(format: pluginLocalization.string("Version: %@"), package.version))
                             .font(.caption2)
                             .foregroundColor(Color.adaptive(light: "6B6B7B", dark: "EBEBF5"))
 
                         if let installedVer = package.installedVersion, installedVer != package.version {
-                            Text(pluginLocalization.string("Installed: \(installedVer)"))
+                            Text(String(format: pluginLocalization.string("Installed: %@"), installedVer))
                                 .font(.caption2)
                                 .foregroundColor(Color.adaptive(light: "6B6B7B", dark: "EBEBF5"))
                         }
