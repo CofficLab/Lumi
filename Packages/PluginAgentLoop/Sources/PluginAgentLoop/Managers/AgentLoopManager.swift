@@ -43,6 +43,13 @@ public final class AgentLoopManager: AgentLoopProviding, SuperLog {
     private let contextProviderResolver: LLMContextProviderResolver?
     var lifecycleHooks: (any LifecycleHooksProviding)?
 
+    /// 是否允许在模型响应尚未结束时就投机执行只读工具。
+    ///
+    /// 默认开启；关闭后行为与旧实现逐字节一致。
+    public var speculativeToolExecutionEnabled: Bool
+
+    static let speculationDefaultsKey = "agentLoop.speculativeToolExecutionEnabled"
+
     /// 当前生效的上下文 Provider。
     ///
     /// 优先使用惰性解析结果，这样即使真实实现晚于 AgentLoop 启动才注册，
@@ -76,7 +83,8 @@ public final class AgentLoopManager: AgentLoopProviding, SuperLog {
         streaming: any MessageStreamingProviding,
         conversations: any ConversationManaging,
         contextProvider: any LLMContextProviding,
-        contextProviderResolver: LLMContextProviderResolver? = nil
+        contextProviderResolver: LLMContextProviderResolver? = nil,
+        defaults: UserDefaults = .standard
     ) {
         self.messages = messages
         self.llmManager = llmManager
@@ -85,6 +93,8 @@ public final class AgentLoopManager: AgentLoopProviding, SuperLog {
         self.conversations = conversations
         self.fallbackContextProvider = contextProvider
         self.contextProviderResolver = contextProviderResolver
+        self.speculativeToolExecutionEnabled =
+            defaults.object(forKey: Self.speculationDefaultsKey) as? Bool ?? true
     }
 
     public func addAgentLoopObserver(
@@ -228,9 +238,11 @@ public final class AgentLoopManager: AgentLoopProviding, SuperLog {
 /// 把 MainActor 隔离的流式 store 桥接为 `@Sendable` 可捕获值。
 final class StreamingBridge: @unchecked Sendable {
     private let streaming: any MessageStreamingProviding
+    private weak var owner: AgentLoopManager?
 
-    init(streaming: any MessageStreamingProviding) {
+    init(streaming: any MessageStreamingProviding, owner: AgentLoopManager? = nil) {
         self.streaming = streaming
+        self.owner = owner
     }
 
     @MainActor
@@ -241,5 +253,22 @@ final class StreamingBridge: @unchecked Sendable {
     @MainActor
     func appendThinking(_ content: String, conversationID: UUID) {
         streaming.appendThinking(content, conversationID: conversationID)
+    }
+
+    /// 参数已完整的流式工具调用：满足只读门槛时立即提交执行。
+    @MainActor
+    func considerSpeculativeToolCalls(
+        _ calls: [LLMToolCall],
+        conversationID: UUID,
+        turnID: UUID
+    ) {
+        guard let owner else { return }
+        for call in calls {
+            owner.considerSpeculativeToolCall(
+                call,
+                conversationID: conversationID,
+                turnID: turnID
+            )
+        }
     }
 }

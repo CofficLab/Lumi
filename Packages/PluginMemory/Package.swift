@@ -17,6 +17,10 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.18.1"),
         .package(url: "https://github.com/lumi-softworks/LumiProviderToolManager.git", from: "1.0.2"),
         .package(url: "https://github.com/lumi-softworks/LumiSettings.git", from: "1.1.1"),
+        .package(url: "https://github.com/lumi-softworks/LumiKitLLM.git", from: "1.0.1"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderLLMManager.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git", from: "1.0.0"),
+        .package(url: "https://github.com/lumi-softworks/LumiProviderMessage.git", from: "1.0.0"),
     ],
     targets: [
         .target(
@@ -29,7 +33,12 @@ let package = Package(
                 .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "ProviderToolManager", package: "LumiProviderToolManager"),
                 .product(name: "ProviderProject", package: "LumiProviders"),
+                .product(name: "ProviderConversation", package: "LumiProviders"),
                 .product(name: "ProviderSettingView", package: "LumiSettings"),
+                .product(name: "KitLLM", package: "LumiKitLLM"),
+                .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
+                .product(name: "ProviderLifecycleHooks", package: "LumiProviderLifecycleHooks"),
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
             ],
             path: "Sources/PluginMemory",
             resources: [.process("Resources")]
@@ -42,6 +51,10 @@ let package = Package(
                 .product(name: "LumiLoggingKit", package: "LumiLogging"),
                 .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "ProviderToolManager", package: "LumiProviderToolManager"),
+                .product(name: "KitLLM", package: "LumiKitLLM"),
+                .product(name: "ProviderLLMManager", package: "LumiProviderLLMManager"),
+                .product(name: "ProviderLifecycleHooks", package: "LumiProviderLifecycleHooks"),
+                .product(name: "ProviderMessage", package: "LumiProviderMessage"),
             ],
             path: "Tests/PluginMemoryTests"
         ),

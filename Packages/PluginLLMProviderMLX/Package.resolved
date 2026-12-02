@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiKitLLM.git",
       "state" : {
-        "revision" : "40abf61e2af7207c796f53a027ead8a0b4761ff8",
-        "version" : "1.3.0"
+        "revision" : "31fbecddc4cb4a526868027b0129271c10d74adc",
+        "version" : "1.4.0"
       }
     },
     {

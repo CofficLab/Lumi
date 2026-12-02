@@ -372,31 +372,58 @@ extension AgentLoopManager {
             case .cancelled:
                 return
             case .success(let response, let assistantID):
+                let finalToolCalls = response.toolCalls?.map {
+                    MessageToolCall(id: $0.id, name: $0.name, arguments: $0.arguments)
+                } ?? []
+                // 先配对并清空投机状态，再推进状态机：取消未命中 Job 时
+                // 迟到的终态事件不会落库，也不会被误当成 pending 调用完成。
+                let consumption = consumeSpeculation(
+                    conversationID: conversationID,
+                    finalToolCalls: finalToolCalls
+                )
                 let (updated, outcome) = TurnReducer.reduce(current, event: .llmResponded(response: response, assistantMessageID: assistantID))
                 runtimes[conversationID] = updated
                 if let outcome {
                     finishTurn(conversationID: conversationID, turnID: currentTurnID, outcome: outcome)
                 } else {
+                    // 复用已完成的投机结果，其余调用交给 ToolManager。
+                    let dispatchCalls = applyReusableSpeculativeResults(
+                        consumption,
+                        finalToolCalls: finalToolCalls,
+                        conversationID: conversationID,
+                        turnID: currentTurnID,
+                        assistantMessageID: assistantID
+                    )
                     // 当前 LLM 单步已完成。先释放 task，再发布工具事件，
                     // 确保 batchCompleted 到达时可以启动下一步 LLM。
                     runtimes[conversationID]?.task = nil
-                    notifyLLMResponse(
-                        conversationID: conversationID,
-                        turnID: currentTurnID,
-                        assistantMessageID: assistantID,
-                        toolCalls: response.toolCalls?.map { MessageToolCall(
-                            id: $0.id,
-                            name: $0.name,
-                            arguments: $0.arguments
-                        ) } ?? []
-                    )
+                    guard let activeRuntime = runtimes[conversationID],
+                          !activeRuntime.phase.isTerminal else {
+                        return
+                    }
+                    if case .requestingLLM = activeRuntime.phase {
+                        continueAfterToolResults(
+                            runtime: activeRuntime,
+                            conversationID: conversationID,
+                            turnID: currentTurnID
+                        )
+                    } else if !dispatchCalls.isEmpty {
+                        notifyLLMResponse(
+                            conversationID: conversationID,
+                            turnID: currentTurnID,
+                            assistantMessageID: assistantID,
+                            toolCalls: dispatchCalls
+                        )
+                    }
                 }
             case .failure(let error, let recoverable, let reasoningContent):
                 let reason = String(describing: error)
                 let event: TurnEvent = recoverable
                     ? .llmRetryableFailure(reason: reason)
                     : .llmFailed(reason: reason)
-                var (updated, outcome) = TurnReducer.reduce(current, event: event)
+                discardSpeculation(conversationID: conversationID)
+                let failureRuntime = runtimes[conversationID] ?? current
+                var (updated, outcome) = TurnReducer.reduce(failureRuntime, event: event)
                 if outcome != nil {
                     updated.lastFailure = AgentLoopFailure.from(
                         error: error,

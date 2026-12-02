@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆盖 78 条用例。
+PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆盖 93 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 16 个，用例总数: 78
+测试文件: 19 个，用例总数: 93
 
 核心组件（源码目录）:
 - `Errors/`
@@ -31,9 +31,11 @@ PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆�
 按测试模块归纳，改动对应模块时须保持既有断言成立:
 
 - **MessageManager**（22 条）：由 `messageChangePublishesBeforePersistence`、`readYourWritesForAssistant`、`asyncSnapshotIncludesPendingMessage` 等用例锁定；改动该模块时优先跑对应测试文件。
-- **MessageManager 读取路径的分流**（3 条）：由 `llmPathOmitsIrrelevantFields`、`uiPathKeepsFullFields`、`llmPathKeepsTimelineMarkers` 锁定——LLM 路径不得携带时间线标记以外的 metadata 与原始事件流，但必须保留 `renderKind` / `lumi.timelineEvent`；UI 路径必须仍拿到完整字段。
+- **MessageManager 读取路径的分流**（4 条）：由 `llmPathOmitsIrrelevantFields`、`uiPathKeepsFullFields`、`llmPathKeepsTimelineMarkers`、`llmPathKeepsReasoningEffortMarker` 锁定——LLM 路径不得携带时间线标记以外的 metadata 与原始事件流，但必须保留 `renderKind` / `lumi.timelineEvent`（推理强度切换事件的 `from`/`to` 原始码只留给完整读取）；UI 路径必须仍拿到完整字段。
 - **LLM 回合的消息物化范围**（2 条）：由 `llmReadMustNotMaterializeIrrelevantLargeFields`、`llmReadMustKeepContentAndToolCalls` 锁定——LLM 回合读取时只物化真正需要的内容，不得把无关大字段读进内存。
 - **MessageStore 会话查询索引**（2 条）：由 `storeCreatesConversationLookupIndex`、`conversationPageQueryPlanUsesIndex` 锁定——「按会话取消息」必须走 `(ZCONVERSATIONID, ZCREATEDAT)` 复合索引，不得退化成全表扫描。
+- **消息截断：持久化**（7 条）：由 `truncationKeepsPrefixOnDiskAndReads`、`truncationPublishesOneEvent`、`unknownTargetIsNoOp`、`sameTimestampMessagesBeforeTargetSurvive`、`otherConversationsAreUntouched`、`storeDeletesByExplicitIDs`、`storeTimelineIsOrdered` 锁定——截断只保留目标之前的前缀，磁盘与读路径一致，只发布一个 `truncated` 事件，不波及其他会话；时间线按 `createdAt` 再按 `id` 排序，同一时间的消息按 id 判断前后。
+- **消息截断：write-behind**（4 条）：由 `truncateRightAfterInsertDoesNotResurrectTail`、`targetStillInPendingIsTruncated`、`insertAfterTruncationLandsAfterPrefix`、`truncationDropsToolResultPatchesOfRemovedMessages` 锁定——插入后立即截断，落盘队列排空不得复活已删消息；目标只在 pending 里也能截断；截断后新插入的消息排在保留前缀之后；被删消息的工具结果补丁同步清除。
 - **MessageStore 大数据量分页**（2 条）：由 `paginationStaysBoundedAtScale`、`hasEarlierIsBounded` 锁定——大数据量下分页查询耗时有界。
 - **MessageStore 日统计聚合**（4 条）：由 `dailyAggregationDoesNotRequireStoreLock`、`dailyAggregationMatchesRowByRowReference`、`dailyAggregationStaysBoundedAtScale` 锁定——日统计聚合只取「创建时间 + token 数」，不得物化整表、不得占用存储层写锁，且口径与逐条读取一致。
 
@@ -137,26 +139,39 @@ PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆�
 | 80 | MessageStore thinking 签名持久化（#287） | LLM 上下文窄读取还原 thinking 签名 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `llmContextFetchRestoresSignature` |
 | 81 | MessageStore thinking 签名持久化（#287） | 无签名消息读取结果保持 nil | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `messageWithoutSignatureStaysNil` |
 
-> 说明：全部 **78 条场景**已在本包 `swift test` 中实跑通过。
+| 82 | MessageManager 读取路径的分流 | 推理强度切换事件：LLM 路径保留标记，完整读取保留 from/to | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `llmPathKeepsReasoningEffortMarker` |
+| 83 | 消息截断：持久化 | 截断只保留前缀，磁盘与读路径一致 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `truncationKeepsPrefixOnDiskAndReads` |
+| 84 | 消息截断：持久化 | 截断只发布一个 truncated 事件 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `truncationPublishesOneEvent` |
+| 85 | 消息截断：持久化 | 目标不存在时磁盘与事件都不变 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `unknownTargetIsNoOp` |
+| 86 | 消息截断：持久化 | 同一时间的消息按 id 排序，目标之前的同时间消息保留 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `sameTimestampMessagesBeforeTargetSurvive` |
+| 87 | 消息截断：持久化 | 截断不影响其他会话的消息 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `otherConversationsAreUntouched` |
+| 88 | 消息截断：持久化 | 存储层按显式 id 列表删除，且只作用于指定会话 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `storeDeletesByExplicitIDs` |
+| 89 | 消息截断：持久化 | 存储层时间线按 createdAt 再按 id 排序 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `storeTimelineIsOrdered` |
+| 90 | 消息截断：write-behind | 插入后立即截断，落盘队列排空后已删消息不会复活 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `truncateRightAfterInsertDoesNotResurrectTail` |
+| 91 | 消息截断：write-behind | 目标只在 pending 里时同样可截断 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `targetStillInPendingIsTruncated` |
+| 92 | 消息截断：write-behind | 截断后插入新消息，新消息排在保留的前缀之后 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `insertAfterTruncationLandsAfterPrefix` |
+| 93 | 消息截断：write-behind | 截断同时移除被删消息的工具结果补丁 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `truncationDropsToolResultPatchesOfRemovedMessages` |
+
+> 说明：全部 **93 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 28 / 28
-- P1: 已覆盖 51 / 51
-- P2: 已覆盖 2 / 2
-- **合计: 81 / 81**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 32 / 32
+- P1: 已覆盖 58 / 58
+- P2: 已覆盖 3 / 3
+- **合计: 93 / 93**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（26 条）
-- **P1**: 其余功能性用例（51 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（1 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（32 条）
+- **P1**: 其余功能性用例（58 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 78 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 93 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
