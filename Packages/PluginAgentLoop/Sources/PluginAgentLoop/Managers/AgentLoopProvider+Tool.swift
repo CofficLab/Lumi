@@ -59,8 +59,13 @@ extension AgentLoopManager {
         result toolResult: ToolCallResult,
         snapshot: ToolJob
     ) {
-        guard snapshot.id == jobID,
-              let jobTurnID = snapshot.turnID,
+        guard snapshot.id == jobID else { return }
+        // 投机 Job 在最终响应到达前完成：先暂存结果，等最终调用列表配对，
+        // 不能按常规路径落库（此时还没有 assistant 消息）。
+        if parkSpeculativeResultIfNeeded(snapshot: snapshot, result: toolResult) {
+            return
+        }
+        guard let jobTurnID = snapshot.turnID,
               let runtime = registerToolJob(snapshot),
               runtime.turnID == jobTurnID,
               let assistantMessageID = assistantMessageID(in: runtime) else {
@@ -435,7 +440,7 @@ extension AgentLoopManager {
         return (suspended, .suspended(suspension.suspensionID))
     }
 
-    private func continueAfterToolResults(
+    func continueAfterToolResults(
         runtime: TurnRuntime,
         conversationID: UUID,
         turnID: UUID
@@ -796,7 +801,7 @@ extension AgentLoopManager {
         }
 
         let timingRecorder = LLMStreamTimingRecorder()
-        let bridge = StreamingBridge(streaming: streaming)
+        let bridge = StreamingBridge(streaming: streaming, owner: self)
         let existingToolCallIDs = await ToolCallIdentityNormalizer.ids(in: llmHistory)
             .union(persistedToolCallIDs(conversationID: conversationID, turnID: turnID))
         do {
@@ -812,6 +817,15 @@ extension AgentLoopManager {
                 }
                 if let content = chunk.content, !content.isEmpty {
                     await bridge.appendContent(content, conversationID: conversationID)
+                }
+                // 工具调用参数一旦完整就可以提前执行只读工具，不必等整条
+                // 响应结束（#1318）。
+                if let toolCalls = chunk.toolCalls, !toolCalls.isEmpty {
+                    await bridge.considerSpeculativeToolCalls(
+                        toolCalls,
+                        conversationID: conversationID,
+                        turnID: turnID
+                    )
                 }
             }
             // A few OpenAI-compatible gateways reuse short IDs such as

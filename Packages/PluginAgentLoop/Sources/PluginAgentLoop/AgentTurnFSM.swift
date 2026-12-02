@@ -71,6 +71,24 @@ extension TurnPhase {
     }
 }
 
+// MARK: - SpeculativeToolCall
+
+/// 流式期间参数已经完整、被提前提交执行的工具调用。
+public struct SpeculativeToolCall: Equatable {
+    public var id: String
+    public var name: String
+    public var arguments: String
+    /// ToolExecutionManager 分配的 Job ID；提交后才有值。
+    public var jobID: String?
+
+    public init(id: String, name: String, arguments: String, jobID: String? = nil) {
+        self.id = id
+        self.name = name
+        self.arguments = arguments
+        self.jobID = jobID
+    }
+}
+
 // MARK: - TurnRuntime
 
 /// 单个会话的回合运行时上下文。
@@ -130,6 +148,13 @@ public struct TurnRuntime {
     /// 当前 Turn 固定使用的模型路由；对话或全局选模变化只影响下一 Turn。
     public var modelRoute: LLMModelRoute?
 
+    /// 流式期间提前提交执行、等待与最终响应配对的工具调用。
+    public var speculativeToolCalls: [SpeculativeToolCall] = []
+
+    /// 投机执行已经完成的工具结果（toolCallID → 结果），
+    /// 在 `llmResponded` 时按 id/name/arguments 与最终调用配对复用。
+    public var speculativeResults: [String: MessageToolResult] = [:]
+
     // MARK: - 便捷查询
 
     public var isRunning: Bool { phase.isRunning }
@@ -158,6 +183,12 @@ public struct TurnRuntime {
     /// 拿不到回合 ID 而失效。
     public var turnID: UUID? { phase.turnID ?? lastTurnID }
 
+    /// 清空所有投机执行痕迹。只读工具幂等且开销低，失败或取消时直接丢弃。
+    public mutating func clearSpeculation() {
+        speculativeToolCalls = []
+        speculativeResults = [:]
+    }
+
     /// 重置为 idle。
     public mutating func reset() {
         phase = .idle
@@ -171,6 +202,7 @@ public struct TurnRuntime {
         lastFailure = nil
         llmRecoveryHint = nil
         modelRoute = nil
+        clearSpeculation()
     }
 }
 
@@ -180,6 +212,7 @@ public struct TurnRuntime {
 public enum TurnEvent {
     case startTurn(turnID: UUID)
     case cancel
+    case streamingToolCallReady(call: MessageToolCall)
     case llmResponded(response: LLMResponse, assistantMessageID: UUID)
     case llmFailed(reason: String)
     case llmRetryableFailure(reason: String)
@@ -225,8 +258,19 @@ public enum TurnReducer {
             rt.pendingSuspensions = [:]
             rt.suspensionOrder = []
             rt.suspensionAssistantMessageID = nil
+            rt.clearSpeculation()
             rt.phase = .cancelled
             return (rt, .cancelled)
+
+        case .streamingToolCallReady(let call):
+            guard case .requestingLLM = rt.phase else { return (rt, nil) }
+            guard !rt.speculativeToolCalls.contains(where: { $0.id == call.id }) else {
+                return (rt, nil)
+            }
+            rt.speculativeToolCalls.append(
+                SpeculativeToolCall(id: call.id, name: call.name, arguments: call.arguments)
+            )
+            return (rt, nil)
 
         case .llmResponded(let response, let assistantMessageID):
             guard case .requestingLLM(let turnID) = rt.phase else {
@@ -245,11 +289,13 @@ public enum TurnReducer {
                 )
                 return (rt, nil)
             } else {
+                rt.clearSpeculation()
                 rt.phase = .completed
                 return (rt, .completed)
             }
 
         case .llmFailed(let reason):
+            rt.clearSpeculation()
             rt.phase = .failed(reason: reason)
             return (rt, .failed(reason))
 
@@ -257,6 +303,7 @@ public enum TurnReducer {
             guard case .requestingLLM = rt.phase else {
                 return (rt, nil)
             }
+            rt.clearSpeculation()
             guard rt.llmRecoveryAttempts < TurnRuntime.maxLLMRecoveryAttempts else {
                 rt.phase = .failed(reason: reason)
                 return (rt, .failed(reason))
