@@ -51,6 +51,7 @@ let package = Package(
                 .product(name: "ProviderLifecycleHooks", package: "LumiProviderLifecycleHooks"),
                 .product(name: "ProviderProject", package: "LumiProviders"),
                 .product(name: "ProviderConversation", package: "LumiProviders"),
+                "ProviderProjectRAG",
             ]
         ),
     ]

@@ -16,28 +16,20 @@ final class ProjectRAGLLMContextHook {
     private let coordinator: CodeNavigationCoordinator
     private let searchMemory: ProjectRAGSearchMemory?
     private let conversations: (any ConversationManaging)?
-    private let defaults: UserDefaults
     private var injectedTurns = RAGInjectionDeduplication()
 
     init(
         provider: any ProjectRAGProviding,
         searchMemory: ProjectRAGSearchMemory? = nil,
-        conversations: (any ConversationManaging)? = nil,
-        defaults: UserDefaults = .standard
+        conversations: (any ConversationManaging)? = nil
     ) {
         self.provider = provider
         self.coordinator = CodeNavigationCoordinator(provider: provider)
         self.searchMemory = searchMemory
         self.conversations = conversations
-        self.defaults = defaults
     }
 
     func apply(to context: WillSendToLLMContext) async -> WillSendToLLMContext {
-        // 用户开关：关闭后不再自动注入，grep/search_code 工具仍可用。
-        guard defaults.object(forKey: RAGInjectionPolicy.autoInjectEnabledKey) as? Bool ?? true else {
-            return context
-        }
-
         let userMessages = context.messages.filter { $0.role == .user }
         guard let latestUserMessage = userMessages.last,
               !latestUserMessage.content.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,

@@ -8,7 +8,6 @@ import ProviderStorage
 import ProviderToolManager
 import ProviderProjectRAG
 import ProviderLifecycleHooks
-import ProviderSettingView
 import LumiLoggingKit
 import os
 
@@ -80,19 +79,6 @@ public final class ProjectRAGPlugin: SuperPlugin, PluginDataMigrating, SuperLog 
         toolManager?.add(RAGCodeSearchTool(searchMemory: searchMemory), pluginID: id)
         toolManager?.add(RAGGrepTool(), pluginID: id)
 
-        if let settingView = kernel.resolveProvider((any SettingViewProviding).self) {
-            settingView.addEntries([
-                SettingEntryItem(
-                    id: "\(id).settings",
-                    title: "Project RAG",
-                    systemImage: "text.magnifyingglass",
-                    order: 155
-                ) {
-                    ProjectRAGSettingsView(service: service)
-                },
-            ])
-        }
-
         if let hooks = kernel.resolveProvider((any LifecycleHooksProviding).self) {
             // ConversationManagerPlugin(order=7) 已在 onBoot 替换为持久化实现，
             // 此处(order=70)解析到的是最终实现；钩子据此按对话绑定项目检索（#603）。
@@ -144,8 +130,6 @@ public final class ProjectRAGPlugin: SuperPlugin, PluginDataMigrating, SuperLog 
         let toolManager = kernel.resolveProvider((any ToolManagerProviding).self)
         toolManager?.remove(id: RAGCodeSearchTool.toolName)
         toolManager?.remove(id: RAGGrepTool.toolName)
-        kernel.resolveProvider((any SettingViewProviding).self)?
-            .removeEntries(ids: ["\(id).settings"])
         kernel.unregisterProvider((any ProjectRAGProviding).self)
         schedulerTask?.cancel()
         schedulerTask = nil

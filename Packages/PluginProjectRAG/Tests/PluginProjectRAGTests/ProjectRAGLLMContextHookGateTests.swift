@@ -46,21 +46,6 @@ struct ProjectRAGLLMContextHookGateTests {
         )
     }
 
-    @Test("disabled toggle skips injection")
-    func hookToggleDisabledSkipsInjection() async {
-        let suite = "rag-toggle-\(UUID().uuidString)"
-        let defaults = UserDefaults(suiteName: suite)!
-        defaults.set(false, forKey: RAGInjectionPolicy.autoInjectEnabledKey)
-        defer { defaults.removePersistentDomain(forName: suite) }
-
-        let hook = ProjectRAGLLMContextHook(provider: GateStubProvider(), defaults: defaults)
-        let context = makeContext()
-
-        let result = await hook.apply(to: context)
-
-        #expect(result.messages == context.messages)
-    }
-
     @Test("low confidence results skip injection")
     func lowConfidenceResultsSkipInjection() async {
         let provider = GateStubProvider()

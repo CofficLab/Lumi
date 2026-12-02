@@ -2,17 +2,15 @@
 
 ## 包概述
 
-PluginActivityHeatmap 的实现包，包含 11 个主要类型；当前测试覆盖 30 条用例。
+PluginActivityHeatmap 的实现包，包含 7 个主要类型；当前测试覆盖 25 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 9 个，用例总数: 30
+测试文件: 7 个，用例总数: 25
 
 核心组件（源码目录）:
-- `Capabilities/`
 - `Observers/`
 - `Providers/`
 - `Support/`
-- `ViewModels/`
 - `Views/`
 
 ## 公开 API
@@ -20,24 +18,18 @@ PluginActivityHeatmap 的实现包，包含 11 个主要类型；当前测试覆
 包内主要类型（按声明顺序抽取，供定位被测对象）:
 
 - `ActivityHeatmapPlugin`
-- `GitActivityHeatmapProjectCapability`
 - `ActivityHeatmapIdleTimeState`
-- `GitActivityHeatmapProjectObserver`
 - `MessageObserver`
 - `LocalGitActivityHeatmapProvider`
 - `TokenCountFormat`
-- `GitActivityHeatmapProjectViewModel`
 - `ActivityHeatmapManualView`
 - `ActivityTokenTrendChart`
-- `GitActivityHeatmapProjectSection`
 
 ## 关键行为契约（实现约定，非协议要求）
 
 按测试模块归纳，改动对应模块时须保持既有断言成立:
 
 - **ActivityHeatmapViewModel**（5 条）：由 `reloadsAndCachesDailyCounts`、`reportsPeakTokenDay`、`burstInsertionsCoalesceIntoSingleReload` 等用例锁定；改动该模块时优先跑对应测试文件。
-- **GitActivityHeatmapProjectViewModel**（2 条）：由 `scopesSnapshotsToTheSelectedProject`、`updatesRepositoryPath` 等用例锁定；改动该模块时优先跑对应测试文件。
-- **GitActivityHeatmapProjectSection**（3 条）：由 `outOfWindowDayIsNotCounted`、`inWindowDaysAreCounted`、`gridEndIsExclusive` 等用例锁定；summary 必须与 52 周网格共用同一日期窗口，改动该模块时优先跑对应测试文件。
 - **LocalGitActivityHeatmapProviderRefresh**（3 条）：由 `refreshLoadsAndCachesRecentHistory`、`failedInitialLoadClearsLoading`、`snapshotIgnoresMalformedDatesAndStandardizesPath` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **LocalGitActivityHeatmapProvider**（1 条）：由 `groupsCommitsByDay` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **综合**（2 条）：由 `activityPeriodHasLegacyRanges`、`activityCachePersistsHistoricalCounts` 等用例锁定；改动该模块时优先跑对应测试文件。
@@ -65,33 +57,28 @@ PluginActivityHeatmap 的实现包，包含 11 个主要类型；当前测试覆
 | 1 | ActivityHeatmapViewModel | loads missing history once, combines cached days with today's live counts | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `reloadsAndCachesDailyCounts` |
 | 2 | ActivityHeatmapViewModel | peak token day picks the busiest day inside the trend window | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `reportsPeakTokenDay` |
 | 3 | ActivityHeatmapViewModel | peak token day ignores consumption outside the trend window | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `ignoresConsumptionOutsideTrendWindow` |
-| 4 | GitActivityHeatmapProjectViewModel | syncs the matching project snapshot and rejects another repository's snapshot | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `scopesSnapshotsToTheSelectedProject` |
-| 5 | GitActivityHeatmapProjectViewModel | updates the watched repository only when the project path changes | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `updatesRepositoryPath` |
-| 6 | LocalGitActivityHeatmapProviderRefresh | loads recent history in pages, caches its snapshot, and cancels observers | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshLoadsAndCachesRecentHistory` |
-| 7 | LocalGitActivityHeatmapProviderRefresh | a failed first load always clears the loading state | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `failedInitialLoadClearsLoading` |
-| 8 | LocalGitActivityHeatmapProviderRefresh | ignores malformed commit dates and standardizes repository paths | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `snapshotIgnoresMalformedDatesAndStandardizesPath` |
-| 9 | LocalGitActivityHeatmapProvider | groups commit logs by the local calendar day | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `groupsCommitsByDay` |
-| 10 | 综合 | activityPeriodHasLegacyRanges | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `activityPeriodHasLegacyRanges` |
-| 11 | 综合 | activityCachePersistsHistoricalCounts | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `activityCachePersistsHistoricalCounts` |
-| 12 | TokenCountFormat | keeps values below one thousand as-is | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `keepsSmallValues` |
-| 13 | TokenCountFormat | compacts thousands with one decimal below one hundred | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `compactsThousands` |
-| 14 | TokenCountFormat | compacts millions with one decimal below one hundred | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `compactsMillions` |
-| 15 | TokenCountFormat | compacts billions | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `compactsBillions` |
-| 16 | TokenCountFormat | promotes to a larger unit when rounding crosses a magnitude | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `promotesAcrossMagnitude` |
-| 17 | GitActivityHeatmapProjectSection | counts only the visible 52-week window, not the wider 12-month load range | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `outOfWindowDayIsNotCounted` |
-| 18 | GitActivityHeatmapProjectSection | counts every visible day inclusively from grid start through the last cell | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `inWindowDaysAreCounted` |
-| 19 | GitActivityHeatmapProjectSection | excludes the day at the exclusive right edge of the grid window | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `gridEndIsExclusive` |
-| 20 | ActivityHeatmapViewModel | a burst of insertions coalesces into one debounced reload (#1262) | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `burstInsertionsCoalesceIntoSingleReload` |
-| 21 | ActivityHeatmapViewModel | an immediate reload cancels a pending debounced reload (#1262) | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `immediateReloadCancelsPendingDebounce` |
-| 22 | LocalGitActivityHeatmapProviderOffMain | 缓存写入不得在主 actor 上执行（回归 #1203） | 注入 CacheWriter 探针记录所在线程 | refresh 后异步轮询探针 | 写盘线程非主线程，且探针快照与最终发布的一致 | P0 | ✅ 已覆盖 | `cacheWriteRunsOffMainActor` |
-| 23 | LocalGitActivityHeatmapProviderOffMain | 缓存写入被挡住时主 actor 仍能继续跳板（回归 #1203） | 探针门闩阻塞写盘（5s 安全网） | 门闩期间在主 actor 上连续跳板 | 主 actor 正常推进，loading 未提前结束，释放后正常收尾 | P0 | ✅ 已覆盖 | `mainActorStaysResponsiveWhileCacheWriteIsBlocked` |
-| 24 | LocalGitActivityHeatmapProviderOffMain | 加载阶段返回解析好的日期，越界即停止分页（回归 #1203） | 两页提交，第二页混入越界与非法日期 | 调用 loadRecentCommitDates 后聚合 | 每个日期只解析一次并带到聚合，越界提交被丢弃且分页停止 | P1 | ✅ 已覆盖 | `loadingCarriesParsedDatesForward` |
-| 25 | ActivityHeatmapGitWatchRefreshGate | HEAD 变化必须刷新提交活动，含同 commit 切分支（**回归 #505**） | — | 以不同/相同 hash 及 nil 的 headChanged 调用门控 | 均返回 true | P0 | ✅ 已覆盖 | `headChangeRefreshesCommitActivity` |
-| 26 | ActivityHeatmapGitWatchRefreshGate | refs 变化仍刷新提交活动（**#505 护栏**） | — | 以 refsChanged 调用门控 | 返回 true | P1 | ✅ 已覆盖 | `refsChangeRefreshesCommitActivity` |
-| 27 | ActivityHeatmapGitWatchRefreshGate | 不改变提交历史的事件不触发刷新（**#505 护栏**） | — | 以 index/stash/workingTree/started/stopped 调用门控 | 均返回 false | P1 | ✅ 已覆盖 | `nonHistoryEventsDoNotRefresh` |
-| 28 | ActivityHeatmapViewModel | 日界变化时监控自动滚动窗口（**回归 #507**） | 注入 dayStartProvider，先重载一次 | 页面停留期间把「今天」推到次日 | 监控检测到 startOfDay 变化并重载，heatmapDays 末尾变为新的一天（365 天），days 保持 30 天 | P0 | ✅ 已覆盖 | `dayRolloverMonitorReloadsOnDayChange` |
-| 29 | ActivityHeatmapCache | 写入时区切换后旧缓存整体失效（**回归 #504**） | 以 America/Los_Angeles 写入缓存 | 模拟重启后时区切到 Asia/Shanghai 再读取 | counts 为空，触发全量重查 | P0 | ✅ 已覆盖 | `activityCacheIgnoresCountsSavedUnderDifferentTimeZone` |
-| 30 | ActivityHeatmapCache | 时区切换后重查结果按新时区重写（**回归 #504**） | 写入后同实例切换时区 | 切换后读取并重新保存，再以新时区重启读取 | 新实例按新时区命中重写后的计数 | P1 | ✅ 已覆盖 | `activityCacheRewritesCountsUnderNewTimeZoneAfterSwitch` |
+| 4 | LocalGitActivityHeatmapProviderRefresh | loads recent history in pages, caches its snapshot, and cancels observers | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshLoadsAndCachesRecentHistory` |
+| 5 | LocalGitActivityHeatmapProviderRefresh | a failed first load always clears the loading state | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `failedInitialLoadClearsLoading` |
+| 6 | LocalGitActivityHeatmapProviderRefresh | ignores malformed commit dates and standardizes repository paths | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `snapshotIgnoresMalformedDatesAndStandardizesPath` |
+| 7 | LocalGitActivityHeatmapProvider | groups commit logs by the local calendar day | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `groupsCommitsByDay` |
+| 8 | 综合 | activityPeriodHasLegacyRanges | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `activityPeriodHasLegacyRanges` |
+| 9 | 综合 | activityCachePersistsHistoricalCounts | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `activityCachePersistsHistoricalCounts` |
+| 10 | TokenCountFormat | keeps values below one thousand as-is | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `keepsSmallValues` |
+| 11 | TokenCountFormat | compacts thousands with one decimal below one hundred | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `compactsThousands` |
+| 12 | TokenCountFormat | compacts millions with one decimal below one hundred | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `compactsMillions` |
+| 13 | TokenCountFormat | compacts billions | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `compactsBillions` |
+| 14 | TokenCountFormat | promotes to a larger unit when rounding crosses a magnitude | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `promotesAcrossMagnitude` |
+| 15 | ActivityHeatmapViewModel | a burst of insertions coalesces into one debounced reload (#1262) | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `burstInsertionsCoalesceIntoSingleReload` |
+| 16 | ActivityHeatmapViewModel | an immediate reload cancels a pending debounced reload (#1262) | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `immediateReloadCancelsPendingDebounce` |
+| 17 | LocalGitActivityHeatmapProviderOffMain | 缓存写入不得在主 actor 上执行（回归 #1203） | 注入 CacheWriter 探针记录所在线程 | refresh 后异步轮询探针 | 写盘线程非主线程，且探针快照与最终发布的一致 | P0 | ✅ 已覆盖 | `cacheWriteRunsOffMainActor` |
+| 18 | LocalGitActivityHeatmapProviderOffMain | 缓存写入被挡住时主 actor 仍能继续跳板（回归 #1203） | 探针门闩阻塞写盘（5s 安全网） | 门闩期间在主 actor 上连续跳板 | 主 actor 正常推进，loading 未提前结束，释放后正常收尾 | P0 | ✅ 已覆盖 | `mainActorStaysResponsiveWhileCacheWriteIsBlocked` |
+| 19 | LocalGitActivityHeatmapProviderOffMain | 加载阶段返回解析好的日期，越界即停止分页（回归 #1203） | 两页提交，第二页混入越界与非法日期 | 调用 loadRecentCommitDates 后聚合 | 每个日期只解析一次并带到聚合，越界提交被丢弃且分页停止 | P1 | ✅ 已覆盖 | `loadingCarriesParsedDatesForward` |
+| 20 | ActivityHeatmapGitWatchRefreshGate | HEAD 变化必须刷新提交活动，含同 commit 切分支（**回归 #505**） | — | 以不同/相同 hash 及 nil 的 headChanged 调用门控 | 均返回 true | P0 | ✅ 已覆盖 | `headChangeRefreshesCommitActivity` |
+| 21 | ActivityHeatmapGitWatchRefreshGate | refs 变化仍刷新提交活动（**#505 护栏**） | — | 以 refsChanged 调用门控 | 返回 true | P1 | ✅ 已覆盖 | `refsChangeRefreshesCommitActivity` |
+| 22 | ActivityHeatmapGitWatchRefreshGate | 不改变提交历史的事件不触发刷新（**#505 护栏**） | — | 以 index/stash/workingTree/started/stopped 调用门控 | 均返回 false | P1 | ✅ 已覆盖 | `nonHistoryEventsDoNotRefresh` |
+| 23 | ActivityHeatmapViewModel | 日界变化时监控自动滚动窗口（**回归 #507**） | 注入 dayStartProvider，先重载一次 | 页面停留期间把「今天」推到次日 | 监控检测到 startOfDay 变化并重载，heatmapDays 末尾变为新的一天（365 天），days 保持 30 天 | P0 | ✅ 已覆盖 | `dayRolloverMonitorReloadsOnDayChange` |
+| 24 | ActivityHeatmapCache | 写入时区切换后旧缓存整体失效（**回归 #504**） | 以 America/Los_Angeles 写入缓存 | 模拟重启后时区切到 Asia/Shanghai 再读取 | counts 为空，触发全量重查 | P0 | ✅ 已覆盖 | `activityCacheIgnoresCountsSavedUnderDifferentTimeZone` |
+| 25 | ActivityHeatmapCache | 时区切换后重查结果按新时区重写（**回归 #504**） | 写入后同实例切换时区 | 切换后读取并重新保存，再以新时区重启读取 | 新实例按新时区命中重写后的计数 | P1 | ✅ 已覆盖 | `activityCacheRewritesCountsUnderNewTimeZoneAfterSwitch` |
 
 > 说明：全部 **27 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
@@ -99,9 +86,9 @@ PluginActivityHeatmap 的实现包，包含 11 个主要类型；当前测试覆
 ## 覆盖率统计
 
 - P0: 已覆盖 7 / 7
-- P1: 已覆盖 20 / 20
+- P1: 已覆盖 18 / 18
 - P2: 已覆盖 0 / 0
-- **合计: 27 / 27**（仅表示清单场景，非源码覆盖率）
+- **合计: 25 / 25**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 

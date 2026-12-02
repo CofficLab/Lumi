@@ -23,7 +23,7 @@
 | 应用恢复 | 启动时自动恢复上次打开的项目 |
 | 对话联动 | 切换对话时自动切换到该对话绑定的项目 |
 | LLM 上下文注入 | 通过 `willSendToLLM` 钩子将当前项目路径注入 LLM 上下文 |
-| RAG 状态展示 | 在设置页展示项目的 RAG 索引状态 |
+| 后台索引开关 | 在设置页顶部提供全局暂停后台索引的开关（对所有项目生效） |
 
 ### Agent 工具
 
@@ -47,7 +47,8 @@
 Sources/PluginProjects/
 ├── ProjectsPlugin.swift        # 插件入口
 ├── Capabilities/               # 能力边界协议 + Adapter
-│   └── ProjectsProjectCapability.swift
+│   ├── ProjectsProjectCapability.swift
+│   └── ProjectRAGIndexingCapability.swift
 ├── Hooks/                      # 生命周期钩子
 │   └── ProjectPathInjectionHook.swift
 ├── Models/                     # 数据模型
@@ -73,7 +74,8 @@ Sources/PluginProjects/
 │   ├── GetCurrentProjectTool.swift
 │   └── ProjectToolSupport.swift
 ├── ViewModels/                 # 视图模型
-│   └── ProjectsViewModel.swift
+│   ├── ProjectsViewModel.swift
+│   └── ProjectRAGIndexingViewModel.swift
 └── Views/                      # SwiftUI 视图
     ├── ControlView.swift
     ├── SettingsView.swift
@@ -81,7 +83,8 @@ Sources/PluginProjects/
     ├── RowView.swift
     ├── PopoverView.swift
     ├── ProjectStorageIcon.swift
-    └── ProjectStorageHint.swift
+    ├── ProjectStorageHint.swift
+    └── ProjectRAGIndexingSection.swift
 ```
 
 ## 依赖
