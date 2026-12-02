@@ -18,7 +18,7 @@ public enum MemoryType: String, Codable, CaseIterable, Sendable {
 }
 
 /// 记忆作用域。
-public enum MemoryScope: String, Codable, Sendable {
+public enum MemoryScope: String, Codable, Hashable, Sendable {
     case global
     case project
 }
