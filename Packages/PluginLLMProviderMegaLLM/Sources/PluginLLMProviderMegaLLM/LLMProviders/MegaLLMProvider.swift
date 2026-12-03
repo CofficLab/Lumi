@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// MegaLLM 供应商（迁移自旧 LLMProviderMegaLLMPlugin）。
 @MainActor
-public final class MegaLLMProvider: VendorLLMProvider {
+public final class MegaLLMProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

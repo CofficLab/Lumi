@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// Feifeimiao 供应商（迁移自旧 LLMProviderFeifeimiaoPlugin）。
 @MainActor
-public final class FeifeimiaoProvider: VendorLLMProvider {
+public final class FeifeimiaoProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

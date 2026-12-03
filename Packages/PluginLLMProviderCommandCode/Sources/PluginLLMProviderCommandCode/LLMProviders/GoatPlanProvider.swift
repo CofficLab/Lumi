@@ -1,4 +1,5 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
@@ -14,7 +15,7 @@ import ProviderLLMManager
 /// 上游加模型无需改本文件——刷新一次即可拿到新模型池。
 /// 若需要自定义解析/刷新逻辑，直接 override `refreshModels()` 即可。
 @MainActor
-public final class GoatPlanProvider: VendorLLMProvider {
+public final class GoatPlanProvider: UserModelEditableProvider {
 
     // MARK: - 远程模型状态（本插件自行管理）
 
@@ -168,7 +169,7 @@ public final class GoatPlanProvider: VendorLLMProvider {
             remote = []
         }
 
-        return RemoteModelMerger.merge(base: base, remote: remote)
+        return mergingUserModels(into: RemoteModelMerger.merge(base: base, remote: remote))
     }
 
     /// 拉取远程模型端点并更新内部快照与缓存。

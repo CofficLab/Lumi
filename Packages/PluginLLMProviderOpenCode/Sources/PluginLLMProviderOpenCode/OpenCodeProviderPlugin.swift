@@ -2,7 +2,9 @@ import Foundation
 import os
 import KernelCore
 import ProviderLLMManager
+import ProviderStorage
 import KitLLM
+import KitUserModels
 import LumiLoggingKit
 /// OpenCode 供应商装配插件（KernelCore 生态）。
 ///
@@ -34,11 +36,13 @@ public final class OpenCodeProviderPlugin: SuperPlugin, SuperLog {
         }
         let networkProvider = kernel.resolveProvider((any LLMNetworkProviding).self)
         let apiService = VendorAPIService(networkProvider: networkProvider)
-        let providers: [any SuperLLMProvider] = [
-            GoProvider(apiService: apiService),
-//            ZenProvider(apiService: apiService)
-        ]
+        let userModelsDirectory = kernel.resolveProvider((any StorageProviding).self)?
+            .pluginDataDirectory(for: id)
+        // Zen 仍是骨架实现，暂不注册（保持既有注册面）；启用时需传
+        // `userModelsFileName: "custom-models-zen.json"`，与 Go 隔离用户模型。
+        let providers: [UserModelEditableProvider] = [GoProvider(apiService: apiService)]
         for provider in providers {
+            provider.configureUserModels(directory: userModelsDirectory)
             if Self.verbose {
                 let typeName = String(describing: type(of: provider))
                 Self.logger.debug("\(Self.t)Registering provider: \(typeName, privacy: .public)")

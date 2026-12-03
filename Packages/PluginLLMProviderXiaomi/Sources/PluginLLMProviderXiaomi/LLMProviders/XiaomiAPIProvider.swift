@@ -1,12 +1,19 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// Xiaomi API 供应商（独立端点，迁移自旧 `XiaomiAPIProvider`）。
 @MainActor
-public final class XiaomiAPIProvider: VendorLLMProvider {
+public final class XiaomiAPIProvider: UserModelEditableProvider {
 
-    public init(apiService: VendorAPIService = VendorAPIService()) {
+    /// 与 TokenPlan 供应商同处一个插件数据目录，用户模型必须落在独立文件里。
+    public static let userModelsFileName = "custom-models-api.json"
+
+    public init(
+        apiService: VendorAPIService = VendorAPIService(),
+        userModelsFileName: String = XiaomiAPIProvider.userModelsFileName
+    ) {
         super.init(
             info: LLMProviderInfo(
                 id: "xiaomi-api",
@@ -26,7 +33,8 @@ public final class XiaomiAPIProvider: VendorLLMProvider {
                 apiFormat: .openAI,
                 apiKeyStorageKey: "DevAssistant_ApiKey_XiaomiAPI"
             ),
-            apiService: apiService
+            apiService: apiService,
+            userModelsFileName: userModelsFileName
         )
     }
 

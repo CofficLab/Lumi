@@ -1,12 +1,19 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// 智谱 Coding Plan 供应商（Anthropic 协议，迁移自旧 `ZhipuProvider`）。
 @MainActor
-public final class ZhipuCodingPlanProvider: VendorLLMProvider {
+public final class ZhipuCodingPlanProvider: UserModelEditableProvider {
 
-    public init(apiService: VendorAPIService = VendorAPIService()) {
+    /// 与智谱 API 供应商同处一个插件数据目录，用户模型必须落在独立文件里。
+    public static let userModelsFileName = "custom-models-coding-plan.json"
+
+    public init(
+        apiService: VendorAPIService = VendorAPIService(),
+        userModelsFileName: String = ZhipuCodingPlanProvider.userModelsFileName
+    ) {
         super.init(
             info: LLMProviderInfo(
                 id: "zhipu",
@@ -30,7 +37,8 @@ public final class ZhipuCodingPlanProvider: VendorLLMProvider {
                 apiFormat: .anthropic,
                 apiKeyStorageKey: "DevAssistant_ApiKey_Zhipu"
             ),
-            apiService: apiService
+            apiService: apiService,
+            userModelsFileName: userModelsFileName
         )
     }
 

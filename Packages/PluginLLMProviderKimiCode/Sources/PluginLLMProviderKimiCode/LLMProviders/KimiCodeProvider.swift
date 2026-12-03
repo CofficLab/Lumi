@@ -1,11 +1,12 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// Kimi Code 供应商（OpenAI 兼容协议，迁移自旧 LLMProviderKimiCodePlugin 的
 /// `KimiCodeOpenAIProvider`）。
 @MainActor
-public final class KimiCodeProvider: VendorLLMProvider {
+public final class KimiCodeProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

@@ -2,7 +2,9 @@ import Foundation
 import os
 import KernelCore
 import ProviderLLMManager
+import ProviderStorage
 import KitLLM
+import KitUserModels
 import LumiLoggingKit
 /// DeepSeek 供应商装配插件（KernelCore 生态）。
 ///
@@ -34,11 +36,15 @@ public final class DeepSeekProviderPlugin: SuperPlugin, SuperLog {
         }
         let networkProvider = kernel.resolveProvider((any LLMNetworkProviding).self)
         let apiService = VendorAPIService(networkProvider: networkProvider)
-        let providers: [any SuperLLMProvider] = [
+        let userModelsDirectory = kernel.resolveProvider((any StorageProviding).self)?
+            .pluginDataDirectory(for: id)
+        let providers: [UserModelEditableProvider] = [
             DeepSeekProvider(apiService: apiService),
-//            DeepSeekAnthropicProvider(apiService: apiService),
+            // 同一插件目录下两个供应商必须使用不同的文件名，否则会互相覆盖。
+//            DeepSeekAnthropicProvider(apiService: apiService, userModelsFileName: "custom-models-anthropic.json"),
         ]
         for provider in providers {
+            provider.configureUserModels(directory: userModelsDirectory)
             if Self.verbose {
                 let typeName = String(describing: type(of: provider))
                 Self.logger.debug("\(Self.t)Registering provider: \(typeName, privacy: .public)")

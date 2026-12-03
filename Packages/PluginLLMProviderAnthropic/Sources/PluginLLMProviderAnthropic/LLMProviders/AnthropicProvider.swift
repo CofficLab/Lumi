@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// Anthropic 供应商（迁移自旧 LLMProviderAnthropicPlugin）。
 @MainActor
-public final class AnthropicProvider: VendorLLMProvider {
+public final class AnthropicProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

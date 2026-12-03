@@ -1,6 +1,7 @@
 import Foundation
 import KernelCore
 import ProviderLLMManager
+import KitLLM
 import Testing
 @testable import PluginLLMProviderFlyMux
 
@@ -84,5 +85,27 @@ struct FlyMuxProviderPluginTests {
         try plugin.onBoot(kernel: kernel)
 
         #expect(throws: Never.self) { try plugin.onShutdown(kernel: kernel) }
+    }
+
+    @Test("支持用户自定义模型：同 id 覆盖且跨实例持久化")
+    func userModelsOverrideAndPersist() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("FlyMuxUserModels-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let provider = FlyMuxProvider()
+        provider.configureUserModels(directory: directory)
+        try provider.addUserModel(LLMModelInfo(id: "gpt-5.5", contextWindowSize: 2_000_000))
+        try provider.addUserModel(LLMModelInfo(id: "gpt-custom", contextWindowSize: 64_000))
+
+        let models = provider.availableModels
+        #expect(models.last?.id == "gpt-custom")
+        #expect(models.first { $0.id == "gpt-5.5" }?.contextWindowSize == 2_000_000)
+        #expect(models.filter { $0.id == "gpt-5.5" }.count == 1)
+        #expect(Set(models.map(\.id)).count == models.count)
+
+        let reloaded = FlyMuxProvider()
+        reloaded.configureUserModels(directory: directory)
+        #expect(reloaded.userDefinedModelIDs == ["gpt-5.5", "gpt-custom"])
     }
 }

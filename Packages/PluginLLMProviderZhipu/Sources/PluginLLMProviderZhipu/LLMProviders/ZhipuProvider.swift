@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// 智谱 API 供应商（迁移自旧 LLMProviderZhipuPlugin 的 `ZhipuAPIProvider`）。
 @MainActor
-public final class ZhipuProvider: VendorLLMProvider {
+public final class ZhipuProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

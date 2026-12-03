@@ -1,10 +1,11 @@
 import Foundation
 import KitLLM
+import KitUserModels
 import ProviderLLMManager
 
 /// 腾讯云 TokenHub 供应商（OpenAI Chat Completions 兼容协议）。
 @MainActor
-public final class TokenHubProvider: VendorLLMProvider {
+public final class TokenHubProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

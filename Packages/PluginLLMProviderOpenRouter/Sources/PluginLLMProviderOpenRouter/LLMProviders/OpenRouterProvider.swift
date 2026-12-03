@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// OpenRouter 供应商（迁移自旧 LLMProviderOpenRouterPlugin）。
 @MainActor
-public final class OpenRouterProvider: VendorLLMProvider {
+public final class OpenRouterProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

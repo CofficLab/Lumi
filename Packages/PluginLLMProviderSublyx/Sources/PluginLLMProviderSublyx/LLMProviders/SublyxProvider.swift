@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// Sublyx 供应商（迁移自旧 LLMProviderSublyxPlugin 的 `SublyxProvider`）。
 @MainActor
-public final class SublyxProvider: VendorLLMProvider {
+public final class SublyxProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

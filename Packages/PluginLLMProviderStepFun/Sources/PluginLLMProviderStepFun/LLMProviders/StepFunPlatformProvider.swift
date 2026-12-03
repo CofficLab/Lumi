@@ -1,5 +1,6 @@
 import Foundation
 import KitLLM
+import KitUserModels
 import ProviderLLMManager
 
 /// StepFun 开放平台供应商（OpenAI Chat Completions 兼容协议）。
@@ -7,9 +8,12 @@ import ProviderLLMManager
 /// 与 Step Plan 共享 API Key，但使用标准 `/v1/chat/completions` 端点和
 /// 开放平台模型目录。
 @MainActor
-public final class StepFunPlatformProvider: VendorLLMProvider {
+public final class StepFunPlatformProvider: UserModelEditableProvider {
 
-    public init(apiService: VendorAPIService = VendorAPIService()) {
+    public init(
+        apiService: VendorAPIService = VendorAPIService(),
+        userModelsFileName: String = UserModelStore.defaultFileName
+    ) {
         super.init(
             info: LLMProviderInfo(
                 id: "stepfun-platform",
@@ -54,7 +58,8 @@ public final class StepFunPlatformProvider: VendorLLMProvider {
                 apiFormat: .openAI,
                 apiKeyStorageKey: "DevAssistant_ApiKey_StepFun"
             ),
-            apiService: apiService
+            apiService: apiService,
+            userModelsFileName: userModelsFileName
         )
     }
 

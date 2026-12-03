@@ -4,6 +4,7 @@ import KernelCore
 import ProviderLLMManager
 import ProviderStorage
 import KitLLM
+import KitUserModels
 import LumiLoggingKit
 /// CommandCode 供应商装配插件（KernelCore 生态）。
 ///
@@ -41,10 +42,12 @@ public final class CommandCodeProviderPlugin: SuperPlugin, SuperLog {
         let apiService = VendorAPIService(networkProvider: networkProvider)
 
         // 绑定插件自有数据目录，供远程模型列表缓存落盘。
+        let storage = kernel.resolveProvider((any StorageProviding).self)
         let localStore = CommandCodeLocalStore()
-        localStore.configure(storage: kernel.resolveProvider((any StorageProviding).self))
+        localStore.configure(storage: storage)
 
         let provider = GoatPlanProvider(apiService: apiService, modelListCache: localStore)
+        provider.configureUserModels(directory: storage?.pluginDataDirectory(for: id))
         if Self.verbose {
             Self.logger.debug("\(Self.t)Registering provider: \(String(describing: type(of: provider)), privacy: .public)")
         }

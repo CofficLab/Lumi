@@ -1,11 +1,12 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// DeepSeek 供应商（OpenAI 兼容协议，迁移自旧 LLMProviderDeepSeekPlugin 的
 /// `DeepSeekOpenAIProvider`）。
 @MainActor
-public final class DeepSeekProvider: VendorLLMProvider {
+public final class DeepSeekProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(
