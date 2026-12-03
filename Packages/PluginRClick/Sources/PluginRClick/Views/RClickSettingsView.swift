@@ -40,9 +40,9 @@ public struct RClickSettingsView: View {
     /// macOS 15+ 将扩展入口拆分为「扩展 → 文件提供程序」等子页面
     private static var extensionSettingsPath: String {
         if isMacOS15OrLater {
-            return pluginLocalization.string("Finder Extension Settings Path (macOS 15+)")
+            return pluginLocalization.string("System Settings → General → Login Items & Extensions → Extensions → File Provider")
         } else {
-            return pluginLocalization.string("Finder Extension Settings Path")
+            return pluginLocalization.string("System Settings → General → Login Items & Extensions → Finder Extensions")
         }
     }
 

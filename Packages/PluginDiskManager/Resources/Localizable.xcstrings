@@ -2,8 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "" : {
-
-    },
+  },
     "%@%@" : {
       "localizations" : {
         "en" : {
@@ -15,8 +14,7 @@
       }
     },
     "%lld" : {
-
-    },
+  },
     "%lld %@" : {
       "localizations" : {
         "en" : {
@@ -28,8 +26,7 @@
       }
     },
     "%lld%%" : {
-
-    },
+  },
     "Analyze Directory" : {
       "localizations" : {
         "en" : {
@@ -5093,6 +5090,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你可以掃描使用者主目錄，找到佔用空間較大的檔案。"
+          }
+        }
+      }
+    },
+    "Failed to remove %@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed to remove %@: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除%@失败：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除%@失敗：%@"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除%@失敗：%@"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "移除%@失敗：%@"
           }
         }
       }

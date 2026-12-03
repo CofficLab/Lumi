@@ -2,11 +2,9 @@
   "sourceLanguage" : "en",
   "strings" : {
     "" : {
-
-    },
+  },
     "%lld%%" : {
-
-    },
+  },
     "Auto-stop after 15 / 30 / 60 minutes with a countdown." : {
       "localizations" : {
         "en" : {
@@ -253,6 +251,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "主音量"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Master Volume"
           }
         }
       }
@@ -669,6 +673,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "本手册介绍白噪声的界面与基本操作：播放噪声音轨、调节音量以及设置睡眠定时器。"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
           }
         }
       }

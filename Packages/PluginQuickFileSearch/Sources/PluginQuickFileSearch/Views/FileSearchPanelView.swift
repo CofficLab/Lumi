@@ -86,7 +86,7 @@ public struct FileSearchPanelView: View {
                 .frame(width: 20)
 
             // 搜索输入框
-            TextField(pluginLocalization.string("搜索文件..."), text: $searchService.searchQuery)
+            TextField(pluginLocalization.string("Search files..."), text: $searchService.searchQuery)
                 .textFieldStyle(.plain)
                 .font(.system(size: 13))
                 .focused($isSearchFocused)
@@ -162,7 +162,7 @@ public struct FileSearchPanelView: View {
     private var loadingView: some View {
         VStack(spacing: 12) {
             ProgressView()
-            Text(pluginLocalization.string("正在索引文件..."))
+            Text(pluginLocalization.string("Indexing files..."))
                 .font(.system(size: 12))
                 .foregroundColor(.secondary)
         }
@@ -175,7 +175,7 @@ public struct FileSearchPanelView: View {
             Image(systemName: "magnifyingglass")
                 .font(.system(size: 32))
                 .foregroundColor(.secondary)
-            Text(pluginLocalization.string("未找到匹配文件"))
+            Text(pluginLocalization.string("No matching files"))
                 .font(.system(size: 13))
                 .foregroundColor(.secondary)
         }

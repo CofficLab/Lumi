@@ -132,7 +132,7 @@ class BrewManagerViewModel: ObservableObject, SuperLog {
                                     BrewManagerPluginSupport.logger.error("\(self.t) ❌ Refresh failed: \(error.localizedDescription)")
                 }
             }
-            self.errorMessage = pluginLocalization.string("Refresh failed: \(error.localizedDescription)")
+            self.errorMessage = String(format: pluginLocalization.string("Refresh failed: %@"), error.localizedDescription)
         }
         
         isLoading = false
@@ -207,7 +207,7 @@ class BrewManagerViewModel: ObservableObject, SuperLog {
                                                     BrewManagerPluginSupport.logger.error("\(self.t) ❌ 搜索失败: \(error.localizedDescription)")
                         }
                     }
-                    self.errorMessage = pluginLocalization.string("Search failed: \(error.localizedDescription)")
+                    self.errorMessage = String(format: pluginLocalization.string("Search failed: %@"), error.localizedDescription)
                     self.isLoading = false
                 }
             }
@@ -235,7 +235,7 @@ class BrewManagerViewModel: ObservableObject, SuperLog {
                                     BrewManagerPluginSupport.logger.error("\(self.t) ❌ 安装失败: \(error.localizedDescription)")
                 }
             }
-            errorMessage = pluginLocalization.string("Installation failed: \(error.localizedDescription)")
+            errorMessage = String(format: pluginLocalization.string("Installation failed: %@"), error.localizedDescription)
         }
         isLoading = false
     }
@@ -261,7 +261,7 @@ class BrewManagerViewModel: ObservableObject, SuperLog {
                                     BrewManagerPluginSupport.logger.error("\(self.t) ❌ 卸载失败: \(error.localizedDescription)")
                 }
             }
-            errorMessage = pluginLocalization.string("Uninstallation failed: \(error.localizedDescription)")
+            errorMessage = String(format: pluginLocalization.string("Uninstallation failed: %@"), error.localizedDescription)
         }
         isLoading = false
     }
@@ -287,7 +287,7 @@ class BrewManagerViewModel: ObservableObject, SuperLog {
                                     BrewManagerPluginSupport.logger.error("\(self.t) ❌ 更新失败: \(error.localizedDescription)")
                 }
             }
-            errorMessage = pluginLocalization.string("Update failed: \(error.localizedDescription)")
+            errorMessage = String(format: pluginLocalization.string("Update failed: %@"), error.localizedDescription)
         }
         isLoading = false
     }
@@ -321,7 +321,7 @@ class BrewManagerViewModel: ObservableObject, SuperLog {
                                     BrewManagerPluginSupport.logger.error("\(self.t) ❌ 批量更新失败: \(error.localizedDescription)")
                 }
             }
-            errorMessage = pluginLocalization.string("Batch update failed: \(error.localizedDescription)")
+            errorMessage = String(format: pluginLocalization.string("Batch update failed: %@"), error.localizedDescription)
         }
         isLoading = false
     }

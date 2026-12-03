@@ -171,7 +171,7 @@ struct PluginManagementView: View {
         if let errorMessage = viewModel.errorMessage {
             AppErrorBanner(
                 message: LocalizedStringKey(errorMessage),
-                retryTitle: "知道了"
+                retryTitle: LocalizedStringKey(pluginLocalization.string("Got it"))
             ) {
                 viewModel.clearError()
             }
