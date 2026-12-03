@@ -30,7 +30,14 @@ struct AgentRulesChatToolbarView: View {
             )
         }
         .buttonStyle(.plain)
-        .help(Text(viewModel.rules.isEmpty ? "无可用规则" : "\(viewModel.rules.count) 个可用规则"))
+        .help(Text(
+            viewModel.rules.isEmpty
+                ? pluginLocalization.string("No rules available")
+                : String(
+                    format: pluginLocalization.count("%lld available rule", "%lld available rules", for: viewModel.rules.count),
+                    Int64(viewModel.rules.count)
+                )
+        ))
         .popover(isPresented: $isPopoverPresented, arrowEdge: .bottom) {
             AgentRulesListView(viewModel: viewModel)
                 .frame(width: 360)

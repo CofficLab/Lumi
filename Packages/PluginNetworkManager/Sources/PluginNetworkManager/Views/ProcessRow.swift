@@ -34,7 +34,7 @@ public struct ProcessRow: View {
                         .foregroundColor(.primary)
 
                     HStack(spacing: 4) {
-                        Text(pluginLocalization.string("PID: \(process.id)"))
+                        Text(String(format: pluginLocalization.string("PID: %@"), Int64(process.id)))
                             .font(.system(size: 10))
                             .foregroundColor(.secondary)
 

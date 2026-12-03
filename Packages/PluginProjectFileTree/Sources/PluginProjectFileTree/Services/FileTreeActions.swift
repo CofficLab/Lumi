@@ -67,7 +67,7 @@ enum FileTreeActions {
         alert.alertStyle = .warning
         if urls.count == 1 {
             alert.messageText = String(
-                format: pluginLocalization.string("Are you sure you want to delete \"%@\"?"),
+                format: pluginLocalization.string("Are you sure you want to delete “%@”?"),
                 firstURL.lastPathComponent
             )
             alert.informativeText = pluginLocalization.string("This item will be moved to the Trash.")

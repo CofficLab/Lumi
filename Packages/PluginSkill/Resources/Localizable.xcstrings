@@ -2,8 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "%lld" : {
-
-    },
+  },
     "%lld %@" : {
       "localizations" : {
         "en" : {
@@ -15,11 +14,7 @@
       }
     },
     "%lld skills" : {
-
-    },
-    "%lld 个可用技能" : {
-
-    },
+  },
     "Built-in & Plugin Skills" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -544,8 +539,7 @@
         }
       }
     },
-    "无可用技能" : {
-      "extractionState" : "manual",
+    "No skills available" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -575,6 +569,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "无可用技能"
+          }
+        }
+      }
+    },
+    "%lld available skill" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld available skill"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个可用技能"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個可用技能"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個可用技能"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個可用技能"
+          }
+        }
+      }
+    },
+    "%lld available skills" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld available skills"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 个可用技能"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個可用技能"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個可用技能"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld 個可用技能"
           }
         }
       }

@@ -1,82 +1,88 @@
-# 仓库约定（Agent / 开发者）
+# Repository conventions (agents and developers)
 
-## 工具参数中的数字
+## Parse numeric tool arguments with bounds
 
-工具（Agent 调用）参数里的整数必须走带范围的解析，禁止把原始数字直接交给对负数或越界敏感的 API。
+Integer values from tool arguments must go through range-aware parsing before they are passed to APIs sensitive to negative or out-of-range values.
 
-- **解析入口**：统一使用 `ToolArgumentNumber`、`toolInt(...)`、`optionalInt(...)` 这类带范围的解析，不要直接 `as? Int` 后使用。
-- **危险 API**：`suffix`、`prefix`、`reserveCapacity`、数组/字符串下标、`Array(repeating:count:)`、`dropFirst`/`dropLast`、`Range` 构造、`UInt32`/`UInt16`/`UInt8` 转换，以及 `pageSize + 1` 这类加减后再使用的路径。
-- **校验策略**：在入口处校验范围。Debug 下用 `assert` 暴露调用方错误；Release 下用 `max(1, min(上限, value))` 钳制保命。不要用「返回空结果」静默吞掉非法参数。
-- **schema 同步**：工具的 `inputSchema` 必须声明与代码一致的 `minimum` / `maximum`。
-- **对照**：
-  - 错误：`items.suffix(limit)`
-  - 正确：入口 `assert((1...200).contains(limit))`，使用 `items.suffix(max(1, min(200, limit)))`
+- **Parsing entry points:** Use helpers such as `ToolArgumentNumber`, `toolInt(...)`, and `optionalInt(...)`. Do not cast with `as? Int` and use the result directly.
+- **Sensitive APIs:** `suffix`, `prefix`, `reserveCapacity`, array/string subscripts, `Array(repeating:count:)`, `dropFirst`/`dropLast`, `Range` construction, `UInt32`/`UInt16`/`UInt8` conversion, and arithmetic such as `pageSize + 1` before passing the result to another API.
+- **Validation:** Validate ranges at the entry point. Use `assert` in Debug to expose caller errors; in Release, clamp defensively with `max(1, min(limit, value))`. Do not silently turn invalid input into an empty result.
+- **Keep schemas in sync:** A tool's `inputSchema` must declare the same `minimum` and `maximum` as its implementation.
+- **Example:**
+  - Incorrect: `items.suffix(limit)`
+  - Correct: assert `limit` is in `1...200` at the entry point, then use `items.suffix(max(1, min(200, limit)))`.
 
-适用范围：`Packages/` 下所有 `SuperAgentTool`，以及它们直接调用、可能接收工具参数的 service 入口。
+Applies to every `SuperAgentTool` under `Packages/` and any directly called service entry point that may receive tool arguments.
 
-## 工具失败必须抛出
+## Throw tool failures
 
-工具失败不能用返回字符串表达（如 `return "Error: ..."`、`return "失败：..."`、`return "Missing ..."`）。`SuperAgentTool.execute` 返回的字符串会被包装成 `isError == false` 的成功结果，模型无法据此判断失败。
+Do not represent tool failures as returned strings such as `"Error: ..."`, `"Failure: ..."`, or `"Missing ..."`. Strings returned from `SuperAgentTool.execute` are wrapped as successful results (`isError == false`), so the model cannot reliably recognize a failure.
 
-- **正确做法**：`throw ToolExecutionError.executionFailed(toolName: name, reason: "...")`，由 `ToolExecutionManager` 统一标记 `isError`。
-- **catch 透传**：在 `catch` 中先 `catch let error as ToolExecutionError { throw error }`，避免把已抛出的工具错误二次包装成普通文案。
-- **例外**：`Error` 的 `errorDescription` / `failureReason` 等本地化实现可以返回字符串；真正的空结果文案（如 `No projects found.`、`暂无记录`）也可以返回字符串。
-- **闸门**：`python3 Scripts/check-tool-failure-strings.py` 扫描全部工具源码，发现 `return` 失败字面量会输出 `文件:行号` 并以非 0 退出。CI 见 `.github/workflows/tool-failure-strings.yml`。
+- **Use:** `throw ToolExecutionError.executionFailed(toolName: name, reason: "...")`. `ToolExecutionManager` will mark the result as an error.
+- **Pass errors through:** In a `catch` block, first use `catch let error as ToolExecutionError { throw error }` so an existing tool error is not wrapped as ordinary text.
+- **Exceptions:** Localized `Error.errorDescription` / `failureReason` implementations may return strings. Genuine empty-result messages such as `"No projects found."` or `"No records."` may also be returned.
+- **Gate:** `python3 Scripts/check-tool-failure-strings.py` scans tool source. It prints `file:line` and exits non-zero when it finds a returned failure literal. CI is configured in `.github/workflows/tool-failure-strings.yml`.
 
-适用范围：`Packages/` 下所有 `SuperAgentTool` 的 `execute` / `executeResult` 实现。
+Applies to `execute` / `executeResult` implementations for all `SuperAgentTool` types under `Packages/`.
 
-## 异步写回共享状态必须带身份校验
+## Validate identity before asynchronous shared-state writes
 
-`Task` / `async` 方法在 `await` 之后写 ViewModel 或 service 的共享状态前，必须确认自己仍属于当前上下文（当前账号、项目、连接、会话、选中条目等）。只捕获一次值、等待结束后直接赋值，会让旧请求的结果覆盖用户刚切换后的新状态，表现为「显示了上一个项目/连接/会话的数据」。
+Before a `Task` or `async` method writes ViewModel or shared service state after an `await`, confirm it still belongs to the current context (account, project, connection, session, selected item, and so on). Capturing a value once and assigning after an `await` can let an old request overwrite the context the user has since selected.
 
-- **统一形态**：`捕获身份 → await → 写回前比对`。身份可以是 `accountID + folder`、`projectPath`、`configID`、`imageID`、`selectionGeneration`、`logGeneration` 等；比较失败就直接 `return`，不要写任何状态，也不要补写错误文案。
-- **错误分支同样要校验**：`catch` 里写 `errorMessage` 之前也要比对身份，否则旧请求的失败会覆盖新上下文。
-- **列表翻页**：捕获列表标识与条数（或代次），写回前确认列表仍属于同一轮加载，否则丢弃该页，不要 `append`。
-- **加载标记**：`isLoading` / `isSyncing` 这类标记不要与「数据写回」共用同一个布尔值。多个操作重叠时用计数（`beginLoading()` / `endLoading()` + `defer`），或拆成 `isLoading` 与 `isLoadingMore`，避免新任务一开始就被旧任务的收尾关掉转圈。
-- **反例**：
+- **Pattern:** capture identity → await → compare before writing. Identity may be `accountID + folder`, `projectPath`, `configID`, `imageID`, `selectionGeneration`, or `logGeneration`. If the identity differs, return without writing state or an error message.
+- **Check error paths too:** Compare identity before writing `errorMessage` in `catch`; an old request's failure must not overwrite the new context.
+- **Paging:** Capture the list identity and count (or generation). Before writing, confirm the list is still from the same load; otherwise discard the page instead of appending it.
+- **Loading state:** Do not use a single `isLoading` / `isSyncing` Boolean for both data writes and overlapping operations. Use a counter (`beginLoading()` / `endLoading()` with `defer`) or separate flags such as `isLoading` and `isLoadingMore` so an older task cannot stop a newer task's indicator.
+- **Incorrect:**
   ```swift
   let configID = selectedConfig?.id
   let rows = try await fetchRows(configID)
-  sqliteTables = rows        // await 期间可能已切库，旧结果覆盖新库
+  sqliteTables = rows // The database may have changed during await.
   ```
-- **正确**：
+- **Correct:**
   ```swift
   let configID = selectedConfig?.id
   let rows = try await fetchRows(configID)
   guard selectedConfig?.id == configID else { return }
   sqliteTables = rows
   ```
-- **回归测试**：每个修复点至少有一个测试用延迟/门闩构造「旧请求晚到」，断言新状态不被覆盖；只测最终成功路径不算覆盖此约定。
+- **Regression test:** For each fix, add at least one delayed/gated test where an old request finishes late and prove it cannot overwrite the newer state. Testing only the final success path is insufficient.
 
-适用范围：`Packages/` 下所有 `Task` / `async` 方法中在 `await` 后写 `@Published`、`private(set) var` 或共享 service 状态的位置。
+Applies to `Task` / `async` methods under `Packages/` that write `@Published`, `private(set) var`, or shared service state after an `await`.
 
-## 迁移到新工作副本后的完整性核查
+## Validate a repository after moving it
 
-把仓库复制到新磁盘/新路径后，不要直接开工。先确认副本是「可用的仓库」，而不是一堆文件。复制过程可能丢对象、丢引用，或把工作区停留在旧提交上。
+Do not start work immediately after copying the repository to another disk or path. First confirm the copy is a usable Git repository; copying can omit objects or refs or leave the checkout on an old commit.
 
-1. **先看仓库能不能读**
-   - `git status` 能正常输出，且不出现 `bad object HEAD` / `fatal: not a git repository`。
-   - `git rev-parse HEAD` 与 `git cat-file -t <HEAD>` 都能找到对象；`git log -1` 能打印提交。对象缺失时先 `git fetch origin`，通常能补齐。
-2. **与 origin 对齐，量化差距**
-   - `git fetch origin`，然后 `git rev-list --count HEAD..origin/dev` 看落后多少提交。
-   - 落后数量与预期不符（例如刚提交过却落后几十条），说明副本是旧快照，不能当基线。
-   - `git remote -v` 确认远端指向真实仓库，而不是旧路径或本地目录。
-3. **判定工作区未提交改动的归属**（关键，不要一上来就 reset）
-   - `git status --short` 列出改动，再逐文件与旧副本的 HEAD 版本比对：`diff -q <新副本文件> <旧副本文件>`。
-   - 内容与旧副本 HEAD 一致 → 这些「改动」只是旧快照差异，可安全丢弃；内容有旧副本没有的东西 → 先 `git stash push -u -m "<日期>-pre-sync"` 保留，再对齐。
-   - 旧副本里未提交的改动也要单独判断：先确认它是否已作为提交存在于新副本的 origin 历史中，再决定搬运还是丢弃。
-4. **对齐方式**
-   - 新副本没有本地独有提交时，优先 `git merge --ff-only origin/dev`；工作区有会冲突的改动就先 stash。
-   - 不要在未确认改动归属前执行 `git reset --hard` / `git checkout -- .`。
-5. **收尾确认**：`git status` 干净或只剩明确无关的改动，`git rev-parse HEAD` 与 `origin/dev` 一致，再开始编译与提交。外接卷上构建较慢时，先怀疑 I/O 或锁文件，不要误判为代码错误。
+1. **Check that Git can read the repository.**
+   - `git status` must work without `bad object HEAD` or `fatal: not a git repository`.
+   - Confirm `git rev-parse HEAD`, `git cat-file -t <HEAD>`, and `git log -1` can read the current commit. If an object is missing, try `git fetch origin` first.
+2. **Measure divergence from origin.**
+   - Run `git fetch origin`, then `git rev-list --count HEAD..origin/<base-branch>` to measure how many commits behind the checkout is.
+   - If the count differs from expectations (for example, a checkout with a recent commit appears dozens of commits behind), treat the copy as a stale snapshot, not a baseline.
+   - Use `git remote -v` to confirm the remote points to the real repository, not an old path or local directory.
+3. **Identify ownership of uncommitted changes before changing anything.**
+   - Run `git status --short` and compare each changed file against the old checkout with `diff -q <new-copy-file> <old-copy-file>`.
+   - If the content matches the old checkout's `HEAD`, the difference may only be a stale-snapshot artifact. If the new copy contains work absent from the old checkout, preserve it first with `git stash push -u -m "<date>-pre-sync"` before aligning.
+   - Check old-checkout uncommitted changes separately. Confirm whether each change exists as a commit in the new copy's origin history before deciding how to handle it.
+4. **Align safely.**
+   - If the new copy has no unique local commits, prefer `git merge --ff-only origin/<base-branch>`. If uncommitted changes may conflict, preserve them first.
+   - Never run `git reset --hard` or `git checkout -- .` before identifying and preserving uncommitted work.
+5. **Confirm before building.** The working tree should be clean or contain only clearly unrelated changes, and `git rev-parse HEAD` should match `origin/<base-branch>`. On external volumes, slow builds may be caused by I/O or lock files; do not immediately assume a code defect.
 
-## 多会话并发提交
+## Concurrent commits from multiple sessions
 
-多个会话可能同时在同一仓库提交。暂存区是仓库级共享状态，`git commit` 会带走当时暂存的一切，别人的改动很容易被卷进自己的提交。
+Multiple sessions may commit in the same repository. The index is shared at repository level, so `git commit` can accidentally include another session's staged changes.
 
-- **提交前核对暂存区**：先 `git diff --cached --name-only`，确认只有本次改动涉及的文件。发现他人的文件被暂存，用 `git restore --staged <path>` 退回暂存后再提交，不要连同提交。
-- **禁止全量暂存**：不用 `git commit -a`、`git add -A`、`git add .`，只按明确路径暂存（`git add <path>`）。
-- **提交前看工作区**：先 `git status`，确认是否有其他会话正在进行的改动；若有，在提交信息或汇报中写明本次提交涉及的文件范围，便于事后核对归属。
-- **推送前先 fetch**：`git fetch` 后只推自己的提交范围；若远端已包含自己的提交（被判为「已在远端」），不要重复推送，也不要为了「推自己的」去 rebase 掉别人的提交。
+- **Inspect the staged set before committing:** Run `git diff --cached --name-only` and confirm it contains only files for this change. If another session's file is staged, unstage that specific path with `git restore --staged <path>`; do not include it.
+- **Never stage everything:** Do not use `git commit -a`, `git add -A`, or `git add .`. Stage only explicit paths with `git add <path>`.
+- **Check the working tree before committing:** Run `git status` and identify work in progress from other sessions. If present, state which files this commit includes so ownership is clear.
+- **Fetch before pushing:** Run `git fetch` and push only your own intended commits. If the remote already contains your commit, do not push it again or rebase away another session's work just to push.
 
-适用范围：所有在该仓库执行 git 暂存、提交与推送的会话，包括自动化脚本。
+Applies to every session and automation that stages, commits, or pushes in this repository.
+
+## English-only GitHub communication
+
+All AI-authored GitHub-facing prose must be written in English. This includes issue and pull-request titles and descriptions, comments, reviews, commit messages, release notes, and summaries posted to GitHub. Do not write Chinese prose or quote Chinese text in GitHub communications; describe the relevant content in English and point to its file or line instead.
+
+This rule applies to communication and documentation, not product localization data. Preserve Chinese translations in localization catalogs and source values where the app supports Chinese. When reporting those values on GitHub, explain them in English without pasting Chinese text.

@@ -2,8 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "%lld" : {
-
-    },
+  },
     "%lld files" : {
       "localizations" : {
         "en" : {
@@ -56,34 +55,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld 個項目未能移動"
-          }
-        }
-      }
-    },
-    "Are you sure you want to delete \"%@\"?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Are you sure you want to delete \"%@\"?"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "确定要删除 \"%@\" 吗？"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "確定要刪除 \"%@\" 嗎？"
-          }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "確定要刪除 \"%@\" 嗎？"
           }
         }
       }
@@ -1112,6 +1083,34 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未解析"
+          }
+        }
+      }
+    },
+    "Are you sure you want to delete “%@”?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Are you sure you want to delete “%@”?"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "确定要删除 \"%@\" 吗？"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確定要刪除 \"%@\" 嗎？"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "確定要刪除 \"%@\" 嗎？"
           }
         }
       }

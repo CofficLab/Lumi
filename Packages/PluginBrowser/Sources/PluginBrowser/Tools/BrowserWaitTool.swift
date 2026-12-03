@@ -43,9 +43,9 @@ public struct BrowserWaitTool: SuperAgentTool {
         let condition = arguments["condition"]?.value as? String ?? "condition"
         let value = arguments["value"]?.value as? String
         if let value, !value.isEmpty {
-            return pluginLocalization.string("等待网页\(condition)：\(value)", for: .current)
+            return String(format: pluginLocalization.string("Wait for page %@: %@", for: .current), condition, value)
         }
-        return pluginLocalization.string("等待网页\(condition)", for: .current)
+        return String(format: pluginLocalization.string("Wait for page %@", for: .current), condition)
     }
 
     public func permissionRiskLevel(arguments: [String: ToolArgument]) -> CommandRiskLevel { .low }

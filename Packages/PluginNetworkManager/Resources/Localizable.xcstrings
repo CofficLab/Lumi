@@ -2,8 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "" : {
-
-    },
+  },
     "%@ (%lld)" : {
       "localizations" : {
         "en" : {
@@ -15,8 +14,7 @@
       }
     },
     "×%lld" : {
-
-    },
+  },
     "0" : {
       "localizations" : {
         "en" : {
@@ -122,13 +120,31 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose a folder to export the HTTP logs"
+            "value" : "Choose Export Folder"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "选择导出 HTTP 日志的文件夹"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選擇匯出 HTTP 日誌的資料夾"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選擇匯出 HTTP 日誌的資料夾"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選擇匯出 HTTP 日誌的資料夾"
           }
         }
       }
@@ -1528,8 +1544,7 @@
       }
     },
     "Peak (series.peakCount), total (series.totalCount)" : {
-
-    },
+  },
     "Pending" : {
       "localizations" : {
         "en" : {
@@ -2668,6 +2683,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wi-Fi"
+          }
+        }
+      }
+    },
+    "PID: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID：%@"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID：%@"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PID：%@"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複製"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複製"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "複製"
           }
         }
       }

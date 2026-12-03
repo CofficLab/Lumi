@@ -106,7 +106,7 @@ public struct PortManagerView: View {
             try? await Task.sleep(nanoseconds: 500000000) // Wait 0.5s
             await refresh()
         } catch {
-            errorMessage = pluginLocalization.string("Failed to kill process: \(error.localizedDescription)")
+            errorMessage = String(format: pluginLocalization.string("Failed to kill process: %@"), error.localizedDescription)
             showError = true
         }
     }

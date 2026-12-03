@@ -30,21 +30,23 @@ enum BrowserInteractionAction: String, CaseIterable, Sendable {
         }
     }
 
-    /// 面向用户的动作名称。
+    /// 面向用户的动作名称（经目录本地化；英文为源 key）。
     var displayName: String {
+        let key: String
         switch self {
-        case .click: return "点击"
-        case .dblclick: return "双击"
-        case .fill: return "填入"
-        case .type: return "输入"
-        case .select: return "选择"
-        case .check: return "勾选"
-        case .uncheck: return "取消勾选"
-        case .press: return "按键"
-        case .hover: return "悬停"
-        case .scroll: return "滚动"
-        case .focus: return "聚焦"
+        case .click: key = "Click"
+        case .dblclick: key = "Double-click"
+        case .fill: key = "Fill"
+        case .type: key = "Type"
+        case .select: key = "Select"
+        case .check: key = "Check"
+        case .uncheck: key = "Uncheck"
+        case .press: key = "Press key"
+        case .hover: key = "Hover"
+        case .scroll: key = "Scroll"
+        case .focus: key = "Focus"
         }
+        return pluginLocalization.string(key, for: .current)
     }
 }
 

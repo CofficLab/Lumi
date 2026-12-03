@@ -104,8 +104,7 @@
       }
     },
     "No renderer for message: %@" : {
-
-    },
+  },
     "status.executing-tool" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
@@ -146,6 +145,40 @@
           "stringUnit" : {
             "state" : "new",
             "value" : "等待你的输入…"
+          }
+        }
+      }
+    },
+    "Back to bottom" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to bottom"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "回到底部"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "回到底部"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "回到底部"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "回到底部"
           }
         }
       }

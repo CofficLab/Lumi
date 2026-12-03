@@ -2,8 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "" : {
-
-    },
+  },
     "%.1f%%" : {
       "localizations" : {
         "en" : {
@@ -239,8 +238,7 @@
       }
     },
     "×%lld" : {
-
-    },
+  },
     "0" : {
       "localizations" : {
         "en" : {
@@ -2099,7 +2097,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Memory %1$lld%% · %2$@ / %3$@"
+            "value" : "Memory %lld%% · %@ / %@"
           }
         },
         "zh-Hans" : {
@@ -3698,6 +3696,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用入口"
+          }
+        }
+      }
+    },
+    "--" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "--"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "--"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "--"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "--"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "--"
           }
         }
       }

@@ -33,12 +33,21 @@ public struct BrowserNavigateTool: SuperAgentTool {
     public func displayDescription(for arguments: [String: ToolArgument]) -> String {
         let rawAction = arguments["action"]?.value as? String ?? ""
         guard let action = BrowserNavigationAction(rawValue: rawAction) else {
-            return "网页导航：\(rawAction)"
+            return String(format: pluginLocalization.string("Page navigation: %@", for: .current), rawAction)
         }
-        if action == .goto, let url = arguments["url"]?.value as? String {
-            return pluginLocalization.string("跳转网页：\(url)", for: .current)
+        switch action {
+        case .goto:
+            if let url = arguments["url"]?.value as? String {
+                return String(format: pluginLocalization.string("Go to page: %@", for: .current), url)
+            }
+            return pluginLocalization.string("Go to page", for: .current)
+        case .back:
+            return pluginLocalization.string("Go back one page", for: .current)
+        case .forward:
+            return pluginLocalization.string("Go forward one page", for: .current)
+        case .reload:
+            return pluginLocalization.string("Reload page", for: .current)
         }
-        return pluginLocalization.string("网页\(action.displayName)", for: .current)
     }
 
     public func permissionRiskLevel(arguments: [String: ToolArgument]) -> CommandRiskLevel {

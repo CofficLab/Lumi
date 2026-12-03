@@ -16,9 +16,21 @@ inventory, and the PR slicing plan. It is a baseline: counts move as slices land
 | Settings/General English | merged (PR #6) |
 | Settings catalogs en+zh sync, singular/plural count labels, key audits | merged (PR #5) |
 | Provider settings/pickers English | draft PR (`personal/english-provider-pickers`): Aliyun/CommandCode/OpenCode/StepFun/Tencent/Zhipu/MiniMax identity strings, ModelSelector catalog en values, LumiLocalizationKit locale-precedence fix, new `Scripts/check-localization-keys.py` gate |
-| Tools & permission prompts English | not started |
-| Errors & agent-loop UI English | not started |
-| Plugin long tail (Mail, EditorService, MessageRenderer, …) | not started |
+| Tools & permission prompts English | draft PR (`personal/english-tools-permissions`, stacked on the provider-pickers PR): KitAgentTool risk/authorization labels, PluginToolManager tool descriptions + risk reasons + job messages, PluginMessageRenderer permission-card text |
+| Errors & agent-loop UI English | draft PR (`personal/english-agentloop-ui`, stacked on the tools-and-permissions PR): PluginMessageListDetailed send-state strings, PluginMessageRenderer turn-complete divider, PluginAgentLoop LLM recovery hint (LLM-facing), LumiApp bootstrap-failure screen + low-disk toast + Settings window title |
+| PMR catalog migration (39 gate findings) | draft PR (`personal/english-pmr-catalog`, stacked on the agent-loop PR): all 39 findings fixed — 18 zh-source keys renamed to English source keys, 9 previously hard-coded strings routed through `pluginLocalization`, tool-call state words, step-group summaries, Goal-continuation labels, plugin title/description, Collapse/Expand keys added; gate now clean |
+| PMR info popover + diagnostic strip English (MessageInfoButton, MessageDiagnosticStrip) | draft PR (`personal/english-pmr-info-diagnostic`, stacked on the pmr-catalog PR): 42 keyed MessageInfoButton calls + diagnostic strip labels |
+| Computer-use authorization card English | draft PR (`personal/english-computer-use-auth-card`, stacked on the pmr-info PR): blocked Computer Use guidance localized, `ComputerUseLocalizationIntegrityTests` added |
+| Plugin long tail — Mail UI English | draft PR (`personal/english-mail`, stacked on the computer-use-auth-card PR): all 24 PluginMail gate findings fixed — 23 zh-source keys renamed to English source keys with en+zh-Hans/zh-Hant/zh-HK/zh-TW values (the `邮件` key merged into the existing fully-localized `Mail` key), plus ~50 previously hard-coded UI strings (settings, account form, compose, list, reader, workspace, provider presets, workspace error banners) routed through `pluginLocalization`; attachments count label uses singular/plural keys (`%lld attachment`/`%lld attachments`); new `MailCatalogMigrationIntegrityTests` (en≡key, 5 locales, legacy zh keys removed, placeholder parity, count pair). Verified: swift test PluginMail all pass, gate OK, tool-failure-strings OK, full unsigned app build (scheme Lumi, Debug) BUILD SUCCEEDED. MailAgentTools.swift LLM-facing strings deliberately left for the agent-tool long-tail slice |
+| Conversation list UI English (PluginConversationList) | draft PR (`personal/english-conversation-list`, stacked on the mail PR): all 5 gate findings fixed — 4 zh-source keys renamed to English keys with en+zh-Hans/zh-Hant/zh-HK/zh-TW values (`删除` merged into the existing fully-localized `Delete` key), plus hard-coded header titles, scope tabs, row placeholder, relative timestamps (`Date.relativeTime`, which now matches its documented English formats), count badge (singular/plural), and accessibility labels routed through `pluginLocalization`; new `ConversationListCatalogMigrationIntegrityTests`; Verified: swift test PluginConversationList 68 tests pass, gate OK, tool-failure-strings OK, full unsigned app build (scheme Lumi, Debug) BUILD SUCCEEDED. locale-dependent test pins updated to resolve via `pluginLocalization`. `GetRecentConversationsTool` LLM-facing text left for the agent-tool long-tail slice |
+| PluginDatabaseManager catalog completion | draft PR (`personal/english-database-manager`, stacked on the conversation-list PR): all 27 gate findings fixed — 25 English keys filled with en ≡ key values (zh translations untouched), `Index Type` en value corrected from 'Type' to the key, and the DEBUG-preview-referenced `No tables` key added with full locales (no source changes needed; all 27 keys already route through `pluginLocalization`) | Verified: swift test PluginDatabaseManager 76 tests pass (incl. 3 new integrity tests), gate OK, tool-failure-strings OK, full unsigned app build (scheme Lumi, Debug) BUILD SUCCEEDED.
+| PluginTextActions catalog completion | draft PR (`personal/english-text-actions-v2`, stacked on the database-manager PR): all 11 gate findings fixed — 11 English keys filled with en ≡ key values; 10 of them additionally given zh-Hant/zh-HK/zh-TW (proper traditional, package convention); zh-Hans preserved exactly. Reconciled counts: catalog has 12 keys missing en — the 12th is `'Lumi'`, an empty brand-name artifact (source hardcodes `Text("Lumi")`, not a pluginLocalization key; gate does not flag it), left untouched. No source changes needed Verified: swift test PluginTextActions 105 tests pass (incl. 3 new integrity tests), gate OK, tool-failure-strings OK, catalog JSON valid, full unsigned app build (scheme Lumi, Debug) BUILD SUCCEEDED. |
+| PluginQuickFileSearch key & catalog migration | draft PR (`personal/english-quick-file-search`, stacked on `docs/github-english-policy`): all 7 gate findings fixed — 3 legacy Chinese keys in `FileSearchPanelView.swift` and `Localizable.xcstrings` migrated to English source keys (`Search files...`, `Indexing files...`, `No matching files`) with existing `en`, `zh-Hans`, `zh-Hant`, `zh-HK`, and `zh-TW` translations preserved, and preview key `Content` added to `Localizable.xcstrings` with all 5 locales. `PluginQuickFileSearchTests.searchPanelStringsHaveEnglishTranslations` updated to assert English source keys, 5-locale completeness, preserved Chinese translations, legacy key removal, and runtime `pluginLocalization.string` output. Verified: `swift test --package-path Packages/PluginQuickFileSearch` 31 tests pass, `check-localization-keys.py PluginQuickFileSearch` OK (7 → 0 findings), `check-tool-failure-strings.py` pass, catalog JSON valid. |
+| PluginBrewManager error/version/installed localization | draft PR (`personal/english-brew-manager`, stacked on the quick-file-search PR): all 9 gate findings fixed — 8 user-visible strings in `BrewManagerViewModel.swift` (6 error banners: Refresh/Search/Installation/Uninstallation/Update/Batch update failures) and `BrewManagerView.swift` (`Version:`, `Installed:` row labels) interpolated values directly into localization keys (never catalog-resolvable); migrated to format keys (`Refresh failed: %@` etc.) resolved via `String(format:)` with full en/zh-Hans/zh-Hant/zh-HK/zh-TW values following the PluginMail pattern; the 9th finding ('cask' missing en) filled with en ≡ key while its zh values stay as-is (they intentionally keep the English word, matching the `Cask` entry). Adjacent Chinese `logger.error` lines are logs, not UI — untouched. New `BrewManagerCatalogIntegrityTests` (5 tests: en≡key, 5-locale completeness, preserved zh-Hans samples, placeholder parity, source-key-in-catalog scan). Verified: swift test PluginBrewManager 16 tests pass (11 pre-existing + 5 new), `check-localization-keys.py PluginBrewManager` OK (9 → 0 findings), `check-tool-failure-strings.py` pass, catalog JSON valid, diff pure-addition (0 deletions). |
+| PluginBrowser tool display text English | draft PR (`personal/english-browser`, stacked on the brew-manager PR): all 12 gate findings fixed plus the same-path hard-coded Chinese the gate could not see. Worst finding: the 8 browser tool display-name catalog keys were Chinese **with Chinese `en` values** — the English UI displayed Chinese tool names; migrated to English source keys (`Open web page`, `Read page structure`, …) with the original zh wording carried to the new keys and zh-Hant added. Wait/Navigate tools interpolated values into keys (`等待网页\(condition)`) → format keys via `String(format:)` (`Wait for page %@: %@`, `Go to page: %@`, …). Navigate fallback and `BrowserNavigationAction.displayName` were hard-coded Chinese → per-action English keys (`Go back one page`, `Go forward one page`, `Reload page`); `displayName` removed. Interact tool's entire `displayDescription` was hard-coded Chinese bypassing localization → routed through `pluginLocalization` format keys (`Page %@: %@`, `Scroll page (%@)`, …) with 11 localized action names (`Click`/点击 …) and fallback words (`element`, `menu`). New `BrowserToolDisplayLocalizationTests` (7 tests: en≡key, 5-locale completeness, legacy-key removal, preserved zh wording, placeholder parity, per-language resolution via `BrowserToolText.text` seam, tool display non-empty). Tool *descriptions* (LLM-facing) were already English-sourced and untouched. Verified: swift test PluginBrowser 62 tests pass (55 pre-existing + 7 new), gate OK (12 → 0), tool-failure-strings OK, catalog JSON valid, catalog value-diff shows only the 8 legacy key removals with zero changed translations. |
+| Count labels & catalog gaps (NetworkManager, Device, AgentRules, Skill) | draft PR (`personal/english-count-keys`, stacked on the browser PR): all 9 gate findings across four packages fixed. PluginNetworkManager: interpolated `PID:` key → format key `PID: %@`; `Copy` (used by two `.help` tooltips) added to the catalog; `Choose Export Folder` en value corrected from a sentence to the key and completed with proper traditional locales (previously en + zh-Hans only). PluginDevice: `--` zero-usage placeholder key added (all locales `--`); `Memory %lld%% · %@ / %@` en value aligned to the key (was positional `%1$lld…`, zh kept positional). PluginAgentRules + PluginSkill: raw Chinese toolbar tooltips (bypassing localization) migrated to `pluginLocalization.count` singular/plural keys (`%lld available rule(s)`, `%lld available skill(s)`; `No rules available`, `No skills available`) with full 5-locale values; empty legacy zh stub keys removed; `No skills available` keeps its pre-existing zh values byte-for-byte. New integrity tests per package (en≡key, 5 locales, legacy removal, preserved zh, placeholder parity, count singular/plural selection). Verified: swift test NetworkManager 98 / Device 48 / AgentRules 38 / Skill 61 all pass; gates OK (9 → 0 across the four packages); tool-failure-strings pass; catalogs valid JSON; value-level diff = only the 2 intended en fixes + 4 legacy zh stub removals. One flaky pre-existing failure observed once (`HTTPSummaryToolLimitTests`, "HTTP exchange store not available"); passed in isolation and on the two subsequent full-suite runs. |
+| Single-finding packages & Vendor (13 packages, 23 gate findings) | draft PR (`personal/english-singles`, stacked on the count-keys PR): **the full-repository localization gate is now clean.** Fixed the last 23 findings across PluginAskUser (hard-coded Chinese `TextField` placeholder → `Enter your answer…`), PluginConversationCacheHitRate (en value aligned to key), PluginConversationSpeed (4 popover labels added: Duration/TTFT/Tokens/Save as image), PluginDeveloperMode (DEBUG/DEV zh-Hans+zh-Hant added), PluginDiskManager + PluginGoalTask + PluginPortManager (interpolated keys → format keys), PluginLogoSmartLight (4 preview-referenced keys added, DatabaseManager precedent), PluginMessageListZCode (`Back to bottom` added), PluginProjectFileTree (delete-confirmation key moved from escaped straight quotes to typographic quotes — also fixes a gate parser artifact), PluginProjectOverview (namespaced `Prompt.Suggestion.Overview` key → English source key, zh carried), PluginRClick (2 path-help keys renamed to their English sentences, zh carried), PluginWhiteNoise (2 missing en values filled), and Vendor LumiPluginPluginManager (hard-coded `retryTitle: "知道了"` → localized `Got it`; legacy zh catalog keys removed where replaced). Pre-existing failures reported separately, not fixed: PluginDeveloperMode toolbar-registration test (fails at base), PluginProjectOverview test target does not compile (ambiguous `pluginLocalization` at base), Vendor PluginPluginManager 2 locale-dependent assertion failures (fail at base). Verified: full `check-localization-keys.py all` clean (23 → 0), `check-tool-failure-strings.py` pass, package tests pass for the 11 compilable touched packages (AskUser 47, CacheHitRate 58, ConversationSpeed 21, DiskManager 59, GoalTask 150, LogoSmartLight 4, MessageListZCode 141, PortManager 4, ProjectFileTree 41, RClick 17, WhiteNoise 9), catalogs valid JSON, value-level diff = only intended renames/en-fixes/legacy-key removals. |
+| Plugin long tail (EditorService, …) | gate-clean; remaining gaps (if any) need a manual beyond-the-gate audit |
 | On-device English UI + local-model conversation verification | **requires Ankit's Mac** |
 
 ## Established translation pattern
@@ -49,8 +61,8 @@ Unify or distinctly name such keys.
 |---|---|
 | Vendor | 342 |
 | EditorService | 210 |
-| PluginMail | 130 |
-| PluginMessageRenderer | 117 |
+| PluginMail | 130 → Mail UI done in the mail PR: all Views/Services user-visible strings now English source keys; remaining hits are comments, Logger lines, and `Agent/MailAgentTools.swift` LLM-facing tool text (separate follow-up) |
+| PluginMessageRenderer | 117 → permission-card strings done in the tools PR (question, Allow/Deny/Always-allow labels, fallback note); remaining 145 raw lines are the long-tail slice (loggers, comments, remaining UI rows) |
 | ProjectRAGEngine | 71 |
 | KitCADDesigner | 69 |
 | PluginSettingGeneral | 64 → 18 non-comment (PR #6: all visible strings now `pluginLocalization.string("<English>")` with singular/plural pairs for count labels; remaining 18 are Logger lines, `run(label:)` log labels, and one verbose-only PATH hint) |
@@ -68,7 +80,7 @@ Unify or distinctly name such keys.
 | PluginConversationManager | 42 |
 | PluginOcr | 39 |
 | PluginAgentLoop | 37 |
-| PluginToolManager | 36 |
+| PluginToolManager | 36 → 0 visible non-comment (tools PR: tool displayDescription, ShellCommandRiskAnalyzer reasons, ToolExecutionManager job messages; ToolManager/ViewModel/Views UI was already English; remaining hits are comments and logger lines) |
 | FinderSync.swift | 34 |
 | PluginDiskManager | 34 |
 | PluginBrowser | 34 |
@@ -102,17 +114,17 @@ Unify or distinctly name such keys.
 |---|---|---|
 | Packages/PluginAppStoreConnect/Resources/Localizable.xcstrings | 279 | 286 |
 | Packages/PluginACP/Resources/Localizable.xcstrings | 34 | 95 |
-| Packages/PluginDatabaseManager/Resources/Localizable.xcstrings | 31 | 156 |
-| Packages/PluginMail/Resources/Localizable.xcstrings | 28 | 30 |
+| Packages/PluginDatabaseManager/Resources/Localizable.xcstrings | 0 | 157 |
+| Packages/PluginMail/Resources/Localizable.xcstrings | 0 | 80 |
 | Packages/PluginSettingGeneral/Resources/Localizable.xcstrings | 3 | 77 |
 | Packages/PluginAppStorePromoDesigner/Resources/Localizable.xcstrings | 22 | 76 |
 | Packages/PluginSystemBenchmark/Resources/Localizable.xcstrings | 14 | 49 |
-| Packages/PluginTextActions/Resources/Localizable.xcstrings | 12 | 53 |
-| Packages/PluginMessageRenderer/Resources/Localizable.xcstrings | 10 | 60 |
+| Packages/PluginTextActions/Resources/Localizable.xcstrings | 1 ('Lumi' brand-name artifact, unused by localization) | 53 |
+| Packages/PluginMessageRenderer/Resources/Localizable.xcstrings | 10 | 66 |
 | Vendor/LumiUI/Resources/Localizable.xcstrings | 9 | 108 |
 | Packages/PluginModelSelector/Resources/Localizable.xcstrings | 0 | 30 |
 | Packages/PluginLLMProviderSettings/Resources/Localizable.xcstrings | 0 | 66 |
-| Packages/PluginConversationList/Resources/Localizable.xcstrings | 8 | 25 |
+| Packages/PluginConversationList/Resources/Localizable.xcstrings | 0 | 37 |
 | Vendor/LumiPluginBookletMaker/Resources/Localizable.xcstrings | 8 | 337 |
 | Packages/PluginWhiteNoise/Resources/Localizable.xcstrings | 6 | 35 |
 | Packages/PluginMCP/Resources/Localizable.xcstrings | 6 | 56 |
@@ -148,8 +160,8 @@ Unify or distinctly name such keys.
 | Packages/PluginMessageListZCode/Resources/Localizable.xcstrings | 1 | 8 |
 | Packages/PluginComputerUse/Resources/Localizable.xcstrings | 1 | 52 |
 | Packages/KitCADDesigner/Resources/Localizable.xcstrings | 1 | 116 |
-| Packages/PluginBrewManager/Resources/Localizable.xcstrings | 1 | 55 |
-| Packages/PluginQuickFileSearch/Resources/Localizable.xcstrings | 1 | 17 |
+| Packages/PluginBrewManager/Resources/Localizable.xcstrings | 0 | 63 |
+| Packages/PluginQuickFileSearch/Resources/Localizable.xcstrings | 1 (`+%lld` badge format, not flagged by gate) | 18 |
 | Packages/PluginMessageListEmpty/Resources/Localizable.xcstrings | 1 | 22 |
 | Packages/PluginGoalTask/Resources/Localizable.xcstrings | 1 | 15 |
 | Packages/PluginLLMManager/Resources/Localizable.xcstrings | 1 | 12 |
@@ -181,10 +193,50 @@ Unify or distinctly name such keys.
 4. **Tools & permission prompts**: tool schema descriptions rendered in prompts,
    PluginToolManager manager UI + permission dialogs (this text also reaches
    the LLM; keep changes semantics-preserving).
-5. **Errors & agent-loop UI**: non-localized throw/error strings shown to the
-   user, agent loop event titles (e.g. "生成中"/"结束"), send-state strings.
+   Done in the tools PR: KitAgentTool CommandRiskLevel/ToolCallAuthorizationState
+   labels + reasons, PluginToolManager tool descriptions/risk reasons/job
+   messages, PluginMessageRenderer permission-card question + buttons.
+   Tool schema descriptions were already English upstream.
+   Remaining in this area: PluginComputerUse authorization card, and the PMR
+   info popover / diagnostic strip strings (MessageInfoButton,
+   MessageDiagnosticStrip) — the rest of PMR's catalog debt is fixed in the
+   pmr-catalog PR.
+5. **Errors & agent-loop UI**: done in the agentloop-ui PR:
+   - PluginMessageListDetailed: the 4 status strings (`status.sending` etc.) had
+     Chinese as their en catalog value; migrated to English source keys
+     ("Sending message…", "Thinking…", "Executing tool…", "Waiting for your
+     input…") plus a new "Executing %@…" format key for the status + job
+     description compound that mixed Chinese scaffolding with English tool
+     names after the tools PR ("正在Read a.txt…"). zh-Hans/Hant/HK/TW values
+     preserved. Fixed matching test pins in ListV3ViewModelTests.
+   - PluginMessageRenderer: `TurnCompletedMessageView` divider title "结束" and
+     detail " · 耗时 X" → English source keys "Turn complete", "Duration %@"
+     with zh translations preserved in the PMR catalog.
+   - PluginAgentLoop: `llmRecoveryHint` system-prompt recovery instruction is
+     now English (it is sent to the LLM as a temporary system message, not UI;
+     switched for consistency with the English-model-facing prompts).
+   - LumiApp (host target, no xcstrings of its own): bootstrap-failure screen
+     (titles, explanations, phase words, action buttons, technical-details
+     labels), the low-disk toast, and the Settings window title now follow the
+     existing `LumiMenuBarController` `localized(_:chinese:)` pattern
+     (`lumiAppString(_:chinese:)`, English-first with zh fallback).
+   Catalog-integrity tests require all 5 locales (en, zh-Hans, zh-Hant,
+   zh-HK, zh-TW) on every touched key. Verified: swift test
+   PluginMessageListDetailed (120) / PluginMessageRenderer (213) /
+   PluginAgentLoop (116) all pass; check-localization-keys.py OK for
+   Detailed + AgentLoop (PMR still has its 39 pre-existing long-tail problems,
+   unchanged by this PR); check-tool-failure-strings.py passes; full app builds
+   with unsigned `xcodebuild` (scheme Lumi, Debug).
+   Remaining in this area: fixed by the pmr-catalog PR for the 39 gate findings
+   (PMR gate now clean); still open: PMR info popover (MessageInfoButton) +
+   diagnostic strip strings, PluginComputerUse authorization card,
+   agent-loop event titles in PluginLLMProviderMLX
+   ("生成中"/"结束" in MLXRuntime.swift are currently never consumed
+   downstream — dead strings, noted for later cleanup).
 6. **Plugin long tail** (several PRs, roughly by visibility):
-   Browser/DiskManager/ClipboardManager/AppManager → Mail/MessageRenderer →
+   Browser/DiskManager/ClipboardManager/AppManager → Mail (done in the mail PR:
+   all 24 gate findings + hard-coded UI strings migrated; MailAgentTools
+   LLM-facing text and the agent-tool long tail remain) /MessageRenderer →
    EditorService & Kits → designers/recorder utilities.
 7. **Vendor long tail** (LumiProviders, LumiUI, plugin vendor packages).
 
