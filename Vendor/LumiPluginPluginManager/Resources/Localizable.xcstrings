@@ -1086,13 +1086,13 @@
         }
       }
     },
-        "Manage all registered plugins" : {
+    "Manage all registered plugins" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Manage all registered plugins."
+            "value" : "Manage all registered plugins"
           }
         },
         "zh-Hans" : {
