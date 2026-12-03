@@ -58,6 +58,11 @@ public final class PluginToolManager: SuperPlugin, PluginDataMigrating, SuperLog
                 let jobStoreURL = jobStore.directory.appendingPathComponent("tool_jobs.sqlite")
                 Self.logger.info("\(Self.t)created job store at \(jobStoreURL.path)")
             }
+
+            // Approval audit trail for high-risk tool decisions.
+            service.approvalAuditStore = ProviderToolManager.ApprovalAuditStore(
+                databaseRootURL: databaseRootURL
+            )
         }
 
         // 2. 注册内置工具。
@@ -82,7 +87,8 @@ public final class PluginToolManager: SuperPlugin, PluginDataMigrating, SuperLog
                     if let service {
                         let capability = ToolManagerCapabilityAdapter(
                             manager: service,
-                            store: service.recordStore
+                            store: service.recordStore,
+                            auditStore: service.approvalAuditStore
                         )
                         let viewModel = ToolManagerViewModel(capability: capability)
                         ToolManagerSettingsView(viewModel: viewModel)

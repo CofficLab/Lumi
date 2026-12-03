@@ -33,6 +33,26 @@ inventory, and the PR slicing plan. It is a baseline: counts move as slices land
 | Plugin long tail (EditorService, …) | gate-clean; remaining gaps (if any) need a manual beyond-the-gate audit |
 | On-device English UI + local-model conversation verification | **requires Ankit's Mac** |
 
+## Roadmap slice C: approval audit (2026-12-03, `personal/approval-audit`)
+
+Audit trail for user approval decisions, per docs/voice-and-routines-plan.md
+slice C. New `ApprovalAuditStore` + `ApprovalAuditRecordModel` in
+ProviderToolManager (own `approval_audit.sqlite`, 500-record retention,
+read-side `ApprovalAuditEntry`), recorded from `executeAuthorized` (approved)
+and `rejectAuthorized` (denied) in both `DefaultToolManagerProviding`
+(FactoryLumi + FactoryLumiACP wiring) and PluginToolManager's `ToolManager`
+(plugin boot wiring), with per-call risk level. Tools settings gained a fourth
+"Approval Audit" master–detail mode (list + decision detail: tool, decision,
+risk level, time, conversation) localized in all 5 locales with a
+singular/plural count header (`%lld decision` / `%lld decisions` via the
+shared `count(_:for:)` helper). All 13 new catalog keys carry en + zh-Hans +
+zh-Hant + zh-HK + zh-TW; no existing translations changed. Verified:
+PluginToolManager 102 tests / ProviderToolManager 59 tests pass (incl. new
+`ApprovalAuditStoreTests` ×4 and `ToolManagerApprovalAuditTests` ×3),
+`check-localization-keys.py` OK (package and full repo),
+`check-tool-failure-strings.py` pass, FactoryLumi + FactoryLumiACP + both
+packages build green.
+
 ## Established translation pattern
 
 Upstream already ships the machinery; new work follows PR #4:

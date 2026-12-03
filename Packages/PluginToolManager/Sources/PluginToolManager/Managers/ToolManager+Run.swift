@@ -118,11 +118,43 @@ extension ToolManager {
         return results
     }
 
+    /// Records a user approval decision in the audit store. Auditing must
+    /// never affect execution: store failures are swallowed by the store.
+    private func recordApproval(
+        _ toolCall: ToolCall,
+        conversationID: UUID,
+        turnID: UUID?,
+        decision: ApprovalAuditDecision
+    ) {
+        guard let approvalAuditStore else { return }
+        let risk: CommandRiskLevel
+        if let tool = registeredTools[toolCall.name],
+           let arguments = try? ToolArgumentCoding.decode(toolCall.arguments) {
+            risk = tool.permissionRiskLevel(arguments: arguments)
+        } else {
+            risk = .high
+        }
+        approvalAuditStore.record(
+            toolCallID: toolCall.id,
+            toolName: toolCall.name,
+            conversationID: conversationID,
+            turnID: turnID,
+            decision: decision,
+            riskLevel: risk.rawValue
+        )
+    }
+
     public func executeAuthorized(
         _ toolCall: ToolCall,
         conversationID: UUID,
         turnID: UUID?
     ) async -> ToolCallResult {
+        recordApproval(
+            toolCall,
+            conversationID: conversationID,
+            turnID: turnID,
+            decision: .approved
+        )
         var authorizedToolCall = toolCall
         authorizedToolCall.authorizationState = .userApproved
         // 授权界面可能在应用重启后再次出现。若工具已在上一个进程中完成，
@@ -155,6 +187,12 @@ extension ToolManager {
         conversationID: UUID,
         turnID: UUID?
     ) async -> ToolCallResult {
+        recordApproval(
+            toolCall,
+            conversationID: conversationID,
+            turnID: turnID,
+            decision: .denied
+        )
         var rejectedToolCall = toolCall
         rejectedToolCall.authorizationState = .userRejected
         let result = ToolCallResult(content: "Tool execution was rejected by the user.", isError: true)

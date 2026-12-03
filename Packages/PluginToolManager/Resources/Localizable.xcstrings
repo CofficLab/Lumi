@@ -1,6 +1,136 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%lld decision": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%lld decision" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%lld 项决定" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%lld 項決定" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "%lld 項決定" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "%lld 項決定" } }
+      }
+    },
+    "%lld decisions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "%lld decisions" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "%lld 项决定" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "%lld 項決定" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "%lld 項決定" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "%lld 項決定" } }
+      }
+    },
+    "Approval Audit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Approval Audit" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "审批审计" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "審批審計" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "審批審計" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "審批審計" } }
+      }
+    },
+    "Approval Audit unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Approval Audit unavailable" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "审批审计不可用" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "審批審計不可用" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "審批審計不可用" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "審批審計不可用" } }
+      }
+    },
+    "Approved": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Approved" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已允许" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已允許" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "已允許" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "已允許" } }
+      }
+    },
+    "Decision": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Decision" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "决定" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "決定" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "決定" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "決定" } }
+      }
+    },
+    "Decision Details": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Decision Details" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "决定详情" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "決定詳情" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "決定詳情" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "決定詳情" } }
+      }
+    },
+    "Decisions appear here after you allow or deny a high-risk tool.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Decisions appear here after you allow or deny a high-risk tool." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "允许或拒绝高风险工具后，决定会显示在这里。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "允許或拒絕高風險工具後，決定會顯示在這裡。" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "允許或拒絕高風險工具後，決定會顯示在這裡。" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "允許或拒絕高風險工具後，決定會顯示在這裡。" } }
+      }
+    },
+    "Denied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Denied" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "已拒绝" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "已拒絕" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "已拒絕" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "已拒絕" } }
+      }
+    },
+    "Lumi storage is not configured, so approval decisions cannot be persisted.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Lumi storage is not configured, so approval decisions cannot be persisted." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "未配置 Lumi 存储，因此无法保存审批决定。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "未設定 Lumi 儲存空間，因此無法保存審批決定。" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "未設定 Lumi 儲存空間，因此無法保存審批決定。" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "未設定 Lumi 儲存空間，因此無法保存審批決定。" } }
+      }
+    },
+    "No approval decisions recorded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "No approval decisions recorded" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "暂无审批决定" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "暫無審批決定" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "暫無審批決定" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "暫無審批決定" } }
+      }
+    },
+    "Select a decision": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Select a decision" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "选择一个决定" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "選擇一個決定" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "選擇一個決定" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "選擇一個決定" } }
+      }
+    },
+    "Select a decision from the list to inspect its details.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Select a decision from the list to inspect its details." } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "从列表中选择一个决定以查看详情。" } },
+        "zh-Hant": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個決定以查看詳情。" } },
+        "zh-HK": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個決定以查看詳情。" } },
+        "zh-TW": { "stringUnit": { "state": "translated", "value": "從列表中選擇一個決定以查看詳情。" } }
+      }
+    },
     "Accesses sensitive path fragment %@": {
       "extractionState": "manual",
       "localizations": {

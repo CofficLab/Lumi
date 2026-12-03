@@ -57,7 +57,7 @@ struct ToolManagerSettingsView: View {
         .foregroundStyle(theme.textSecondary)
     }
 
-    /// 头部标题随模式变化：分别是工具数、已加载记录数与总调用数。
+    /// 头部标题随模式变化：分别是工具数、已加载记录数、总调用数与审计决定数。
     private var headerTitle: String {
         switch viewModel.selectedMode {
         case .tools:
@@ -66,6 +66,12 @@ struct ToolManagerSettingsView: View {
             return String(format: L("%lld records loaded"), viewModel.records.count)
         case .toolStats:
             return String(format: L("%lld total calls"), viewModel.totalCallCount)
+        case .approvalAudit:
+            let count = viewModel.approvalDecisions.count
+            return String(
+                format: pluginLocalization.count("%lld decision", "%lld decisions", for: count),
+                count
+            )
         }
     }
 
@@ -74,6 +80,7 @@ struct ToolManagerSettingsView: View {
         case .tools: "wrench.and.screwdriver"
         case .executionLog: "list.bullet.rectangle.portrait"
         case .toolStats: "chart.bar.xaxis"
+        case .approvalAudit: "checkmark.shield"
         }
     }
 
@@ -87,6 +94,8 @@ struct ToolManagerSettingsView: View {
             return record.toolDisplayName.isEmpty ? record.toolName : record.toolDisplayName
         case .toolStats:
             return viewModel.selectedStat?.toolName
+        case .approvalAudit:
+            return viewModel.selectedDecision?.toolName
         }
     }
 
@@ -108,7 +117,7 @@ struct ToolManagerSettingsView: View {
             ),
             maxWidth: .infinity
         )
-        .frame(width: 260, height: 27)
+        .frame(width: 330, height: 27)
     }
 
     private func modeTitle(_ mode: ToolManagerViewModel.Mode) -> String {
@@ -116,6 +125,7 @@ struct ToolManagerSettingsView: View {
         case .tools: L("Tools")
         case .executionLog: L("Execution Log")
         case .toolStats: L("Usage Statistics")
+        case .approvalAudit: L("Approval Audit")
         }
     }
 
@@ -125,7 +135,10 @@ struct ToolManagerSettingsView: View {
     /// 只保留列表栏与详情栏之间的竖向分隔线。
     @ViewBuilder
     private var masterDetail: some View {
-        if viewModel.selectedMode.requiresLogStore, !viewModel.hasLogStore {
+        if viewModel.selectedMode.requiresApprovalAuditStore, !viewModel.hasApprovalAuditStore {
+            unavailableState
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+        } else if viewModel.selectedMode.requiresLogStore, !viewModel.hasLogStore {
             unavailableState
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         } else {
@@ -152,6 +165,8 @@ struct ToolManagerSettingsView: View {
             ToolCallLogListView(viewModel: viewModel)
         case .toolStats:
             ToolCallStatsListView(viewModel: viewModel)
+        case .approvalAudit:
+            ApprovalAuditListView(viewModel: viewModel)
         }
     }
 
@@ -164,23 +179,46 @@ struct ToolManagerSettingsView: View {
             ToolCallRecordDetailView(viewModel: viewModel)
         case .toolStats:
             ToolCallStatDetailView(viewModel: viewModel)
+        case .approvalAudit:
+            ApprovalAuditDetailView(viewModel: viewModel)
         }
     }
 
-    /// 未配置调用记录存储时的空状态（日志 / 统计模式不可用）。
+    /// 未配置存储时的空状态（日志 / 统计 / 审计模式不可用）。
     private var unavailableState: some View {
         AppEmptyState(
-            icon: viewModel.selectedMode == .executionLog
-                ? "list.bullet.rectangle.portrait"
-                : "chart.bar.xaxis",
-            title: viewModel.selectedMode == .executionLog
-                ? L("Execution Log unavailable")
-                : L("Usage Statistics unavailable"),
-            description: viewModel.selectedMode == .executionLog
-                ? L("Lumi storage is not configured, so tool call records cannot be persisted.")
-                : L("Lumi storage is not configured.")
+            icon: unavailableIcon,
+            title: unavailableTitle,
+            description: unavailableDescription
         )
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+
+    private var unavailableIcon: String {
+        switch viewModel.selectedMode {
+        case .executionLog: "list.bullet.rectangle.portrait"
+        case .approvalAudit: "checkmark.shield"
+        default: "chart.bar.xaxis"
+        }
+    }
+
+    private var unavailableTitle: String {
+        switch viewModel.selectedMode {
+        case .executionLog: L("Execution Log unavailable")
+        case .approvalAudit: L("Approval Audit unavailable")
+        default: L("Usage Statistics unavailable")
+        }
+    }
+
+    private var unavailableDescription: String {
+        switch viewModel.selectedMode {
+        case .executionLog:
+            L("Lumi storage is not configured, so tool call records cannot be persisted.")
+        case .approvalAudit:
+            L("Lumi storage is not configured, so approval decisions cannot be persisted.")
+        default:
+            L("Lumi storage is not configured.")
+        }
     }
 
     // MARK: - Data
@@ -193,6 +231,8 @@ struct ToolManagerSettingsView: View {
             await viewModel.refreshLog()
         case .toolStats:
             await viewModel.reloadStats()
+        case .approvalAudit:
+            await viewModel.reloadApprovalAudit()
         }
     }
 }

@@ -80,6 +80,16 @@ specific kit of MCP servers, tools, and skills.
 - Persist every approval decision (tool, risk level, decision, timestamp) and
   add a reviewable "activity log" surface.
 - Purely additive to the existing `waitingForUser` ToolJob flow.
+- Status: implemented on `personal/approval-audit` — `ApprovalAuditStore`
+  (own `approval_audit.sqlite`, 500-record retention) records every decision
+  made through `executeAuthorized` / `rejectAuthorized` in both
+  `DefaultToolManagerProviding` (FactoryLumi/FactoryLumiACP path) and
+  PluginToolManager's `ToolManager` (plugin path); a fourth "Approval Audit"
+  mode in the Tools settings master–detail lists recent decisions with
+  tool, decision, risk level, timestamp, and conversation. Verified:
+  PluginToolManager 102 tests and ProviderToolManager 59 tests pass,
+  `check-localization-keys.py` OK (package + full repo), tool-failure-strings
+  pass, FactoryLumi + FactoryLumiACP build green.
 
 ## 4. License hygiene
 

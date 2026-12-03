@@ -339,6 +339,9 @@ public struct DefaultProviderFactory: ProviderFactory {
             defaultToolManager.recordStore = ToolCallRecordStore(
                 databaseRootURL: storage.pluginDataDirectory(for: Self.toolManagerID)
             )
+            defaultToolManager.approvalAuditStore = ApprovalAuditStore(
+                databaseRootURL: storage.pluginDataDirectory(for: Self.toolManagerID)
+            )
         }
         try kernel.registerProvider((any ToolManagerProviding).self, toolManager)
 

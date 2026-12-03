@@ -15,10 +15,13 @@ import Testing
 private final class StubCapability: ToolManagerCapability {
     var toolsGroupedByPlugin: [(pluginID: String, tools: [any SuperAgentTool])] = []
     var hasLogStore = true
+    var hasApprovalAuditStore = false
     var records: [ToolCallRecord] = []
     var pageDelay: Duration?
     /// 只延迟「带游标的翻页请求」，用于构造翻页中途刷新的场景。
     var delaysPaginationOnly = false
+
+    func fetchApprovalDecisions() -> [ApprovalAuditEntry] { [] }
 
     func countRecords() async -> Int { records.count }
 
@@ -193,16 +196,18 @@ func logAutoSelectsFirstRecord() async {
 }
 
 @MainActor
-@Test("三种模式里只有工具模式不依赖调用记录存储")
+@Test("四种模式里只有工具模式不依赖记录存储；审计模式只依赖审计存储")
 func onlyToolModeWorksWithoutLogStore() {
     var capability = StubCapability()
     capability.hasLogStore = false
     let viewModel = ToolManagerViewModel(capability: capability)
 
-    #expect(ToolManagerViewModel.Mode.allCases.count == 3)
+    #expect(ToolManagerViewModel.Mode.allCases.count == 4)
     #expect(ToolManagerViewModel.Mode.tools.requiresLogStore == false)
     #expect(ToolManagerViewModel.Mode.executionLog.requiresLogStore == true)
     #expect(ToolManagerViewModel.Mode.toolStats.requiresLogStore == true)
+    #expect(ToolManagerViewModel.Mode.approvalAudit.requiresLogStore == false)
+    #expect(ToolManagerViewModel.Mode.approvalAudit.requiresApprovalAuditStore == true)
     #expect(viewModel.hasLogStore == false)
 }
 

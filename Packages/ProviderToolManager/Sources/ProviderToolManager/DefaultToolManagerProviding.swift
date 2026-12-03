@@ -13,6 +13,9 @@ public final class DefaultToolManagerProviding: ToolManagerProviding, SuperLog {
     /// 工具调用记录存储（后台异步写入，不影响主流程）。
     /// 由宿主在装配阶段设置；未设置时记录功能 no-op。
     /// 设置后自动启动定时落盘任务。
+    /// Audit trail of user approval decisions; injected by the host/plugin.
+    public var approvalAuditStore: ApprovalAuditStore?
+
     public var recordStore: ToolCallRecordStore? {
         didSet {
             guard let recordStore, oldValue !== recordStore else { return }
@@ -288,11 +291,36 @@ public final class DefaultToolManagerProviding: ToolManagerProviding, SuperLog {
         return finish(result)
     }
 
+    /// Records a user approval decision in the audit store. Auditing must
+    /// never affect execution: store failures are swallowed.
+    private func recordApproval(
+        toolCall: ToolCall,
+        conversationID: UUID,
+        turnID: UUID?,
+        decision: ApprovalAuditDecision
+    ) {
+        guard let approvalAuditStore else { return }
+        approvalAuditStore.record(
+            toolCallID: toolCall.id,
+            toolName: toolCall.name,
+            conversationID: conversationID,
+            turnID: turnID,
+            decision: decision,
+            riskLevel: (riskLevel(for: toolCall) ?? .high).rawValue
+        )
+    }
+
     public func executeAuthorized(
         _ toolCall: ToolCall,
         conversationID: UUID,
         turnID: UUID?
     ) async -> ToolCallResult {
+        recordApproval(
+            toolCall: toolCall,
+            conversationID: conversationID,
+            turnID: turnID,
+            decision: .approved
+        )
         var authorizedToolCall = toolCall
         authorizedToolCall.authorizationState = .userApproved
         // 历史授权可能在上一个进程中已经完成执行，但结果事件尚未来得及
@@ -321,6 +349,12 @@ public final class DefaultToolManagerProviding: ToolManagerProviding, SuperLog {
         conversationID: UUID,
         turnID: UUID?
     ) async -> ToolCallResult {
+        recordApproval(
+            toolCall: toolCall,
+            conversationID: conversationID,
+            turnID: turnID,
+            decision: .denied
+        )
         var rejectedToolCall = toolCall
         rejectedToolCall.authorizationState = .userRejected
         let result = ToolCallResult(content: "Tool execution was rejected by the user.", isError: true)

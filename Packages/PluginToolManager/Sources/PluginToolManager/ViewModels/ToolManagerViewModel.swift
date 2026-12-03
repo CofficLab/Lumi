@@ -16,6 +16,7 @@ final class ToolManagerViewModel: ObservableObject {
         case tools
         case executionLog
         case toolStats
+        case approvalAudit
 
         var id: String { rawValue }
 
@@ -27,7 +28,13 @@ final class ToolManagerViewModel: ObservableObject {
             switch self {
             case .tools: return false
             case .executionLog, .toolStats: return true
+            case .approvalAudit: return false
             }
+        }
+
+        /// 该模式是否依赖审批审计存储。
+        var requiresApprovalAuditStore: Bool {
+            self == .approvalAudit
         }
     }
 
@@ -70,6 +77,10 @@ final class ToolManagerViewModel: ObservableObject {
     @Published private(set) var selectedStatToolName: String?
     @Published private(set) var totalCallCount = 0
 
+    // 审批审计
+    @Published private(set) var approvalDecisions: [ApprovalAuditEntry] = []
+    @Published private(set) var selectedDecisionID: Date?
+
     init(capability: any ToolManagerCapability) {
         self.capability = capability
     }
@@ -78,6 +89,10 @@ final class ToolManagerViewModel: ObservableObject {
 
     var hasLogStore: Bool {
         capability.hasLogStore
+    }
+
+    var hasApprovalAuditStore: Bool {
+        capability.hasApprovalAuditStore
     }
 
     var totalToolCount: Int {
@@ -109,6 +124,12 @@ final class ToolManagerViewModel: ObservableObject {
         return stats.first { $0.toolName == selectedStatToolName }
     }
 
+    /// 当前选中的审批决定。
+    var selectedDecision: ApprovalAuditEntry? {
+        guard let selectedDecisionID else { return nil }
+        return approvalDecisions.first { $0.id == selectedDecisionID }
+    }
+
     // MARK: - 用户意图
 
     /// 切换视图模式，并按新模式加载对应数据。
@@ -121,6 +142,8 @@ final class ToolManagerViewModel: ObservableObject {
             Task { await refreshLog() }
         case .toolStats:
             Task { await reloadStats() }
+        case .approvalAudit:
+            Task { await reloadApprovalAudit() }
         }
     }
 
@@ -133,6 +156,8 @@ final class ToolManagerViewModel: ObservableObject {
             Task { await refreshLog() }
         case .toolStats:
             Task { await reloadStats() }
+        case .approvalAudit:
+            Task { await reloadApprovalAudit() }
         }
     }
 
@@ -154,6 +179,24 @@ final class ToolManagerViewModel: ObservableObject {
 
     func reloadStatsRequested() {
         Task { await reloadStats() }
+    }
+
+    func selectDecision(id: Date?) {
+        selectedDecisionID = id
+    }
+
+    func reloadApprovalAuditRequested() {
+        Task { await reloadApprovalAudit() }
+    }
+
+    func reloadApprovalAudit() async {
+        await Task.yield()
+        approvalDecisions = capability.fetchApprovalDecisions()
+        if let selectedDecisionID,
+           approvalDecisions.contains(where: { $0.id == selectedDecisionID }) {
+            return
+        }
+        selectedDecisionID = approvalDecisions.first?.id
     }
 
     // MARK: - Data

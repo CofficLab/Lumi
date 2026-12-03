@@ -36,6 +36,9 @@ public final class ToolManager: ToolManagerProviding, SuperLog {
         set { recordStoreValue = newValue }
     }
 
+    /// Audit trail of user approval decisions; set during plugin boot.
+    public var approvalAuditStore: ProviderToolManager.ApprovalAuditStore?
+
     /// Job 状态存储与历史调用日志分离，避免两种数据语义互相污染。
     var jobRecordStore: ProviderToolManager.ToolJobRecordStore? {
         didSet {

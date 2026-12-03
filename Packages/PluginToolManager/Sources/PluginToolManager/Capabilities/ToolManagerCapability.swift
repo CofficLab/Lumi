@@ -14,8 +14,14 @@ protocol ToolManagerCapability {
     /// 是否已配置记录存储（决定执行日志 / 统计 Tab 是否可用）。
     var hasLogStore: Bool { get }
 
+    /// 是否已配置审批审计存储（决定审批审计 Tab 是否可用）。
+    var hasApprovalAuditStore: Bool { get }
+
     /// 记录总数。
     func countRecords() async -> Int
+
+    /// 最近的审批决定（新→旧）。
+    func fetchApprovalDecisions() -> [ApprovalAuditEntry]
 
     /// 分页拉取一页记录（按创建时间倒序；游标为「早于某条」语义）。
     func fetchLogPage(
@@ -30,13 +36,16 @@ protocol ToolManagerCapability {
 final class ToolManagerCapabilityAdapter: ToolManagerCapability {
     private let manager: any ToolManagerProviding
     private let store: ProviderToolManager.ToolCallRecordStore?
+    private let auditStore: ApprovalAuditStore?
 
     init(
         manager: any ToolManagerProviding,
-        store: ProviderToolManager.ToolCallRecordStore?
+        store: ProviderToolManager.ToolCallRecordStore?,
+        auditStore: ApprovalAuditStore? = nil
     ) {
         self.manager = manager
         self.store = store
+        self.auditStore = auditStore
     }
 
     var toolsGroupedByPlugin: [(pluginID: String, tools: [any SuperAgentTool])] {
@@ -47,8 +56,16 @@ final class ToolManagerCapabilityAdapter: ToolManagerCapability {
         store != nil
     }
 
+    var hasApprovalAuditStore: Bool {
+        auditStore != nil
+    }
+
     func countRecords() async -> Int {
         await store?.count() ?? 0
+    }
+
+    func fetchApprovalDecisions() -> [ApprovalAuditEntry] {
+        auditStore?.recentDecisions(limit: 200) ?? []
     }
 
     func fetchLogPage(
