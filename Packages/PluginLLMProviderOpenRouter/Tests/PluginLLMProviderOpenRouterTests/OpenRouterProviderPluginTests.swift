@@ -37,7 +37,7 @@ struct OpenRouterProviderPluginTests {
         #expect(info.id == "openrouter")
         #expect(info.displayName == "OpenRouter")
         #expect(info.description == "Multi-Provider LLM Router")
-        #expect(info.defaultModel == "alibaba/qwen3.5-397b")
+        #expect(info.defaultModel == "qwen/qwen3.5-397b-a17b")
         #expect(info.apiFormat.rawValue == "openAI")
         #expect(info.apiKeyStorageKey == "DevAssistant_ApiKey_OpenRouter")
         #expect(info.providerType.rawValue == "relay")
@@ -53,16 +53,16 @@ struct OpenRouterProviderPluginTests {
         #expect(info.description.contains("Router"))
     }
 
-    @Test("回归 #956：MiniMax M2.1 使用 204,800 上下文窗口")
+    @Test("回归 #956：MiniMax M2.x 使用 204,800 上下文窗口")
     func minimaxM2ContextWindowMatchesFamilySpec() throws {
         let models = OpenRouterProvider().providerInfo.models
-        let m21 = try #require(models.first(where: { $0.id == "minimax/minimax-m2.1" }))
-        let m25 = try #require(models.first(where: { $0.id == "minimax/minimax-m2.5:free" }))
+        let m25 = try #require(models.first(where: { $0.id == "minimax/minimax-m2.5" }))
+        let m27 = try #require(models.first(where: { $0.id == "minimax/minimax-m2.7" }))
 
         // 仓库内 MiniMax 家族元数据规定 M2.x 均为 204,800；
         // AgentLoop 直接用该字段计算压缩阈值，放大窗口会让超限历史不被压缩。
-        #expect(m21.contextWindowSize == 204_800)
-        #expect(m21.contextWindowSize == m25.contextWindowSize)
+        #expect(m25.contextWindowSize == 204_800)
+        #expect(m25.contextWindowSize == m27.contextWindowSize)
     }
 
     @Test("OpenRouter 模型清单完整有序且默认模型在内")
@@ -71,27 +71,26 @@ struct OpenRouterProviderPluginTests {
         let info = provider.providerInfo
 
         #expect(info.modelIDs == [
-            "alibaba/qwen3.5-397b",
-            "anthropic/claude-haiku-4-5-20251001",
-            "anthropic/claude-opus-4-5-20251101",
-            "anthropic/claude-sonnet-4-5-20250929",
-            "bytedance-seed/seedream-4.5",
-            "deepseek/deepseek-v3.1",
-            "google/gemma-3-27b-it:free",
-            "google/gemini-pro-2.5",
+            "qwen/qwen3.5-397b-a17b",
+            "anthropic/claude-haiku-4.5",
+            "anthropic/claude-opus-4.5",
+            "anthropic/claude-sonnet-4.5",
+            "deepseek/deepseek-chat-v3.1",
+            "google/gemma-3-27b-it",
+            "google/gemini-2.5-pro-preview",
             "meta-llama/llama-3.3-70b-instruct",
-            "minimax/minimax-m2.1",
-            "minimax/minimax-m2.5:free",
-            "nvidia/nemotron-3-super-120b-a12b:free",
+            "minimax/minimax-m2.5",
+            "minimax/minimax-m2.7",
+            "nvidia/nemotron-3-super-120b-a12b",
             "openai/gpt-4o",
             "openai/gpt-5",
             "openai/gpt-5-mini",
-            "openai/gpt-oss-20b:free",
+            "openai/gpt-oss-20b",
             "qwen/qwen3.6-plus",
-            "stepfun/step-3.5-flash:free",
-            "z-ai/glm-4.5-air:free",
+            "stepfun/step-3.7-flash",
+            "z-ai/glm-4.5-air",
         ])
-        #expect(info.models.count == 19)
+        #expect(info.models.count == 18)
         #expect(info.contains(model: info.defaultModel))
 
         let gpt4o = try #require(info.models.first(where: { $0.id == "openai/gpt-4o" }))

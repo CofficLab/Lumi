@@ -36,7 +36,7 @@ struct AnthropicProviderPluginTests {
         #expect(info.id == "anthropic")
         #expect(info.displayName == "Anthropic")
         #expect(info.description == "Claude AI by Anthropic")
-        #expect(info.defaultModel == "claude-sonnet-4-20250514")
+        #expect(info.defaultModel == "claude-sonnet-4-6")
         #expect(info.apiFormat.rawValue == "anthropic")
         #expect(info.apiKeyStorageKey == "DevAssistant_ApiKey_Anthropic")
         #expect(info.providerType.rawValue == "cloudService")
@@ -49,20 +49,19 @@ struct AnthropicProviderPluginTests {
         let info = provider.providerInfo
 
         #expect(info.modelIDs == [
-            "claude-sonnet-4-20250514",
-            "claude-opus-4-20250514",
-            "claude-3-5-sonnet-20241022",
-            "claude-3-5-sonnet-20240620",
-            "claude-3-opus-20240229",
-            "claude-3-sonnet-20240229",
-            "claude-3-haiku-20240307",
+            "claude-opus-4-6",
+            "claude-sonnet-4-6",
+            "claude-opus-4-5-20251101",
+            "claude-sonnet-4-5-20250929",
+            "claude-haiku-4-5-20251001",
         ])
-        #expect(info.models.count == 7)
+        #expect(info.models.count == 5)
         #expect(info.contains(model: info.defaultModel))
 
-        // Claude 全系均为 200k 上下文且支持视觉
+        // 4.6 系列为 1M 上下文，4.5 系列为 200k；全系支持视觉
         for model in info.models {
-            #expect(model.contextWindowSize == 200_000)
+            let expected = model.id.hasSuffix("-4-6") ? 1_000_000 : 200_000
+            #expect(model.contextWindowSize == expected)
             #expect(model.supportsVision == true)
         }
     }

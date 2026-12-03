@@ -12,20 +12,18 @@ public final class AnthropicProvider: VendorLLMProvider {
                 id: "anthropic",
                 displayName: "Anthropic",
                 description: "Claude AI by Anthropic",
-                defaultModel: "claude-sonnet-4-20250514",
+                defaultModel: "claude-sonnet-4-6",
                 models: [
-                    LLMModelInfo(id: "claude-sonnet-4-20250514", contextWindowSize: 200_000, supportsVision: true),
-                    LLMModelInfo(id: "claude-opus-4-20250514", contextWindowSize: 200_000, supportsVision: true),
-                    LLMModelInfo(id: "claude-3-5-sonnet-20241022", contextWindowSize: 200_000, supportsVision: true),
-                    LLMModelInfo(id: "claude-3-5-sonnet-20240620", contextWindowSize: 200_000, supportsVision: true),
-                    LLMModelInfo(id: "claude-3-opus-20240229", contextWindowSize: 200_000, supportsVision: true),
-                    LLMModelInfo(id: "claude-3-sonnet-20240229", contextWindowSize: 200_000, supportsVision: true),
-                    LLMModelInfo(id: "claude-3-haiku-20240307", contextWindowSize: 200_000, supportsVision: true),
+                    LLMModelInfo(id: "claude-opus-4-6", contextWindowSize: 1_000_000, supportsVision: true),
+                    LLMModelInfo(id: "claude-sonnet-4-6", contextWindowSize: 1_000_000, supportsVision: true),
+                    LLMModelInfo(id: "claude-opus-4-5-20251101", contextWindowSize: 200_000, supportsVision: true),
+                    LLMModelInfo(id: "claude-sonnet-4-5-20250929", contextWindowSize: 200_000, supportsVision: true),
+                    LLMModelInfo(id: "claude-haiku-4-5-20251001", contextWindowSize: 200_000, supportsVision: true),
                 ],
                 websiteURL: URL(string: "https://www.anthropic.com/")!,
                 apiFormat: .anthropic,
                 apiKeyStorageKey: "DevAssistant_ApiKey_Anthropic",
-                recommendedUtilityModel: "claude-3-haiku-20240307"
+                recommendedUtilityModel: "claude-haiku-4-5-20251001"
             ),
             apiService: apiService
         )

@@ -66,7 +66,7 @@ public final class GoatPlanProvider: VendorLLMProvider {
                     LLMModelInfo(id: "gpt-5.6-terra", displayName: "GPT-5.6 Terra", contextWindowSize: 1_050_000),
                     LLMModelInfo(id: "gpt-5.6-luna", displayName: "GPT-5.6 Luna", contextWindowSize: 1_050_000),
                     LLMModelInfo(id: "gpt-5.5", displayName: "GPT-5.5", contextWindowSize: 400_000),
-                    LLMModelInfo(id: "gpt-5.4", displayName: "GPT-5.4", contextWindowSize: 400_000),
+                    LLMModelInfo(id: "gpt-5.4", displayName: "GPT-5.4", contextWindowSize: 1_050_000),
                     LLMModelInfo(id: "gpt-5.3-codex", displayName: "GPT-5.3 Codex", contextWindowSize: 400_000),
                     LLMModelInfo(id: "gpt-5.4-mini", displayName: "GPT-5.4 Mini", contextWindowSize: 400_000),
                     // DeepSeek
@@ -104,7 +104,7 @@ public final class GoatPlanProvider: VendorLLMProvider {
                     LLMModelInfo(id: "Qwen/Qwen3.7-Plus", displayName: "Qwen 3.7 Plus", contextWindowSize: 1_000_000),
                     LLMModelInfo(id: "Qwen/Qwen3.7-Flash", displayName: "Qwen 3.7 Flash", contextWindowSize: 1_000_000),
                     LLMModelInfo(id: "Qwen/Qwen3.6-Max-Preview", displayName: "Qwen 3.6 Max Preview", contextWindowSize: 200_000),
-                    LLMModelInfo(id: "Qwen/Qwen3.6-Plus", displayName: "Qwen 3.6 Plus", contextWindowSize: 200_000),
+                    LLMModelInfo(id: "Qwen/Qwen3.6-Plus", displayName: "Qwen 3.6 Plus", contextWindowSize: 1_000_000),
                     // Step
                     LLMModelInfo(id: "stepfun/Step-3.7-Flash", displayName: "Step 3.7 Flash", contextWindowSize: 256_000),
                     LLMModelInfo(id: "stepfun/Step-3.5-Flash", displayName: "Step 3.5 Flash", contextWindowSize: 262_144),
@@ -121,7 +121,7 @@ public final class GoatPlanProvider: VendorLLMProvider {
                     // Others
                     LLMModelInfo(id: "meituan/LongCat-2.0", displayName: "LongCat 2.0", contextWindowSize: 1_048_576),
                     LLMModelInfo(id: "sakana/fugu-ultra", displayName: "Fugu Ultra", contextWindowSize: 1_000_000),
-                    LLMModelInfo(id: "nvidia/nemotron-3-ultra-550b-a55b", displayName: "Nemotron 3 Ultra", contextWindowSize: 1_000_000),
+                    LLMModelInfo(id: "nvidia/nemotron-3-ultra-550b-a55b", displayName: "Nemotron 3 Ultra", contextWindowSize: 262_144),
                     LLMModelInfo(id: "thinkingmachines/inkling", displayName: "Inkling", contextWindowSize: 256_000),
                     LLMModelInfo(id: "thinkingmachines/inkling-small", displayName: "Inkling Small", contextWindowSize: 1_000_000),
                     LLMModelInfo(id: "poolside/laguna-s-2.1-free", displayName: "Laguna S 2.1", contextWindowSize: 262_144),

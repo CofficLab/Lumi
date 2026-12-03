@@ -20,8 +20,8 @@ public final class KimiCodeAnthropicProvider: VendorLLMProvider {
                 models: [
                     LLMModelInfo(id: "k3", displayName: "Kimi K3", contextWindowSize: 1_000_000, supportsVision: true),
                     LLMModelInfo(id: "k3-256k", displayName: "Kimi K3 256K", contextWindowSize: 256_000, supportsVision: true),
-                    LLMModelInfo(id: "kimi-for-coding", displayName: "Kimi K2.7 Code", contextWindowSize: 256_000, supportsVision: true),
-                    LLMModelInfo(id: "kimi-for-coding-highspeed", displayName: "Kimi K2.7 Code High Speed", contextWindowSize: 256_000, supportsVision: true),
+                    LLMModelInfo(id: "kimi-for-coding", displayName: "Kimi K2.7 Code", contextWindowSize: 262_144, supportsVision: true),
+                    LLMModelInfo(id: "kimi-for-coding-highspeed", displayName: "Kimi K2.7 Code High Speed", contextWindowSize: 262_144, supportsVision: true),
                 ],
                 websiteURL: URL(string: "https://www.moonshot.cn/")!,
                 apiFormat: .anthropic,
