@@ -40,7 +40,6 @@ public final class ActivityHeatmapPlugin: SuperPlugin, PluginDataMigrating, Supe
     private var cache: ActivityHeatmapCache?
     private var gitActivityProvider: LocalGitActivityHeatmapProvider?
     private var gitWatchHandle: (any GitRepositoryWatchingObserverHandle)?
-    private var projectSectionObservers: [String: GitActivityHeatmapProjectObserver] = [:]
     private var viewModel: ActivityHeatmapViewModel?
     private var insertionObserver: MessageObserver?
     private var removalObserver: MessageRemovalObserver?
@@ -76,30 +75,6 @@ public final class ActivityHeatmapPlugin: SuperPlugin, PluginDataMigrating, Supe
                           let repository = gitWatch?.watchingRepositoryURL else { return }
                     provider?.refresh(for: repository)
                 }
-            }
-
-            if let settings = kernel.resolveProvider((any SettingViewProviding).self) {
-                settings.addProjectDetailSections([
-                    ProjectDetailSectionItem(
-                        id: "\(id).project-activity",
-                        order: 180
-                    ) { path in
-                        let capability = GitActivityHeatmapProjectCapability(provider: provider)
-                        let viewModel = GitActivityHeatmapProjectViewModel(
-                            projectPath: path,
-                            capability: capability
-                        )
-                        let observer = GitActivityHeatmapProjectObserver(
-                            capability: capability,
-                            viewModel: viewModel
-                        )
-                        self.projectSectionObservers[path] = observer
-                        return GitActivityHeatmapProjectSection(
-                            projectPath: path,
-                            viewModel: viewModel
-                        )
-                    }
-                ])
             }
         } else {
             Self.logger.error("\(Self.t) StorageProviding not found; Git activity heatmap is unavailable")
@@ -181,13 +156,6 @@ public final class ActivityHeatmapPlugin: SuperPlugin, PluginDataMigrating, Supe
         gitWatchHandle = nil
         gitActivityProvider = nil
         kernel.unregisterProvider((any ActivityHeatmapProviding).self)
-        kernel.resolveProvider((any SettingViewProviding).self)?.removeProjectDetailSections(
-            ids: ["\(id).project-activity"]
-        )
-        for observer in projectSectionObservers.values {
-            observer.cancel()
-        }
-        projectSectionObservers.removeAll()
         kernel.resolveProvider((any SettingViewProviding).self)?.removeEntries(ids: [id])
         insertionObserver?.cancel()
         insertionObserver = nil

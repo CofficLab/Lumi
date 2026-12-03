@@ -109,6 +109,14 @@ public final class ProjectRAGProvider: ProjectRAGProviding {
         )
     }
 
+    public func isIndexingPaused() async -> Bool {
+        await service.isIndexingPaused()
+    }
+
+    public func setIndexingPaused(_ paused: Bool) async {
+        await service.setIndexingPaused(paused)
+    }
+
     private func normalizedProjectPath(_ path: String?) -> String? {
         if let path, !path.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
             return path

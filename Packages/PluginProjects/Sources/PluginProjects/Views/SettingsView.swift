@@ -1,7 +1,6 @@
 import AppKit
 import Foundation
 import LumiUI
-import ProviderSettingView
 import SwiftUI
 
 /// Projects 设置视图。
@@ -11,15 +10,31 @@ import SwiftUI
 @MainActor
 public struct SettingsView: View {
     @ObservedObject private var viewModel: ProjectsViewModel
+    @StateObject private var indexingViewModel: ProjectRAGIndexingViewModel
     @LumiTheme private var theme
 
     @State private var selectedProjectPath: String?
     @State private var didSeedSelection = false
-    private let projectDetailSections: [ProjectDetailSectionItem]
 
-    public init(viewModel: ProjectsViewModel, projectDetailSections: [ProjectDetailSectionItem] = []) {
+    private let indexingCapability: ProjectRAGIndexingCapability
+
+    public init(viewModel: ProjectsViewModel) {
+        self.init(
+            viewModel: viewModel,
+            indexingCapability: nil
+        )
+    }
+
+    init(
+        viewModel: ProjectsViewModel,
+        indexingCapability: ProjectRAGIndexingCapability?
+    ) {
         self._viewModel = ObservedObject(wrappedValue: viewModel)
-        self.projectDetailSections = projectDetailSections
+        let capability = indexingCapability ?? ProjectRAGIndexingCapability(providerResolver: { nil })
+        self.indexingCapability = capability
+        self._indexingViewModel = StateObject(
+            wrappedValue: ProjectRAGIndexingViewModel(capability: capability)
+        )
     }
 
     private var projects: [ProjectEntry] {
@@ -70,6 +85,9 @@ public struct SettingsView: View {
         }
         .task {
             viewModel.startObservingOpenedFiles()
+            // RAG Provider 的可用性在此刷新：构造视图时它可能尚未注册，
+            // 而开关区块的渲染条件依赖 isAvailable。
+            await indexingViewModel.load()
         }
         .onAppear { seedSelectionIfNeeded() }
         .onChange(of: projectPaths) { _ in syncSelectionAfterProjectChange() }
@@ -184,6 +202,10 @@ public struct SettingsView: View {
         if let project = selectedProject {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
+                    if indexingViewModel.isAvailable {
+                        ProjectRAGIndexingSection(viewModel: indexingViewModel)
+                    }
+
                     AppSettingSection(
                         title: pluginLocalization.string("Overview"),
                         titleAlignment: .leading
@@ -241,10 +263,15 @@ public struct SettingsView: View {
                         }
                     }
 
-                    openedFilesSection(for: project)
-                    ForEach(projectDetailSections) { section in
-                        section.makeView(project.path)
+                    // RAG 索引状态区块
+                    if indexingViewModel.isAvailable {
+                        ProjectRAGIndexStatusSection(
+                            projectPath: project.path,
+                            capability: indexingCapability
+                        )
                     }
+
+                    openedFilesSection(for: project)
                 }
                 .padding(22)
                 .frame(maxWidth: .infinity, alignment: .topLeading)

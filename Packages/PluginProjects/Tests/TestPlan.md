@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginProjects 的实现包，包含 15 个主要类型；当前测试覆盖 55 条用例。
+PluginProjects 的实现包，包含 15 个主要类型；当前测试覆盖 60 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 14 个，用例总数: 59
+测试文件: 14 个，用例总数: 60
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -79,43 +79,44 @@ PluginProjects 的实现包，包含 15 个主要类型；当前测试覆盖 55 
 | 20 | ProjectsStore | 并发保存后文件仍可读取 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `concurrentSavesLeaveReadableFile` |
 | 21 | ProjectsSettingsOpenedFiles | 打开文件记录变更后设置页缓存刷新 | 隔离 Store | `startObservingOpenedFiles` 后两次 `saveOpenedFiles` | 缓存跟随最新写入，而非首次快照 | P0 | ✅ 已覆盖 | `openedFilesProjectionRefreshesWhenStoreChanges` |
 | 22 | ProjectsSettingsOpenedFiles | preview-only 当前文件显示 Active 而非空态 | `openFileURLs` 为空、`currentFileURL` 非空 | 调用 `openedFilesSectionState` | 返回 `.content`，仅两者皆空才返回 `.empty` | P0 | ✅ 已覆盖 | `previewOnlyCurrentFileShowsActiveRow` |
-| 23 | ProjectsPlugin RAG 状态观察者 | 重复构建详情区块会注销旧观察者 | kernel 注册计数用 RAG Provider | 对同一路径连续调用两次 `makeRAGStatusSection` | 旧观察者被 cancel，Provider 中只剩一个存活观察者 | P1 | ✅ 已覆盖 | `repeatedSectionCreationReplacesObserver` |
-| 24 | ProjectsPlugin RAG 状态观察者 | 切换到另一个项目会注销不可见详情的观察者 | kernel 注册计数用 RAG Provider | 依次为两个项目构建详情区块 | 第一个项目的观察者被 cancel，Provider 中只剩一个存活观察者 | P1 | ✅ 已覆盖 | `switchingProjectCancelsInvisibleObserver` |
-| 25 | AddProjectNoAutoSelect | select:false 且当前无项目时只入列、不得自动打开项目 | 隔离 Store + 记录用能力桩，当前无项目 | 创建真实目录后 `add(select:false)` | 不触发 openProject，currentProject 保持 nil，新项目入列 | P0 | ✅ 已覆盖 | `addWithoutSelectDoesNotOpenWhenNoCurrentProject` |
-| 26 | AddProjectNoAutoSelect | select:false 保留已有当前项目，不打开新增项目 | 能力桩已有当前项目 | `add(select:false)` 新增另一目录 | 不触发 openProject，当前项目不变，列表增至 2 | P1 | ✅ 已覆盖 | `addWithoutSelectPreservesExistingCurrentProject` |
-| 27 | AddProjectNoAutoSelect | select:true 仍会打开新增项目 | 隔离 Store + 记录用能力桩 | `add(select:true)` | openProject 以新增项目路径调用一次，currentProject 指向该项目 | P1 | ✅ 已覆盖 | `addWithSelectStillOpensAddedProject` |
-| 28 | ProjectStorageDetector | 内置磁盘判定为 internalDisk | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `internalDiskKind` |
-| 29 | ProjectStorageDetector | 外置设备判定为 externalDisk | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `externalDiskKind` |
-| 30 | ProjectStorageDetector | 网络卷判定为 networkVolume | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `networkVolumeKind` |
-| 31 | ProjectStorageDetector | 目录不存在判定为 missingDirectory | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `missingDirectoryKind` |
-| 32 | ProjectStorageDetector | 卷属性读不到判定为 unreachableVolume | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `unreachableVolumeKind` |
-| 33 | ProjectStorageDetector | 目录缺失与卷不可达互不混淆 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `missingDirectoryDiffersFromUnreachableVolume` |
-| 34 | ProjectStorageDetector | 不可用状态使用特殊符号并被标记 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `unavailableStatesUseDistinctSymbols` |
-| 35 | ProjectStorageDetector | 缓存命中后不再重复解析 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cachedResultIsReused` |
-| 36 | ProjectStorageDetector | 失效缓存后重新解析 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `invalidatedCacheIsReprobed` |
-| 37 | ProjectStorageDetector | 真实路径判定为本机磁盘 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `realPathIsInternalDisk` |
-| 38 | ProjectStorageDetector | 真实不存在路径判定为目录缺失 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `realMissingPathIsMissingDirectory` |
-| 39 | ProjectStorageDetector | 目录删除后刷新能感知到缺失 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `deletedDirectoryIsDetectedAfterRefresh` |
-| 40 | ProjectStorageRefresh | 刷新会递增存储状态修订号 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshIncrementsRevision` |
-| 41 | ProjectStorageRefresh | 刷新会清空探测缓存 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshInvalidatesDetectorCache` |
-| 42 | ProjectStorageRefresh | 仅不可用状态给出提示文案 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `hintOnlyForUnavailableStates` |
-| 43 | ProjectLastUsed | 启动首次同步保留持久化的 lastUsed，不得重置为启动时刻 | 隔离 Store 持久化两个旧时间项目，当前项目为空 | `syncFromProvider(persist:false)` | 各项目 lastUsed 等于持久化旧值 | P0 | ✅ 已覆盖 | `firstSyncPreservesPersistedLastUsed` |
-| 44 | ProjectLastUsed | 选中项目推进其 lastUsed，未选中项目不被刷新 | 隔离 Store + 能力桩，先同步空当前再选中 A | 两次 `syncFromProvider` | A 与当前快照 lastUsed 推进，B 保持旧值 | P0 | ✅ 已覆盖 | `selectionAdvancesLastUsed` |
-| 45 | ProjectLastUsed | 当前项目不变时重复同步不得再次推进 lastUsed | 能力桩当前项目恒为 A | 连续两次 `syncFromProvider` | 两次 lastUsed 相等 | P1 | ✅ 已覆盖 | `resyncWithUnchangedCurrentDoesNotAdvance` |
-| 46 | ConversationProjectSyncObserver | 外部打开的项目不会被随后到达的对话联动覆盖（**回归 #131**） | 绑定 cofficlab 的对话 + 记录用 Provider | 先 `.externalOpen` 打开 gitok，再取消并重新选中绑定对话 | 当前项目仍为 gitok，联动让位不打开 cofficlab | P0 | ✅ 已覆盖 | `externalOpenSurvivesLateConversationSync` |
-| 47 | ConversationProjectSyncObserver | 外部打开后用户主动选择项目会恢复对话联动（**回归 #131**） | 绑定 cofficlab 的对话 + 记录用 Provider | `.externalOpen` 后再 `.userSelected` 打开 manual，再选中绑定对话 | 联动恢复，当前项目切到 cofficlab | P1 | ✅ 已覆盖 | `userSelectedAfterExternalOpenReenablesSync` |
-| 48 | ProjectsAppRestore | 外部打开已设置项目时启动恢复直接让位不覆盖（**回归 #131**） | DefaultProjectProvider 已 `.externalOpen` 打开 gitok | 调用 `restoreCurrentProjectIfNeeded` 恢复 cofficlab | 当前项目仍为 gitok | P0 | ✅ 已覆盖 | `appRestoreYieldsToExternalOpen` |
-| 49 | ProjectsAppRestore | 恢复 Task 排队期间外部打开抢先执行，Task 内部重新校验后让位（**回归 #131**） | 当前项目为空时调度恢复 Task | 恢复 Task 执行前先 `.externalOpen` 打开 gitok，再 await Task | 晚到的恢复 Task 不覆盖 gitok | P0 | ✅ 已覆盖 | `appRestoreTaskRechecksAfterExternalOpen` |
-| 50 | ProjectsAppRestore | 仍无当前项目时启动恢复照常打开持久化项目（**回归 #131**） | DefaultProjectProvider 当前项目为空 | 调用 `restoreCurrentProjectIfNeeded` 恢复 cofficlab | 当前项目变为 cofficlab | P1 | ✅ 已覆盖 | `appRestoreOpensStoredProjectWhenEmpty` |
-| 51 | ProjectsOpenedFilesWriteOrder | 编码与写入不在主线程执行（**回归 #1238**） | 隔离 Store + 记录用 writer | `saveOpenedFiles` 后检查落盘线程 | 写入不在主线程，磁盘内容为该快照 | P1 | ✅ 已覆盖 | `writeRunsOffMainThread` |
-| 52 | ProjectsOpenedFilesWriteOrder | 晚到的旧快照不覆盖新快照（**回归 #1238**） | 门闩卡住第一份写入 | 旧快照写入挂起时提交新快照，再释放门闩 | 最后一次落盘为新快照，磁盘内容为新快照 | P0 | ✅ 已覆盖 | `staleWriteDoesNotOverwriteNewerSnapshot` |
-| 53 | ProjectsOpenedFilesWriteOrder | 连续导航合并成一次写入（**回归 #1238**） | 门闩卡住首份写入 | 连续提交 6 份快照后释放门闩 | 仅 2 次落盘，磁盘内容为最新 step-5 | P1 | ✅ 已覆盖 | `continuousNavigationCoalescesWrites` |
-| 54 | ProjectsOpenedFilesWriteOrder | 真实写入路径下最终磁盘内容是最新快照（**回归 #1238**） | 隔离 Store | 连续 30 次 `saveOpenedFiles` 后 await 最后一个 | 磁盘为 file-29，无 .tmp 残留 | P0 | ✅ 已覆盖 | `rapidSavesLeaveLatestSnapshotOnDisk` |
-| 55 | ProjectsOpenedFilesWriteOrder | 内存缓存立即更新不等磁盘写入（**回归 #1238**） | 门闩卡住写入 | 写入挂起时读取缓存与修订号 | 缓存已为 pending 快照，修订号为 1 | P1 | ✅ 已覆盖 | `cacheUpdatesBeforeWriteCompletes` |
-| 56 | ConversationProjectSyncObserver | 外部打开项目之后，用户切换对话仍应切换到对话绑定项目 | 绑定 cofficlab 的对话，先有外部打开历史 | 用户主动选中该对话 | 联动切换项目到 cofficlab，currentProject 指向 cofficlab | P1 | ✅ 已覆盖 | `conversationSwitchAfterExternalOpenStillSwitches` |
-| 57 | ConversationProjectSyncObserver | 启动恢复的选中对话在没有外部打开时仍会联动打开项目 | 启动恢复流程 + 选中对话绑定 cofficlab，无外部打开 | 执行启动恢复 | 联动打开 cofficlab | P1 | ✅ 已覆盖 | `restoreSelectionOpensProjectWithoutExternalOpen` |
-| 58 | Projects 添加选中保留语言 | select:true 打开新增项目时保留已检测的语言（**回归 #477**） | 隔离 Store + 模拟 Provider 语义的能力桩，目录含 `Package.swift` | `add(select:true)` 新增并打开 | Provider 列表条目与 currentProject 均携带 `swift` | P0 | ✅ 已覆盖 | `addWithSelectKeepsDetectedLanguage` |
-| 59 | Projects 添加选中保留语言 | select:true 对无特征文件的项目仍正常打开（语言为 nil） | 隔离 Store + 能力桩，目录无特征文件 | `add(select:true)` 新增并打开 | 正常打开，语言为 nil | P1 | ✅ 已覆盖 | `addWithSelectStillOpensPlainDirectory` |
+| 23 | AddProjectNoAutoSelect | select:false 且当前无项目时只入列、不得自动打开项目 | 隔离 Store + 记录用能力桩，当前无项目 | 创建真实目录后 `add(select:false)` | 不触发 openProject，currentProject 保持 nil，新项目入列 | P0 | ✅ 已覆盖 | `addWithoutSelectDoesNotOpenWhenNoCurrentProject` |
+| 24 | AddProjectNoAutoSelect | select:false 保留已有当前项目，不打开新增项目 | 能力桩已有当前项目 | `add(select:false)` 新增另一目录 | 不触发 openProject，当前项目不变，列表增至 2 | P1 | ✅ 已覆盖 | `addWithoutSelectPreservesExistingCurrentProject` |
+| 25 | AddProjectNoAutoSelect | select:true 仍会打开新增项目 | 隔离 Store + 记录用能力桩 | `add(select:true)` | openProject 以新增项目路径调用一次，currentProject 指向该项目 | P1 | ✅ 已覆盖 | `addWithSelectStillOpensAddedProject` |
+| 26 | ProjectStorageDetector | 内置磁盘判定为 internalDisk | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `internalDiskKind` |
+| 27 | ProjectStorageDetector | 外置设备判定为 externalDisk | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `externalDiskKind` |
+| 28 | ProjectStorageDetector | 网络卷判定为 networkVolume | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `networkVolumeKind` |
+| 29 | ProjectStorageDetector | 目录不存在判定为 missingDirectory | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `missingDirectoryKind` |
+| 30 | ProjectStorageDetector | 卷属性读不到判定为 unreachableVolume | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `unreachableVolumeKind` |
+| 31 | ProjectStorageDetector | 目录缺失与卷不可达互不混淆 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `missingDirectoryDiffersFromUnreachableVolume` |
+| 32 | ProjectStorageDetector | 不可用状态使用特殊符号并被标记 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `unavailableStatesUseDistinctSymbols` |
+| 33 | ProjectStorageDetector | 缓存命中后不再重复解析 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `cachedResultIsReused` |
+| 34 | ProjectStorageDetector | 失效缓存后重新解析 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `invalidatedCacheIsReprobed` |
+| 35 | ProjectStorageDetector | 真实路径判定为本机磁盘 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `realPathIsInternalDisk` |
+| 36 | ProjectStorageDetector | 真实不存在路径判定为目录缺失 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `realMissingPathIsMissingDirectory` |
+| 37 | ProjectStorageDetector | 目录删除后刷新能感知到缺失 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `deletedDirectoryIsDetectedAfterRefresh` |
+| 38 | ProjectStorageRefresh | 刷新会递增存储状态修订号 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshIncrementsRevision` |
+| 39 | ProjectStorageRefresh | 刷新会清空探测缓存 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshInvalidatesDetectorCache` |
+| 40 | ProjectStorageRefresh | 仅不可用状态给出提示文案 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `hintOnlyForUnavailableStates` |
+| 41 | ProjectLastUsed | 启动首次同步保留持久化的 lastUsed，不得重置为启动时刻 | 隔离 Store 持久化两个旧时间项目，当前项目为空 | `syncFromProvider(persist:false)` | 各项目 lastUsed 等于持久化旧值 | P0 | ✅ 已覆盖 | `firstSyncPreservesPersistedLastUsed` |
+| 42 | ProjectLastUsed | 选中项目推进其 lastUsed，未选中项目不被刷新 | 隔离 Store + 能力桩，先同步空当前再选中 A | 两次 `syncFromProvider` | A 与当前快照 lastUsed 推进，B 保持旧值 | P0 | ✅ 已覆盖 | `selectionAdvancesLastUsed` |
+| 43 | ProjectLastUsed | 当前项目不变时重复同步不得再次推进 lastUsed | 能力桩当前项目恒为 A | 连续两次 `syncFromProvider` | 两次 lastUsed 相等 | P1 | ✅ 已覆盖 | `resyncWithUnchangedCurrentDoesNotAdvance` |
+| 44 | ConversationProjectSyncObserver | 外部打开的项目不会被随后到达的对话联动覆盖（**回归 #131**） | 绑定 cofficlab 的对话 + 记录用 Provider | 先 `.externalOpen` 打开 gitok，再取消并重新选中绑定对话 | 当前项目仍为 gitok，联动让位不打开 cofficlab | P0 | ✅ 已覆盖 | `externalOpenSurvivesLateConversationSync` |
+| 45 | ConversationProjectSyncObserver | 外部打开后用户主动选择项目会恢复对话联动（**回归 #131**） | 绑定 cofficlab 的对话 + 记录用 Provider | `.externalOpen` 后再 `.userSelected` 打开 manual，再选中绑定对话 | 联动恢复，当前项目切到 cofficlab | P1 | ✅ 已覆盖 | `userSelectedAfterExternalOpenReenablesSync` |
+| 46 | ProjectsAppRestore | 外部打开已设置项目时启动恢复直接让位不覆盖（**回归 #131**） | DefaultProjectProvider 已 `.externalOpen` 打开 gitok | 调用 `restoreCurrentProjectIfNeeded` 恢复 cofficlab | 当前项目仍为 gitok | P0 | ✅ 已覆盖 | `appRestoreYieldsToExternalOpen` |
+| 47 | ProjectsAppRestore | 恢复 Task 排队期间外部打开抢先执行，Task 内部重新校验后让位（**回归 #131**） | 当前项目为空时调度恢复 Task | 恢复 Task 执行前先 `.externalOpen` 打开 gitok，再 await Task | 晚到的恢复 Task 不覆盖 gitok | P0 | ✅ 已覆盖 | `appRestoreTaskRechecksAfterExternalOpen` |
+| 48 | ProjectsAppRestore | 仍无当前项目时启动恢复照常打开持久化项目（**回归 #131**） | DefaultProjectProvider 当前项目为空 | 调用 `restoreCurrentProjectIfNeeded` 恢复 cofficlab | 当前项目变为 cofficlab | P1 | ✅ 已覆盖 | `appRestoreOpensStoredProjectWhenEmpty` |
+| 49 | ProjectsOpenedFilesWriteOrder | 编码与写入不在主线程执行（**回归 #1238**） | 隔离 Store + 记录用 writer | `saveOpenedFiles` 后检查落盘线程 | 写入不在主线程，磁盘内容为该快照 | P1 | ✅ 已覆盖 | `writeRunsOffMainThread` |
+| 50 | ProjectsOpenedFilesWriteOrder | 晚到的旧快照不覆盖新快照（**回归 #1238**） | 门闩卡住第一份写入 | 旧快照写入挂起时提交新快照，再释放门闩 | 最后一次落盘为新快照，磁盘内容为新快照 | P0 | ✅ 已覆盖 | `staleWriteDoesNotOverwriteNewerSnapshot` |
+| 51 | ProjectsOpenedFilesWriteOrder | 连续导航合并成一次写入（**回归 #1238**） | 门闩卡住首份写入 | 连续提交 6 份快照后释放门闩 | 仅 2 次落盘，磁盘内容为最新 step-5 | P1 | ✅ 已覆盖 | `continuousNavigationCoalescesWrites` |
+| 52 | ProjectsOpenedFilesWriteOrder | 真实写入路径下最终磁盘内容是最新快照（**回归 #1238**） | 隔离 Store | 连续 30 次 `saveOpenedFiles` 后 await 最后一个 | 磁盘为 file-29，无 .tmp 残留 | P0 | ✅ 已覆盖 | `rapidSavesLeaveLatestSnapshotOnDisk` |
+| 53 | ProjectsOpenedFilesWriteOrder | 内存缓存立即更新不等磁盘写入（**回归 #1238**） | 门闩卡住写入 | 写入挂起时读取缓存与修订号 | 缓存已为 pending 快照，修订号为 1 | P1 | ✅ 已覆盖 | `cacheUpdatesBeforeWriteCompletes` |
+| 54 | ConversationProjectSyncObserver | 外部打开项目之后，用户切换对话仍应切换到对话绑定项目 | 绑定 cofficlab 的对话，先有外部打开历史 | 用户主动选中该对话 | 联动切换项目到 cofficlab，currentProject 指向 cofficlab | P1 | ✅ 已覆盖 | `conversationSwitchAfterExternalOpenStillSwitches` |
+| 55 | ConversationProjectSyncObserver | 启动恢复的选中对话在没有外部打开时仍会联动打开项目 | 启动恢复流程 + 选中对话绑定 cofficlab，无外部打开 | 执行启动恢复 | 联动打开 cofficlab | P1 | ✅ 已覆盖 | `restoreSelectionOpensProjectWithoutExternalOpen` |
+| 56 | Projects 添加选中保留语言 | select:true 打开新增项目时保留已检测的语言（**回归 #477**） | 隔离 Store + 模拟 Provider 语义的能力桩，目录含 `Package.swift` | `add(select:true)` 新增并打开 | Provider 列表条目与 currentProject 均携带 `swift` | P0 | ✅ 已覆盖 | `addWithSelectKeepsDetectedLanguage` |
+| 57 | Projects 添加选中保留语言 | select:true 对无特征文件的项目仍正常打开（语言为 nil） | 隔离 Store + 能力桩，目录无特征文件 | `add(select:true)` 新增并打开 | 正常打开，语言为 nil | P1 | ✅ 已覆盖 | `addWithSelectStillOpensPlainDirectory` |
+| 58 | ProjectRAGIndexingCapability | 能力把暂停状态转发给 Provider | 桩 Provider | 调用 `setPaused(true)` 后回读 | Provider 变为已暂停且回读为 true | P1 | ✅ 已覆盖 | `capabilityForwardsPauseState` |
+| 59 | ProjectRAGIndexingCapability | Provider 缺失时能力不可用且不报错 | 解析结果为 nil | 调用 `isPaused()` 与 `setPaused(true)` | isAvailable 为 false 且不抛错 | P1 | ✅ 已覆盖 | `capabilityWithoutProvider` |
+| 60 | ProjectRAGIndexingCapability | ViewModel 读取并写回暂停状态 | 桩 Provider | 调用 `load()` 与 `setPaused(true)` | isPaused 与 Provider 状态一致 | P1 | ✅ 已覆盖 | `viewModelReflectsPauseState` |
 
 > 说明：全部 **59 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
@@ -132,9 +133,9 @@ PluginProjects 的实现包，包含 15 个主要类型；当前测试覆盖 55 
 ## 覆盖率统计
 
 - P0: 已覆盖 14 / 14
-- P1: 已覆盖 45 / 45
+- P1: 已覆盖 46 / 46
 - P2: 已覆盖 0 / 0
-- **合计: 59 / 59**（仅表示清单场景，非源码覆盖率）
+- **合计: 60 / 60**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
