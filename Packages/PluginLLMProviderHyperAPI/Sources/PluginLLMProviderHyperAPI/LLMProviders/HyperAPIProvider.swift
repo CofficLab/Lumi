@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// HyperAPI 供应商（迁移自旧 LLMProviderHyperAPIPlugin）。
 @MainActor
-public final class HyperAPIProvider: VendorLLMProvider {
+public final class HyperAPIProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

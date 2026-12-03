@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// LPgpt 供应商（迁移自旧 LLMProviderLPgptPlugin）。
 @MainActor
-public final class LPgptProvider: VendorLLMProvider {
+public final class LPgptProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

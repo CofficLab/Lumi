@@ -37,12 +37,13 @@ public final class AliyunProviderPlugin: SuperPlugin, SuperLog {
         }
         let networkProvider = kernel.resolveProvider((any LLMNetworkProviding).self)
         let apiService = VendorAPIService(networkProvider: networkProvider)
-        let storage = kernel.resolveProvider((any StorageProviding).self)
+        let userModelsDirectory = kernel.resolveProvider((any StorageProviding).self)?
+            .pluginDataDirectory(for: id)
 
         let codingPlan = AliyunProvider(apiService: apiService)
-        codingPlan.configureUserModels(storage: storage)
+        codingPlan.configureUserModels(directory: userModelsDirectory)
         let tokenPlan = AliyunTokenPlanProvider(apiService: apiService)
-        tokenPlan.configureUserModels(storage: storage)
+        tokenPlan.configureUserModels(directory: userModelsDirectory)
         let providers: [any SuperLLMProvider] = [codingPlan, tokenPlan]
         for provider in providers {
             if Self.verbose {

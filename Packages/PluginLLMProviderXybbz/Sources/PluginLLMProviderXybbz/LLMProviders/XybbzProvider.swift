@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// Xybbz 供应商（迁移自旧 LLMProviderXybbzPlugin）。
 @MainActor
-public final class XybbzProvider: VendorLLMProvider {
+public final class XybbzProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

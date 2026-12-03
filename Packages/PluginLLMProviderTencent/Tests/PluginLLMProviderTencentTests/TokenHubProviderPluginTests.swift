@@ -1,6 +1,8 @@
 import Foundation
 import KernelCore
 import ProviderLLMManager
+import KitLLM
+import KitUserModels
 import Testing
 @testable import PluginLLMProviderTencent
 
@@ -105,5 +107,30 @@ struct TokenHubProviderPluginTests {
         try plugin.onBoot(kernel: kernel)
 
         #expect(throws: Never.self) { try plugin.onShutdown(kernel: kernel) }
+    }
+
+    @Test("支持用户自定义模型：同 id 覆盖内置且跨实例持久化")
+    func userModelsOverrideAndPersist() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("TencentUserModels-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let provider = TokenHubProvider()
+        provider.configureUserModels(directory: directory)
+        try provider.addUserModel(LLMModelInfo(id: "hy4-preview", contextWindowSize: 2_000_000))
+        try provider.addUserModel(LLMModelInfo(id: "tencent-custom", contextWindowSize: 64_000))
+
+        let models = provider.availableModels
+        #expect(models.filter { $0.id == "hy4-preview" }.count == 1)
+        #expect(models.first { $0.id == "hy4-preview" }?.contextWindowSize == 2_000_000)
+        #expect(models.last?.id == "tencent-custom")
+        #expect(Set(models.map(\.id)).count == models.count)
+        // 内置清单本身不被用户模型污染
+        #expect(provider.providerInfo.models.first { $0.id == "hy4-preview" }?.contextWindowSize == 1_000_000)
+
+        let reloaded = TokenHubProvider()
+        reloaded.configureUserModels(directory: directory)
+        #expect(reloaded.userDefinedModelIDs == ["hy4-preview", "tencent-custom"])
+        #expect(reloaded.availableModels.first { $0.id == "hy4-preview" }?.contextWindowSize == 2_000_000)
     }
 }

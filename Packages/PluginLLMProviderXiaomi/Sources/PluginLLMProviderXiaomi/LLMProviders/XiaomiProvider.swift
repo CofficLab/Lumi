@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// Xiaomi TokenPlan 供应商（迁移自旧 LLMProviderXiaomiPlugin）。
 @MainActor
-public final class XiaomiProvider: VendorLLMProvider {
+public final class XiaomiProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

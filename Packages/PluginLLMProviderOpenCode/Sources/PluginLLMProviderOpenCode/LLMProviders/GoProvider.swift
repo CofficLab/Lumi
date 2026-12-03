@@ -1,5 +1,6 @@
 import Foundation
 import KitLLM
+import KitUserModels
 import os
 import ProviderLLMManager
 import LumiLoggingKit
@@ -9,7 +10,7 @@ import LumiLoggingKit
 /// 端点路径不同（`/responses`、`/chat/completions`、`/messages`），因此
 /// 覆盖 `complete(_:)` 和 `streamComplete` 按模型路由，不复用基类的单一协议路径。
 @MainActor
-public final class GoProvider: VendorLLMProvider, SuperLog {
+public final class GoProvider: UserModelEditableProvider, SuperLog {
     public nonisolated static let emoji = "🚀"
     nonisolated static let verbose = false
 

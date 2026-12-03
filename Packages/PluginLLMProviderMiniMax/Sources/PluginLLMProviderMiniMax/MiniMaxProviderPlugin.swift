@@ -57,9 +57,11 @@ public final class MiniMaxProviderPlugin: SuperPlugin, SuperLog {
         let networkProvider = kernel.resolveProvider((any LLMNetworkProviding).self)
         let apiService = VendorAPIService(networkProvider: networkProvider)
 
-        // 绑定插件自有数据目录，供远程模型列表缓存落盘。
+        // 绑定插件自有数据目录，供远程模型列表缓存与用户自定义模型落盘。
+        let storage = kernel.resolveProvider((any StorageProviding).self)
         let localStore = MiniMaxLocalStore()
-        localStore.configure(storage: kernel.resolveProvider((any StorageProviding).self))
+        localStore.configure(storage: storage)
+        let userModelsDirectory = storage?.pluginDataDirectory(for: id)
 
         // UI 测试模式（--lumi-ui-testing）：用桩网络与固定假 Key 装配，
         // 刷新返回固定 9 模型，不访问真实网络、不读用户 Keychain。
@@ -73,7 +75,9 @@ public final class MiniMaxProviderPlugin: SuperPlugin, SuperLog {
 
         // 三个协议变体共享同一批模型与 API Key，仅保留功能最完整的 OpenAI 协议变体。
         // Anthropic / Responses 变体现注释停用（如需切换协议，取消注释即可）。
-        let providers: [any SuperLLMProvider] = [MiniMaxOpenAIProvider(apiService: apiService, modelListCache: localStore)]
+        let openAIProvider = MiniMaxOpenAIProvider(apiService: apiService, modelListCache: localStore)
+        openAIProvider.configureUserModels(directory: userModelsDirectory)
+        let providers: [any SuperLLMProvider] = [openAIProvider]
         // let providers: [any SuperLLMProvider] = [MiniMaxAnthropicProvider(apiService: apiService)]
         // let providers: [any SuperLLMProvider] = [MiniMaxResponsesProvider(apiService: apiService)]
         for provider in providers {

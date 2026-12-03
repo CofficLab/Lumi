@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// HappyCode 供应商（迁移自旧 LLMProviderHappyCodePlugin）。
 @MainActor
-public final class HappyCodeProvider: VendorLLMProvider {
+public final class HappyCodeProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

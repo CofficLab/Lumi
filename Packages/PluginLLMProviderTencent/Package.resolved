@@ -1,5 +1,5 @@
 {
-  "originHash" : "2d06cdd3f5c335f7d5bb58ba5a92fb1e4375123664c846ffeeef687301f90895",
+  "originHash" : "c8b1c43941744de5d81c598964acd32f962c56c5f31ccb8825ac1f932f8e9b89",
   "pins" : [
     {
       "identity" : "lumikernel",
@@ -38,6 +38,24 @@
       }
     },
     {
+      "identity" : "lumikittestsupport",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitTestSupport.git",
+      "state" : {
+        "revision" : "16c05ee1f21c50814abc14922963394accd39648",
+        "version" : "1.0.2"
+      }
+    },
+    {
+      "identity" : "lumikitusermodels",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiKitUserModels.git",
+      "state" : {
+        "revision" : "e307e9fd2b2071ce7b71f3f7504c62ae1a397c95",
+        "version" : "1.1.0"
+      }
+    },
+    {
       "identity" : "lumilocalization",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiLocalization.git",
@@ -62,6 +80,24 @@
       "state" : {
         "revision" : "0ee6924f1b4cc0ceb746772790f70f1d30a5c19a",
         "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "lumiproviders",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProviders.git",
+      "state" : {
+        "revision" : "6f925154206ac54eeb2960e78ab5ff560458855a",
+        "version" : "1.28.4"
+      }
+    },
+    {
+      "identity" : "lumiui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiUI.git",
+      "state" : {
+        "revision" : "f06ae8927628b2887109a92be7159fe7c7e78b1d",
+        "version" : "1.22.0"
       }
     }
   ],

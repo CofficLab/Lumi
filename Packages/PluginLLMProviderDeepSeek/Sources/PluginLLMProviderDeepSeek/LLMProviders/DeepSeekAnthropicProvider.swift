@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// DeepSeek Anthropic 协议变体（迁移自旧 `DeepSeekAnthropicProvider`）。
 @MainActor
-public final class DeepSeekAnthropicProvider: VendorLLMProvider {
+public final class DeepSeekAnthropicProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

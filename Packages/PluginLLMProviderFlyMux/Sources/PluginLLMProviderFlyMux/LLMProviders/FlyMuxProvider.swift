@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// FlyMux 供应商（迁移自旧 LLMProviderFlyMuxPlugin）。
 @MainActor
-public final class FlyMuxProvider: VendorLLMProvider {
+public final class FlyMuxProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

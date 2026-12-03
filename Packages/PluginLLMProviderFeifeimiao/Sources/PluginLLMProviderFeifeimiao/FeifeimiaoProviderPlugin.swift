@@ -2,7 +2,9 @@ import Foundation
 import os
 import KernelCore
 import ProviderLLMManager
+import ProviderStorage
 import KitLLM
+import KitUserModels
 import LumiLoggingKit
 /// Feifeimiao 供应商装配插件（KernelCore 生态）。
 ///
@@ -34,8 +36,11 @@ public final class FeifeimiaoProviderPlugin: SuperPlugin, SuperLog {
         }
         let networkProvider = kernel.resolveProvider((any LLMNetworkProviding).self)
         let apiService = VendorAPIService(networkProvider: networkProvider)
-        let providers: [any SuperLLMProvider] = [FeifeimiaoProvider(apiService: apiService)]
+        let userModelsDirectory = kernel.resolveProvider((any StorageProviding).self)?
+            .pluginDataDirectory(for: id)
+        let providers: [UserModelEditableProvider] = [FeifeimiaoProvider(apiService: apiService)]
         for provider in providers {
+            provider.configureUserModels(directory: userModelsDirectory)
             if Self.verbose {
                 let typeName = String(describing: type(of: provider))
                 Self.logger.debug("\(Self.t)Registering provider: \(typeName, privacy: .public)")

@@ -98,7 +98,7 @@ struct SettingsLayoutConformanceTests {
             viewTypeNames: ["SettingsView"],
             path: "Packages/PluginProjects/Sources/PluginProjects/Views/SettingsView.swift",
             relatedPaths: [
-                "Packages/PluginProjects/Sources/PluginProjects/Views/ProjectRAGStatusSection.swift",
+                "Packages/PluginProjects/Sources/PluginProjects/Views/ProjectRAGIndexingSection.swift",
             ],
             kind: .masterDetail,
             detailPadding: 22,
@@ -197,13 +197,6 @@ struct SettingsLayoutConformanceTests {
         AuditedPage(
             viewTypeNames: ["QuickFileSearchSettingsView"],
             path: "Packages/PluginQuickFileSearch/Sources/PluginQuickFileSearch/Views/QuickFileSearchSettingsView.swift",
-            relatedPaths: [],
-            kind: .singleColumn,
-            detailPadding: nil
-        ),
-        AuditedPage(
-            viewTypeNames: ["ProjectRAGSettingsView"],
-            path: "Packages/PluginProjectRAG/Sources/PluginProjectRAG/Views/ProjectRAGSettingsView.swift",
             relatedPaths: [],
             kind: .singleColumn,
             detailPadding: nil
