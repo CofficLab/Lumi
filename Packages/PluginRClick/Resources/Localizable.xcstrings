@@ -2,8 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "" : {
-
-    },
+  },
     ".%@" : {
       "localizations" : {
         "en" : {
@@ -1012,74 +1011,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Finder 延伸功能"
-          }
-        }
-      }
-    },
-    "Finder Extension Settings Path" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "System Settings → General → Login Items & Extensions → Finder Extensions"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系统设置 → 通用 → 登录项与扩展 → Finder 扩展"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → Finder 擴充功能"
-          }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → Finder 擴充功能"
-          }
-        },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → Finder 擴充功能"
-          }
-        }
-      }
-    },
-    "Finder Extension Settings Path (macOS 15+)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "System Settings → General → Login Items & Extensions → Extensions → File Provider"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系统设置 → 通用 → 登录项与扩展 → 扩展 → 文件提供程序"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → 擴充功能 → 檔案提供者"
-          }
-        },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → 擴充功能 → 檔案提供者"
-          }
-        },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → 擴充功能 → 檔案提供者"
           }
         }
       }
@@ -2490,6 +2421,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用入口"
+          }
+        }
+      }
+    },
+    "System Settings → General → Login Items & Extensions → Finder Extensions" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Settings → General → Login Items & Extensions → Finder Extensions"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系统设置 → 通用 → 登录项与扩展 → Finder 扩展"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → Finder 擴充功能"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → Finder 擴充功能"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → Finder 擴充功能"
+          }
+        }
+      }
+    },
+    "System Settings → General → Login Items & Extensions → Extensions → File Provider" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System Settings → General → Login Items & Extensions → Extensions → File Provider"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系统设置 → 通用 → 登录项与扩展 → 扩展 → 文件提供程序"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → 擴充功能 → 檔案提供者"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → 擴充功能 → 檔案提供者"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "系統設定 → 一般 → 登入項目與擴充功能 → 擴充功能 → 檔案提供者"
           }
         }
       }

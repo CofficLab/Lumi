@@ -93,6 +93,9 @@ struct GoalToolbarButton: View {
         guard progress.total > 0 else {
             return pluginLocalization.string("Goals")
         }
-        return pluginLocalization.string("Goals: \(progress.completed)/\(progress.total) tasks completed")
+        return String(
+            format: pluginLocalization.string("Goals: %lld/%lld tasks completed"),
+            Int64(progress.completed), Int64(progress.total)
+        )
     }
 }
