@@ -155,4 +155,28 @@ struct CommandCodeProviderPluginTests {
 
         #expect(throws: Never.self) { try plugin.onShutdown(kernel: kernel) }
     }
+
+    @Test("用户模型覆盖远程/内置模型并跨实例持久化")
+    func userModelsOverrideAndPersist() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("CommandCodeUserModels-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let store = CommandCodeLocalStore(directory: directory)
+        store.store(models: [LLMModelInfo(id: "gpt-6-preview")])
+
+        let provider = GoatPlanProvider(apiService: VendorAPIService(), modelListCache: store)
+        provider.configureUserModels(directory: directory)
+        try provider.addUserModel(LLMModelInfo(id: "gpt-6-preview", displayName: "Overridden", contextWindowSize: 2_000_000))
+        try provider.addUserModel(LLMModelInfo(id: "my-private-model"))
+
+        let models = provider.availableModels
+        #expect(models.filter { $0.id == "gpt-6-preview" }.count == 1)
+        #expect(models.first { $0.id == "gpt-6-preview" }?.displayName == "Overridden")
+        #expect(models.last?.id == "my-private-model")
+
+        let reloaded = GoatPlanProvider(apiService: VendorAPIService(), modelListCache: CommandCodeLocalStore(directory: directory))
+        reloaded.configureUserModels(directory: directory)
+        #expect(reloaded.userDefinedModelIDs == ["gpt-6-preview", "my-private-model"])
+    }
 }

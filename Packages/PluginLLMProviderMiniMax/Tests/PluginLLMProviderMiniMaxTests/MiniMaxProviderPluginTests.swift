@@ -207,4 +207,31 @@ struct MiniMaxProviderPluginTests {
 
         #expect(throws: Never.self) { try plugin.onShutdown(kernel: kernel) }
     }
+
+    @Test("用户模型覆盖内置模型并跨实例持久化")
+    func userModelsOverrideAndPersist() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("MiniMaxUserModels-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let provider = MiniMaxOpenAIProvider(
+            apiService: VendorAPIService(),
+            modelListCache: MiniMaxLocalStore(directory: directory)
+        )
+        provider.configureUserModels(directory: directory)
+        try provider.addUserModel(LLMModelInfo(id: "MiniMax-M3", displayName: "Overridden M3"))
+        try provider.addUserModel(LLMModelInfo(id: "my-private-model"))
+
+        let models = provider.availableModels
+        #expect(models.filter { $0.id == "MiniMax-M3" }.count == 1)
+        #expect(models.first { $0.id == "MiniMax-M3" }?.displayName == "Overridden M3")
+        #expect(models.last?.id == "my-private-model")
+
+        let reloaded = MiniMaxOpenAIProvider(
+            apiService: VendorAPIService(),
+            modelListCache: MiniMaxLocalStore(directory: directory)
+        )
+        reloaded.configureUserModels(directory: directory)
+        #expect(reloaded.userDefinedModelIDs == ["MiniMax-M3", "my-private-model"])
+    }
 }

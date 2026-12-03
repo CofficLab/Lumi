@@ -1,4 +1,5 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
@@ -6,11 +7,14 @@ import ProviderLLMManager
 ///
 /// 骨架实现，待补充具体模型列表与协议路由。
 @MainActor
-public final class ZenProvider: VendorLLMProvider {
+public final class ZenProvider: UserModelEditableProvider {
 
     private static let base = "https://opencode.ai/zen/v1"
 
-    public init(apiService: VendorAPIService = VendorAPIService()) {
+    public init(
+        apiService: VendorAPIService = VendorAPIService(),
+        userModelsFileName: String = UserModelStore.defaultFileName
+    ) {
         super.init(
             info: LLMProviderInfo(
                 id: "opencode-zen",
@@ -23,7 +27,8 @@ public final class ZenProvider: VendorLLMProvider {
                 apiFormat: .openAI,
                 apiKeyStorageKey: "DevAssistant_ApiKey_OpenCodeZen"
             ),
-            apiService: apiService
+            apiService: apiService,
+            userModelsFileName: userModelsFileName
         )
     }
 }

@@ -37,6 +37,46 @@ struct OpenCodeProviderPluginTests {
         #expect(manager.provider(id: "opencode-go")?.providerInfo.id == "opencode-go")
     }
 
+    @Test("支持用户自定义模型：同 id 覆盖且跨实例持久化")
+    func userModelsOverrideAndPersist() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("OpenCodeUserModels-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let provider = GoProvider()
+        provider.configureUserModels(directory: directory)
+        try provider.addUserModel(LLMModelInfo(id: "deepseek-v4-flash", contextWindowSize: 2_000_000))
+        try provider.addUserModel(LLMModelInfo(id: "go-custom-model", contextWindowSize: 64_000))
+
+        let models = provider.availableModels
+        #expect(models.last?.id == "go-custom-model")
+        #expect(models.first { $0.id == "deepseek-v4-flash" }?.contextWindowSize == 2_000_000)
+        #expect(models.filter { $0.id == "deepseek-v4-flash" }.count == 1)
+        #expect(Set(models.map(\.id)).count == models.count)
+
+        let reloaded = GoProvider()
+        reloaded.configureUserModels(directory: directory)
+        #expect(reloaded.userDefinedModelIDs == ["deepseek-v4-flash", "go-custom-model"])
+    }
+
+    @Test("Go 与 Zen 的用户模型落盘文件彼此隔离")
+    func userModelsOfGoAndZenDoNotCollide() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("OpenCodeUserModels-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let go = GoProvider()
+        go.configureUserModels(directory: directory)
+        let zen = ZenProvider(userModelsFileName: "custom-models-zen.json")
+        zen.configureUserModels(directory: directory)
+
+        try go.addUserModel(LLMModelInfo(id: "go-custom"))
+        try zen.addUserModel(LLMModelInfo(id: "zen-custom"))
+
+        #expect(go.userDefinedModelIDs == ["go-custom"])
+        #expect(zen.userDefinedModelIDs == ["zen-custom"])
+    }
+
     @Test("Go 流式工具调用必须收到终止信号，否则返回不完整流错误")
     func goProviderRejectsIncompleteToolCallStream() async throws {
         let network = StreamingNetworkStub(events: [toolCallEvent(arguments: #"{"path":"/tmp/a","#)])

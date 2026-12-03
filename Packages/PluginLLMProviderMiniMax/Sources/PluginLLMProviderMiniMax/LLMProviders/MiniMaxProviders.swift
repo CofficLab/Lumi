@@ -1,4 +1,5 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
@@ -43,7 +44,7 @@ enum MiniMaxVendorModels {
 /// ``MiniMaxModelFamily`` 按家族补全上下文窗口与视觉能力（上游接口不返回
 /// 这两项），因此新模型不会退化成 32K 兜底预算。
 @MainActor
-public final class MiniMaxOpenAIProvider: VendorLLMProvider {
+public final class MiniMaxOpenAIProvider: UserModelEditableProvider {
 
     // MARK: - 远程模型状态
 
@@ -131,7 +132,7 @@ public final class MiniMaxOpenAIProvider: VendorLLMProvider {
             remote = []
         }
 
-        return MiniMaxRemoteModelListLoader.merge(base: base, remote: remote)
+        return mergingUserModels(into: MiniMaxRemoteModelListLoader.merge(base: base, remote: remote))
     }
 
     /// 拉取国内站模型列表并更新内部快照与磁盘缓存。
@@ -162,7 +163,7 @@ public final class MiniMaxOpenAIProvider: VendorLLMProvider {
 /// 已停用：与 OpenAI 变体共享同一批模型与 API Key，当前仅保留 OpenAI 变体。
 /// 如需恢复，取消注释并在 MiniMaxProviderPlugin 中重新注册。
 // @MainActor
-// public final class MiniMaxAnthropicProvider: VendorLLMProvider {
+// public final class MiniMaxAnthropicProvider: UserModelEditableProvider {
 //
 //     public init(apiService: VendorAPIService = VendorAPIService()) {
 //         super.init(
@@ -193,7 +194,7 @@ public final class MiniMaxOpenAIProvider: VendorLLMProvider {
 /// 已停用：与 OpenAI 变体共享同一批模型与 API Key，当前仅保留 OpenAI 变体。
 /// 如需恢复，取消注释并在 MiniMaxProviderPlugin 中重新注册。
 // @MainActor
-// public final class MiniMaxResponsesProvider: VendorLLMProvider {
+// public final class MiniMaxResponsesProvider: UserModelEditableProvider {
 //
 //     public init(apiService: VendorAPIService = VendorAPIService()) {
 //         super.init(

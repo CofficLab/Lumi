@@ -59,9 +59,6 @@
       "kind": "local",
       "path": "Packages/PluginAppUpdate",
     }, {
-      "kind": "local",
-      "path": "Packages/FactoryDatabaseManager",
-    }, {
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiFactory.git",
       "version": {

@@ -1,6 +1,7 @@
 import Foundation
 import KernelCore
 import ProviderLLMManager
+import KitLLM
 import Testing
 @testable import PluginLLMProviderAnthropic
 
@@ -36,7 +37,7 @@ struct AnthropicProviderPluginTests {
         #expect(info.id == "anthropic")
         #expect(info.displayName == "Anthropic")
         #expect(info.description == "Claude AI by Anthropic")
-        #expect(info.defaultModel == "claude-sonnet-4-20250514")
+        #expect(info.defaultModel == "claude-sonnet-4-6")
         #expect(info.apiFormat.rawValue == "anthropic")
         #expect(info.apiKeyStorageKey == "DevAssistant_ApiKey_Anthropic")
         #expect(info.providerType.rawValue == "cloudService")
@@ -49,20 +50,19 @@ struct AnthropicProviderPluginTests {
         let info = provider.providerInfo
 
         #expect(info.modelIDs == [
-            "claude-sonnet-4-20250514",
-            "claude-opus-4-20250514",
-            "claude-3-5-sonnet-20241022",
-            "claude-3-5-sonnet-20240620",
-            "claude-3-opus-20240229",
-            "claude-3-sonnet-20240229",
-            "claude-3-haiku-20240307",
+            "claude-opus-4-6",
+            "claude-sonnet-4-6",
+            "claude-opus-4-5-20251101",
+            "claude-sonnet-4-5-20250929",
+            "claude-haiku-4-5-20251001",
         ])
-        #expect(info.models.count == 7)
+        #expect(info.models.count == 5)
         #expect(info.contains(model: info.defaultModel))
 
-        // Claude 全系均为 200k 上下文且支持视觉
+        // 4.6 系列为 1M 上下文，4.5 系列为 200k；全系支持视觉
         for model in info.models {
-            #expect(model.contextWindowSize == 200_000)
+            let expected = model.id.hasSuffix("-4-6") ? 1_000_000 : 200_000
+            #expect(model.contextWindowSize == expected)
             #expect(model.supportsVision == true)
         }
     }
@@ -100,5 +100,26 @@ struct AnthropicProviderPluginTests {
         try plugin.onBoot(kernel: kernel)
 
         #expect(throws: Never.self) { try plugin.onShutdown(kernel: kernel) }
+    }
+
+    @Test("支持用户自定义模型：同 id 覆盖且跨实例持久化")
+    func userModelsOverrideAndPersist() throws {
+        let directory = FileManager.default.temporaryDirectory
+            .appendingPathComponent("AnthropicUserModels-\(UUID().uuidString)", isDirectory: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let provider = AnthropicProvider()
+        provider.configureUserModels(directory: directory)
+        try provider.addUserModel(LLMModelInfo(id: "claude-sonnet-4-6", contextWindowSize: 2_000_000))
+        try provider.addUserModel(LLMModelInfo(id: "claude-custom", contextWindowSize: 64_000))
+
+        let models = provider.availableModels
+        #expect(models.last?.id == "claude-custom")
+        #expect(models.first { $0.id == "claude-sonnet-4-6" }?.contextWindowSize == 2_000_000)
+        #expect(models.filter { $0.id == "claude-sonnet-4-6" }.count == 1)
+
+        let reloaded = AnthropicProvider()
+        reloaded.configureUserModels(directory: directory)
+        #expect(reloaded.userDefinedModelIDs == ["claude-custom", "claude-sonnet-4-6"])
     }
 }

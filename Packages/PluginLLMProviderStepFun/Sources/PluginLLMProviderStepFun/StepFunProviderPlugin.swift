@@ -2,7 +2,9 @@ import Foundation
 import os
 import KernelCore
 import ProviderLLMManager
+import ProviderStorage
 import KitLLM
+import KitUserModels
 import LumiLoggingKit
 /// StepFun 供应商装配插件（KernelCore 生态）。
 ///
@@ -34,10 +36,17 @@ public final class StepFunProviderPlugin: SuperPlugin, SuperLog {
         }
         let networkProvider = kernel.resolveProvider((any LLMNetworkProviding).self)
         let apiService = VendorAPIService(networkProvider: networkProvider)
-        let providers: [any SuperLLMProvider] = [
-            StepFunProvider(apiService: apiService),
-            StepFunPlatformProvider(apiService: apiService),
-        ]
+        let userModelsDirectory = kernel.resolveProvider((any StorageProviding).self)?
+            .pluginDataDirectory(for: id)
+        // 两个 provider 共用同一插件数据目录，必须用不同文件名隔离用户模型清单。
+        let stepPlan = StepFunProvider(apiService: apiService)
+        stepPlan.configureUserModels(directory: userModelsDirectory)
+        let platform = StepFunPlatformProvider(
+            apiService: apiService,
+            userModelsFileName: "custom-models-platform.json"
+        )
+        platform.configureUserModels(directory: userModelsDirectory)
+        let providers: [UserModelEditableProvider] = [stepPlan, platform]
         for provider in providers {
             if Self.verbose {
                 let typeName = String(describing: type(of: provider))

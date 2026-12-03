@@ -1,10 +1,11 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
 /// AiRouter 供应商（迁移自旧 LLMProviderAiRouterPlugin）。
 @MainActor
-public final class AiRouterProvider: VendorLLMProvider {
+public final class AiRouterProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

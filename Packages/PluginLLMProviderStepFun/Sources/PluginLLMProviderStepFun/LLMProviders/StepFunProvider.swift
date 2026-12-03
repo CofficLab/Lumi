@@ -1,4 +1,5 @@
 import KitLLM
+import KitUserModels
 import Foundation
 import ProviderLLMManager
 
@@ -7,7 +8,7 @@ import ProviderLLMManager
 /// `step-router-v1` 只能通过 Step Plan 端点调用。开放平台模型由
 /// `StepFunPlatformProvider` 独立承载，避免把模型发送到错误的通道。
 @MainActor
-public final class StepFunProvider: VendorLLMProvider {
+public final class StepFunProvider: UserModelEditableProvider {
 
     public init(apiService: VendorAPIService = VendorAPIService()) {
         super.init(

@@ -2,7 +2,9 @@ import Foundation
 import os
 import KernelCore
 import ProviderLLMManager
+import ProviderStorage
 import KitLLM
+import KitUserModels
 import LumiLoggingKit
 /// Xiaomi 供应商装配插件（KernelCore 生态）。
 ///
@@ -34,8 +36,15 @@ public final class XiaomiProviderPlugin: SuperPlugin, SuperLog {
         }
         let networkProvider = kernel.resolveProvider((any LLMNetworkProviding).self)
         let apiService = VendorAPIService(networkProvider: networkProvider)
-        let providers: [any SuperLLMProvider] = [XiaomiProvider(apiService: apiService), XiaomiAPIProvider(apiService: apiService)]
+        let userModelsDirectory = kernel.resolveProvider((any StorageProviding).self)?
+            .pluginDataDirectory(for: id)
+        // 两个供应商共用一个插件数据目录，各自默认文件名不同，用户模型互不覆盖。
+        let providers: [UserModelEditableProvider] = [
+            XiaomiProvider(apiService: apiService),
+            XiaomiAPIProvider(apiService: apiService),
+        ]
         for provider in providers {
+            provider.configureUserModels(directory: userModelsDirectory)
             if Self.verbose {
                 let typeName = String(describing: type(of: provider))
                 Self.logger.debug("\(Self.t)Registering provider: \(typeName, privacy: .public)")
