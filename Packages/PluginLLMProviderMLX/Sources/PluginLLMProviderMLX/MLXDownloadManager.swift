@@ -23,13 +23,27 @@ public final class MLXDownloadManager: ObservableObject {
     /// 进度事件（底层每 64KB 一次）只读缓存，扫描本身只在结构性变化时
     /// 重算，避免把进度回调放大成持续的全目录扫描。
     private let cacheIndex = MLXDownloadCacheIndex()
+    /// 排队等待下载的模型；按入队顺序串行执行。
+    ///
+    /// 过去开始新下载会直接取消进行中的下载，用户在界面上点了第二个模型
+    /// 就会静默丢掉第一个的进度。改为排队后已下载的分片与进行中的任务都
+    /// 不再被隐式破坏。
+    private var queue = MLXDownloadQueue()
+    private var drainTask: Task<Void, Never>?
     private var downloadTask: Task<Void, Never>?
     private var downloadKitCancellation: Task<Void, Never>?
     var activeOperationID: UUID?
     private var pausedModelID: String?
+    /// 最近一次失败的模型 id。
+    ///
+    /// 失败时 `downloadingModelID` 已清空，若不另外记住出错的模型，发布出去的
+    /// 状态就不知道该把失败原因显示在哪一行（#411 同类问题）。
+    private var failedModelID: String?
     private var isPauseRequested = false
     private var isShutdown = false
     private var resumeFloorFraction: Double?
+    /// 当前可用的 Hugging Face 端点；失败后切到镜像并记住。
+    private var preferredEndpoint: MLXEndpoint = .official
 
     private init() {
         let initialLimit = Self.readSpeedLimit()
@@ -72,6 +86,9 @@ public final class MLXDownloadManager: ObservableObject {
     }
 
     public func deleteDownloadedModel(modelID: String) throws {
+        if MLXRuntime.shared.isModelResident(modelID: modelID) {
+            throw MLXProviderError.modelInUse(modelID)
+        }
         let directory = MLXModelPaths.modelDirectory(for: modelID)
         guard FileManager.default.fileExists(atPath: directory.path) else { return }
         try FileManager.default.removeItem(at: directory)
@@ -95,35 +112,26 @@ public final class MLXDownloadManager: ObservableObject {
     public func download(modelID: String) async {
         guard !isShutdown else { return }
         guard MLXProviderCatalog.registrations.contains(where: { $0.id == modelID }) else {
-            status = .failed(MLXDownloadError.invalidModelID(modelID).localizedDescription)
-            refreshDownloadState()
+            fail(MLXDownloadError.invalidModelID(modelID), modelID: modelID)
             return
         }
-        if downloadingModelID == modelID, status == .downloading {
-            if let task = downloadTask {
-                await task.value
-            }
+        // 同一模型已在下载：等它结束，不重复入队。
+        if downloadingModelID == modelID, status == .downloading, let task = downloadTask {
+            await task.value
             return
         }
-
-        cancel(resetPublishedState: false)
-        await awaitDownloadKitCancellation()
-
-        let operationID = UUID()
-        activeOperationID = operationID
-        isPauseRequested = false
-        pausedModelID = nil
-        resumeFloorFraction = nil
-        downloadingModelID = modelID
-        status = .downloading
-        progress = MLXDownloadProgress()
-        refreshDownloadState()
-
+        if !queue.contains(modelID) {
+            queue.enqueue(modelID)
+        }
+        if let drain = drainTask {
+            await drain.value
+            return
+        }
         let task = Task { @MainActor [weak self] in
             guard let self else { return }
-            await self.runDownload(modelID: modelID, operationID: operationID)
+            await self.drainQueue()
         }
-        downloadTask = task
+        drainTask = task
         await task.value
     }
 
@@ -141,14 +149,77 @@ public final class MLXDownloadManager: ObservableObject {
     }
 
     public func resume() async {
-        guard status == .paused, let modelID = pausedModelID else { return }
+        // 不要求当前状态仍是 `.paused`：暂停期间用户可能已开始另一个模型的
+        // 下载，此时暂停的模型仍要能插回队首，否则它再也点不了「继续」。
+        guard let modelID = pausedModelID else { return }
+        isPauseRequested = false
+        // 暂停的模型插回队首，剩余队列保持原有顺序排在它之后。
+        queue.requeueFirst(modelID)
+        if let drain = drainTask {
+            await drain.value
+            return
+        }
+        let task = Task { @MainActor [weak self] in
+            guard let self else { return }
+            await self.drainQueue()
+        }
+        drainTask = task
+        await task.value
+    }
+
+    public func cancel() {
+        queue.removeAll()
+        cancel(resetPublishedState: true)
+    }
+
+    public func shutdown() {
+        guard !isShutdown else { return }
+        isShutdown = true
+        queue.removeAll()
+        cancel(resetPublishedState: true)
+    }
+
+    public func updateDownloadSpeed(bytesPerSecond: Int?) {
+        // 0 与负值统一按「不限速」处理：限速器把非正速率视为死等，
+        // 直接透传会让下载静默停住。
+        let normalized: Int? = (bytesPerSecond ?? 0) > 0 ? bytesPerSecond : nil
+        downloadSpeedLimit = normalized
+        MLXProviderPluginLocalStore.shared.setDownloadSpeedLimit(normalized)
+        let manager = downloadManager
+        Task { await manager.setMaxBytesPerSecond(normalized) }
+        refreshDownloadState()
+    }
+
+    nonisolated public func currentSpeedLimitBytes() -> Int {
+        return max(0, MLXProviderPluginLocalStore.shared.downloadSpeedLimit ?? 0)
+    }
+
+    /// 串行消费下载队列。
+    ///
+    /// 暂停时保留剩余队列，由 ``resume()`` 继续；取消与关闭则清空队列。
+    private func drainQueue() async {
+        while !isShutdown, !Task.isCancelled, let modelID = queue.dequeue() {
+            await runQueuedDownload(modelID: modelID)
+            if status == .paused { break }
+        }
+        drainTask = nil
+    }
+
+    private func runQueuedDownload(modelID: String) async {
+        // 上一次 pause / cancel 触发的底层取消可能还没落地，先等它收尾，
+        // 否则新任务会和残留的写入并发。
+        await awaitDownloadKitCancellation()
         let operationID = UUID()
         activeOperationID = operationID
         isPauseRequested = false
+        failedModelID = nil
+        let resumeFloor = pausedModelID == modelID ? resumeFloorFraction : nil
+        if pausedModelID == modelID { pausedModelID = nil }
+        resumeFloorFraction = resumeFloor
         downloadingModelID = modelID
         status = .downloading
+        progress = MLXDownloadProgress()
         refreshDownloadState()
-        await awaitDownloadKitCancellation()
 
         let task = Task { @MainActor [weak self] in
             guard let self else { return }
@@ -156,28 +227,7 @@ public final class MLXDownloadManager: ObservableObject {
         }
         downloadTask = task
         await task.value
-    }
-
-    public func cancel() {
-        cancel(resetPublishedState: true)
-    }
-
-    public func shutdown() {
-        guard !isShutdown else { return }
-        isShutdown = true
-        cancel(resetPublishedState: true)
-    }
-
-    public func updateDownloadSpeed(bytesPerSecond: Int?) {
-        downloadSpeedLimit = bytesPerSecond
-        MLXProviderPluginLocalStore.shared.setDownloadSpeedLimit(bytesPerSecond)
-        let manager = downloadManager
-        Task { await manager.setMaxBytesPerSecond(bytesPerSecond) }
-        refreshDownloadState()
-    }
-
-    nonisolated public func currentSpeedLimitBytes() -> Int {
-        return max(0, MLXProviderPluginLocalStore.shared.downloadSpeedLimit ?? 0)
+        downloadTask = nil
     }
 
     private func runDownload(modelID: String, operationID: UUID) async {
@@ -192,6 +242,7 @@ public final class MLXDownloadManager: ObservableObject {
             let modelDirectory = MLXModelPaths.modelDirectory(for: modelID)
             try FileManager.default.createDirectory(at: modelDirectory, withIntermediateDirectories: true)
             let totalBytes = files.reduce(Int64(0)) { $0 + ($1.size ?? 0) }
+            try verifyDiskSpace(totalBytes: totalBytes, modelDirectory: modelDirectory)
             progress.totalFiles = files.count
             progress.totalBytes = totalBytes
             progress.completedFiles = 0
@@ -225,31 +276,27 @@ public final class MLXDownloadManager: ObservableObject {
                 currentFileDownloadedBytes = max(0, localSize)
                 let task = KitDownload.DownloadTask(
                     id: "mlx-\(modelID)-\(file.path)",
-                    url: fileURL(modelID: modelID, path: file.path),
+                    url: try preferredEndpoint.fileURL(modelID: modelID, path: file.path),
                     destination: destination,
                     expectedSize: file.size
                 )
                 let completedBytesBeforeCurrentFile = completedBytes
                 let completedFilesBeforeCurrentFile = completedFiles
 
-                do {
-                    _ = try await downloadManager.download(task) { [weak self] fileProgress in
-                        Task { @MainActor [weak self] in
-                            guard let self else { return }
-                            self.currentFileDownloadedBytes = fileProgress.downloadedBytes
-                            self.publishProgress(
-                                operationID: operationID,
-                                completedBytes: completedBytesBeforeCurrentFile,
-                                currentBytes: fileProgress.downloadedBytes,
-                                completedFiles: completedFilesBeforeCurrentFile,
-                                totalFiles: files.count,
-                                totalBytes: totalBytes,
-                                speed: fileProgress.bytesPerSecond
-                            )
-                        }
+                _ = try await downloadManager.download(task) { [weak self] fileProgress in
+                    Task { @MainActor [weak self] in
+                        guard let self else { return }
+                        self.currentFileDownloadedBytes = fileProgress.downloadedBytes
+                        self.publishProgress(
+                            operationID: operationID,
+                            completedBytes: completedBytesBeforeCurrentFile,
+                            currentBytes: fileProgress.downloadedBytes,
+                            completedFiles: completedFilesBeforeCurrentFile,
+                            totalFiles: files.count,
+                            totalBytes: totalBytes,
+                            speed: fileProgress.bytesPerSecond
+                        )
                     }
-                } catch {
-                    throw error
                 }
 
                 let finalSize = fileSize(at: destination)
@@ -294,7 +341,8 @@ public final class MLXDownloadManager: ObservableObject {
                 return
             }
             if status == .idle || isShutdown { return }
-            status = .failed(error.localizedDescription)
+            status = .failed(Self.message(for: error))
+            failedModelID = modelID
             downloadingModelID = nil
             activeOperationID = nil
             currentFileName = nil
@@ -305,29 +353,68 @@ public final class MLXDownloadManager: ObservableObject {
         }
     }
 
+    /// 下载前确认卷剩余空间足够容纳尚未写入的部分。
+    private func verifyDiskSpace(totalBytes: Int64, modelDirectory: URL) throws {
+        guard totalBytes > 0 else { return }
+        let available = MLXDiskSpacePolicy.availableCapacity(at: modelDirectory)
+        // 读不到可用空间时不做判定：查询失败不该把所有下载都拦下。
+        guard available > 0 else { return }
+        let verdict = MLXDiskSpacePolicy.evaluate(
+            totalBytes: totalBytes,
+            alreadyOnDiskBytes: Self.currentCacheSizeBytes(in: modelDirectory),
+            availableBytes: available
+        )
+        guard verdict.isSufficient else {
+            throw MLXDownloadError.insufficientDiskSpace(
+                requiredBytes: verdict.requiredBytes,
+                availableBytes: verdict.availableBytes
+            )
+        }
+    }
+
+    private func fail(_ error: MLXDownloadError, modelID: String? = nil) {
+        status = .failed(error.localizedDescription)
+        failedModelID = modelID
+        refreshDownloadState()
+    }
+
+    private static func message(for error: Error) -> String {
+        MLXDownloadError.mapped(from: error)?.localizedDescription ?? error.localizedDescription
+    }
+
+    /// 拉取仓库文件树；当前端点不通时回退到另一个端点。
     private func fetchFiles(modelID: String) async throws -> [MLXHFFileEntry] {
-        let parts = modelID.split(separator: "/").map(String.init)
-        guard parts.count == 2 else { throw MLXDownloadError.invalidModelID(modelID) }
-        let owner = parts[0].addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? parts[0]
-        let name = parts[1].addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? parts[1]
-        let url = URL(string: "https://huggingface.co/api/models/\(owner)/\(name)/tree/main?recursive=true")!
+        let candidates = [preferredEndpoint] + MLXEndpoint.all.filter { $0 != preferredEndpoint }
+        var lastError: Error = MLXDownloadError.invalidResponse
+        for endpoint in candidates {
+            do {
+                let entries = try await fetchFiles(modelID: modelID, from: endpoint)
+                preferredEndpoint = endpoint
+                return entries
+            } catch let error as MLXDownloadError {
+                // 只有传输层失败才值得换端点；HTTP 404 之类的业务错误换站也一样。
+                switch error {
+                case .networkUnreachable, .invalidResponse:
+                    lastError = error
+                default:
+                    throw error
+                }
+            } catch {
+                lastError = error
+            }
+        }
+        throw MLXDownloadError.mapped(from: lastError) ?? lastError
+    }
+
+    private func fetchFiles(modelID: String, from endpoint: MLXEndpoint) async throws -> [MLXHFFileEntry] {
+        let url = try endpoint.treeURL(modelID: modelID)
         let (data, response) = try await URLSession.shared.data(from: url)
         guard let http = response as? HTTPURLResponse else { throw MLXDownloadError.invalidResponse }
         guard http.statusCode == 200 else { throw MLXDownloadError.httpError(http.statusCode) }
         let entries = try JSONDecoder().decode([MLXHFFileEntry].self, from: data)
         return entries
-            .filter { $0.type == "file" && isRequiredFile($0.path) }
+            .filter { $0.type == "file" && Self.isRequiredFile($0.path) }
             .sorted { $0.path < $1.path }
-    }
-
-    private func fileURL(modelID: String, path: String) -> URL {
-        let parts = modelID.split(separator: "/").map(String.init)
-        let owner = parts[0].addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? parts[0]
-        let name = parts[1].addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? parts[1]
-        let encodedPath = path.split(separator: "/")
-            .map { $0.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? String($0) }
-            .joined(separator: "/")
-        return URL(string: "https://huggingface.co/\(owner)/\(name)/resolve/main/\(encodedPath)?download=true")!
     }
 
     private func destinationURL(for path: String, in directory: URL) -> URL {
@@ -336,7 +423,11 @@ public final class MLXDownloadManager: ObservableObject {
         }
     }
 
-    private func isRequiredFile(_ path: String) -> Bool {
+    /// 模型仓库里真正需要落盘的文件。
+    ///
+    /// 排除其他框架的权重（onnx / flax / tf / pytorch）与文档，只保留
+    /// MLX 加载路径会读到的后缀。纯函数，不依赖主 actor。
+    nonisolated static func isRequiredFile(_ path: String) -> Bool {
         let lower = path.lowercased()
         let filename = lower.split(separator: "/").last.map(String.init) ?? lower
         if ["readme.md", "license"].contains(filename) || lower.contains("/.git/") {
@@ -364,10 +455,13 @@ public final class MLXDownloadManager: ObservableObject {
         progress.downloadedBytes = min(totalBytes, max(0, completedBytes + currentBytes))
         progress.totalBytes = totalBytes
         progress.speed = speed
-        let calculated = totalBytes > 0
-            ? min(0.95, Double(progress.downloadedBytes) / Double(totalBytes) * 0.95)
-            : (totalFiles > 0 ? Double(completedFiles) / Double(totalFiles) : 0)
-        progress.fractionCompleted = max(resumeFloorFraction ?? 0, calculated)
+        progress.fractionCompleted = MLXProgressPolicy.fraction(
+            downloadedBytes: progress.downloadedBytes,
+            totalBytes: totalBytes,
+            completedFiles: completedFiles,
+            totalFiles: totalFiles,
+            floor: resumeFloorFraction
+        )
         // 进度事件只更新字节数与比例，发布状态时**不得**作废缓存扫描结果：
         // 底层每 64KB 回调一次，若每次都 invalidate 会把进度放大成持续的全目录
         // 扫描（#1125）。模型集合与缓存大小只在结构性变化时重算。
@@ -382,13 +476,20 @@ public final class MLXDownloadManager: ObservableObject {
         stateSubject?.send(downloadState)
     }
 
+    /// 发布出去的模型 id：进行中取当前模型，失败态保留出错的模型。
+    private var publishedModelID: String? {
+        if let downloadingModelID { return downloadingModelID }
+        guard case .failed = status else { return nil }
+        return failedModelID
+    }
+
     private func makeDownloadState() -> LLMModelDownloadState {
         // 磁盘扫描结果走缓存索引：进度事件（底层每 64KB 一次）只读缓存，
         // 扫描本身只在结构性变化时重算。
         let cache = cacheIndex.snapshot { scanDownloadCache() }
         return LLMModelDownloadState(
             status: mapStatus(status),
-            modelID: downloadingModelID,
+            modelID: publishedModelID,
             progress: LLMModelDownloadProgress(
                 fractionCompleted: progress.fractionCompleted,
                 completedFiles: progress.completedFiles,
@@ -441,12 +542,6 @@ public final class MLXDownloadManager: ObservableObject {
         }
     }
 
-    private var downloadedModelIDs: Set<String> {
-        Set(MLXProviderCatalog.availableRegistrations.compactMap { model in
-            MLXModelDownloader.isComplete(directory: MLXModelPaths.modelDirectory(for: model.id)) ? model.id : nil
-        })
-    }
-
     /// 递归统计缓存目录的总字节数。
     ///
     /// 这是全量磁盘操作：只应在结构性变化后被调用一次（见 ``cacheIndex``）。
@@ -481,6 +576,7 @@ public final class MLXDownloadManager: ObservableObject {
         if resetPublishedState {
             status = .idle
             downloadingModelID = nil
+            failedModelID = nil
             currentFileName = nil
             currentFileSize = 0
             currentFileDownloadedBytes = 0

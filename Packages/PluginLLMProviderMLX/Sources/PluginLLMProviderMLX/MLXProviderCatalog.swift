@@ -59,16 +59,32 @@ public enum MLXProviderCatalog {
     ]
 
     public static func models(for providerID: String) -> [MLXModelRegistration] {
+        models(for: providerID, systemRAMGB: systemRAMGB)
+    }
+
+    /// 按供应商与机器内存筛选。
+    ///
+    /// `systemRAMGB` 显式传入，让边界值（8 / 16 / 24 / 32 / 96 GB）可被测试覆盖，
+    /// 不必依赖运行测试的机器。
+    static func models(for providerID: String, systemRAMGB: Int) -> [MLXModelRegistration] {
         registrations.filter { $0.providerID == providerID && $0.minimumRAMGB <= systemRAMGB }
     }
 
     public static var availableRegistrations: [MLXModelRegistration] {
+        availableRegistrations(systemRAMGB: systemRAMGB)
+    }
+
+    static func availableRegistrations(systemRAMGB: Int) -> [MLXModelRegistration] {
         registrations.filter { $0.minimumRAMGB <= systemRAMGB }
     }
 
     public static var availableSeries: [String] {
+        availableSeries(systemRAMGB: systemRAMGB)
+    }
+
+    static func availableSeries(systemRAMGB: Int) -> [String] {
         var result: [String] = []
-        for model in availableRegistrations where !result.contains(model.series) {
+        for model in availableRegistrations(systemRAMGB: systemRAMGB) where !result.contains(model.series) {
             result.append(model.series)
         }
         return result

@@ -61,8 +61,17 @@ public final class MLXProviderPlugin: SuperPlugin, PluginDataMigrating, SuperLog
     ///
     /// 仅在插件存储尚无该键时导入，避免覆盖用户后续的调整。
     /// `UserDefaults` 原 key 保留，便于回退。
-    private func importLegacyDownloadSpeedLimit(to directory: URL) {
-        guard let domain = UserDefaults.standard.persistentDomain(forName: Bundle.main.bundleIdentifier ?? ""),
+    ///
+    /// - Parameters:
+    ///   - directory: 插件专属存储目录。
+    ///   - defaults: 旧值所在的 defaults；测试注入独立 suite，避免读写本机真实偏好。
+    ///   - domainName: 旧值所在的 domain；生产为 `Bundle.main.bundleIdentifier`。
+    func importLegacyDownloadSpeedLimit(
+        to directory: URL,
+        defaults: UserDefaults = .standard,
+        domainName: String? = Bundle.main.bundleIdentifier
+    ) {
+        guard let domain = defaults.persistentDomain(forName: domainName ?? ""),
               let legacyValue = domain[MLXDownloadManager.downloadSpeedLimitKey] as? Int,
               legacyValue > 0
         else {
