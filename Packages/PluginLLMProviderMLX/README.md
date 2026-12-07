@@ -21,7 +21,7 @@ MLX 本地模型供应商插件：在 Apple Silicon 上从 Hugging Face 下载�
 
 | 类型 | 说明 |
 |------|------|
-| `MLXProviderPlugin` | 装配插件（`PluginDataMigrating`）：绑定存储目录、注册 9 个本地供应商、`onShutdown` 注销与卸载 |
+| `MLXProviderPlugin` | 装配插件（`PluginDataMigrating`）：绑定存储目录、注册 11 个本地供应商、`onShutdown` 注销与卸载 |
 | `MLXProviderCatalog` | 模型注册表：`registrations` 全量清单 + 按供应商 / 系列 / 内存筛选 |
 | `MLXModelRegistration` | 单个模型元信息：Hugging Face id、显示名、系列、供应商 id、上下文窗口、最低内存、下载体积、视觉 / 工具能力 |
 | `MLXProviderBase` | 本地供应商基类：统一模型列表、非流式收敛、流式会话复用 |
@@ -31,11 +31,12 @@ MLX 本地模型供应商插件：在 Apple Silicon 上从 Hugging Face 下载�
 | `MLXProviderRuntime` | 插件运行时配置（存储目录注入，测试进程下未注入即失败） |
 | `MLXProviderError` | 错误类型：平台不支持、模型未注册、下载 / 加载 / 生成失败、工具调用被拒绝 |
 | `MLXTokenizerAdapter` | 分词器适配 |
+| `MLXPhaseText` | 阶段文案本地化（加载模型 / 处理提示词），绑定本包资源 bundle |
 | `MLXChatMessages` / `MLXSessionContinuation` / `MLXSessionImageStore` / `MLXModelSession` | 消息转换、会话续写、图片存储与模型容器管理 |
 
 ### 本地供应商
 
-`MLXProviderPlugin.onBoot` 注册 9 个供应商，每个对应一个系列：
+`MLXProviderPlugin.onBoot` 注册 11 个供应商，每个对应一个系列：
 
 | 供应商类 | provider id | 系列 |
 |----------|-------------|------|
@@ -48,6 +49,8 @@ MLX 本地模型供应商插件：在 Apple Silicon 上从 Hugging Face 下载�
 | `MicrosoftMLXProvider` | `mlx-microsoft` | Microsoft |
 | `GPTOSSMLXProvider` | `mlx-gptoss` | GPT-OSS |
 | `GLMMLXProvider` | `mlx-glm` | GLM |
+| `OrnithMLXProvider` | `mlx-ornith` | Ornith |
+| `NemotronMLXProvider` | `mlx-nemotron` | Nemotron |
 
 供应商统一继承 `MLXProviderBase`：`providerInfo` 的 `isLocal` 为 `true`，`models` 取自 `MLXProviderCatalog.models(for:)`，并把最低内存换算为 `minimumMemoryBytes`。
 
@@ -69,6 +72,8 @@ MLX 本地模型供应商插件：在 Apple Silicon 上从 Hugging Face 下载�
 | `mlx-community/Phi-4-mini-instruct-4bit` | Microsoft | 8G | 否 | 是 |
 | `mlx-community/gpt-oss-20b-MXFP4-Q8` | GPT-OSS | 24G | 否 | 是 |
 | `mlx-community/GLM-4.7-Flash-4bit` | GLM | 32G | 否 | 是 |
+| `mlx-community/Ornith-1.5-9B-OptiQ-4bit` | Ornith | 16G | 否 | 是 |
+| `mlx-community/NVIDIA-Nemotron-3.5-Bolt-E4B-OptiQ-4bit` | Nemotron | 16G | 是 | 是 |
 
 `availableRegistrations` 与 `models(for:)` 会按机器物理内存（`systemRAMGB`）过滤，避免列出装不下的模型。
 
@@ -98,6 +103,7 @@ Sources/PluginLLMProviderMLX/
 ├── MLXChatMessages.swift              # 消息到 MLX 格式的转换
 ├── MLXGenerationConsumer.swift        # 生成结果消费
 ├── MLXTokenizerAdapter.swift          # 分词器适配
+├── MLXPhaseText.swift                  # 阶段文案本地化
 ├── MLXSendableJSON.swift              # 可发送的 JSON 封装
 ├── MLXDownloadManager.swift           # 下载管理器
 ├── MLXDownloadTypes.swift             # 下载状态与进度类型
@@ -118,7 +124,10 @@ Sources/PluginLLMProviderMLX/
     ├── CoderMLXProvider.swift         # mlx-coder
     ├── MicrosoftMLXProvider.swift     # mlx-microsoft
     ├── GPTOSSMLXProvider.swift        # mlx-gptoss
-    └── GLMMLXProvider.swift           # mlx-glm
+    ├── GLMMLXProvider.swift           # mlx-glm
+    ├── OrnithMLXProvider.swift        # mlx-ornith
+    └── NemotronMLXProvider.swift      # mlx-nemotron
+Resources/Localizable.xcstrings          # 阶段文案（20 种语言）
 ```
 
 ## 依赖与集成
@@ -152,7 +161,7 @@ targets: [
 import KernelCore
 import PluginLLMProviderMLX
 
-// 注册插件（onBoot 中会绑定插件数据目录并注册 9 个本地供应商）
+// 注册插件（onBoot 中会绑定插件数据目录并注册 11 个本地供应商）
 kernel.registerPlugin(MLXProviderPlugin())
 
 guard let manager = kernel.resolveProvider((any LLMManaging).self) else { return }

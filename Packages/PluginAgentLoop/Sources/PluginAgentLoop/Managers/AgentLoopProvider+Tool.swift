@@ -812,6 +812,14 @@ extension AgentLoopManager {
                     timingRecorder.markFirstOutput()
                 }
                 guard let bridge else { return }
+                // 纯阶段上报（无正文 / 思考 / 工具调用）：首 token 之前的加载与
+                // 预填充只能靠它让状态行显示真实进度。
+                if let title = chunk.eventTitle, !title.isEmpty, !chunk.isDone,
+                   chunk.content?.isEmpty != false,
+                   chunk.reasoningContent?.isEmpty != false,
+                   chunk.toolCalls?.isEmpty ?? true {
+                    await bridge.setPhase(title, conversationID: conversationID)
+                }
                 if let reasoning = chunk.reasoningContent, !reasoning.isEmpty {
                     await bridge.appendThinking(reasoning, conversationID: conversationID)
                 }

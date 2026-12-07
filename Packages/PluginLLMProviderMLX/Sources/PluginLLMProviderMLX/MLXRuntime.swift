@@ -23,6 +23,14 @@ final class MLXRuntime {
     /// 并发使用，占用期间后到的请求改走一次性会话。
     private var chatSessionBusy = false
 
+    /// 正在进行的生成回合数；大于 0 时不得卸载模型。
+    private var activeGenerationCount = 0
+    /// 上一次生成结束的时刻，空闲计时从此刻开始。
+    private var lastActivityAt: Date?
+    private var idleUnloadTask: Task<Void, Never>?
+    /// 时钟注入点：测试用固定时间推进空闲判定。
+    var now: () -> Date = { Date() }
+
     /// 与历史版本保持一致；`ChatSession` 在初始化时固定这组参数。
     private static let generationParameters = GenerateParameters(temperature: 0.7)
 
@@ -39,9 +47,27 @@ final class MLXRuntime {
     }
 
     func unload() {
+        idleUnloadTask?.cancel()
+        idleUnloadTask = nil
         discardChatSession()
         modelContainer = nil
         session.discardContainer()
+    }
+
+    /// 空闲超时后释放模型；新一轮生成会取消上一次排定的任务。
+    private func scheduleIdleUnload() {
+        idleUnloadTask?.cancel()
+        guard modelContainer != nil else { return }
+        idleUnloadTask = Task { @MainActor [weak self] in
+            try? await Task.sleep(for: .seconds(MLXIdleUnloadPolicy.idleTimeout))
+            guard !Task.isCancelled, let self else { return }
+            let idleSeconds = self.now().timeIntervalSince(self.lastActivityAt ?? self.now())
+            guard MLXIdleUnloadPolicy.shouldUnload(
+                idleSeconds: idleSeconds,
+                isBusy: self.activeGenerationCount > 0
+            ) else { return }
+            self.unload()
+        }
     }
 
     /// 指定模型当前是否已驻留内存。
@@ -63,7 +89,18 @@ final class MLXRuntime {
         reuseSession: Bool,
         onChunk: @escaping @Sendable (LLMStreamChunk) async -> Void
     ) async throws -> LLMResponse {
+        activeGenerationCount += 1
+        defer {
+            activeGenerationCount -= 1
+            lastActivityAt = now()
+            scheduleIdleUnload()
+        }
         guard isAppleSilicon else { throw MLXProviderError.unsupportedPlatform }
+        // 首 token 之前的耗时主要来自模型加载与提示词预填充，上报阶段让状态行
+        // 不再只停在「正在思考」。辅助调用（标题 / 摘要）不走 UI 流式，不上报。
+        if reuseSession, session.needsLoad(for: modelID) {
+            await onChunk(LLMStreamChunk(eventTitle: MLXPhaseText.string("Loading model…")))
+        }
         try await ensureModelDownloaded(modelID)
         if session.needsLoad(for: modelID) {
             discardChatSession()
@@ -93,6 +130,9 @@ final class MLXRuntime {
             modelID: modelID,
             toolsSignature: Self.toolsSignature(of: tools)
         )
+        if reuseSession {
+            await onChunk(LLMStreamChunk(eventTitle: MLXPhaseText.string("Processing prompt…")))
+        }
 
         do {
             if reuseSession, !chatSessionBusy,

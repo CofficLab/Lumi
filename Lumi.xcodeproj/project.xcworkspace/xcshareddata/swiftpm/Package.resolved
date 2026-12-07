@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "9e5250a279049d15732bd4741f4c2195e04ea8c4",
-        "version" : "1.7.4"
+        "revision" : "4b092d0672c436dd1302daa53019afc3e6575e2c",
+        "version" : "1.7.6"
       }
     },
     {
@@ -159,8 +159,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiKitMessageList.git",
       "state" : {
-        "revision" : "a2f17ba14383545d4011416f74ddc38adf3c6e13",
-        "version" : "1.0.1"
+        "revision" : "ad053b9ee7d8d401470f098b9300927c34f207d8",
+        "version" : "1.1.0"
       }
     },
     {
@@ -474,8 +474,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git",
       "state" : {
-        "revision" : "29b1bda796428b81369b9006e386457ae299b142",
-        "version" : "1.0.0"
+        "revision" : "2dde73fddab0a50dacc2e8e0d5ca80dc14643ca3",
+        "version" : "1.1.0"
       }
     },
     {

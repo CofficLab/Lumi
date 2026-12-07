@@ -5,7 +5,7 @@
 PluginAgentLoop 自定义 AgentLoop 插件,替换默认的 `DefaultAgentLoopProvider`。
 
 平台: macOS 14+, iOS 17+
-测试文件: 22 个，用例总数: 171
+测试文件: 22 个，用例总数: 173
 
 核心组件（源码目录）:
 - `Managers/`
@@ -229,16 +229,18 @@ PluginAgentLoop 自定义 AgentLoop 插件,替换默认的 `DefaultAgentLoopProv
 | 169 | ToolSchemaBuilding | 畸形 schema 降级为文本估算而不崩溃 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `malformedSchemaFallsBackToTextEstimation` |
 | 170 | ToolSchemaBuilding | schema 数组的组装不在主线程上执行 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `schemaBuildingRunsOffMainThread` |
 | 171 | ToolSchemaBuilding | 离主线程组装的 schema 与逐个组装完全一致 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `offMainActorSchemasMatchSequentialBuild` |
+| 172 | 流式阶段 | 纯阶段 chunk 转发为流式阶段文案，正文到达后清除 | — | 流式回调先发纯阶段 chunk 再发正文 | 观察者收到阶段文案，其后全部为空 | P1 | ✅ 已覆盖 | `testAgentLoopForwardsProviderPhaseChunks` |
+| 173 | 流式阶段 | 带正文或工具调用的 chunk 不上报阶段文案 | — | 流式回调发带 eventTitle 的正文 chunk | 全程无阶段文案 | P1 | ✅ 已覆盖 | `testAgentLoopIgnoresPhaseOnOutputChunks` |
 
-> 说明：全部 **171 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **173 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
 - P0: 已覆盖 28 / 28
-- P1: 已覆盖 137 / 137
+- P1: 已覆盖 139 / 139
 - P2: 已覆盖 6 / 6
-- **合计: 171 / 171**（仅表示清单场景，非源码覆盖率）
+- **合计: 173 / 173**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 

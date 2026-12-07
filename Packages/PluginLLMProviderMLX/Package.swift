@@ -40,7 +40,8 @@ let package = Package(
                 .product(name: "Tokenizers", package: "swift-transformers"),
                 .product(name: "KitTestIsolation", package: "LumiKitTestSupport"),
             ],
-            path: "Sources/PluginLLMProviderMLX"
+            path: "Sources/PluginLLMProviderMLX",
+            resources: [.process("../../Resources/Localizable.xcstrings")]
         ),
         .testTarget(
             name: "PluginLLMProviderMLXTests",

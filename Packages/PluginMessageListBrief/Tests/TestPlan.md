@@ -5,7 +5,7 @@
 PluginMessageListBrief — Message List V1 (Brief) Manual + automated test reference for the V1 message list. V1 groups a conversation by **Agent Turn** and keeps everything else out of the way. Each turn shows the user message that triggered it, a collapsible process section, and the final reply. Live progress is reported by a single status card pinned to the bottom of the list, not inside the turns.
 
 平台: macOS 14+, iOS 17+
-测试文件: 28 个，用例总数: 182
+测试文件: 28 个，用例总数: 188
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -253,8 +253,14 @@ PluginMessageListBrief — Message List V1 (Brief) Manual + automated test refer
 | 180 | SharedProjectionContext | `build(records:messages:)` 与 `build(records:context:)` 产出完全一致，乱序输入也一致（回归 #1187） | 多 turn + 工具消息 + 瞬时 status + error 的混合消息流 | 分别以 messages 与预构建 context 调用 `AgentTurnSummaryBuilder.build` | 两组产出逐项相等，且与乱序输入的产出相等 | P1 | ✅ 已覆盖 | `sharedContextBuildMatchesMessagesBuild` |
 | 181 | SharedProjectionContext | `AgentTurnVM.project` 的 messages / context 两条入口产出一致（回归 #1187） | 单 turn 含工具调用与工具结果 | 分别以 messages 与 context 调用 `AgentTurnVM.project` | 投影相等；user/last/process 内容正确，tool 原始返回不进 process | P1 | ✅ 已覆盖 | `turnVMProjectEntriesMatch` |
 | 182 | SharedProjectionContext | 一次消息事件只读取一份快照，全部 Turn VM 复用共享投影（回归 #1187） | 3 个已落库 turn，全部缓存行 VM 后插入新消息 | 触发 `handleMessageChange(.inserted:)`，统计快照读取次数 | 快照读取次数恰为 1（旧实现 T 个 VM 各读一份） | P0 | ✅ 已覆盖 | `singleSnapshotFetchPerMessageEvent` |
+| 183 | AgentActivityProjection | 供应商阶段文案接管等待阶段标题 | — | 思考阶段传入供应商阶段文案 | 标题为供应商文案，细节为空 | P1 | ✅ 已覆盖 | `providerPhaseOverridesWaitingTitle` |
+| 184 | AgentActivityProjection | 工具执行阶段不被供应商阶段覆盖 | 工具执行中 | 传入供应商阶段文案 | 标题与细节仍来自会话状态 | P1 | ✅ 已覆盖 | `providerPhaseDoesNotOverrideToolPhase` |
+| 185 | AgentActivityProjection | 空供应商阶段不接管标题 | — | 传入空串 | 标题仍为通用文案 | P2 | ✅ 已覆盖 | `emptyProviderPhaseKeepsGenericTitle` |
+| 186 | AgentActivityProjection | 等待起点存在时状态行追加已等待时长 | 有等待起点 | 传入 5 秒后的时刻 | 状态行以「标题 · 」开头且包含秒数；无时刻版本不变 | P1 | ✅ 已覆盖 | `statusLineAppendsElapsedWait` |
+| 187 | AgentActivityProjection | 不足一秒不追加已等待时长 | 有等待起点 | 传入 0.5 秒后的时刻 | 状态行只有标题 | P2 | ✅ 已覆盖 | `statusLineOmitsSubSecondWait` |
+| 188 | AgentActivityProjection | 无等待起点时不追加已等待时长 | — | 传入任意时刻 | 状态行只有标题 | P2 | ✅ 已覆盖 | `statusLineWithoutWaitStartOmitsElapsed` |
 
-> 说明：全部 **182 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **188 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 > 变异验证（#1187）：把 `ConversationMessageListVM.refreshAgentTurnVMs` 改回
@@ -266,9 +272,9 @@ PluginMessageListBrief — Message List V1 (Brief) Manual + automated test refer
 ## 覆盖率统计
 
 - P0: 已覆盖 43 / 43
-- P1: 已覆盖 113 / 113
-- P2: 已覆盖 26 / 26
-- **合计: 182 / 182**（仅表示清单场景，非源码覆盖率）
+- P1: 已覆盖 116 / 116
+- P2: 已覆盖 29 / 29
+- **合计: 188 / 188**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
