@@ -49,6 +49,7 @@ public enum MLXProviderCatalog {
         .init(id: "mlx-community/DeepSeek-R1-Distill-Qwen-1.5B-4bit", displayName: "DeepSeek R1 Distill 1.5B", series: "DeepSeek", providerID: "mlx-deepseek", minimumRAMGB: 8, downloadSizeBytes: 1_011_386_803),
         .init(id: "mlx-community/DeepSeek-R1-Distill-Qwen-7B-4bit", displayName: "DeepSeek R1 Distill 7B", series: "DeepSeek", providerID: "mlx-deepseek", minimumRAMGB: 16, downloadSizeBytes: 4_295_831_322),
         .init(id: "mlx-community/DeepSeek-R1-Distill-Qwen-14B-4bit", displayName: "DeepSeek R1 Distill 14B", series: "DeepSeek", providerID: "mlx-deepseek", minimumRAMGB: 24, downloadSizeBytes: 8_321_034_914),
+        .init(id: "mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-4bit", displayName: "DeepSeek V4 Pro 9B", series: "DeepSeek", providerID: "mlx-deepseek", contextWindowSize: 131_072, minimumRAMGB: 16, downloadSizeBytes: 5_970_368_497, supportsVision: true),
         .init(id: "mlx-community/Qwen2.5-Coder-3B-Instruct-4bit", displayName: "Qwen2.5 Coder 3B", series: "Coder", providerID: "mlx-coder", minimumRAMGB: 8, downloadSizeBytes: 1_747_851_791),
         .init(id: "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit", displayName: "Qwen2.5 Coder 7B", series: "Coder", providerID: "mlx-coder", minimumRAMGB: 16, downloadSizeBytes: 4_295_890_004),
         .init(id: "mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit", displayName: "Qwen3 Coder 30B", series: "Coder", providerID: "mlx-coder", contextWindowSize: 131_072, minimumRAMGB: 32, downloadSizeBytes: 17_197_118_924),
@@ -56,6 +57,10 @@ public enum MLXProviderCatalog {
         .init(id: "mlx-community/Phi-4-mini-instruct-4bit", displayName: "Phi-4 mini", series: "Microsoft", providerID: "mlx-microsoft", minimumRAMGB: 8, downloadSizeBytes: 2_180_067_259),
         .init(id: "mlx-community/gpt-oss-20b-MXFP4-Q8", displayName: "GPT-OSS 20B", series: "GPT-OSS", providerID: "mlx-gptoss", contextWindowSize: 131_072, minimumRAMGB: 24, downloadSizeBytes: 12_104_218_243),
         .init(id: "mlx-community/GLM-4.7-Flash-4bit", displayName: "GLM 4.7 Flash", series: "GLM", providerID: "mlx-glm", contextWindowSize: 131_072, minimumRAMGB: 32, downloadSizeBytes: 16_872_850_407),
+        .init(id: "mlx-community/Ornith-1.5-9B-OptiQ-4bit", displayName: "Ornith 1.5 9B", series: "Ornith", providerID: "mlx-ornith", contextWindowSize: 131_072, minimumRAMGB: 16, downloadSizeBytes: 7_120_899_829),
+        .init(id: "mlx-community/Ornith-1.5-35B-A3B-OptiQ-4bit", displayName: "Ornith 1.5 35B-A3B", series: "Ornith", providerID: "mlx-ornith", contextWindowSize: 131_072, minimumRAMGB: 32, downloadSizeBytes: 23_558_775_569, supportsVision: true),
+        .init(id: "mlx-community/NVIDIA-Nemotron-3.5-Bolt-E4B-OptiQ-4bit", displayName: "Nemotron 3.5 Bolt E4B", series: "Nemotron", providerID: "mlx-nemotron", contextWindowSize: 65_536, minimumRAMGB: 16, downloadSizeBytes: 7_518_904_295, supportsVision: true),
+        .init(id: "mlx-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-4bit", displayName: "Nemotron 3.5 Lightning 30B-A3B", series: "Nemotron", providerID: "mlx-nemotron", contextWindowSize: 131_072, minimumRAMGB: 24, downloadSizeBytes: 17_792_584_702),
     ]
 
     public static func models(for providerID: String) -> [MLXModelRegistration] {

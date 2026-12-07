@@ -110,6 +110,8 @@ public final class MLXProviderPlugin: SuperPlugin, PluginDataMigrating, SuperLog
             MicrosoftMLXProvider(),
             GPTOSSMLXProvider(),
             GLMMLXProvider(),
+            OrnithMLXProvider(),
+            NemotronMLXProvider(),
         ]
         for provider in providers {
             try manager.register(provider)
