@@ -17,34 +17,41 @@ struct ConversationStateView: View {
 
     var body: some View {
         if let activity = stateVM.activity {
-            HStack(alignment: .center, spacing: 8) {
-                Image(systemName: activity.phase.iconName)
-                    .font(.appCaptionEmphasized)
-                    .foregroundColor(theme.primary)
-
-                Text(activity.statusLineText)
-                    .font(.appMicro)
-                    .foregroundColor(theme.textPrimary)
-                    .lineLimit(1)
-                    .truncationMode(.tail)
-
-                Spacer(minLength: 0)
-
-                ProgressView()
-                    .controlSize(.small)
-                    .tint(theme.primary)
+            // 等待时长随时间推进，每秒重算一次状态行。
+            TimelineView(.periodic(from: .now, by: 1)) { context in
+                statusCard(activity: activity, now: context.date)
             }
-            .padding(.horizontal, 10)
-            .padding(.vertical, 7)
-            .background(
-                theme.primary.opacity(0.07),
-                in: RoundedRectangle(cornerRadius: 8, style: .continuous)
-            )
-            .overlay(
-                RoundedRectangle(cornerRadius: 8, style: .continuous)
-                    .stroke(theme.primary.opacity(0.16), lineWidth: 0.5)
-            )
-            .frame(minHeight: 30)
         }
+    }
+
+    private func statusCard(activity: AgentActivityProjection, now: Date) -> some View {
+        HStack(alignment: .center, spacing: 8) {
+            Image(systemName: activity.phase.iconName)
+                .font(.appCaptionEmphasized)
+                .foregroundColor(theme.primary)
+
+            Text(activity.statusLineText(now: now))
+                .font(.appMicro)
+                .foregroundColor(theme.textPrimary)
+                .lineLimit(1)
+                .truncationMode(.tail)
+
+            Spacer(minLength: 0)
+
+            ProgressView()
+                .controlSize(.small)
+                .tint(theme.primary)
+        }
+        .padding(.horizontal, 10)
+        .padding(.vertical, 7)
+        .background(
+            theme.primary.opacity(0.07),
+            in: RoundedRectangle(cornerRadius: 8, style: .continuous)
+        )
+        .overlay(
+            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                .stroke(theme.primary.opacity(0.16), lineWidth: 0.5)
+        )
+        .frame(minHeight: 30)
     }
 }

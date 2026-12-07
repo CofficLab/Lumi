@@ -6,7 +6,7 @@ MLX 本地模型供应商插件：模型注册表、下载管理（断点续传 
 （MLXLLM / MLXVLM），按模型系列注册多个本地供应商。
 
 平台: macOS 14+, iOS 17+
-测试文件: 26 个，套件: 27 个，用例总数: 182
+测试文件: 27 个，套件: 27 个，用例总数: 184
 
 ## 公开 API
 
@@ -252,8 +252,10 @@ MLX 本地模型供应商插件：模型注册表、下载管理（断点续传 
 | 180 | MLX tokenizer 的本地加载 | 本地目录缺少 tokenizer.json 时给出配置缺失错误 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `missingTokenizerFileReportsConfigurationMissing` |
 | 181 | MLX VLM factory 的链接 | MLXVLM 的 trampoline factory 在运行时可被发现 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `vlmTrampolineFactoryIsDiscoverable` |
 | 182 | MLX VLM factory 的链接 | factory 注册表非空（LLM factory 至少可用） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `factoryRegistryIsNotEmpty` |
+| 183 | MLX 阶段文案 | 阶段文案随包资源发布，中文译文可解析 | — | 从包 bundle 取 zh-Hans 并解析两个词条 | 译文与目录一致 | P1 | ✅ 已覆盖 | `phaseTextShipsChineseTranslationsInPackageBundle` |
+| 184 | MLX 阶段文案 | 两个阶段词条都能解析出非空文案 | — | 解析两个词条 | 文案非空 | P2 | ✅ 已覆盖 | `phaseTextResolvesEveryShippedKey` |
 
-> 说明：全部 **182 条用例**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **184 条用例**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 >
 > 变异验证（#1125）：
@@ -262,9 +264,9 @@ MLX 本地模型供应商插件：模型注册表、下载管理（断点续传 
 ## 覆盖率统计
 
 - P0: 已覆盖 28 / 28
-- P1: 已覆盖 147 / 147
-- P2: 已覆盖 7 / 7
-- **合计: 182 / 182**（仅表示清单场景，非源码覆盖率）
+- P1: 已覆盖 148 / 148
+- P2: 已覆盖 8 / 8
+- **合计: 184 / 184**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 

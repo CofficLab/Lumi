@@ -77,7 +77,9 @@ final class ConversationStateObserver {
     private func publish(for conversationID: UUID) {
         let activity = AgentActivityProjection.resolve(
             conversationState: conversationState,
-            streamingStage: streamingStage
+            streamingStage: streamingStage,
+            providerPhase: streaming?.phase(for: conversationID),
+            waitStartedAt: streaming?.waitStartedAt(for: conversationID)
         )
         stateVM?.update(activity: activity, for: conversationID)
     }

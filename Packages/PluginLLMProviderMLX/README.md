@@ -31,6 +31,7 @@ MLX 本地模型供应商插件：在 Apple Silicon 上从 Hugging Face 下载�
 | `MLXProviderRuntime` | 插件运行时配置（存储目录注入，测试进程下未注入即失败） |
 | `MLXProviderError` | 错误类型：平台不支持、模型未注册、下载 / 加载 / 生成失败、工具调用被拒绝 |
 | `MLXTokenizerAdapter` | 分词器适配 |
+| `MLXPhaseText` | 阶段文案本地化（加载模型 / 处理提示词），绑定本包资源 bundle |
 | `MLXChatMessages` / `MLXSessionContinuation` / `MLXSessionImageStore` / `MLXModelSession` | 消息转换、会话续写、图片存储与模型容器管理 |
 
 ### 本地供应商
@@ -102,6 +103,7 @@ Sources/PluginLLMProviderMLX/
 ├── MLXChatMessages.swift              # 消息到 MLX 格式的转换
 ├── MLXGenerationConsumer.swift        # 生成结果消费
 ├── MLXTokenizerAdapter.swift          # 分词器适配
+├── MLXPhaseText.swift                  # 阶段文案本地化
 ├── MLXSendableJSON.swift              # 可发送的 JSON 封装
 ├── MLXDownloadManager.swift           # 下载管理器
 ├── MLXDownloadTypes.swift             # 下载状态与进度类型
@@ -125,6 +127,7 @@ Sources/PluginLLMProviderMLX/
     ├── GLMMLXProvider.swift           # mlx-glm
     ├── OrnithMLXProvider.swift        # mlx-ornith
     └── NemotronMLXProvider.swift      # mlx-nemotron
+Resources/Localizable.xcstrings          # 阶段文案（20 种语言）
 ```
 
 ## 依赖与集成

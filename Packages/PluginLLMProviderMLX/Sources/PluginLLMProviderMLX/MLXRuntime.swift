@@ -96,6 +96,11 @@ final class MLXRuntime {
             scheduleIdleUnload()
         }
         guard isAppleSilicon else { throw MLXProviderError.unsupportedPlatform }
+        // 首 token 之前的耗时主要来自模型加载与提示词预填充，上报阶段让状态行
+        // 不再只停在「正在思考」。辅助调用（标题 / 摘要）不走 UI 流式，不上报。
+        if reuseSession, session.needsLoad(for: modelID) {
+            await onChunk(LLMStreamChunk(eventTitle: MLXPhaseText.string("Loading model…")))
+        }
         try await ensureModelDownloaded(modelID)
         if session.needsLoad(for: modelID) {
             discardChatSession()
@@ -125,6 +130,9 @@ final class MLXRuntime {
             modelID: modelID,
             toolsSignature: Self.toolsSignature(of: tools)
         )
+        if reuseSession {
+            await onChunk(LLMStreamChunk(eventTitle: MLXPhaseText.string("Processing prompt…")))
+        }
 
         do {
             if reuseSession, !chatSessionBusy,
