@@ -172,13 +172,14 @@ struct ItemView: View {
 
     private var pulsingAttentionDot: some View {
         ZStack {
-            dotCore(color: Color.accentColor)
+            // 蓝色与「已结束待查看」的绿点明确区分，避免状态混淆。
+            dotCore(color: .blue)
 
             // macOS 13 兼容实现：`phaseAnimator` 是 macOS 14 独占 API。
             // 用一个可开关的 @State 驱动 repeatForever 动画，等价于两相
             // （放大淡出 → 复原）的无限循环脉冲。
             Circle()
-                .stroke(Color.accentColor.opacity(0.75), lineWidth: 1)
+                .stroke(Color.blue.opacity(0.75), lineWidth: 1)
                 .frame(width: 6, height: 6)
                 .scaleEffect(isAttentionRingExpanded ? 3.2 : 1)
                 .opacity(isAttentionRingExpanded ? 0 : 0.75)
