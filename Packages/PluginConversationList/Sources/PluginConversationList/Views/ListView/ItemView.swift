@@ -7,12 +7,6 @@ import SwiftUI
 struct ItemView: View {
     @LumiTheme private var theme: any LumiUITheme
 
-    /// 需要注意的会话卡上那圈脉冲光环是否已展开。
-    ///
-    /// `phaseAnimator` 是 macOS 14 独占 API，这里用 `@State` + `repeatForever`
-    /// 动画在 macOS 13 上复现同样的两相脉冲效果。
-    @State private var isAttentionRingExpanded = false
-
     let conversation: ConversationSummary
     /// 渲染相对时间的基准时刻。列表用周期性 tick 驱动整表重算，
     /// 空闲时「刚刚」等文本才会随时间前进（#638）。
@@ -175,19 +169,22 @@ struct ItemView: View {
             // 蓝色与「已结束待查看」的绿点明确区分，避免状态混淆。
             dotCore(color: .blue)
 
-            // macOS 13 兼容实现：`phaseAnimator` 是 macOS 14 独占 API。
-            // 用一个可开关的 @State 驱动 repeatForever 动画，等价于两相
-            // （放大淡出 → 复原）的无限循环脉冲。
+            // - Important: 相位必须交给 `phaseAnimator` 声明式驱动，不要改回
+            //   `@State` + `onAppear` + `repeatForever` 的手写脉冲。
+            //   手写版只在视图**首次挂载**时启动一次动画，而 `@State` 会跨挂载
+            //   存活：行在同一会话的第二回合、或光环被 `statusIndicator` 的
+            //   分支切换重建时，`onAppear` 里的 guard 会直接返回，光环就永久停在
+            //   放大/透明的高位——用户看到的就是一个**不再呼吸的静态蓝点**。
+            //   `phaseAnimator` 的相位由 SwiftUI 自己维护，与视图重建无关。
             Circle()
                 .stroke(Color.blue.opacity(0.75), lineWidth: 1)
                 .frame(width: 6, height: 6)
-                .scaleEffect(isAttentionRingExpanded ? 3.2 : 1)
-                .opacity(isAttentionRingExpanded ? 0 : 0.75)
-                .onAppear {
-                    guard !isAttentionRingExpanded else { return }
-                    withAnimation(.easeOut(duration: 1.1).repeatForever(autoreverses: false)) {
-                        isAttentionRingExpanded = true
-                    }
+                .phaseAnimator([false, true]) { ring, phase in
+                    ring
+                        .scaleEffect(phase ? 3.2 : 1)
+                        .opacity(phase ? 0 : 0.75)
+                } animation: { _ in
+                    .easeOut(duration: 1.1)
                 }
         }
         .frame(width: 22, height: 22)
@@ -235,6 +232,45 @@ struct ItemView: View {
             )
         }
     }
+    .padding(.horizontal, 8)
+    .padding(.vertical, 4)
+    .frame(width: 340)
+    .background(Color.gray.opacity(0.12))
+}
+
+/// 预览「回合运行中」的呼吸蓝点。
+///
+/// 这个指示器的价值就是**动**，静态截图看不出对错，只能靠预览/真机目视确认：
+/// 光环应该一直在 6pt → 19pt 之间放大淡出。
+#Preview("会话卡片 · 运行中指示器") {
+    let conversationID = UUID()
+    ItemView(
+        conversation: ConversationSummary(
+            id: conversationID,
+            title: "正在执行的会话",
+            preview: "",
+            createdAt: Date(),
+            updatedAt: Date(),
+            verbosity: .standard,
+            reasoningEffort: nil,
+            language: .chinese,
+            automationLevel: .build,
+            providerID: "aliyun-tokenplan",
+            modelName: "deepseek-v4.1-flash-1017",
+            projectPath: "/Users/colorfy/Code/CofficLab/Lumi",
+            parentConversationID: nil
+        ),
+        conversationState: ConversationStateSnapshot(
+            conversationID: conversationID,
+            agentLoopState: .running
+        ),
+        isSelected: false,
+        needsAttention: false,
+        onSelect: {},
+        onDelete: {},
+        canStop: { true },
+        onStop: {}
+    )
     .padding(.horizontal, 8)
     .padding(.vertical, 4)
     .frame(width: 340)
