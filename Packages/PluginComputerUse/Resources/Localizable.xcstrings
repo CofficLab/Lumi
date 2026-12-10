@@ -6452,6 +6452,130 @@
           }
         }
       }
+    },
+    "Your mouse is locked while Lumi operates. Press ⌘⇧Esc or click Stop Operation to cancel." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your mouse is locked while Lumi operates. Press ⌘⇧Esc or click Stop Operation to cancel."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 操作期间你的鼠标已被锁定。按 ⌘⇧Esc 或点击「停止操作」即可取消。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 操作期間你的滑鼠已被鎖定。按 ⌘⇧Esc 或點擊「停止操作」即可取消。"
+          }
+        },
+        "zh-HK" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 操作期間你的滑鼠已被鎖定。按 ⌘⇧Esc 或點擊「停止操作」即可取消。"
+          }
+        },
+        "zh-TW" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi 操作期間你的滑鼠已被鎖定。按 ⌘⇧Esc 或點擊「停止操作」即可取消。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi の操作中はマウスがロックされています。⌘⇧Esc を押すか「操作を停止」をクリックすると取り消せます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi가 조작하는 동안 마우스가 잠겨 있습니다. ⌘⇧Esc를 누르거나 “작동 중지”를 클릭하면 취소할 수 있습니다."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre souris est verrouillée pendant que Lumi opère. Appuyez sur ⌘⇧Esc ou cliquez sur « Arrêter l’opération » pour annuler."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre Maus ist gesperrt, während Lumi arbeitet. Drücken Sie ⌘⇧Esc oder klicken Sie auf „Vorgang stoppen“, um abzubrechen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El ratón está bloqueado mientras Lumi opera. Pulsa ⌘⇧Esc o haz clic en «Detener operación» para cancelar."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il mouse è bloccato mentre Lumi opera. Premi ⌘⇧Esc o fai clic su «Interrompi operazione» per annullare."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seu mouse está bloqueado enquanto o Lumi opera. Pressione ⌘⇧Esc ou clique em “Parar operação” para cancelar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мышь заблокирована, пока работает Lumi. Нажмите ⌘⇧Esc или нажмите «Остановить операцию», чтобы отменить."
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الماوس مقفل أثناء عمل Lumi. اضغط ⌘⇧Esc أو انقر على «إيقاف العملية» للإلغاء."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lumi çalışırken fareniz kilitli. İptal etmek için ⌘⇧Esc tuşlarına basın veya “İşlemi Durdur”a tıklayın."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je muis is vergrendeld terwijl Lumi werkt. Druk op ⌘⇧Esc of klik op ‘Bewerking stoppen’ om te annuleren."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mysz jest zablokowana, gdy Lumi działa. Naciśnij ⌘⇧Esc lub kliknij „Zatrzymaj operację”, aby anulować."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuột của bạn bị khóa khi Lumi đang thao tác. Nhấn ⌘⇧Esc hoặc nhấp vào “Dừng thao tác” để hủy."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมาส์ของคุณถูกล็อกขณะ Lumi กำลังทำงาน กด ⌘⇧Esc หรือคลิก “หยุดการทำงาน” เพื่อยกเลิก"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mouse Anda terkunci selama Lumi bekerja. Tekan ⌘⇧Esc atau klik “Hentikan Operasi” untuk membatalkan."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
