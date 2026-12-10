@@ -14,6 +14,7 @@ final class NativeControlCoordinator: ObservableObject {
     private(set) var session: NativeControlSession?
     private var monitor: NativeInputMonitor?
     private var banner: NativeControlBannerController?
+    private var pointerShield: NativeControlPointerShield?
     private var approved = false
     private var resumed = false
     private var stopped = false
@@ -114,6 +115,11 @@ final class NativeControlCoordinator: ObservableObject {
             try await Task.sleep(for: .milliseconds(100))
         }
         try validateOwner(session)
+        if presentsUI {
+            let shield = NativeControlPointerShield(state: self, session: session) { [weak self] in self?.stop() }
+            try shield.start()
+            pointerShield = shield
+        }
         session.start()
         phase = .running
     }
@@ -139,6 +145,8 @@ final class NativeControlCoordinator: ObservableObject {
     /// Continue releases the paused job with a re-observe result. Never replay a
     /// saved batch against a window the user may have changed in the meantime.
     func waitForUserAfterInterruption(_ session: NativeControlSession) async throws {
+        pointerShield?.stop()
+        pointerShield = nil
         monitor?.stop()
         monitor = nil
         phase = .paused
@@ -171,6 +179,8 @@ final class NativeControlCoordinator: ObservableObject {
     private func cleanup() {
         stopped = true
         session?.interrupt(.stopped)
+        pointerShield?.stop()
+        pointerShield = nil
         monitor?.stop()
         monitor = nil
         phase = .idle
