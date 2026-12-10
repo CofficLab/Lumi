@@ -127,37 +127,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sucursal"
+            "value": "Branca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział"
+            "value": "Větev"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Gren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Διακλάδωση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sucursal"
+            "value": "Rama"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Haara"
           }
         },
         "fr-CA": {
@@ -169,25 +169,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "ענף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "ब्रांच"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Grana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Ág"
           }
         },
         "ms": {
@@ -199,37 +199,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Gren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Filial"
+            "value": "Ramo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ramo"
+            "value": "Ramură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział"
+            "value": "Vetva"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Gren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Филиал"
+            "value": "Гілка"
           }
         }
       }
@@ -360,109 +360,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "CABEZA independiente"
+            "value": "HEAD desvinculat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odłączona GŁOWA"
+            "value": "Odpojený HEAD"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Frakoblet HEAD"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Αποσυνδεδεμένο HEAD"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "CABEZA independiente"
+            "value": "HEAD desacoplado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Irrotettu HEAD"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "TÊTE détachée"
+            "value": "HEAD détaché"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "HEAD מנותק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "विच्छिन्न HEAD"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Odvojeni HEAD"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Leválasztott HEAD"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "KEPALA terpisah"
+            "value": "HEAD Terpisah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Frakoblet HEAD"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "CABEÇA Destacada"
+            "value": "HEAD desanexado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "TESTA staccata"
+            "value": "HEAD detașat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odłączona GŁOWA"
+            "value": "Odpojený HEAD"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Frånkopplad HEAD"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отдельная ГОЛОВКА"
+            "value": "Від'єднаний HEAD"
           }
         }
       }
@@ -593,67 +593,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sucursales"
+            "value": "Branques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gałęzie"
+            "value": "Větve"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "Grene"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "Διακλαδώσεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sucursales"
+            "value": "Ramas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "Haarat"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Succursales"
+            "value": "Branches"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "ענפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "ब्रांच"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "Grane"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "Ágak"
           }
         },
         "ms": {
@@ -665,37 +665,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "Grener"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Filiais"
+            "value": "Ramos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rami"
+            "value": "Ramuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gałęzie"
+            "value": "Vetvy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branches"
+            "value": "Grenar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Филиалы"
+            "value": "Гілки"
           }
         }
       }
@@ -826,109 +826,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin sucursales"
+            "value": "Cap branca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak oddziałów"
+            "value": "Žádné větve"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "Ingen grene"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "Κανένας κλάδος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin sucursales"
+            "value": "Ninguna rama"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "Ei haaroja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune succursale"
+            "value": "Aucune branche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "אין ענפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "कोई ब्रांच नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "Nema grana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "Nincsenek ágak"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Cabang"
+            "value": "Tiada Cawangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "Ingen grener"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem filiais"
+            "value": "Nenhum ramo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun ramo"
+            "value": "Nicio ramură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak oddziałów"
+            "value": "Žiadne vetvy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Branches"
+            "value": "Inga grenar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет филиалов"
+            "value": "Немає гілок"
           }
         }
       }
@@ -1059,109 +1059,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este repositorio aún no tiene sucursales."
+            "value": "Aquest repositori encara no té branques."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "To repozytorium nie ma jeszcze oddziałów."
+            "value": "Tento repozitář zatím nemá žádné větve."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "Dette repository har endnu ingen grene."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "Αυτό το αποθετήριο δεν έχει ακόμη κλάδους."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este repositorio aún no tiene sucursales."
+            "value": "Este repositorio aún no tiene ramas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "Tässä tietovarastossa ei ole vielä haaroja."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce référentiel n'a pas encore de branches."
+            "value": "Ce dépôt n'a pas encore de branches."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "למאגר הזה אין עדיין ענפים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "इस रिपॉज़िटरी में अभी तक कोई ब्रांच नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "Ovaj repozitorij još nema grane."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "Ennek a tárolónak még nincsenek ágai."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori ini belum memiliki cabang."
+            "value": "Repositori ini belum mempunyai cawangan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "Dette repositoriet har ennå ingen grener."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este repositório ainda não possui ramificações."
+            "value": "Este repositório ainda não tem ramos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo repository non ha ancora rami."
+            "value": "Acest depozit nu are încă ramuri."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "To repozytorium nie ma jeszcze oddziałów."
+            "value": "Tento repozitár zatiaľ nemá žiadne vetvy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no branches yet."
+            "value": "Det här förrådet har ännu inga grenar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "У этого репозитория пока нет веток."
+            "value": "Цей репозиторій ще не має гілок."
           }
         }
       }
@@ -1292,109 +1292,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nueva sucursal"
+            "value": "Branca nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy oddział"
+            "value": "Nová větev"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "Ny gren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "Νέος κλάδος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nueva sucursal"
+            "value": "Nueva rama"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "Uusi haara"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nouvelle succursale"
+            "value": "Nouvelle branche"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "ענף חדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "नई ब्रांच"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "Nova grana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "Új ág"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cabang Baru"
+            "value": "Cawangan Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "Ny gren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nova Filial"
+            "value": "Novo ramo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuova filiale"
+            "value": "Ramură nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy oddział"
+            "value": "Nová vetva"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Branch"
+            "value": "Ny gren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новый филиал"
+            "value": "Нова гілка"
           }
         }
       }
@@ -1525,37 +1525,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "crear"
+            "value": "Crea"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz"
+            "value": "Vytvořit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Opret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Δημιουργία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "crear"
+            "value": "Crear"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Luo"
           }
         },
         "fr-CA": {
@@ -1567,37 +1567,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "צור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "बनाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Stvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Létrehozás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buat"
+            "value": "Cipta"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Opprett"
           }
         },
         "pt-PT": {
@@ -1609,25 +1609,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea"
+            "value": "Creează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz"
+            "value": "Vytvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Skapa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создать"
+            "value": "Створити"
           }
         }
       }
@@ -1758,25 +1758,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1788,7 +1788,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1800,37 +1800,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1842,25 +1842,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1991,25 +1991,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descartar"
+            "value": "Descarta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odrzuć"
+            "value": "Zavřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "Afvis"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "Παράβλεψη"
           }
         },
         "es-419": {
@@ -2021,49 +2021,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "Hylkää"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rejeter"
+            "value": "Ignorer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "התעלם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "खारिज करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "Odbaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "Elvetés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Singkirkan"
+            "value": "Tolak"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "Lukk"
           }
         },
         "pt-PT": {
@@ -2075,25 +2075,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ignora"
+            "value": "Închide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odrzuć"
+            "value": "Zavrieť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dismiss"
+            "value": "Stäng"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уволить"
+            "value": "Відхилити"
           }
         }
       }

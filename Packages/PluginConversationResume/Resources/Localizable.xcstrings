@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continuar"
+            "value": "Continua"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontynuuj"
+            "value": "Pokračovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "Fortsæt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "Συνέχεια"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "Jatka"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "המשך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "जारी रखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "Nastavi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "Folytatás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lanjutkan"
+            "value": "Teruskan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "Fortsett"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continua"
+            "value": "Continuă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontynuuj"
+            "value": "Pokračovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue"
+            "value": "Fortsätt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Продолжить"
+            "value": "Продовжити"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La carrera anterior fue interrumpida. Puedes continuar."
+            "value": "L'execució anterior es va interrompre. Pots continuar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poprzedni bieg został przerwany. Możesz kontynuować."
+            "value": "Předchozí běh byl přerušen. Můžete pokračovat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "Den forrige kørsel blev afbrudt. Du kan fortsætte."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "Η προηγούμενη εκτέλεση διακόπηκε. Μπορείτε να συνεχίσετε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La carrera anterior fue interrumpida. Puedes continuar."
+            "value": "La ejecución anterior se interrumpió. Puedes continuar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "Edellinen ajo keskeytyi. Voit jatkaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La course précédente a été interrompue. Vous pouvez continuer."
+            "value": "L'exécution précédente a été interrompue. Vous pouvez continuer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "הריצה הקודמת הופסקה. אפשר להמשיך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "पिछला रन बाधित हुआ था। आप जारी रख सकते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "Prethodno izvršavanje prekinuto je. Možete nastaviti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "Az előző futás megszakadt. Folytathatja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proses sebelumnya terhenti. Anda dapat melanjutkan."
+            "value": "Larian sebelumnya terganggu. Anda boleh meneruskan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "Forrige kjøring ble avbrutt. Du kan fortsette."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A corrida anterior foi interrompida. Você pode continuar."
+            "value": "A execução anterior foi interrompida. Pode continuar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La corsa precedente è stata interrotta. Puoi continuare."
+            "value": "Rularea anterioară a fost întreruptă. Puteți continua."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poprzedni bieg został przerwany. Możesz kontynuować."
+            "value": "Predchádzajúce spustenie bolo prerušené. Môžete pokračovať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The previous run was interrupted. You can continue."
+            "value": "Den föregående körningen avbröts. Du kan fortsätta."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предыдущий запуск был прерван. Вы можете продолжить."
+            "value": "Попередній запуск було перервано. Ви можете продовжити."
           }
         }
       }

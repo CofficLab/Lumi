@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reintentando (%lld/%lld): %@"
+            "value": "S'està tornant a provar (%lld/%lld): %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ponawianie próby (%lld/%lld): %@"
+            "value": "Opakování (%lld/%lld): %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "Prøver igen (%lld/%lld): %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "Νέα προσπάθεια (%lld/%lld): %@"
           }
         },
         "es-419": {
@@ -156,79 +156,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "Yritetään uudelleen (%lld/%lld): %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nouvelle tentative (%lld/%lld) : %@"
+            "value": "Nouvelle tentative (%lld/%lld) : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "מנסה שוב (%lld/%lld): %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "पुनः प्रयास (%lld/%lld): %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "Ponovni pokušaj (%lld/%lld): %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "Újrapróbálás (%lld/%lld): %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mencoba lagi (%lld/%lld): %@"
+            "value": "Mencuba semula (%lld/%lld): %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "Prøver igjen (%lld/%lld): %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tentando novamente (%lld/%lld): %@"
+            "value": "A tentar novamente (%lld/%lld): %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuovo tentativo (%lld/%lld): %@"
+            "value": "Se reîncearcă (%lld/%lld): %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ponawianie próby (%lld/%lld): %@"
+            "value": "Opakovanie (%lld/%lld): %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retrying (%lld/%lld): %@"
+            "value": "Försöker igen (%lld/%lld): %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повторная попытка (%lld/%lld): %@"
+            "value": "Повторна спроба (%lld/%lld): %@"
           }
         }
       }

@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerrar pestaña"
+            "value": "Tanca la pestanya"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij kartę"
+            "value": "Zavřít kartu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "Luk faneblad"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "Κλείσιμο καρτέλας"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "Sulje välilehti"
           }
         },
         "fr-CA": {
@@ -400,25 +400,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "סגירת כרטיסייה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "टैब बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "Zatvori karticu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "Lap bezárása"
           }
         },
         "ms": {
@@ -430,37 +430,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "Lukk fane"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fechar guia"
+            "value": "Fechar separador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi scheda"
+            "value": "Închide fila"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij kartę"
+            "value": "Zavrieť kartu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close Tab"
+            "value": "Stäng flik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закрыть вкладку"
+            "value": "Закрити вкладку"
           }
         }
       }
@@ -590,79 +590,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin terminales abiertos"
+            "value": "Cap terminal obert"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak otwartych terminali"
+            "value": "Žádné otevřené terminály"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "Ingen åbne terminaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "Κανένα ανοιχτό τερματικό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin terminales abiertos"
+            "value": "Sin terminales abiertas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "Ei avattuja päätteitä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas de terminaux ouverts"
+            "value": "Aucun terminal ouvert"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "אין מסופים פתוחים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "कोई खुला टर्मिनल नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "Nema otvorenih terminala"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "Nincsenek nyitott terminálok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada terminal terbuka"
+            "value": "Tiada terminal terbuka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "Ingen åpne terminaler"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun terminale aperto"
+            "value": "Niciun terminal deschis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak otwartych terminali"
+            "value": "Žiadne otvorené terminály"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No open terminals"
+            "value": "Inga öppna terminaler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет открытых терминалов"
+            "value": "Немає відкритих терміналів"
           }
         }
       }
@@ -822,13 +822,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "terminales"
+            "value": "Terminal"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal"
+            "value": "Terminál"
           }
         },
         "da": {
@@ -840,37 +840,37 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal"
+            "value": "Τερματικό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "terminales"
+            "value": "Terminal"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal"
+            "value": "Pääte"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borne"
+            "value": "Terminal"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal"
+            "value": "מסוף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal"
+            "value": "टर्मिनल"
           }
         },
         "hr": {
@@ -882,7 +882,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal"
+            "value": "Terminál"
           }
         },
         "ms": {
@@ -900,19 +900,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminais"
+            "value": "Terminal"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminale"
+            "value": "Terminal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminal"
+            "value": "Terminál"
           }
         },
         "sv": {
@@ -924,7 +924,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Терминал"
+            "value": "Термінал"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sesiones de terminal integradas para el proyecto actual."
+            "value": "Sessions de terminal integrades per al projecte actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zintegrowane sesje terminalowe dla bieżącego projektu."
+            "value": "Integrované terminálové relace pro aktuální projekt."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "Integrerede terminalsessioner til det aktuelle projekt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "Ενσωματωμένες συνεδρίες τερματικού για το τρέχον έργο."
           }
         },
         "es-419": {
@@ -1084,49 +1084,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "Integroidut pääteistunnot nykyiselle projektille."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sessions de terminal intégrées pour le projet en cours."
+            "value": "Sessions de terminal intégrées pour le projet actuel."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "הפעלות מסוף משולבות עבור הפרויקט הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "वर्तमान प्रोजेक्ट के लिए एकीकृत टर्मिनल सत्र।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "Integrirane terminalne sesije za trenutačni projekt."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "Integrált terminál-munkamenetek az aktuális projekthez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sesi terminal terintegrasi untuk proyek saat ini."
+            "value": "Sesi terminal bersepadu untuk projek semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "Integrerte terminaløkter for gjeldende prosjekt."
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sessioni terminali integrate per il progetto corrente."
+            "value": "Sesiuni de terminal integrate pentru proiectul curent."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zintegrowane sesje terminalowe dla bieżącego projektu."
+            "value": "Integrované terminálové relácie pre aktuálny projekt."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrated terminal sessions for the current project."
+            "value": "Integrerade terminalsessioner för det aktuella projektet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интегрированные терминальные сессии для текущего проекта."
+            "value": "Вбудовані сеанси термінала для поточного проєкту."
           }
         }
       }

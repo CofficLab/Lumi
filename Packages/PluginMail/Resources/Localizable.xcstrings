@@ -369,13 +369,13 @@
         },
         "da": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
@@ -387,7 +387,7 @@
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
@@ -399,25 +399,25 @@
         },
         "he": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
@@ -429,7 +429,7 @@
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
@@ -453,7 +453,7 @@
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ · %2$@"
           }
         },
@@ -823,37 +823,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld archivos adjuntos"
+            "value": "%lld fitxers adjunts"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld załączników"
+            "value": "%lld příloh"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld vedhæftninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld συνημμένα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld archivos adjuntos"
+            "value": "%lld adjuntos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld liitettä"
           }
         },
         "fr-CA": {
@@ -865,25 +865,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld קבצים מצורפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld अनुलग्नक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld privitaka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld melléklet"
           }
         },
         "ms": {
@@ -895,7 +895,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld vedlegg"
           }
         },
         "pt-PT": {
@@ -907,25 +907,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld allegati"
+            "value": "%lld atașamente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld załączników"
+            "value": "%lld príloh"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld attachments"
+            "value": "%lld bilagor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld вложений"
+            "value": "%lld вкладень"
           }
         }
       }
@@ -1520,109 +1520,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregue una cuenta IMAP/SMTP en Configuración → Correo."
+            "value": "Afegeix un compte IMAP/SMTP a Ajustos → Correu."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj konto IMAP/SMTP w Ustawieniach → Poczta."
+            "value": "Přidejte účet IMAP/SMTP v Nastavení → Pošta."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "Tilføj en IMAP/SMTP-konto i Indstillinger → Mail."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "Προσθέστε λογαριασμό IMAP/SMTP στις Ρυθμίσεις → Αλληλογραφία."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregue una cuenta IMAP/SMTP en Configuración → Correo."
+            "value": "Añade una cuenta IMAP/SMTP en Ajustes → Correo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "Lisää IMAP/SMTP-tili kohdassa Asetukset → Sähköposti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajoutez un compte IMAP/SMTP dans Paramètres → Mail."
+            "value": "Ajoutez un compte IMAP/SMTP dans Réglages → Mail."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "הוסיפו חשבון IMAP/SMTP בהגדרות ← דואר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "सेटिंग्स → मेल में IMAP/SMTP खाता जोड़ें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "Dodajte IMAP/SMTP račun u Postavke → Pošta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "Adjon hozzá IMAP/SMTP-fiókot a Beállítások → Levelezés menüben."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan akun IMAP/SMTP di Pengaturan → Mail."
+            "value": "Tambah akaun IMAP/SMTP dalam Tetapan → Mel."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "Legg til en IMAP/SMTP-konto i Innstillinger → E-post."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicione uma conta IMAP/SMTP em Configurações → Mail."
+            "value": "Adiciona uma conta IMAP/SMTP em Definições → Mail."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi un account IMAP/SMTP in Impostazioni → Posta."
+            "value": "Adaugă un cont IMAP/SMTP în Setări → Mail."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj konto IMAP/SMTP w Ustawieniach → Poczta."
+            "value": "Pridajte účet IMAP/SMTP v Nastavenia → Pošta."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add an IMAP/SMTP account in Settings → Mail."
+            "value": "Lägg till ett IMAP/SMTP-konto i Inställningar → E-post."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавьте учетную запись IMAP/SMTP в «Настройки» → «Почта»."
+            "value": "Додайте обліковий запис IMAP/SMTP у Налаштуваннях → Пошта."
           }
         }
       }
@@ -1753,37 +1753,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos adjuntos (%lld)"
+            "value": "Adjunts (%lld)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załączniki (%lld)"
+            "value": "Přílohy (%lld)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "Vedhæftede filer (%lld)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "Συνημμένα (%lld)"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos adjuntos (%lld)"
+            "value": "Adjuntos (%lld)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "Liitteet (%lld)"
           }
         },
         "fr-CA": {
@@ -1795,25 +1795,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "קבצים מצורפים (%lld)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "अनुलग्नक (%lld)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "Privici (%lld)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "Mellékletek (%lld)"
           }
         },
         "ms": {
@@ -1825,7 +1825,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "Vedlegg (%lld)"
           }
         },
         "pt-PT": {
@@ -1837,25 +1837,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allegati (%lld)"
+            "value": "Atașamente (%lld)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załączniki (%lld)"
+            "value": "Prílohy (%lld)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attachments (%lld)"
+            "value": "Bilagor (%lld)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вложения (%lld)"
+            "value": "Вкладення (%lld)"
           }
         }
       }
@@ -1986,37 +1986,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrador guardado en %@"
+            "value": "Esborrany desat a %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wersja robocza zapisana w %@"
+            "value": "Koncept uložen v %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "Kladde gemt kl. %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "Το πρόχειρο αποθηκεύτηκε στις %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrador guardado en %@"
+            "value": "Borrador guardado a las %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "Luonnos tallennettu klo %@"
           }
         },
         "fr-CA": {
@@ -2028,67 +2028,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "הטיוטה נשמרה ב-%@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "ड्राफ़्ट %@ पर सहेजा गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "Skica spremljena u %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "Piszkozat mentve: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draf disimpan di %@"
+            "value": "Draf disimpan pada %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "Kladd lagret kl. %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rascunho salvo em %@"
+            "value": "Rascunho guardado às %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bozza salvata alle %@"
+            "value": "Ciornă salvată la %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wersja robocza zapisana w %@"
+            "value": "Koncept uložený o %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Draft saved at %@"
+            "value": "Utkast sparat kl. %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Черновик сохранен в %@"
+            "value": "Чернетку збережено о %@"
           }
         }
       }
@@ -2219,109 +2219,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre los archivos adjuntos a la ventana o haga clic para agregarlos."
+            "value": "Arrossega adjuncions a la finestra o fes clic per afegir-ne"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij załączniki do okna lub kliknij, aby je dodać"
+            "value": "Přetáhněte přílohy do okna nebo klikněte pro přidání"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "Træk vedhæftede filer ind i vinduet, eller klik for at tilføje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "Σύρετε συνημμένα στο παράθυρο ή κάντε κλικ για προσθήκη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre los archivos adjuntos a la ventana o haga clic para agregarlos."
+            "value": "Arrastra adjuntos a la ventana o haz clic para añadir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "Vedä liitteet ikkunaan tai lisää napsauttamalla"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faites glisser les pièces jointes dans la fenêtre ou cliquez pour ajouter"
+            "value": "Glissez des pièces jointes dans la fenêtre, ou cliquez pour ajouter"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "גררו קבצים מצורפים לחלון, או לחצו להוספה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "अनुलग्नकों को विंडो में खींचें, या जोड़ने के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "Povucite privitke u prozor ili kliknite za dodavanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "Húzza a mellékleteket az ablakba, vagy kattintson a hozzáadáshoz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seret lampiran ke jendela, atau klik untuk menambahkan"
+            "value": "Seret lampiran ke dalam tetingkap, atau klik untuk menambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "Dra vedlegg inn i vinduet, eller klikk for å legge til"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arraste os anexos para a janela ou clique para adicionar"
+            "value": "Arrasta anexos para a janela ou clica para adicionar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trascina gli allegati nella finestra o fai clic per aggiungerli"
+            "value": "Trageți atașamente în fereastră sau faceți clic pentru a adăuga"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij załączniki do okna lub kliknij, aby je dodać"
+            "value": "Pretiahnite prílohy do okna alebo kliknutím pridajte"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag attachments into the window, or click to add"
+            "value": "Dra bilagor till fönstret, eller klicka för att lägga till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перетащите вложения в окно или нажмите, чтобы добавить."
+            "value": "Перетягніть вкладення у вікно або клацніть, щоб додати"
           }
         }
       }
@@ -2464,13 +2464,13 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "Fra"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "Από"
           }
         },
         "es-419": {
@@ -2482,7 +2482,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "Lähettäjä"
           }
         },
         "fr-CA": {
@@ -2494,37 +2494,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "מאת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "प्रेषक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "Od"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "Feladó"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dari"
+            "value": "Daripada"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "Fra"
           }
         },
         "pt-PT": {
@@ -2536,7 +2536,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Da"
+            "value": "De la"
           }
         },
         "sk": {
@@ -2548,13 +2548,13 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "From"
+            "value": "Från"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "От"
+            "value": "Від"
           }
         }
       }
@@ -2684,79 +2684,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "servidor IMAP"
+            "value": "Servidor IMAP"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer IMAP"
+            "value": "Server IMAP"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "IMAP-server"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "Διακομιστής IMAP"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "servidor IMAP"
+            "value": "Servidor IMAP"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "IMAP-palvelin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "serveur IMAP"
+            "value": "Serveur IMAP"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "שרת IMAP"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "IMAP सर्वर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "IMAP poslužitelj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "IMAP-kiszolgáló"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "server IMAP"
+            "value": "Pelayan IMAP"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "IMAP-server"
           }
         },
         "pt-PT": {
@@ -2768,19 +2768,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "server IMAP"
+            "value": "Server IMAP"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer IMAP"
+            "value": "Server IMAP"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "IMAP 服务器"
+            "value": "IMAP-server"
           }
         },
         "uk": {
@@ -2917,37 +2917,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando cuerpo del mensaje…"
+            "value": "S'està carregant el cos del missatge…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie treści wiadomości…"
+            "value": "Načítání těla zprávy…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "Indlæser beskedtekst…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "Φόρτωση σώματος μηνύματος…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando cuerpo del mensaje…"
+            "value": "Cargando el cuerpo del mensaje…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "Ladataan viestin runkoa…"
           }
         },
         "fr-CA": {
@@ -2959,67 +2959,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "טוען גוף הודעה…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "संदेश मुख्य भाग लोड हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "Učitavanje tijela poruke…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "Üzenettörzs betöltése…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat isi pesan…"
+            "value": "Memuatkan badan mesej…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "Laster inn meldingstekst…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando corpo da mensagem…"
+            "value": "A carregar o corpo da mensagem…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento del corpo del messaggio…"
+            "value": "Se încarcă corpul mesajului…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie treści wiadomości…"
+            "value": "Načítava sa telo správy…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading message body…"
+            "value": "Läser in meddelandetext…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка тела сообщения…"
+            "value": "Завантаження тіла повідомлення…"
           }
         }
       }
@@ -3149,79 +3149,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "correo"
+            "value": "Correu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poczta"
+            "value": "Pošta"
           }
         },
         "da": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "Mail"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "Mail"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "correo"
+            "value": "Correo"
           }
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mail"
+            "state": "translated",
+            "value": "Sähköposti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Courrier"
+            "value": "Mail"
           }
         },
         "he": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mail"
+            "state": "translated",
+            "value": "דואר"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mail"
+            "state": "translated",
+            "value": "मेल"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mail"
+            "state": "translated",
+            "value": "Pošta"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mail"
+            "state": "translated",
+            "value": "Levelezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surat"
+            "value": "Mel"
           }
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
-            "value": "Mail"
+            "state": "translated",
+            "value": "E-post"
           }
         },
         "pt-PT": {
@@ -3233,25 +3233,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Posta"
+            "value": "Mail"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poczta"
+            "value": "Pošta"
           }
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "Mail"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Почта"
+            "value": "Пошта"
           }
         }
       }
@@ -3382,109 +3382,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cuentas de correo"
+            "value": "Cap compte de correu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak kont pocztowych"
+            "value": "Žádné e-mailové účty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "Ingen mailkonti"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "Κανένας λογαριασμός αλληλογραφίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cuentas de correo"
+            "value": "Ninguna cuenta de correo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "Ei sähköpostitilejä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun compte de messagerie"
+            "value": "Aucun compte de courriel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "אין חשבונות דואר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "कोई मेल खाता नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "Nema poštanskih računa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "Nincsenek levelezőfiókok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Akun Email"
+            "value": "Tiada Akaun Mel"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "Ingen e-postkontoer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem contas de correio"
+            "value": "Nenhuma conta de correio"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun account di posta"
+            "value": "Niciun cont de e-mail"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak kont pocztowych"
+            "value": "Žiadne e-mailové účty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Mail Accounts"
+            "value": "Inga e-postkonton"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет почтовых аккаунтов"
+            "value": "Немає поштових облікових записів"
           }
         }
       }
@@ -3615,109 +3615,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay cuentas de correo. Haga clic en Agregar cuenta a continuación para comenzar."
+            "value": "Encara no hi ha comptes de correu. Fes clic a Afegeix compte a sota per començar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze kont pocztowych. Aby rozpocząć, kliknij poniżej opcję Dodaj konto."
+            "value": "Zatím žádné e-mailové účty. Začněte kliknutím na Přidat účet níže."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "Endnu ingen mailkonti. Klik på Tilføj konto nedenfor for at komme i gang."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "Δεν υπάρχουν ακόμη λογαριασμοί αλληλογραφίας. Κάντε κλικ στην Προσθήκη λογαριασμού παρακάτω για να ξεκινήσετε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay cuentas de correo. Haga clic en Agregar cuenta a continuación para comenzar."
+            "value": "Aún no hay cuentas de correo. Haz clic en Añadir cuenta abajo para empezar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "Ei vielä sähköpostitilejä. Aloita napsauttamalla Lisää tili alla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun compte de messagerie pour l'instant. Cliquez sur Ajouter un compte ci-dessous pour commencer."
+            "value": "Aucun compte de courriel pour l'instant. Cliquez sur Ajouter un compte ci-dessous pour commencer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "אין עדיין חשבונות דואר. לחצו על הוספת חשבון למטה כדי להתחיל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "अभी तक कोई मेल खाता नहीं। शुरू करने के लिए नीचे खाता जोड़ें पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "Još nema poštanskih računa. Kliknite Dodaj račun u nastavku za početak."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "Még nincsenek levelezőfiókok. A kezdéshez kattintson az alábbi Fiók hozzáadása elemre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada akun email. Klik Tambah Akun di bawah untuk memulai."
+            "value": "Belum ada akaun mel. Klik Tambah Akaun di bawah untuk bermula."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "Ingen e-postkontoer ennå. Klikk Legg til konto nedenfor for å komme i gang."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não há contas de e-mail. Clique em Adicionar conta abaixo para começar."
+            "value": "Ainda não há contas de correio. Clica em Adicionar conta abaixo para começar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun account di posta ancora. Fai clic su Aggiungi account di seguito per iniziare."
+            "value": "Încă niciun cont de e-mail. Faceți clic pe Adaugă cont mai jos pentru a începe."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze kont pocztowych. Aby rozpocząć, kliknij poniżej opcję Dodaj konto."
+            "value": "Zatiaľ žiadne e-mailové účty. Začnite kliknutím na Pridať účet nižšie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No mail accounts yet. Click Add Account below to get started."
+            "value": "Inga e-postkonton än. Klicka på Lägg till konto nedan för att komma igång."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Почтовых аккаунтов пока нет. Нажмите «Добавить учетную запись» ниже, чтобы начать."
+            "value": "Ще немає поштових облікових записів. Натисніть «Додати обліковий запис» нижче, щоб почати."
           }
         }
       }
@@ -3848,25 +3848,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El puerto debe estar entre 1 y 65535."
+            "value": "El port ha d'estar entre 1 i 65535."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port musi należeć do zakresu od 1 do 65535."
+            "value": "Port musí být v rozsahu 1 až 65535."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "Porten skal være mellem 1 og 65535."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "Η θύρα πρέπει να είναι μεταξύ 1 και 65535."
           }
         },
         "es-419": {
@@ -3878,7 +3878,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "Portin on oltava välillä 1–65535."
           }
         },
         "fr-CA": {
@@ -3890,67 +3890,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "הפורט חייב להיות בין 1 ל-65535."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "पोर्ट 1 और 65535 के बीच होना चाहिए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "Port mora biti između 1 i 65535."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "A portnak 1 és 65535 között kell lennie."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port harus antara 1 dan 65535."
+            "value": "Port mesti antara 1 dan 65535."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "Porten må være mellom 1 og 65535."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A porta deve estar entre 1 e 65535."
+            "value": "A porta tem de estar entre 1 e 65535."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La porta deve essere compresa tra 1 e 65535."
+            "value": "Portul trebuie să fie între 1 și 65535."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port musi należeć do zakresu od 1 do 65535."
+            "value": "Port musí byť v rozsahu 1 až 65535."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port must be between 1 and 65535."
+            "value": "Porten måste vara mellan 1 och 65535."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Порт должен быть в диапазоне от 1 до 65535."
+            "value": "Порт має бути від 1 до 65535."
           }
         }
       }
@@ -4081,25 +4081,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proveedor"
+            "value": "Proveïdor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca"
+            "value": "Poskytovatel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Udbyder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Πάροχος"
           }
         },
         "es-419": {
@@ -4111,7 +4111,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Palveluntarjoaja"
           }
         },
         "fr-CA": {
@@ -4123,25 +4123,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "ספק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "प्रदाता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Pružatelj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Szolgáltató"
           }
         },
         "ms": {
@@ -4153,37 +4153,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Leverandør"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provedor"
+            "value": "Fornecedor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornitore"
+            "value": "Furnizor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca"
+            "value": "Poskytovateľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Leverantör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поставщик"
+            "value": "Постачальник"
           }
         }
       }
@@ -4314,37 +4314,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se bloquearon imágenes y estilos remotos para proteger su privacidad."
+            "value": "S'han bloquejat les imatges i els estils remots per protegir la teva privadesa."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne obrazy i style zostały zablokowane, aby chronić Twoją prywatność."
+            "value": "Vzdálené obrázky a styly byly zablokovány na ochranu vašeho soukromí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "Fjerne billeder og typografier blev blokeret for at beskytte dit privatliv."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "Οι απομακρυσμένες εικόνες και τα στυλ αποκλείστηκαν για την προστασία του ιδιωτικού σας απορρήτου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se bloquearon imágenes y estilos remotos para proteger su privacidad."
+            "value": "Se bloquearon las imágenes y los estilos remotos para proteger tu privacidad."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "Etäkuvat ja -tyylit estettiin yksityisyytesi suojaamiseksi."
           }
         },
         "fr-CA": {
@@ -4356,67 +4356,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "תמונות וסגנונות מרוחקים נחסמו כדי להגן על הפרטיות שלך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "आपकी गोपनीयता की सुरक्षा के लिए रिमोट इमेज और स्टाइल ब्लॉक किए गए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "Udaljene slike i stilovi blokirani su radi zaštite vaše privatnosti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "A távoli képek és stílusok blokkolva lettek az adatvédelem érdekében."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar dan gaya jarak jauh diblokir untuk melindungi privasi Anda."
+            "value": "Imej dan gaya jauh disekat untuk melindungi privasi anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "Eksterne bilder og stiler ble blokkert for å beskytte personvernet ditt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imagens e estilos remotos foram bloqueados para proteger sua privacidade."
+            "value": "As imagens e os estilos remotos foram bloqueados para proteger a sua privacidade."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le immagini e gli stili remoti sono stati bloccati per proteggere la tua privacy."
+            "value": "Imaginile și stilurile de la distanță au fost blocate pentru a vă proteja confidențialitatea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalne obrazy i style zostały zablokowane, aby chronić Twoją prywatność."
+            "value": "Vzdialené obrázky a štýly boli zablokované na ochranu vášho súkromia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote images and styles were blocked to protect your privacy."
+            "value": "Fjärrbilder och -stilar blockerades för att skydda din integritet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленные изображения и стили были заблокированы в целях защиты вашей конфиденциальности."
+            "value": "Віддалені зображення та стилі заблоковано для захисту вашої конфіденційності."
           }
         }
       }
@@ -4547,79 +4547,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "buscar correo"
+            "value": "Cerca correu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj pocztę"
+            "value": "Hledat v poště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "Søg i mail"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "Αναζήτηση αλληλογραφίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "buscar correo"
+            "value": "Buscar correo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "Hae sähköpostista"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rechercher du courrier"
+            "value": "Rechercher dans le courrier"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "חפש בדואר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "मेल खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "Pretraži poštu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "Keresés a levelekben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cari surat"
+            "value": "Cari mel"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "Søk i e-post"
           }
         },
         "pt-PT": {
@@ -4631,25 +4631,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca nella posta"
+            "value": "Caută în e-mailuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj pocztę"
+            "value": "Hľadať v pošte"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search mail"
+            "value": "Sök i mejl"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск почты"
+            "value": "Пошук у пошті"
           }
         }
       }
@@ -4780,109 +4780,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un mensaje para ver su contenido"
+            "value": "Selecciona un missatge per veure'n el contingut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz wiadomość, aby wyświetlić jej treść"
+            "value": "Vyberte zprávu a zobrazte její obsah"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "Vælg en besked for at se dens indhold"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "Επιλέξτε ένα μήνυμα για να δείτε το περιεχόμενό του"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un mensaje para ver su contenido"
+            "value": "Selecciona un mensaje para ver su contenido"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "Valitse viesti nähdäksesi sen sisällön"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez un message pour afficher son contenu"
+            "value": "Sélectionnez un message pour voir son contenu"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "בחרו הודעה כדי לראות את תוכנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "इसकी सामग्री देखने के लिए संदेश चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "Odaberite poruku da biste vidjeli njezin sadržaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "Válasszon üzenetet a tartalmának megtekintéséhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih pesan untuk melihat isinya"
+            "value": "Pilih mesej untuk melihat kandungannya"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "Velg en melding for å se innholdet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione uma mensagem para visualizar seu conteúdo"
+            "value": "Seleciona uma mensagem para ver o respetivo conteúdo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un messaggio per visualizzarne il contenuto"
+            "value": "Selectează un mesaj pentru a-i vedea conținutul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz wiadomość, aby wyświetlić jej treść"
+            "value": "Vyberte správu a zobrazte jej obsah"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a message to view its content"
+            "value": "Välj ett meddelande för att se dess innehåll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите сообщение, чтобы просмотреть его содержимое"
+            "value": "Виберіть повідомлення, щоб переглянути його вміст"
           }
         }
       }
@@ -5012,37 +5012,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "servidor SMTP"
+            "value": "Servidor SMTP"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer SMTP"
+            "value": "Server SMTP"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "SMTP-server"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "Διακομιστής SMTP"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "servidor SMTP"
+            "value": "Servidor SMTP"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "SMTP-palvelin"
           }
         },
         "fr-CA": {
@@ -5054,37 +5054,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "שרת SMTP"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "SMTP सर्वर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "SMTP poslužitelj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "SMTP-kiszolgáló"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "server SMTP"
+            "value": "Pelayan SMTP"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "SMTP-server"
           }
         },
         "pt-PT": {
@@ -5096,25 +5096,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "server SMTP"
+            "value": "Server SMTP"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serwer SMTP"
+            "value": "Server SMTP"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP 服务器"
+            "value": "SMTP-server"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "SMTP-сервер"
+            "value": "Сервер SMTP"
           }
         }
       }
@@ -5245,25 +5245,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizando…"
+            "value": "S'està sincronitzant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizowanie…"
+            "value": "Synchronizace…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "Synkroniserer…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "Συγχρονισμός…"
           }
         },
         "es-419": {
@@ -5275,7 +5275,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "Synkronoidaan…"
           }
         },
         "fr-CA": {
@@ -5287,67 +5287,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "מסנכרן…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "सिंक हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "Sinkronizacija…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "Szinkronizálás…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyinkronkan…"
+            "value": "Menyegerak…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "Synkroniserer…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizando…"
+            "value": "A sincronizar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizzazione…"
+            "value": "Se sincronizează…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronizowanie…"
+            "value": "Synchronizuje sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syncing…"
+            "value": "Synkroniserar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Синхронизация…"
+            "value": "Синхронізація…"
           }
         }
       }
@@ -5478,37 +5478,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "a"
+            "value": "A"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do"
+            "value": "Komu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "Til"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "Προς"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "a"
+            "value": "Para"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "Vastaanottaja"
           }
         },
         "fr-CA": {
@@ -5520,37 +5520,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "אל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "को"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "Za"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "Címzett"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Untuk"
+            "value": "Kepada"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "Til"
           }
         },
         "pt-PT": {
@@ -5562,25 +5562,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "A"
+            "value": "Către"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Do"
+            "value": "Komu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "To"
+            "value": "Till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чтобы"
+            "value": "Кому"
           }
         }
       }
@@ -5710,25 +5710,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destinatario"
+            "value": "Destinatari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odbiorca"
+            "value": "Příjemce"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "Modtager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "Παραλήπτης"
           }
         },
         "es-419": {
@@ -5740,7 +5740,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "Vastaanottaja"
           }
         },
         "fr-CA": {
@@ -5752,25 +5752,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "נמען"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "प्राप्तकर्ता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "Primatelj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "Címzett"
           }
         },
         "ms": {
@@ -5782,7 +5782,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "Mottaker"
           }
         },
         "pt-PT": {
@@ -5794,25 +5794,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destinatario"
+            "value": "Destinatar"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odbiorca"
+            "value": "Príjemca"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "收件人"
+            "value": "Mottagare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Получатель"
+            "value": "Отримувач"
           }
         }
       }
@@ -5942,109 +5942,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre para mostrar (opcional)"
+            "value": "Nom visible (opcional)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa wyświetlana (opcjonalnie)"
+            "value": "Zobrazovaný název (volitelné)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "Vist navn (valgfrit)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "Εμφανιζόμενο όνομα (προαιρετικό)"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre para mostrar (opcional)"
+            "value": "Nombre visible (opcional)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "Näyttönimi (valinnainen)"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nom d'affichage (facultatif)"
+            "value": "Nom affiché (facultatif)"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "שם תצוגה (אופציונלי)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "प्रदर्शित नाम (वैकल्पिक)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "Prikazani naziv (neobavezno)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "Megjelenített név (nem kötelező)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama tampilan (opsional)"
+            "value": "Nama paparan (pilihan)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "Visningsnavn (valgfritt)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome de exibição (opcional)"
+            "value": "Nome apresentado (opcional)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome visualizzato (facoltativo)"
+            "value": "Nume afișat (opțional)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa wyświetlana (opcjonalnie)"
+            "value": "Zobrazovaný názov (voliteľné)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "显示名称（可选）"
+            "value": "Visningsnamn (valfritt)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отображаемое имя (необязательно)"
+            "value": "Відображуване ім'я (необов'язково)"
           }
         }
       }
@@ -6174,109 +6174,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay resultados que coincidan con \"%@\""
+            "value": "No hi ha cap resultat que coincideixi amb 「%@」"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak wyników pasujących do „%@”"
+            "value": "Žádné výsledky odpovídající 「%@」"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "Ingen resultater, der matcher 「%@」"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "Κανένα αποτέλεσμα που να ταιριάζει με 「%@」"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay resultados que coincidan con \"%@\""
+            "value": "No hay resultados que coincidan con 「%@」"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "Ei tuloksia hakusanalle 「%@」"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun résultat correspondant à \"%@\""
+            "value": "Aucun résultat ne correspond à 「%@」"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "אין תוצאות התואמות ל-「%@」"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "「%@」 से मेल खाता कोई परिणाम नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "Nema rezultata koji odgovaraju 「%@」"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "Nincs a(z) 「%@」 kifejezésnek megfelelő találat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada hasil yang cocok dengan \"%@\""
+            "value": "Tiada hasil yang sepadan dengan 「%@」"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "Ingen resultater som samsvarer med 「%@」"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum resultado correspondente a \"%@\""
+            "value": "Não há resultados correspondentes a 「%@」"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun risultato corrispondente a \"%@\""
+            "value": "Niciun rezultat care să corespundă cu 「%@」"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak wyników pasujących do „%@”"
+            "value": "Žiadne výsledky zodpovedajúce 「%@」"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有匹配「%@」的结果"
+            "value": "Inga resultat matchar 「%@」"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет результатов, соответствующих \"%@\""
+            "value": "Немає результатів, що відповідають 「%@」"
           }
         }
       }
@@ -6406,109 +6406,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "sin correo"
+            "value": "No hi ha correu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "brak poczty"
+            "value": "Žádná pošta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "Ingen mail"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "Δεν υπάρχει αλληλογραφία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "sin correo"
+            "value": "No hay correo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "Ei sähköpostia"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "pas de courrier"
+            "value": "Aucun courriel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "אין דואר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "कोई मेल नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "Nema pošte"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "Nincs levél"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "tidak ada surat"
+            "value": "Tiada Mel"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "Ingen e-post"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "sem correio"
+            "value": "Sem correio"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "niente posta"
+            "value": "Niciun e-mail"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "brak poczty"
+            "value": "Žiadna pošta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有邮件"
+            "value": "Ingen e-post"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "нет почты"
+            "value": "Немає пошти"
           }
         }
       }
@@ -6638,25 +6638,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre de usuario de inicio de sesión"
+            "value": "Nom d'usuari d'inici de sessió"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa użytkownika logowania"
+            "value": "Uživatelské jméno pro přihlášení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "Brugernavn til login"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "Όνομα χρήστη σύνδεσης"
           }
         },
         "es-419": {
@@ -6668,7 +6668,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "Kirjautumiskäyttäjänimi"
           }
         },
         "fr-CA": {
@@ -6680,67 +6680,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "שם משתמש לכניסה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "साइन-इन उपयोगकर्ता नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "Korisničko ime za prijavu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "Bejelentkezési felhasználónév"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "nama pengguna masuk"
+            "value": "Nama pengguna log masuk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "Påloggingsbrukernavn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome de usuário de login"
+            "value": "Nome de utilizador de início de sessão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome utente di accesso"
+            "value": "Nume de utilizator pentru conectare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa użytkownika logowania"
+            "value": "Používateľské meno na prihlásenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "登录用户名"
+            "value": "Inloggningsanvändarnamn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Имя пользователя для входа"
+            "value": "Ім'я користувача для входу"
           }
         }
       }
@@ -6870,25 +6870,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirección de correo electrónico"
+            "value": "Adreça electrònica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres e-mail"
+            "value": "E-mailová adresa"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "E-mailadresse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "Διεύθυνση email"
           }
         },
         "es-419": {
@@ -6900,49 +6900,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "Sähköpostiosoite"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adresse email"
+            "value": "Adresse courriel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "כתובת דוא״ל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "ईमेल पता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "Adresa e-pošte"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "E-mail-cím"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alamat email"
+            "value": "Alamat e-mel"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "E-postadresse"
           }
         },
         "pt-PT": {
@@ -6954,25 +6954,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indirizzo e-mail"
+            "value": "Adresă de e-mail"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres e-mail"
+            "value": "E-mailová adresa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "邮箱地址"
+            "value": "E-postadress"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Адрес электронной почты"
+            "value": "Адреса електронної пошти"
           }
         }
       }

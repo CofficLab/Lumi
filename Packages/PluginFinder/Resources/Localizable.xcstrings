@@ -358,13 +358,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscador"
+            "value": "Finder"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukiwacz"
+            "value": "Finder"
           }
         },
         "da": {
@@ -382,7 +382,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscador"
+            "value": "Finder"
           }
         },
         "fi": {
@@ -394,7 +394,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chercheur"
+            "value": "Finder"
           }
         },
         "he": {
@@ -424,7 +424,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penemu"
+            "value": "Finder"
           }
         },
         "nb": {
@@ -436,19 +436,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Localizador"
+            "value": "Finder"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trovatore"
+            "value": "Finder"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukiwacz"
+            "value": "Finder"
           }
         },
         "sv": {
@@ -460,7 +460,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Искатель"
+            "value": "Finder"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar una tarjeta de carpeta en el chat. La tarjeta tiene un botón que abre la carpeta en Finder."
+            "value": "Mostra una targeta de carpeta al xat. La targeta té un botó que obre la carpeta al Finder."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż kartę folderu na czacie. Karta posiada przycisk otwierający folder w Finderze."
+            "value": "Zobrazit kartu složky v chatu. Karta má tlačítko, které složku otevře ve Finderu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "Vis et mappekort i chatten. Kortet har en knap, der åbner mappen i Finder."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "Εμφάνιση κάρτας φακέλου στη συνομιλία. Η κάρτα έχει κουμπί που ανοίγει τον φάκελο στο Finder."
           }
         },
         "es-419": {
@@ -620,79 +620,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "Näytä kansiokortti chatissa. Kortissa on painike, joka avaa kansion Finderissa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher une fiche de dossier dans le chat. La carte comporte un bouton qui ouvre le dossier dans le Finder."
+            "value": "Afficher une carte de dossier dans la discussion. La carte comporte un bouton qui ouvre le dossier dans le Finder."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "הצג כרטיס תיקייה בצ'אט. בכרטיס יש כפתור שפותח את התיקייה ב-Finder."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "चैट में फ़ोल्डर कार्ड दिखाएँ। कार्ड में एक बटन है जो फ़ोल्डर को Finder में खोलता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "Prikaži karticu mape u chatu. Kartica ima gumb koji otvara mapu u Finderu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "Mappakártya megjelenítése a csevegésben. A kártyán gomb nyitja meg a mappát a Finderben."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan kartu folder dalam obrolan. Kartu tersebut memiliki tombol yang membuka folder di Finder."
+            "value": "Tunjukkan kad folder dalam sembang. Kad ini mempunyai butang yang membuka folder dalam Finder."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "Vis et mappekort i chatten. Kortet har en knapp som åpner mappen i Finder."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostre um cartão de pasta no chat. O cartão possui um botão que abre a pasta no Finder."
+            "value": "Mostrar um cartão de pasta no chat. O cartão tem um botão que abre a pasta no Finder."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra una scheda cartella nella chat. La scheda ha un pulsante che apre la cartella nel Finder."
+            "value": "Afișează un card de folder în chat. Cardul are un buton care deschide folderul în Finder."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż kartę folderu na czacie. Karta posiada przycisk otwierający folder w Finderze."
+            "value": "Zobraziť kartu priečinka v chate. Karta má tlačidlo, ktoré priečinok otvorí v Finderi."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show a folder card in the chat. The card has a button that opens the folder in Finder."
+            "value": "Visa ett mappkort i chatten. Kortet har en knapp som öppnar mappen i Finder."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Покажите карточку папки в чате. На карточке есть кнопка, которая открывает папку в Finder."
+            "value": "Показувати картку теки в чаті. Картка має кнопку, яка відкриває теку у Finder."
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir en el Finder"
+            "value": "Obre al Finder"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w Finderze"
+            "value": "Otevřít ve Finderu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Åbn i Finder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Άνοιγμα στο Finder"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir en el Finder"
+            "value": "Abrir en Finder"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Avaa Finderissa"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "פתח ב-Finder"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Finder में खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Otvori u Finderu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Megnyitás a Finderben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka di Penemu"
+            "value": "Buka dalam Finder"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Åpne i Finder"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri nel Finder"
+            "value": "Deschide în Finder"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w Finderze"
+            "value": "Otvoriť vo Finderi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Finder"
+            "value": "Öppna i Finder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть в Finder"
+            "value": "Відкрити у Finder"
           }
         }
       }
@@ -1060,19 +1060,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Složka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Mappe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Φάκελος"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Kansio"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "תיקייה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "फ़ोल्डर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Mapa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Mappa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Map"
+            "value": "Folder"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Mappe"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartella"
+            "value": "Folder"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Priečinok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder"
+            "value": "Mapp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Папка"
+            "value": "Тека"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La carpeta no existe"
+            "value": "La carpeta no existeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder nie istnieje"
+            "value": "Složka neexistuje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "Mappen findes ikke"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "Ο φάκελος δεν υπάρχει"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "Kansiota ei ole olemassa"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "התיקייה אינה קיימת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "फ़ोल्डर मौजूद नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "Mapa ne postoji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "A mappa nem létezik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Foldernya tidak ada"
+            "value": "Folder tidak wujud"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "Mappen finnes ikke"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La cartella non esiste"
+            "value": "Folderul nu există"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder nie istnieje"
+            "value": "Priečinok neexistuje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder does not exist"
+            "value": "Mappen finns inte"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Папка не существует"
+            "value": "Тека не існує"
           }
         }
       }

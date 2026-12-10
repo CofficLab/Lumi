@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicación externa"
+            "value": "App externa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacja zewnętrzna"
+            "value": "Externí aplikace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "Ekstern app"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "Εξωτερική εφαρμογή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicación externa"
+            "value": "App externa"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "Ulkoinen sovellus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application externe"
+            "value": "App externe"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "אפליקציה חיצונית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "बाहरी ऐप"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "Vanjska aplikacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "Külső alkalmazás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikasi Eksternal"
+            "value": "Apl Luaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "Ekstern app"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicativo externo"
+            "value": "App externa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applicazione esterna"
+            "value": "Aplicație externă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacja zewnętrzna"
+            "value": "Externá aplikácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "External App"
+            "value": "Extern app"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Внешнее приложение"
+            "value": "Зовнішня програма"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herramienta de agente"
+            "value": "Eina de l'agent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Narzędzie agenta"
+            "value": "Nástroj agenta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "Agentværktøj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "Εργαλείο πράκτορα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herramienta de agente"
+            "value": "Herramienta del agente"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "Agentin työkalu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outil d'agent"
+            "value": "Outil de l'agent"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "כלי הסוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "एजेंट टूल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "Alat agenta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "Ügynökeszköz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alat Agen"
+            "value": "Alat Ejen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "Agentverktøy"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ferramenta Agente"
+            "value": "Ferramenta do agente"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strumento dell'agente"
+            "value": "Instrument agent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Narzędzie agenta"
+            "value": "Nástroj agenta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Tool"
+            "value": "Agentverktyg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Инструмент агента"
+            "value": "Інструмент агента"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "herramienta de agente"
+            "value": "Eina de l'agent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Narzędzie agenta"
+            "value": "Nástroj agenta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "Agentværktøj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "Εργαλείο πράκτορα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "herramienta de agente"
+            "value": "Herramienta del agente"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "Agentin työkalu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outil d'agent"
+            "value": "Outil de l'agent"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "כלי הסוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "एजेंट टूल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "Alat agenta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "Ügynökeszköz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alat agen"
+            "value": "Alat ejen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "Agentverktøy"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ferramenta de agente"
+            "value": "Ferramenta do agente"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strumento dell'agente"
+            "value": "Instrument agent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Narzędzie agenta"
+            "value": "Nástroj agenta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent tool"
+            "value": "Agentverktyg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Инструмент агента"
+            "value": "Інструмент агента"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riesgo de permiso"
+            "value": "Risc de permisos"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ryzyko pozwolenia"
+            "value": "Riziko oprávnění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "Tilladelsesrisiko"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "Κίνδυνος άδειας"
           }
         },
         "es-419": {
@@ -852,49 +852,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "Käyttöoikeusriski"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Risque d'autorisation"
+            "value": "Risque lié à l'autorisation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "סיכון הרשאה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "अनुमति जोखिम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "Rizik dopuštenja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "Engedélykockázat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Risiko izin"
+            "value": "Risiko kebenaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "Tillatelsesrisiko"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rischio di autorizzazione"
+            "value": "Risc de permisiune"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ryzyko pozwolenia"
+            "value": "Riziko povolenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission risk"
+            "value": "Behörighetsrisk"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разрешительный риск"
+            "value": "Ризик дозволу"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bajo"
+            "value": "Baix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niski"
+            "value": "Nízké"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Lav"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Χαμηλό"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Matala"
           }
         },
         "fr-CA": {
@@ -1096,25 +1096,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "נמוך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "कम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Nisko"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Alacsony"
           }
         },
         "ms": {
@@ -1126,7 +1126,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Lav"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basso"
+            "value": "Scăzut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niski"
+            "value": "Nízke"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low"
+            "value": "Låg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Низкий"
+            "value": "Низький"
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantenga el proyecto en Lumi mientras envía el proyecto actual o una ruta absoluta específica a la aplicación externa."
+            "value": "Mantén el projecte a Lumi mentre envies el projecte actual o un camí absolut concret a l'aplicació externa."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zachowaj projekt w Lumi podczas wysyłania bieżącego projektu lub określonej ścieżki bezwzględnej do aplikacji zewnętrznej."
+            "value": "Nechte projekt v Lumi, zatímco odesíláte aktuální projekt nebo konkrétní absolutní cestu do externí aplikace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "Behold projektet i Lumi, mens du sender det aktuelle projekt eller en bestemt absolut sti til det eksterne program."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "Κρατήστε το έργο στο Lumi ενώ στέλνετε το τρέχον έργο ή μια συγκεκριμένη απόλυτη διαδρομή στην εξωτερική εφαρμογή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantenga el proyecto en Lumi mientras envía el proyecto actual o una ruta absoluta específica a la aplicación externa."
+            "value": "Mantén el proyecto en Lumi mientras envías el proyecto actual o una ruta absoluta concreta a la aplicación externa."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "Pidä projekti Lumissa, kun lähetät nykyisen projektin tai tietyn absoluuttisen polun ulkoiseen sovellukseen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conservez le projet dans Lumi tout en envoyant le projet en cours ou un chemin absolu spécifique vers l'application externe."
+            "value": "Gardez le projet dans Lumi pendant l'envoi du projet actuel ou d'un chemin absolu précis à l'application externe."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "השאירו את הפרויקט ב-Lumi בזמן שליחת הפרויקט הנוכחי או נתיב מוחלט ספציפי לאפליקציה החיצונית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "बाहरी ऐप को वर्तमान प्रोजेक्ट या कोई विशिष्ट निरपेक्ष पथ भेजते समय प्रोजेक्ट को Lumi में रखें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "Držite projekt u Lumiju dok šaljete trenutačni projekt ili određenu apsolutnu putanju vanjskoj aplikaciji."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "Tartsa a projektet a Lumiban, miközben az aktuális projektet vagy egy adott abszolút útvonalat küld a külső alkalmazásnak."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Simpan proyek di Lumi saat mengirimkan proyek saat ini atau jalur absolut tertentu ke aplikasi eksternal."
+            "value": "Kekalkan projek dalam Lumi semasa menghantar projek semasa atau laluan mutlak tertentu kepada aplikasi luaran."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "Hold prosjektet i Lumi mens du sender gjeldende prosjekt eller en bestemt absolutt bane til det eksterne programmet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantenha o projeto no Lumi enquanto envia o projeto atual ou um caminho absoluto específico para a aplicação externa."
+            "value": "Mantém o projeto no Lumi enquanto envias o projeto atual ou um caminho absoluto específico para a aplicação externa."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mantieni il progetto in Lumi mentre invii il progetto corrente o un percorso assoluto specifico all'applicazione esterna."
+            "value": "Păstrați proiectul în Lumi în timp ce trimiteți proiectul curent sau o cale absolută specifică aplicației externe."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zachowaj projekt w Lumi podczas wysyłania bieżącego projektu lub określonej ścieżki bezwzględnej do aplikacji zewnętrznej."
+            "value": "Nechajte projekt v Lumi, kým odosielate aktuálny projekt alebo konkrétnu absolútnu cestu do externej aplikácie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keep the project in Lumi while sending the current project or a specific absolute path to the external application."
+            "value": "Behåll projektet i Lumi medan du skickar det aktuella projektet eller en specifik absolut sökväg till det externa programmet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохраняйте проект в Lumi, отправляя текущий проект или определенный абсолютный путь во внешнее приложение."
+            "value": "Тримайте проєкт у Lumi, надсилаючи поточний проєкт або конкретний абсолютний шлях зовнішньому застосунку."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacidades principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernefunktioner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
@@ -1548,49 +1548,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacités de base"
+            "value": "Capacités principales"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjernefunksjoner"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyecto actual"
+            "value": "Projecte actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny projekt"
+            "value": "Aktuální projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Aktuelt projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Τρέχον έργο"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Nykyinen projekti"
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "הפרויקט הנוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "वर्तमान प्रोजेक्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Trenutačni projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Jelenlegi projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek Saat Ini"
+            "value": "Projek semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Gjeldende prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projeto Atual"
+            "value": "Projeto atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progetto attuale"
+            "value": "Proiect curent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny projekt"
+            "value": "Aktuálny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Project"
+            "value": "Aktuellt projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий проект"
+            "value": "Поточний проєкт"
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utiliza el proyecto abierto como destino predeterminado cuando no se proporciona ninguna ruta."
+            "value": "Utilitza el projecte obert com a objectiu predeterminat quan no s'especifica cap camí."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Używa otwartego projektu jako domyślnego celu, jeśli nie podano ścieżki."
+            "value": "Pokud není zadána cesta, použije otevřený projekt jako výchozí cíl."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "Bruger det åbne projekt som standardmål, når der ikke angives en sti."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "Χρησιμοποιεί το ανοιχτό έργο ως προεπιλεγμένο στόχο όταν δεν παρέχεται διαδρομή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utiliza el proyecto abierto como destino predeterminado cuando no se proporciona ninguna ruta."
+            "value": "Usa el proyecto abierto como destino predeterminado cuando no se especifica una ruta."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "Käyttää avointa projektia oletuskohteena, kun polkua ei anneta."
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "משתמש בפרויקט הפתוח כיעד ברירת המחדל כאשר לא מסופק נתיב."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "जब कोई पथ नहीं दिया गया हो, तो खुले प्रोजेक्ट को डिफ़ॉल्ट लक्ष्य के रूप में उपयोग करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "Koristi otvoreni projekt kao zadani cilj kada putanja nije navedena."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "Ha nincs megadva elérési út, a megnyitott projektet használja alapértelmezett célként."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menggunakan proyek terbuka sebagai target default ketika tidak ada jalur yang disediakan."
+            "value": "Menggunakan projek yang terbuka sebagai sasaran lalai apabila tiada laluan diberikan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "Bruker det åpne prosjektet som standardmål når ingen bane er angitt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usa o projeto aberto como destino padrão quando nenhum caminho é fornecido."
+            "value": "Utiliza o projeto aberto como destino predefinido quando não é indicado nenhum caminho."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizza il progetto aperto come destinazione predefinita quando non viene fornito alcun percorso."
+            "value": "Folosește proiectul deschis ca țintă implicită atunci când nu este furnizată nicio cale."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Używa otwartego projektu jako domyślnego celu, jeśli nie podano ścieżki."
+            "value": "Ak nie je zadaná cesta, použije otvorený projekt ako predvolený cieľ."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uses the open project as the default target when no path is supplied."
+            "value": "Använder det öppna projektet som standardmål när ingen sökväg anges."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Использует открытый проект в качестве цели по умолчанию, если путь не указан."
+            "value": "Використовує відкритий проєкт як ціль за замовчуванням, якщо шлях не вказано."
           }
         }
       }
@@ -2214,37 +2214,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caminos explícitos"
+            "value": "Rutes explícites"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyraźne ścieżki"
+            "value": "Explicitní cesty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "Eksplicitte stier"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "Ρητές διαδρομές"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caminos explícitos"
+            "value": "Rutas explícitas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "Explicit pathit"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "נתיבים מפורשים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "स्पष्ट पथ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "Eksplicitne putanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "Explicit útvonalak"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalur Eksplisit"
+            "value": "Laluan Eksplisit"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "Eksplisitte stier"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percorsi espliciti"
+            "value": "Căi explicite"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyraźne ścieżki"
+            "value": "Explicitné cesty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explicit Paths"
+            "value": "Explicita sökvägar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Явные пути"
+            "value": "Явні шляхи"
           }
         }
       }
@@ -2446,37 +2446,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acepta una ruta absoluta cuando necesita abrir un proyecto o carpeta diferente."
+            "value": "Accepta un camí absolut quan has d'obrir un altre projecte o carpeta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Akceptuje ścieżkę bezwzględną, gdy trzeba otworzyć inny projekt lub folder."
+            "value": "Přijímá absolutní cestu, když potřebujete otevřít jiný projekt nebo složku."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "Accepterer en absolut sti, når du skal åbne et andet projekt eller en anden mappe."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "Δέχεται απόλυτη διαδρομή όταν χρειάζεται να ανοίξετε άλλο έργο ή φάκελο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acepta una ruta absoluta cuando necesita abrir un proyecto o carpeta diferente."
+            "value": "Acepta una ruta absoluta cuando necesitas abrir otro proyecto o carpeta."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "Hyväksyy absoluuttisen polun, kun haluat avata toisen projektin tai kansion."
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "מקבל נתיב מוחלט כשצריך לפתוח פרויקט או תיקייה אחרים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "जब आपको कोई दूसरा प्रोजेक्ट या फ़ोल्डर खोलना हो तो यह पूर्ण पथ स्वीकार करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "Prihvaća apsolutnu putanju kad trebate otvoriti drugi projekt ili mapu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "Abszolút útvonalat fogad el, ha másik projektet vagy mappát szeretne megnyitni."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menerima jalur absolut ketika Anda perlu membuka proyek atau folder lain."
+            "value": "Menerima laluan mutlak apabila anda perlu membuka projek atau folder lain."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "Godtar en absolutt sti når du vil åpne et annet prosjekt eller en annen mappe."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aceita um caminho absoluto quando você precisa abrir um projeto ou pasta diferente."
+            "value": "Aceita um caminho absoluto quando precisa de abrir outro projeto ou pasta."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accetta un percorso assoluto quando è necessario aprire un progetto o una cartella diversa."
+            "value": "Acceptă o cale absolută când trebuie să deschideți alt proiect sau folder."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Akceptuje ścieżkę bezwzględną, gdy trzeba otworzyć inny projekt lub folder."
+            "value": "Prijíma absolútnu cestu, keď potrebujete otvoriť iný projekt alebo priečinok."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Accepts an absolute path when you need to open a different project or folder."
+            "value": "Accepterar en absolut sökväg när du behöver öppna ett annat projekt eller en annan mapp."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Принимает абсолютный путь, когда вам нужно открыть другой проект или папку."
+            "value": "Приймає абсолютний шлях, коли потрібно відкрити інший проєкт або теку."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acción de bajo riesgo"
+            "value": "Acció de baix risc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działanie o niskim ryzyku"
+            "value": "Akce s nízkým rizikem"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "Lavrisikohandling"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "Ενέργεια χαμηλού κινδύνου"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "Matalan riskin toiminto"
           }
         },
         "fr-CA": {
@@ -2720,25 +2720,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "פעולה בסיכון נמוך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "कम जोखिम वाली क्रिया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "Radnja niskog rizika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "Alacsony kockázatú művelet"
           }
         },
         "ms": {
@@ -2750,7 +2750,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "Lavrisikohandling"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Azione a basso rischio"
+            "value": "Acțiune cu risc redus"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działanie o niskim ryzyku"
+            "value": "Akcia s nízkym rizikom"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Low-Risk Action"
+            "value": "Lågriskåtgärd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Действия с низким риском"
+            "value": "Дія з низьким ризиком"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
@@ -2952,37 +2952,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako funkcionira"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -3142,67 +3142,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige un objetivo"
+            "value": "Tria un objectiu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz cel"
+            "value": "Zvolit cíl"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "Vælg et mål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "Επιλέξτε προορισμό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elige un objetivo"
+            "value": "Elige un destino"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "Valitse kohde"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez une cible"
+            "value": "Choisir une cible"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "בחירת יעד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "लक्ष्य चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "Odaberi cilj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "Cél kiválasztása"
           }
         },
         "ms": {
@@ -3214,37 +3214,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "Velg et mål"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha um alvo"
+            "value": "Escolher um destino"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli un obiettivo"
+            "value": "Alege o țintă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz cel"
+            "value": "Zvoliť cieľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a target"
+            "value": "Välj ett mål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите цель"
+            "value": "Вибрати ціль"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pídale al Agente que abra el proyecto actual o proporcione una ruta absoluta."
+            "value": "Demana a l'agent que obri el projecte actual o proporciona un camí absolut."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poproś Agenta o otwarcie bieżącego projektu lub podanie ścieżki bezwzględnej."
+            "value": "Požádejte agenta o otevření aktuálního projektu nebo zadejte absolutní cestu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "Bed agenten om at åbne det aktuelle projekt, eller angiv en absolut sti."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "Ζητήστε από τον πράκτορα να ανοίξει το τρέχον έργο ή δώστε απόλυτη διαδρομή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pídale al Agente que abra el proyecto actual o proporcione una ruta absoluta."
+            "value": "Pide al agente que abra el proyecto actual o proporciona una ruta absoluta."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "Pyydä agenttia avaamaan nykyinen projekti tai anna absoluuttinen polku."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Demandez à l'agent d'ouvrir le projet en cours ou de fournir un chemin absolu."
+            "value": "Demandez à l'agent d'ouvrir le projet actuel ou indiquez un chemin absolu."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "בקשו מהסוכן לפתוח את הפרויקט הנוכחי, או ספקו נתיב מוחלט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "एजेंट से वर्तमान प्रोजेक्ट खोलने को कहें, या पूर्ण पथ दें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "Zamolite agenta da otvori trenutni projekt ili navedite apsolutnu putanju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "Kérje meg az ügynököt a jelenlegi projekt megnyitására, vagy adjon meg abszolút elérési utat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minta Agen untuk membuka proyek saat ini, atau berikan jalur absolut."
+            "value": "Minta ejen membuka projek semasa, atau berikan laluan mutlak."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "Be agenten om å åpne det gjeldende prosjektet, eller oppgi en absolutt bane."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peça ao Agente para abrir o projeto atual ou forneça um caminho absoluto."
+            "value": "Pede ao agente para abrir o projeto atual ou indica um caminho absoluto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiedi all'agente di aprire il progetto corrente o di fornire un percorso assoluto."
+            "value": "Rugați agentul să deschidă proiectul curent sau furnizați o cale absolută."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poproś Agenta o otwarcie bieżącego projektu lub podanie ścieżki bezwzględnej."
+            "value": "Požiadajte agenta o otvorenie aktuálneho projektu alebo zadajte absolútnu cestu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask the Agent to open the current project, or provide an absolute path."
+            "value": "Be agenten att öppna det aktuella projektet eller ange en absolut sökväg."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Попросите агента открыть текущий проект или укажите абсолютный путь."
+            "value": "Попросіть агента відкрити поточний проєкт або вкажіть абсолютний шлях."
           }
         }
       }
@@ -3606,67 +3606,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolver la solicitud"
+            "value": "Resol l'aplicació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż aplikację"
+            "value": "Vyřešit aplikaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "Løs applikationen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "Επίλυση της εφαρμογής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "resolver la solicitud"
+            "value": "Resolver la aplicación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "Selvitä sovellus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Résoudre la demande"
+            "value": "Résoudre l'application"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "פענח את האפליקציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "ऐप्लिकेशन हल करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "Razriješi aplikaciju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "Az alkalmazás feloldása"
           }
         },
         "ms": {
@@ -3678,37 +3678,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "Løs opp applikasjonen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolva o aplicativo"
+            "value": "Resolver a aplicação"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Risolvere la domanda"
+            "value": "Rezolvă aplicația"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiąż aplikację"
+            "value": "Vyriešiť aplikáciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolve the application"
+            "value": "Lös appen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Решите заявку"
+            "value": "Визначити застосунок"
           }
         }
       }
@@ -3838,37 +3838,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continuar en contexto"
+            "value": "Continua en el context"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontynuuj w kontekście"
+            "value": "Pokračovat v kontextu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "Fortsæt i kontekst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "Συνέχεια στο πλαίσιο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continuar en contexto"
+            "value": "Continuar en el contexto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "Jatka kontekstissa"
           }
         },
         "fr-CA": {
@@ -3880,37 +3880,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "המשך בהקשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "संदर्भ में जारी रखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "Nastavi u kontekstu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "Folytatás a kontextusban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lanjutkan dalam konteks"
+            "value": "Teruskan dalam konteks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "Fortsett i kontekst"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continua nel contesto"
+            "value": "Continuă în context"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontynuuj w kontekście"
+            "value": "Pokračovať v kontexte"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in context"
+            "value": "Fortsätt i sammanhanget"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Продолжить в контексте"
+            "value": "Продовжити в контексті"
           }
         }
       }
@@ -4070,37 +4070,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -4302,37 +4302,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destino predeterminado: el proyecto actual en Lumi."
+            "value": "Destí per defecte: el projecte actual del Lumi."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślny cel: bieżący projekt w Lumi."
+            "value": "Výchozí cíl: aktuální projekt v Lumiu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "Standardmål: det aktuelle projekt i Lumi."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "Προεπιλεγμένος προορισμός: το τρέχον έργο στο Lumi."
           }
         },
         "es-419": {
@@ -4564,79 +4564,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "Oletuskohde: nykyinen projekti Lumissa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cible par défaut : le projet en cours dans Lumi."
+            "value": "Cible par défaut : le projet actuel dans Lumi."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "יעד ברירת מחדל: הפרויקט הנוכחי ב-Lumi."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "डिफ़ॉल्ट लक्ष्य: Lumi में वर्तमान प्रोजेक्ट।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "Zadani cilj: trenutačni projekt u Lumiju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "Alapértelmezett cél: a Lumi jelenlegi projektje."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target default: proyek saat ini di Lumi."
+            "value": "Sasaran lalai: projek semasa dalam Lumi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "Standardmål: gjeldende prosjekt i Lumi."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alvo padrão: o projeto atual no Lumi."
+            "value": "Destino predefinido: o projeto atual no Lumi."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Target predefinito: il progetto corrente in Lumi."
+            "value": "Țintă implicită: proiectul curent din Lumi."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślny cel: bieżący projekt w Lumi."
+            "value": "Predvolený cieľ: aktuálny projekt v Lumiu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default target: the current project in Lumi."
+            "value": "Standardmål: det aktuella projektet i Lumi."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Цель по умолчанию: текущий проект в Lumi."
+            "value": "Ціль за замовчуванням: поточний проєкт у Lumi."
           }
         }
       }
@@ -4766,109 +4766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argumento opcional: una ruta absoluta para abrir un proyecto o carpeta diferente."
+            "value": "Argument opcional: un camí absolut per obrir un altre projecte o carpeta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argument opcjonalny: bezwzględna ścieżka otwarcia innego projektu lub folderu."
+            "value": "Volitelný argument: absolutní cesta k otevření jiného projektu nebo složky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "Valgfrit argument: en absolut sti til at åbne et andet projekt eller en anden mappe."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "Προαιρετικό όρισμα: απόλυτη διαδρομή για το άνοιγμα άλλου έργου ή φακέλου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argumento opcional: una ruta absoluta para abrir un proyecto o carpeta diferente."
+            "value": "Argumento opcional: una ruta absoluta para abrir otro proyecto o carpeta."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "Valinnainen argumentti: absoluuttinen polku toisen projektin tai kansion avaamiseen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argument facultatif : un chemin absolu pour ouvrir un autre projet ou dossier."
+            "value": "Argument facultatif : un chemin absolu pour ouvrir un autre projet ou dossier."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "ארגומנט אופציונלי: נתיב מוחלט לפתיחת פרויקט או תיקייה אחרים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "वैकल्पिक आर्ग्युमेंट: किसी दूसरे प्रोजेक्ट या फ़ोल्डर को खोलने का पूर्ण पथ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "Neobavezni argument: apsolutna putanja za otvaranje drugog projekta ili mape."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "Opcionális argumentum: abszolút elérési út egy másik projekt vagy mappa megnyitásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argumen opsional: jalur absolut untuk membuka proyek atau folder lain."
+            "value": "Argumen pilihan: laluan mutlak untuk membuka projek atau folder lain."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "Valgfritt argument: en absolutt sti for å åpne et annet prosjekt eller en annen mappe."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argumento opcional: um caminho absoluto para abrir um projeto ou pasta diferente."
+            "value": "Argumento opcional: um caminho absoluto para abrir outro projeto ou pasta."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argomento facoltativo: un percorso assoluto per aprire un progetto o una cartella diversa."
+            "value": "Argument opțional: o cale absolută pentru a deschide alt proiect sau folder."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Argument opcjonalny: bezwzględna ścieżka otwarcia innego projektu lub folderu."
+            "value": "Voliteľný argument: absolútna cesta na otvorenie iného projektu alebo priečinka."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional argument: an absolute path to open a different project or folder."
+            "value": "Valfritt argument: en absolut sökväg för att öppna ett annat projekt eller en mapp."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Необязательный аргумент: абсолютный путь для открытия другого проекта или папки."
+            "value": "Необов'язковий аргумент: абсолютний шлях, щоб відкрити інший проєкт або теку."
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcionalmente, proporcione una ruta específica para abrir una carpeta diferente."
+            "value": "Opcionalment, indica un camí específic per obrir una carpeta diferent."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcjonalnie podaj konkretną ścieżkę, aby otworzyć inny folder."
+            "value": "Volitelně zadejte konkrétní cestu k otevření jiné složky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "Angiv eventuelt en bestemt sti for at åbne en anden mappe."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "Προαιρετικά, δώστε μια συγκεκριμένη διαδρομή για το άνοιγμα διαφορετικού φακέλου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcionalmente, proporcione una ruta específica para abrir una carpeta diferente."
+            "value": "Opcionalmente, indica una ruta específica para abrir otra carpeta."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "Voit halutessasi antaa tietyn polun toisen kansion avaamiseksi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fournissez éventuellement un chemin spécifique pour ouvrir un autre dossier."
+            "value": "Fournissez éventuellement un chemin précis pour ouvrir un autre dossier."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "אפשר לספק נתיב ספציפי לפתיחת תיקייה אחרת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "वैकल्पिक रूप से किसी दूसरे फ़ोल्डर को खोलने के लिए कोई विशिष्ट पथ दें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "Neobavezno navedite određenu putanju za otvaranje druge mape."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "Opcionálisan adjon meg egy adott elérési utat egy másik mappa megnyitásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secara opsional, berikan jalur khusus untuk membuka folder lain."
+            "value": "Secara pilihan berikan laluan tertentu untuk membuka folder lain."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "Du kan eventuelt oppgi en bestemt sti for å åpne en annen mappe."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcionalmente, forneça um caminho específico para abrir uma pasta diferente."
+            "value": "Opcionalmente, indica um caminho específico para abrir outra pasta."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Facoltativamente, fornire un percorso specifico per aprire una cartella diversa."
+            "value": "Opțional, specificați o cale anume pentru a deschide alt folder."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcjonalnie podaj konkretną ścieżkę, aby otworzyć inny folder."
+            "value": "Voliteľne zadajte konkrétnu cestu na otvorenie iného priečinka."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optionally provide a specific path to open a different folder."
+            "value": "Ange valfritt en specifik sökväg för att öppna en annan mapp."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "При необходимости укажите конкретный путь для открытия другой папки."
+            "value": "За бажанням укажіть конкретний шлях, щоб відкрити іншу теку."
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -5492,49 +5492,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -5552,19 +5552,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }

@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay renderizador para el mensaje: %@"
+            "value": "No hi ha cap renderitzador per al missatge: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak modułu renderującego dla wiadomości: %@"
+            "value": "Žádný renderer pro zprávu: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "Ingen renderer for besked: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "Δεν υπάρχει renderer για το μήνυμα: %@"
           }
         },
         "es-419": {
@@ -156,79 +156,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "Ei renderöijää viestille: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun moteur de rendu pour le message : %@"
+            "value": "Aucun moteur de rendu pour le message : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "אין מרנדר להודעה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "संदेश के लिए कोई रेंडरर नहीं: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "Nema renderera za poruku: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "Nincs renderelő az üzenethez: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada penyaji untuk pesan: %@"
+            "value": "Tiada pemapar untuk mesej: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "Ingen gjengivelse for melding: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum renderizador para mensagem: %@"
+            "value": "Sem renderizador para a mensagem: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun renderer per il messaggio: %@"
+            "value": "Niciun renderer pentru mesaj: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak modułu renderującego dla wiadomości: %@"
+            "value": "Žiadny renderer pre správu: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No renderer for message: %@"
+            "value": "Ingen rendererare för meddelandet: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет средства визуализации для сообщения: %@"
+            "value": "Немає рендерера для повідомлення: %@"
           }
         }
       }
@@ -359,25 +359,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargar mensajes anteriores"
+            "value": "Carrega missatges anteriors"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załaduj wcześniejsze wiadomości"
+            "value": "Načíst starší zprávy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "Indlæs tidligere beskeder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "Φόρτωση παλαιότερων μηνυμάτων"
           }
         },
         "es-419": {
@@ -389,7 +389,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "Lataa aiemmat viestit"
           }
         },
         "fr-CA": {
@@ -401,37 +401,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "טען הודעות קודמות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "पहले के संदेश लोड करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "Učitaj ranije poruke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "Korábbi üzenetek betöltése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Muat pesan sebelumnya"
+            "value": "Muat mesej terdahulu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "Last inn tidligere meldinger"
           }
         },
         "pt-PT": {
@@ -443,25 +443,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carica i messaggi precedenti"
+            "value": "Încarcă mesajele anterioare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Załaduj wcześniejsze wiadomości"
+            "value": "Načítať staršie správy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Load earlier messages"
+            "value": "Läs in tidigare meddelanden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузить более ранние сообщения"
+            "value": "Завантажити попередні повідомлення"
           }
         }
       }
@@ -592,25 +592,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviando mensaje…"
+            "value": "S'està enviant el missatge…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysyłam wiadomość…"
+            "value": "Odesílání zprávy…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "Sender besked…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "Αποστολή μηνύματος…"
           }
         },
         "es-419": {
@@ -622,79 +622,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "Lähetetään viestiä…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoi d'un message…"
+            "value": "Envoi du message…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "שולח הודעה…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "संदेश भेजा जा रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "Slanje poruke…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "Üzenet küldése…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengirim pesan…"
+            "value": "Menghantar mesej…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "Sender melding…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviando mensagem…"
+            "value": "A enviar mensagem…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invio messaggio..."
+            "value": "Se trimite mesajul…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysyłam wiadomość…"
+            "value": "Odosielanie správy…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sending message…"
+            "value": "Skickar meddelande…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправка сообщения…"
+            "value": "Надсилання повідомлення…"
           }
         }
       }
@@ -825,37 +825,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volver al fondo"
+            "value": "Torna a baix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Powrót na dół"
+            "value": "Zpět dolů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "Tilbage til bunden"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "Επιστροφή στο κάτω μέρος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volver al fondo"
+            "value": "Volver abajo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "Takaisin alas"
           }
         },
         "fr-CA": {
@@ -867,25 +867,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "חזרה לתחתית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "नीचे लौटें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "Natrag na dno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "Vissza az aljára"
           }
         },
         "ms": {
@@ -897,37 +897,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "Tilbake til bunnen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "De volta ao fundo"
+            "value": "Voltar ao fundo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ritorno in fondo"
+            "value": "Înapoi la final"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Powrót na dół"
+            "value": "Späť nadol"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Back to bottom"
+            "value": "Tillbaka till botten"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вернуться к низу"
+            "value": "Повернутися вниз"
           }
         }
       }
@@ -1058,25 +1058,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando mensajes…"
+            "value": "S'estan carregant els missatges…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie wiadomości…"
+            "value": "Načítání zpráv…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "Indlæser beskeder…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "Φόρτωση μηνυμάτων…"
           }
         },
         "es-419": {
@@ -1088,7 +1088,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "Ladataan viestejä…"
           }
         },
         "fr-CA": {
@@ -1100,67 +1100,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "טוען הודעות…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "संदेश लोड हो रहे हैं…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "Učitavanje poruka…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "Üzenetek betöltése…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat pesan…"
+            "value": "Memuatkan mesej…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "Laster inn meldinger…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando mensagens…"
+            "value": "A carregar mensagens…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento messaggi..."
+            "value": "Se încarcă mesajele…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie wiadomości…"
+            "value": "Načítavajú sa správy…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading messages…"
+            "value": "Läser in meddelanden…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка сообщений…"
+            "value": "Завантаження повідомлень…"
           }
         }
       }
@@ -1291,25 +1291,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pensando…"
+            "value": "Pensant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Myślenie…"
+            "value": "Přemýšlím…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "Tænker…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "Σκέφτομαι…"
           }
         },
         "es-419": {
@@ -1321,79 +1321,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "Ajattelee…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penser…"
+            "value": "Réflexion…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "חושב…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "सोच रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "Razmišlja…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "Gondolkodás…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berpikir…"
+            "value": "Berfikir…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "Tenker…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pensando…"
+            "value": "A pensar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pensando…"
+            "value": "Se gândește…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Myślenie…"
+            "value": "Premýšľa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thinking…"
+            "value": "Tänker…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Думая…"
+            "value": "Думає…"
           }
         }
       }
@@ -1524,109 +1524,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herramienta de ejecución..."
+            "value": "S'està executant l'eina…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Narzędzie do wykonywania…"
+            "value": "Provádění nástroje…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "Udfører værktøj…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "Εκτέλεση εργαλείου…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herramienta de ejecución..."
+            "value": "Ejecutando herramienta…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "Suoritetaan työkalua…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outil d’exécution…"
+            "value": "Exécution de l'outil…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "מבצע כלי…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "टूल निष्पादित हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "Izvršavanje alata…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "Eszköz végrehajtása…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alat pelaksana…"
+            "value": "Melaksanakan alat…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "Kjører verktøy…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ferramenta de execução…"
+            "value": "A executar ferramenta…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esecuzione dello strumento…"
+            "value": "Se execută instrumentul…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Narzędzie do wykonywania…"
+            "value": "Vykonáva sa nástroj…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Executing tool…"
+            "value": "Kör verktyg…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Исполнительный инструмент…"
+            "value": "Виконання інструмента…"
           }
         }
       }
@@ -1757,25 +1757,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ejecutando %@…"
+            "value": "S'està executant %@…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamiam %@…"
+            "value": "Spouští se %@…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "Kører %@…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "Εκτελείται %@…"
           }
         },
         "es-419": {
@@ -1787,7 +1787,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "Suoritetaan %@…"
           }
         },
         "fr-CA": {
@@ -1799,25 +1799,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "מריץ %@…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "%@ चल रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "Pokreće se %@…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "%@ futtatása…"
           }
         },
         "ms": {
@@ -1829,37 +1829,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "Kjører %@…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correndo %@…"
+            "value": "A executar %@…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In esecuzione %@..."
+            "value": "Se rulează %@…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchamiam %@…"
+            "value": "Spúšťa sa %@…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running %@…"
+            "value": "Kör %@…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запуск %@…"
+            "value": "Виконується %@…"
           }
         }
       }
@@ -1990,109 +1990,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esperando tu aporte..."
+            "value": "Esperant la teva resposta…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czekam na Twoje dane…"
+            "value": "Čekání na váš vstup…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "Afventer dit input…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "Αναμονή εισόδου σας…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esperando tu aporte..."
+            "value": "Esperando tu entrada…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "Odotetaan syötettäsi…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "En attente de votre contribution…"
+            "value": "En attente de votre saisie…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "ממתין לקלט שלך…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "आपके इनपुट की प्रतीक्षा में…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "Čekanje na vaš unos…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "Várakozás a bevitelére…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menunggu masukan Anda…"
+            "value": "Menunggu input anda…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "Venter på inndata…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aguardando sua opinião…"
+            "value": "A aguardar a sua introdução…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In attesa del tuo contributo..."
+            "value": "Se așteaptă introducerea dvs.…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czekam na Twoje dane…"
+            "value": "Čakanie na váš vstup…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for your input…"
+            "value": "Väntar på din inmatning…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ждем вашего ответа…"
+            "value": "Очікування вашого введення…"
           }
         }
       }
@@ -2223,25 +2223,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay mensajes"
+            "value": "Encara no hi ha missatges"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych wiadomości"
+            "value": "Zatím žádné zprávy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "Endnu ingen beskeder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "Δεν υπάρχουν ακόμη μηνύματα"
           }
         },
         "es-419": {
@@ -2253,79 +2253,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "Ei vielä viestejä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore de messages"
+            "value": "Aucun message pour l'instant"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "אין עדיין הודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "अभी तक कोई संदेश नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "Još nema poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "Még nincsenek üzenetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada pesan"
+            "value": "Belum ada mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "Ingen meldinger ennå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma mensagem ainda"
+            "value": "Ainda não há mensagens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun messaggio ancora"
+            "value": "Încă niciun mesaj"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych wiadomości"
+            "value": "Zatiaľ žiadne správy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages yet"
+            "value": "Inga meddelanden än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сообщений пока нет"
+            "value": "Ще немає повідомлень"
           }
         }
       }

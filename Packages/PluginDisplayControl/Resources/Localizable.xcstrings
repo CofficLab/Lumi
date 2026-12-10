@@ -394,7 +394,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld%%"
+            "value": "%lld%%"
           }
         },
         "he": {
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brillo"
+            "value": "Brillantor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasność"
+            "value": "Jas"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "Lysstyrke"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "Φωτεινότητα"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "Kirkkaus"
           }
         },
         "fr-CA": {
@@ -864,25 +864,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "בהירות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "चमक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "Svjetlina"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "Fényerő"
           }
         },
         "ms": {
@@ -894,7 +894,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "Lysstyrke"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Luminosità"
+            "value": "Luminozitate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasność"
+            "value": "Jas"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness"
+            "value": "Ljusstyrka"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Яркость"
+            "value": "Яскравість"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brillo, volumen y contraste"
+            "value": "Brillantor, volum i contrast"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasność, głośność i kontrast"
+            "value": "Jas, hlasitost a kontrast"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "Lysstyrke, lydstyrke og kontrast"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "Φωτεινότητα, ένταση ήχου και αντίθεση"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "Kirkkaus, äänenvoimakkuus ja kontrasti"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "בהירות, עוצמת קול וניגודיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "चमक, वॉल्यूम और कंट्रास्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "Svjetlina, glasnoća i kontrast"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "Fényerő, hangerő és kontraszt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kecerahan, Volume & Kontras"
+            "value": "Kecerahan, Kelantangan & Kontras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "Lysstyrke, volum og kontrast"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brilho, Volume e Contraste"
+            "value": "Brilho, volume e contraste"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Luminosità, volume e contrasto"
+            "value": "Luminozitate, volum și contrast"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasność, głośność i kontrast"
+            "value": "Jas, hlasitosť a kontrast"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brightness, Volume & Contrast"
+            "value": "Ljusstyrka, volym och kontrast"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Яркость, громкость и контрастность"
+            "value": "Яскравість, гучність і контраст"
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incorporado"
+            "value": "Integrat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowany"
+            "value": "Vestavěné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "Indbygget"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "Ενσωματωμένο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incorporado"
+            "value": "Integrado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "Sisäänrakennettu"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "מובנה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "अंतर्निहित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "Ugrađeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "Beépített"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bawaan"
+            "value": "Terbina dalam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "Innebygd"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrato"
+            "value": "Integrat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wbudowany"
+            "value": "Vstavané"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Built-in"
+            "value": "Inbyggd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Встроенный"
+            "value": "Вбудовано"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Restaurar en la tarjeta Restaurar valores predeterminados para restablecer todas las pantallas."
+            "value": "Fes clic a Restaura a la targeta Restaura els valors per defecte per restablir tots els monitors."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij opcję Przywróć na karcie Przywróć domyślne, aby zresetować wszystkie wyświetlacze."
+            "value": "Kliknutím na Obnovit na kartě Obnovit výchozí hodnoty resetujte všechna zobrazení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "Klik på Gendan på kortet Gendan standarder for at nulstille alle skærme."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "Κάντε κλικ στο Επαναφορά στην κάρτα Επαναφορά προεπιλογών για να επαναφέρετε όλες τις οθόνες."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Restaurar en la tarjeta Restaurar valores predeterminados para restablecer todas las pantallas."
+            "value": "Haz clic en Restaurar en la tarjeta Restaurar valores predeterminados para restablecer todas las pantallas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "Palauta kaikki näytöt napsauttamalla Palauta oletukset -kortin Palauta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur Restaurer dans la carte Restaurer les paramètres par défaut pour réinitialiser tous les affichages."
+            "value": "Cliquez sur Restaurer dans la carte Restaurer les réglages par défaut pour réinitialiser tous les écrans."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "לחצו על שחזור בכרטיס שחזור ברירות המחדל כדי לאפס את כל הצגים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "सभी डिस्प्ले रीसेट करने के लिए डिफ़ॉल्ट पुनर्स्थापित करें कार्ड में पुनर्स्थापित करें पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "Kliknite Vrati na kartici Vrati zadano da biste resetirali sve zaslone."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "Kattintson a Visszaállítás gombra az Alapértelmezések visszaállítása kártyán az összes kijelző visszaállításához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik Pulihkan di kartu Pulihkan Default untuk mengatur ulang semua tampilan."
+            "value": "Klik Pulihkan dalam kad Pulihkan Lalai untuk menetapkan semula semua paparan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "Klikk Gjenopprett på kortet Gjenopprett standarder for å tilbakestille alle skjermer."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique em Restaurar no cartão Restaurar padrões para redefinir todas as exibições."
+            "value": "Clica em Restaurar no cartão Restaurar predefinições para repor todos os ecrãs."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic su Ripristina nella scheda Ripristina impostazioni predefinite per ripristinare tutti i display."
+            "value": "Faceți clic pe Restabilește în cardul Restabilește valorile implicite pentru a reseta toate ecranele."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij opcję Przywróć na karcie Przywróć domyślne, aby zresetować wszystkie wyświetlacze."
+            "value": "Kliknutím na Obnoviť na karte Obnoviť predvolené hodnoty resetujete všetky zobrazenia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Restore in the Restore Defaults card to reset all displays."
+            "value": "Klicka på Återställ i kortet Återställ standardvärden för att återställa alla skärmar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите «Восстановить» на карточке «Восстановить настройки по умолчанию», чтобы сбросить все дисплеи."
+            "value": "Натисніть «Відновити» в картці «Відновити типові налаштування», щоб скинути всі дисплеї."
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conecte una pantalla externa o verifique las conexiones de su pantalla."
+            "value": "Connecta un monitor extern o comprova les connexions del monitor."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podłącz wyświetlacz zewnętrzny lub sprawdź połączenia wyświetlacza."
+            "value": "Připojte externí displej nebo zkontrolujte připojení displeje."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "Tilslut en ekstern skærm, eller kontroller dine skærmforbindelser."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "Συνδέστε εξωτερική οθόνη ή ελέγξτε τις συνδέσεις της οθόνης σας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conecte una pantalla externa o verifique las conexiones de su pantalla."
+            "value": "Conecta un monitor externo o comprueba las conexiones del monitor."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "Liitä ulkoinen näyttö tai tarkista näytön liitännät."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connectez un écran externe ou vérifiez les connexions de votre écran."
+            "value": "Connectez un écran externe ou vérifiez vos connexions d'écran."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "חברו צג חיצוני או בדקו את חיבורי הצג."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "बाहरी डिस्प्ले कनेक्ट करें या अपने डिस्प्ले कनेक्शन जाँचें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "Priključite vanjski zaslon ili provjerite veze zaslona."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "Csatlakoztasson külső kijelzőt, vagy ellenőrizze a kijelző csatlakozásait."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sambungkan layar eksternal atau periksa sambungan layar Anda."
+            "value": "Sambungkan paparan luaran atau semak sambungan paparan anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "Koble til en ekstern skjerm eller sjekk skjermtilkoblingene."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conecte um monitor externo ou verifique as conexões do monitor."
+            "value": "Liga um ecrã externo ou verifica as ligações do ecrã."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collega uno schermo esterno o controlla le connessioni dello schermo."
+            "value": "Conectați un ecran extern sau verificați conexiunile ecranului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podłącz wyświetlacz zewnętrzny lub sprawdź połączenia wyświetlacza."
+            "value": "Pripojte externý displej alebo skontrolujte pripojenia displeja."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connect an external display or check your display connections."
+            "value": "Anslut en extern skärm eller kontrollera dina skärmanslutningar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подключите внешний дисплей или проверьте подключения дисплея."
+            "value": "Підключіть зовнішній дисплей або перевірте з'єднання дисплея."
           }
         }
       }
@@ -1982,7 +1982,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contraste"
+            "value": "Contrast"
           }
         },
         "cs": {
@@ -1994,13 +1994,13 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "Kontrast"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "Αντίθεση"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "Kontrasti"
           }
         },
         "fr-CA": {
@@ -2024,25 +2024,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "ניגודיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "कंट्रास्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "Kontrast"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "Kontraszt"
           }
         },
         "ms": {
@@ -2054,7 +2054,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "Kontrast"
           }
         },
         "pt-PT": {
@@ -2066,7 +2066,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrasto"
+            "value": "Contrast"
           }
         },
         "sk": {
@@ -2078,7 +2078,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrast"
+            "value": "Kontrast"
           }
         },
         "uk": {
@@ -2214,37 +2214,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controle el brillo, el volumen y el contraste de pantallas externas mediante DDC/CI."
+            "value": "Controla la brillantor, el volum i el contrast dels monitors externs mitjançant DDC/CI."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontroluj jasność, głośność i kontrast wyświetlaczy zewnętrznych za pośrednictwem DDC/CI."
+            "value": "Ovládejte jas, hlasitost a kontrast externích displejů přes DDC/CI."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "Styr lysstyrke, lydstyrke og kontrast for eksterne skærme via DDC/CI."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "Ελέγξτε φωτεινότητα, ένταση και αντίθεση εξωτερικών οθονών μέσω DDC/CI."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controle el brillo, el volumen y el contraste de pantallas externas mediante DDC/CI."
+            "value": "Controla el brillo, el volumen y el contraste de los monitores externos mediante DDC/CI."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "Säädä ulkoisten näyttöjen kirkkautta, äänenvoimakkuutta ja kontrastia DDC/CI:n kautta."
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "שליטה בבהירות, עוצמת קול וניגודיות של צגים חיצוניים באמצעות DDC/CI."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "DDC/CI के ज़रिए बाहरी डिस्प्ले की चमक, वॉल्यूम और कंट्रास्ट नियंत्रित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "Upravljajte svjetlinom, glasnoćom i kontrastom vanjskih zaslona putem DDC/CI."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "Külső kijelzők fényerejének, hangerejének és kontrasztjának vezérlése DDC/CI-n keresztül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrol kecerahan, volume, dan kontras untuk tampilan eksternal melalui DDC/CI."
+            "value": "Kawal kecerahan, kelantangan dan kontras paparan luaran melalui DDC/CI."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "Juster lysstyrke, volum og kontrast for eksterne skjermer via DDC/CI."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controle o brilho, o volume e o contraste de monitores externos via DDC/CI."
+            "value": "Controla o brilho, o volume e o contraste de ecrãs externos via DDC/CI."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla luminosità, volume e contrasto per display esterni tramite DDC/CI."
+            "value": "Controlați luminozitatea, volumul și contrastul ecranelor externe prin DDC/CI."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontroluj jasność, głośność i kontrast wyświetlaczy zewnętrznych za pośrednictwem DDC/CI."
+            "value": "Ovládajte jas, hlasitosť a kontrast externých displejov cez DDC/CI."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control brightness, volume, and contrast for external displays via DDC/CI."
+            "value": "Styr ljusstyrka, volym och kontrast för externa skärmar via DDC/CI."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управляйте яркостью, громкостью и контрастностью внешних дисплеев через DDC/CI."
+            "value": "Керуйте яскравістю, гучністю та контрастом зовнішніх дисплеїв через DDC/CI."
           }
         }
       }
@@ -2446,37 +2446,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "tarjeta de visualización"
+            "value": "Targeta de pantalla"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta wystawowa"
+            "value": "Karta displeje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "Skærmkort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "Κάρτα οθόνης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "tarjeta de visualización"
+            "value": "Tarjeta de pantalla"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "Näyttökortti"
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "כרטיס צג"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "डिस्प्ले कार्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "Kartica zaslona"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "Kijelzőkártya"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu tampilan"
+            "value": "Kad Paparan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "Skjermkort"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de exibição"
+            "value": "Cartão de ecrã"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda grafica"
+            "value": "Card de afișaj"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta wystawowa"
+            "value": "Karta displeja"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card"
+            "value": "Skärmkort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показать карту"
+            "value": "Картка дисплея"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de visualización: una tarjeta por pantalla, con el nombre para mostrar, una insignia incorporada o externa y controles deslizantes de Brillo, Volumen y Contraste que van del 0 al 100%."
+            "value": "Targeta de pantalla: una targeta per pantalla, amb el nom de la pantalla, una etiqueta de integrada o externa i controls de brillantor, volum i contrast del 0 al 100%."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta graficzna: jedna karta na każdy wyświetlacz, z nazwą wyświetlaną, wbudowaną lub zewnętrzną plakietką oraz suwakami Jasności, Głośności i Kontrastu w zakresie od 0 do 100%."
+            "value": "Karta displeje: jedna karta na displej s názvem displeje, odznakem integrovaný nebo externí a posuvníky jasu, hlasitosti a kontrastu v rozsahu 0 až 100 %."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "Skærmkort: ét kort pr. skærm med skærmnavnet, et indbygget eller eksternt mærke og skydere for lysstyrke, lydstyrke og kontrast fra 0 til 100%."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "Κάρτα οθόνης: μία κάρτα ανά οθόνη, με το όνομα της οθόνης, σήμα ενσωματωμένης ή εξωτερικής και ρυθμιστικά φωτεινότητας, έντασης και αντίθεσης από 0 έως 100%."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de visualización: una tarjeta por pantalla, con el nombre para mostrar, una insignia incorporada o externa y controles deslizantes de Brillo, Volumen y Contraste que van del 0 al 100%."
+            "value": "Tarjeta de pantalla: una tarjeta por pantalla, con el nombre de la pantalla, una etiqueta de integrada o externa y controles de brillo, volumen y contraste del 0 al 100%."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "Näyttökortti: yksi kortti näyttöä kohti, näytön nimi, sisäänrakennetun tai ulkoisen merkki sekä kirkkauden, äänenvoimakkuuden ja kontrastin liukusäätimet välillä 0–100 %."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte d'affichage : une carte par écran, avec le nom de l'affichage, un badge intégré ou externe et des curseurs de luminosité, de volume et de contraste allant de 0 à 100 %."
+            "value": "Carte d'affichage : une carte par écran, avec le nom de l'écran, un badge intégré ou externe et des curseurs de luminosité, de volume et de contraste de 0 à 100 %."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "כרטיס צג: כרטיס אחד לכל צג, עם שם הצג, תג מובנה או חיצוני ומחווני בהירות, עוצמת קול וניגודיות בין 0 ל-100%."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "डिस्प्ले कार्ड: प्रति डिस्प्ले एक कार्ड, डिस्प्ले नाम, अंतर्निहित या बाहरी बैज, और 0 से 100% तक चमक, वॉल्यूम और कंट्रास्ट स्लाइडर के साथ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "Kartica zaslona: jedna kartica po zaslonu, s nazivom zaslona, oznakom ugrađen ili vanjski te klizačima svjetline, glasnoće i kontrasta od 0 do 100 %."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "Kijelzőkártya: egy kártya kijelzőnként, a kijelző nevével, beépített vagy külső jelvénnyel, valamint fényerő-, hangerő- és kontrasztcsúszkákkal 0–100%-ig."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu tampilan: satu kartu per tampilan, dengan nama tampilan, lencana internal atau eksternal, dan penggeser Kecerahan, Volume, dan Kontras mulai dari 0 hingga 100%."
+            "value": "Kad paparan: satu kad setiap paparan, dengan nama paparan, lencana terbina dalam atau luaran, dan peluncur Kecerahan, Kelantangan dan Kontras dari 0 hingga 100%."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "Skjermkort: ett kort per skjerm, med skjermnavnet, et innebygd eller eksternt merke og glidebrytere for lysstyrke, volum og kontrast fra 0 til 100 %."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de exibição: um cartão por monitor, com o nome de exibição, um emblema integrado ou externo e controles deslizantes de Brilho, Volume e Contraste variando de 0 a 100%."
+            "value": "Cartão de ecrã: um cartão por ecrã, com o nome do ecrã, um emblema de incorporado ou externo e controlos de brilho, volume e contraste de 0 a 100%."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda video: una scheda per display, con il nome visualizzato, un badge integrato o esterno e cursori Luminosità, Volume e Contrasto compresi tra 0 e 100%."
+            "value": "Card de afișaj: un card pe afișaj, cu numele afișajului, o insignă de încorporat sau extern și glisoare de Luminozitate, Volum și Contrast de la 0 la 100%."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta graficzna: jedna karta na każdy wyświetlacz, z nazwą wyświetlaną, wbudowaną lub zewnętrzną plakietką oraz suwakami Jasności, Głośności i Kontrastu w zakresie od 0 do 100%."
+            "value": "Karta displeja: jedna karta na displej s názvom displeja, odznakom vstavaný alebo externý a posuvníkmi jasu, hlasitosti a kontrastu od 0 do 100 %."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display card: one card per display, with the display name, a built-in or external badge, and Brightness, Volume, and Contrast sliders ranging from 0 to 100%."
+            "value": "Skärmkort: ett kort per skärm, med skärmens namn, en inbyggd eller extern bricka och reglage för ljusstyrka, volym och kontrast från 0 till 100 %."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карта дисплея: одна карта на каждый дисплей с именем дисплея, встроенным или внешним значком, а также ползунками яркости, громкости и контрастности в диапазоне от 0 до 100%."
+            "value": "Картка дисплея: одна картка на дисплей, із назвою дисплея, позначкою вбудований або зовнішній і повзунками яскравості, гучності та контрасту від 0 до 100%."
           }
         }
       }
@@ -2910,37 +2910,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control de pantalla"
+            "value": "Control de pantalles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrola wyświetlania"
+            "value": "Ovládání displeje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "Skærmstyring"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "Έλεγχος οθόνης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control de pantalla"
+            "value": "Control de pantallas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "Näytön hallinta"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "שליטת תצוגה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "डिस्प्ले नियंत्रण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "Upravljanje zaslonom"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "Kijelzővezérlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrol Tampilan"
+            "value": "Kawalan Paparan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "Skjermstyring"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controle de exibição"
+            "value": "Controlo de ecrãs"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controllo dello schermo"
+            "value": "Controlul afișajului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrola wyświetlania"
+            "value": "Ovládanie displeja"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display Control"
+            "value": "Skärmkontroll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление дисплеем"
+            "value": "Керування дисплеєм"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pantallas"
+            "value": "Pantalles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetla"
+            "value": "Displeje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "Skærme"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "Οθόνες"
           }
         },
         "es-419": {
@@ -3172,79 +3172,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "Näytöt"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Affichages"
+            "value": "Écrans"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "צגים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "डिस्प्ले"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "Zasloni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "Kijelzők"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menampilkan"
+            "value": "Paparan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "Skjermer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exibições"
+            "value": "Ecrãs"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza"
+            "value": "Afișaje"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetla"
+            "value": "Displeje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Displays"
+            "value": "Skärmar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Дисплеи"
+            "value": "Дисплеї"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre el control deslizante Brillo, Volumen o Contraste para ajustar el valor de 0 a 100%."
+            "value": "Arrossega el control de brillantor, volum o contrast per ajustar el valor del 0 al 100%."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij suwak Jasność, Głośność lub Kontrast, aby dostosować wartość od 0 do 100%."
+            "value": "Přetažením posuvníku jasu, hlasitosti nebo kontrastu upravte hodnotu od 0 do 100 %."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "Træk skyderen for Lysstyrke, Lydstyrke eller Kontrast for at justere værdien fra 0 til 100%."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "Σύρετε τον ρυθμιστικό φωτεινότητας, έντασης ή αντίθεσης για να προσαρμόσετε την τιμή από 0 έως 100%."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre el control deslizante Brillo, Volumen o Contraste para ajustar el valor de 0 a 100%."
+            "value": "Arrastra el control de brillo, volumen o contraste para ajustar el valor del 0 al 100%."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "Säädä arvoa 0–100 % vetämällä kirkkauden, äänenvoimakkuuden tai kontrastin liukusäädintä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faites glisser le curseur Luminosité, Volume ou Contraste pour ajuster la valeur de 0 à 100 %."
+            "value": "Faites glisser le curseur de luminosité, de volume ou de contraste pour régler la valeur de 0 à 100 %."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "גררו את המחוון בהירות, עוצמת קול או ניגודיות כדי לכוונן את הערך בין 0 ל-100%."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "0 से 100% तक मान समायोजित करने के लिए चमक, वॉल्यूम या कंट्रास्ट स्लाइडर खींचें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "Povucite klizač svjetline, glasnoće ili kontrasta da biste prilagodili vrijednost od 0 do 100 %."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "A fényerő-, hangerő- vagy kontrasztcsúszka húzásával állítsa be az értéket 0 és 100% között."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarik penggeser Kecerahan, Volume, atau Kontras untuk menyesuaikan nilai dari 0 hingga 100%."
+            "value": "Seret peluncur Kecerahan, Kelantangan atau Kontras untuk melaraskan nilai dari 0 hingga 100%."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "Dra glidebryteren for lysstyrke, volum eller kontrast for å justere verdien fra 0 til 100 %."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arraste o controle deslizante Brilho, Volume ou Contraste para ajustar o valor de 0 a 100%."
+            "value": "Arrasta o controlo de brilho, volume ou contraste para ajustar o valor de 0 a 100%."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trascina il cursore Luminosità, Volume o Contrasto per regolare il valore da 0 a 100%."
+            "value": "Trageți glisorul pentru Luminozitate, Volum sau Contrast pentru a ajusta valoarea de la 0 la 100%."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij suwak Jasność, Głośność lub Kontrast, aby dostosować wartość od 0 do 100%."
+            "value": "Potiahnutím posuvníka jasu, hlasitosti alebo kontrastu upravte hodnotu od 0 do 100 %."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag the Brightness, Volume, or Contrast slider to adjust the value from 0 to 100%."
+            "value": "Dra reglaget för ljusstyrka, volym eller kontrast för att justera värdet från 0 till 100 %."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перетащите ползунок «Яркость», «Объем» или «Контрастность», чтобы настроить значение от 0 до 100%."
+            "value": "Перетягніть повзунок яскравості, гучності чи контрасту, щоб змінити значення від 0 до 100%."
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Externo"
+            "value": "Extern"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zewnętrzne"
+            "value": "Externí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Ekstern"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Εξωτερικό"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Ulkoinen"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "חיצוני"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "बाहरी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Vanjski"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Külső"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksternal"
+            "value": "Luaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Ekstern"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esterno"
+            "value": "Extern"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zewnętrzne"
+            "value": "Externý"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Extern"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Внешний"
+            "value": "Зовнішній"
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposició de la interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázek 1: rozvržení rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: Grænsefladelayout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Εικόνα 1: διάταξη διεπαφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposición de la interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Kuva 1: käyttöliittymän asettelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1 : Disposition de l'interface"
+            "value": "Figure 1 : disposition de l'interface"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "איור 1: פריסת הממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "चित्र 1: इंटरफ़ेस लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Slika 1: raspored sučelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "1. ábra: felületelrendezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar 1: Tata letak antarmuka"
+            "value": "Rajah 1: susun atur antara muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: grensesnittoppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Layout da interface"
+            "value": "Figura 1: disposição da interface"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: layout dell'interfaccia"
+            "value": "Figura 1: aspectul interfeței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázok 1: rozloženie rozhrania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: gränssnittslayout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рисунок 1: Схема интерфейса"
+            "value": "Рисунок 1: компонування інтерфейсу"
           }
         }
       }
@@ -4070,37 +4070,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "tarjeta de encabezado"
+            "value": "Targeta de capçalera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta nagłówka"
+            "value": "Karta záhlaví"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "Sidehovedskort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "Κάρτα κεφαλίδας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "tarjeta de encabezado"
+            "value": "Tarjeta de encabezado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "Ylätunnistekortti"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "כרטיס כותרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "हैडर कार्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "Kartica zaglavlja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "Fejléc kártya"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu tajuk"
+            "value": "Kad Pengepala"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "Topptekstkort"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carta di intestazione"
+            "value": "Card de antet"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta nagłówka"
+            "value": "Karta hlavičky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card"
+            "value": "Sidhuvudskort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Заголовок карты"
+            "value": "Картка заголовка"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de encabezado: muestra el nombre del complemento y una breve descripción."
+            "value": "Targeta de capçalera: mostra el nom del connector i una breu descripció."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta nagłówka: pokazuje nazwę wtyczki i krótki opis."
+            "value": "Karta záhlaví: zobrazuje název pluginu a krátký popis."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "Sidehovedskort: viser plugin-navnet og en kort beskrivelse."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "Κάρτα κεφαλίδας: δείχνει το όνομα του πρόσθετου και μια σύντομη περιγραφή."
           }
         },
         "es-419": {
@@ -4332,79 +4332,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "Ylätunnistekortti: näyttää liitännäisen nimen ja lyhyen kuvauksen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte d'en-tête : affiche le nom du plugin et une brève description."
+            "value": "Carte d'en-tête : affiche le nom du plugiciel et une brève description."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "כרטיס כותרת: מציג את שם התוסף ותיאור קצר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "हैडर कार्ड: प्लगइन का नाम और संक्षिप्त विवरण दिखाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "Kartica zaglavlja: prikazuje naziv dodatka i kratak opis."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "Fejléc kártya: a beépülő modul nevét és rövid leírását mutatja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu header: menampilkan nama plugin dan deskripsi singkatnya."
+            "value": "Kad Pengepala: menunjukkan nama pemalam dan penerangan ringkas."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "Topptekstkort: viser plugin-navnet og en kort beskrivelse."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de cabeçalho: mostra o nome do plugin e uma breve descrição."
+            "value": "Cartão de cabeçalho: mostra o nome do plug-in e uma breve descrição."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda di intestazione: mostra il nome del plugin e una breve descrizione."
+            "value": "Card de antet: afișează numele pluginului și o scurtă descriere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta nagłówka: pokazuje nazwę wtyczki i krótki opis."
+            "value": "Karta hlavičky: zobrazuje názov pluginu a krátky opis."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header card: shows the plugin name and a short description."
+            "value": "Sidhuvudskort: visar pluginets namn och en kort beskrivning."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карточка заголовка: показывает название плагина и краткое описание."
+            "value": "Картка заголовка: показує назву плагіна та короткий опис."
           }
         }
       }
@@ -4534,109 +4534,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si no se detecta ninguna pantalla, verifique las conexiones de la pantalla y vuelva a abrir la pestaña."
+            "value": "Si no es detecta cap pantalla, comprova les connexions de les pantalles i torna a obrir la pestanya."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli nie wykryto żadnych wyświetlaczy, sprawdź połączenia wyświetlaczy i ponownie otwórz kartę."
+            "value": "Pokud nejsou zjištěny žádné displeje, zkontrolujte připojení displejů a znovu otevřete kartu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "Hvis der ikke registreres skærme, skal du kontrollere skærmforbindelserne og åbne fanen igen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "Εάν δεν εντοπιστούν οθόνες, ελέγξτε τις συνδέσεις οθονών και ανοίξτε ξανά την καρτέλα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si no se detecta ninguna pantalla, verifique las conexiones de la pantalla y vuelva a abrir la pestaña."
+            "value": "Si no se detecta ninguna pantalla, revisa las conexiones de las pantallas y vuelve a abrir la pestaña."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "Jos näyttöjä ei havaita, tarkista näyttöjen liitännät ja avaa välilehti uudelleen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si aucun affichage n'est détecté, vérifiez les connexions de l'affichage et rouvrez l'onglet."
+            "value": "Si aucun écran n'est détecté, vérifiez les connexions des écrans et rouvrez l'onglet."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "אם לא זוהו צגים, בדקו את חיבורי הצגים ופתחו מחדש את הכרטיסייה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "यदि कोई डिस्प्ले नहीं मिला, तो डिस्प्ले कनेक्शन जाँचें और टैब फिर से खोलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "Ako nisu otkriveni zasloni, provjerite veze zaslona i ponovno otvorite karticu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "Ha nem észlelhető kijelző, ellenőrizze a kijelzőkapcsolatokat, és nyissa meg újra a lapot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jika tidak ada tampilan yang terdeteksi, periksa koneksi tampilan dan buka kembali tab."
+            "value": "Jika tiada paparan dikesan, semak sambungan paparan dan buka semula tab."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "Hvis ingen skjermer oppdages, kontroller skjermtilkoblingene og åpne fanen på nytt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se nenhum monitor for detectado, verifique as conexões do monitor e reabra a guia."
+            "value": "Se não for detetado nenhum ecrã, verifica as ligações dos ecrãs e reabre o separador."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se non viene rilevato alcun display, controllare le connessioni del display e riaprire la scheda."
+            "value": "Dacă nu sunt detectate afișaje, verificați conexiunile afișajelor și redeschideți fila."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli nie wykryto żadnych wyświetlaczy, sprawdź połączenia wyświetlaczy i ponownie otwórz kartę."
+            "value": "Ak sa nezistia žiadne displeje, skontrolujte pripojenia displejov a znova otvorte kartu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "If no displays are detected, check the display connections and reopen the tab."
+            "value": "Om inga skärmar hittas, kontrollera skärmanslutningarna och öppna fliken igen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если дисплеи не обнаружены, проверьте подключения дисплея и снова откройте вкладку."
+            "value": "Якщо екрани не виявлено, перевірте їхні підключення й відкрийте вкладку знову."
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se detectaron pantallas"
+            "value": "No s'ha detectat cap pantalla"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wykryto żadnych wyświetlaczy"
+            "value": "Nebyly zjištěny žádné displeje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "Ingen skærme registreret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "Δεν εντοπίστηκαν οθόνες"
           }
         },
         "es-419": {
@@ -5028,79 +5028,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "Ei näyttöjä havaittu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun affichage détecté"
+            "value": "Aucun écran détecté"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "לא זוהו צגים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "कोई डिस्प्ले नहीं मिला"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "Nisu otkriveni zasloni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "Nem észlelhetők kijelzők"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada tampilan yang terdeteksi"
+            "value": "Tiada paparan dikesan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "Ingen skjermer oppdaget"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma tela detectada"
+            "value": "Nenhum ecrã detetado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun display rilevato"
+            "value": "Niciun afișaj detectat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wykryto żadnych wyświetlaczy"
+            "value": "Nezistili sa žiadne displeje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No displays detected"
+            "value": "Inga skärmar har upptäckts"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Дисплеи не обнаружены"
+            "value": "Дисплеїв не виявлено"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -5260,49 +5260,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -5320,19 +5320,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -5462,37 +5462,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -5504,37 +5504,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurar"
+            "value": "Restaura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Gendan"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Επαναφορά"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Palauta"
           }
         },
         "fr-CA": {
@@ -5736,25 +5736,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "שחזר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "पुनर्स्थापित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Vrati"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Visszaállítás"
           }
         },
         "ms": {
@@ -5766,7 +5766,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Gjenopprett"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ripristina"
+            "value": "Restaurează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore"
+            "value": "Återställ"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Восстановить"
+            "value": "Відновити"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurar valores predeterminados"
+            "value": "Restaura els valors predeterminats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć ustawienia domyślne"
+            "value": "Obnovit výchozí hodnoty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Gendan standard"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Επαναφορά προεπιλογών"
           }
         },
         "es-419": {
@@ -5956,79 +5956,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Palauta oletukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurer les paramètres par défaut"
+            "value": "Restaurer les valeurs par défaut"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "שחזר ברירות מחדל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "डिफ़ॉल्ट पुनर्स्थापित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Vrati zadane vrijednosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Alapértelmezések visszaállítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kembalikan Default"
+            "value": "Pulihkan Lalai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Gjenopprett standard"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurar padrões"
+            "value": "Restaurar predefinições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ripristina le impostazioni predefinite"
+            "value": "Restaurează valorile implicite"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć ustawienia domyślne"
+            "value": "Obnoviť predvolené hodnoty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults"
+            "value": "Återställ standard"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Восстановить настройки по умолчанию"
+            "value": "Відновити типові"
           }
         }
       }
@@ -6158,109 +6158,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurar tarjeta de valores predeterminados"
+            "value": "Targeta Restaura els valors predeterminats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć domyślne ustawienia karty"
+            "value": "Karta Obnovit výchozí hodnoty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "Gendan standard-kort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "Κάρτα Επαναφορά προεπιλογών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurar tarjeta de valores predeterminados"
+            "value": "Tarjeta Restaurar valores predeterminados"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "Palauta oletukset -kortti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte Restaurer les paramètres par défaut"
+            "value": "Carte Restaurer les valeurs par défaut"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "כרטיס שחזר ברירות מחדל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "डिफ़ॉल्ट पुनर्स्थापित करें कार्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "Kartica Vrati zadane vrijednosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "Alapértelmezések visszaállítása kártya"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kembalikan kartu Default"
+            "value": "Kad Pulihkan Lalai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "Gjenopprett standard-kort"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão Restaurar padrões"
+            "value": "Cartão Restaurar predefinições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda Ripristina impostazioni predefinite"
+            "value": "Cardul Restaurează valorile implicite"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przywróć domyślne ustawienia karty"
+            "value": "Karta Obnoviť predvolené hodnoty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card"
+            "value": "Återställ standard-kort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карта восстановления настроек по умолчанию"
+            "value": "Картка «Відновити типові»"
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta Restaurar valores predeterminados: el botón Restaurar restablece cada pantalla a su configuración predeterminada."
+            "value": "Targeta Restaura els valors predeterminats: el botó Restaura restableix tots els monitors a la configuració predeterminada."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta Przywróć domyślne: przycisk Przywróć resetuje każdy wyświetlacz do ustawień domyślnych."
+            "value": "Karta Obnovit výchozí hodnoty: tlačítko Obnovit resetuje každý displej na výchozí nastavení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "Gendan standard-kort: knappen Gendan nulstiller hver skærm til standardindstillingerne."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "Κάρτα Επαναφορά προεπιλογών: το κουμπί Επαναφορά επαναφέρει κάθε οθόνη στις προεπιλεγμένες ρυθμίσεις."
           }
         },
         "es-419": {
@@ -6420,79 +6420,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "Palauta oletukset -kortti: Palauta-painike palauttaa jokaisen näytön oletusasetuksiinsa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte Restaurer les paramètres par défaut : le bouton Restaurer réinitialise chaque affichage à ses paramètres par défaut."
+            "value": "Carte Restaurer les valeurs par défaut : le bouton Restaurer réinitialise chaque écran à ses réglages par défaut."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "כרטיס שחזר ברירות מחדל: כפתור שחזר מאפס כל צג להגדרות ברירת המחדל שלו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "डिफ़ॉल्ट पुनर्स्थापित करें कार्ड: पुनर्स्थापित करें बटन प्रत्येक डिस्प्ले को उसकी डिफ़ॉल्ट सेटिंग्स पर रीसेट करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "Kartica Vrati zadane vrijednosti: gumb Vrati vraća svaki zaslon na zadane postavke."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "Alapértelmezések visszaállítása kártya: a Visszaállítás gomb minden kijelzőt visszaállít az alapértelmezett beállításaira."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu Pulihkan Default: tombol Pulihkan mengatur ulang setiap tampilan ke pengaturan defaultnya."
+            "value": "Kad Pulihkan Lalai: butang Pulihkan menetapkan semula setiap paparan kepada tetapan lalainya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "Gjenopprett standard-kort: Gjenopprett-knappen tilbakestiller hver skjerm til standardinnstillingene."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão Restaurar padrões: o botão Restaurar redefine todos os monitores para suas configurações padrão."
+            "value": "Cartão Restaurar predefinições: o botão Restaurar repõe cada ecrã nas suas definições predefinidas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda Ripristina impostazioni predefinite: il pulsante Ripristina ripristina ogni display alle impostazioni predefinite."
+            "value": "Cardul Restaurează valorile implicite: butonul Restaurează resetează fiecare afișaj la setările implicite."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta Przywróć domyślne: przycisk Przywróć resetuje każdy wyświetlacz do ustawień domyślnych."
+            "value": "Karta Obnoviť predvolené hodnoty: tlačidlo Obnoviť resetuje každý displej na predvolené nastavenia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restore Defaults card: the Restore button resets every display to its default settings."
+            "value": "Återställ standard-kort: knappen Återställ återställer varje skärm till standardinställningarna."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карта «Восстановить настройки по умолчанию». Кнопка «Восстановить» сбрасывает настройки каждого дисплея к настройкам по умолчанию."
+            "value": "Картка «Відновити типові»: кнопка «Відновити» скидає кожен дисплей до типових налаштувань."
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione la tarjeta de visualización que desea ajustar; Cada pantalla conectada tiene su propia tarjeta."
+            "value": "Selecciona la targeta de pantalla que vulguis ajustar; cada pantalla connectada té la seva pròpia targeta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz kartę graficzną, którą chcesz dostosować; każdy podłączony wyświetlacz ma własną kartę."
+            "value": "Vyberte kartu displeje, kterou chcete upravit; každý připojený displej má vlastní kartu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "Vælg det skærmkort, du vil justere; hver tilsluttet skærm har sit eget kort."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "Επιλέξτε την κάρτα οθόνης που θέλετε να ρυθμίσετε· κάθε συνδεδεμένη οθόνη έχει τη δική της κάρτα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione la tarjeta de visualización que desea ajustar; Cada pantalla conectada tiene su propia tarjeta."
+            "value": "Selecciona la tarjeta de pantalla que quieras ajustar; cada pantalla conectada tiene su propia tarjeta."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "Valitse näyttökortti, jota haluat säätää; jokaisella liitetyllä näytöllä on oma korttinsa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez la carte d'affichage que vous souhaitez ajuster ; chaque écran connecté possède sa propre carte."
+            "value": "Sélectionnez la carte d'écran à ajuster ; chaque écran connecté possède sa propre carte."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "בחרו את כרטיס המסך שברצונכם להתאים; לכל מסך מחובר יש כרטיס משלו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "जिस डिस्प्ले कार्ड को समायोजित करना है उसे चुनें; प्रत्येक कनेक्टेड डिस्प्ले का अपना कार्ड होता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "Odaberite karticu zaslona koju želite prilagoditi; svaki povezani zaslon ima vlastitu karticu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "Válassza ki a módosítani kívánt kijelzőkártyát; minden csatlakoztatott kijelzőnek saját kártyája van."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih kartu tampilan yang ingin Anda sesuaikan; setiap layar yang terhubung memiliki kartunya sendiri."
+            "value": "Pilih kad paparan yang ingin dilaraskan; setiap paparan yang disambung mempunyai kad tersendiri."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "Velg skjermkortet du vil justere; hver tilkoblede skjerm har sitt eget kort."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione a placa de exibição que deseja ajustar; cada monitor conectado possui seu próprio cartão."
+            "value": "Seleciona o cartão de ecrã que pretendes ajustar; cada ecrã ligado tem o seu próprio cartão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona la scheda video che desideri regolare; ogni display collegato ha la propria scheda."
+            "value": "Selectați cardul de afișaj pe care doriți să îl ajustați; fiecare afișaj conectat are propriul card."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz kartę graficzną, którą chcesz dostosować; każdy podłączony wyświetlacz ma własną kartę."
+            "value": "Vyberte kartu displeja, ktorú chcete upraviť; každý pripojený displej má vlastnú kartu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select the display card you want to adjust; each connected display has its own card."
+            "value": "Välj det skärmkort du vill justera; varje ansluten skärm har sitt eget kort."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите карту дисплея, которую хотите настроить; каждый подключенный дисплей имеет свою карту."
+            "value": "Виберіть картку екрана, яку хочете налаштувати; кожен підключений екран має власну картку."
           }
         }
       }
@@ -6854,109 +6854,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La compatibilidad con pantallas externas depende del modelo de pantalla; Los controles no disponibles se muestran atenuados."
+            "value": "L'assistència per a pantalles externes depèn del model de pantalla; els controls no disponibles es mostren atenuats."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obsługa wyświetlaczy zewnętrznych zależy od modelu wyświetlacza; niedostępne elementy sterujące są przyciemnione."
+            "value": "Podpora externích displejů závisí na modelu displeje; nedostupné ovládací prvky jsou zobrazeny šedě."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "Understøttelse af eksterne skærme afhænger af skærmmodellen; utilgængelige kontroller vises nedtonede."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "Η υποστήριξη εξωτερικών οθονών εξαρτάται από το μοντέλο της οθόνης· τα μη διαθέσιμα χειριστήρια εμφανίζονται θαμπά."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La compatibilidad con pantallas externas depende del modelo de pantalla; Los controles no disponibles se muestran atenuados."
+            "value": "La compatibilidad con pantallas externas depende del modelo; los controles no disponibles se muestran atenuados."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "Ulkoisten näyttöjen tuki riippuu näytön mallista; käyttökelvottomat säätimet näytetään himmennettyinä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La prise en charge des écrans externes dépend du modèle d'affichage ; les commandes indisponibles sont grisées."
+            "value": "La prise en charge des écrans externes dépend du modèle d'écran ; les contrôles indisponibles sont affichés en grisé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "התמיכה בצגים חיצוניים תלויה בדגם הצג; פקדים שאינם זמינים מוצגים מעומעמים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "बाहरी डिस्प्ले के लिए समर्थन डिस्प्ले मॉडल पर निर्भर करता है; अनुपलब्ध नियंत्रण धुँधले दिखाए जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "Podrška za vanjske zaslone ovisi o modelu zaslona; nedostupne kontrole prikazuju se zatamnjeno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "A külső kijelzők támogatása a kijelző típusától függ; az elérhetetlen vezérlők halványan jelennek meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dukungan untuk layar eksternal bergantung pada model layar; kontrol yang tidak tersedia ditampilkan redup."
+            "value": "Sokongan untuk paparan luaran bergantung pada model paparan; kawalan yang tidak tersedia dipaparkan malap."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "Støtte for eksterne skjermer avhenger av skjermmodellen; utilgjengelige kontroller vises dimmet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O suporte para monitores externos depende do modelo do monitor; os controles indisponíveis são mostrados esmaecidos."
+            "value": "O suporte para ecrãs externos depende do modelo do ecrã; os controlos indisponíveis são apresentados esbatidos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il supporto per display esterni dipende dal modello di display; i controlli non disponibili vengono visualizzati in grigio."
+            "value": "Suportul pentru ecrane externe depinde de modelul ecranului; controalele indisponibile sunt afișate estompat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obsługa wyświetlaczy zewnętrznych zależy od modelu wyświetlacza; niedostępne elementy sterujące są przyciemnione."
+            "value": "Podpora externých displejov závisí od modelu displeja; nedostupné ovládacie prvky sa zobrazujú stlmené."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Support for external displays depends on the display model; unavailable controls are shown dimmed."
+            "value": "Stöd för externa skärmar beror på skärmmodellen; otillgängliga kontroller visas nedtonade."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поддержка внешних дисплеев зависит от модели дисплея; недоступные элементы управления отображаются затемненными."
+            "value": "Підтримка зовнішніх дисплеїв залежить від моделі дисплея; недоступні елементи керування показано приглушено."
           }
         }
       }
@@ -7086,109 +7086,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Control de pantalla: ajustar el brillo, el volumen y el contraste para cada pantalla conectada."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques del Display Control: ajustar la brillantor, el volum i el contrast de cada pantalla connectada."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje sterowania wyświetlaczem: regulację jasności, głośności i kontrastu dla każdego podłączonego wyświetlacza."
+            "value": "Tento manuál popisuje rozhraní a základní operace Display Control: nastavení jasu, hlasitosti a kontrastu pro každý připojený displej."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i Display Control: justering af lysstyrke, lydstyrke og kontrast for hver tilsluttet skærm."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του Display Control: ρύθμιση φωτεινότητας, έντασης ήχου και αντίθεσης για κάθε συνδεδεμένη οθόνη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Control de pantalla: ajustar el brillo, el volumen y el contraste para cada pantalla conectada."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de Display Control: ajustar el brillo, el volumen y el contraste de cada pantalla conectada."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "Tämä käsikirja kattaa Display Controlin käyttöliittymän ja perustoiminnot: kirkkauden, äänenvoimakkuuden ja kontrastin säätäminen jokaiselle liitetylle näytölle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base du contrôle d'affichage : réglage de la luminosité, du volume et du contraste pour chaque écran connecté."
+            "value": "Ce manuel couvre l'interface et les opérations de base de Display Control : ajuster la luminosité, le volume et le contraste de chaque écran connecté."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של Display Control: כוונון בהירות, עוצמת קול וניגודיות עבור כל צג מחובר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "यह मैन्युअल Display Control के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: प्रत्येक कनेक्टेड डिस्प्ले के लिए चमक, वॉल्यूम और कंट्रास्ट समायोजित करना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u Display Controlu: prilagodba svjetline, glasnoće i kontrasta za svaki povezani zaslon."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "Ez a kézikönyv a Display Control felületét és alapvető műveleteit ismerteti: a fényerő, a hangerő és a kontraszt beállítása minden csatlakoztatott kijelzőhöz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan pengoperasian dasar Kontrol Layar: menyesuaikan kecerahan, volume, dan kontras untuk setiap layar yang terhubung."
+            "value": "Manual ini merangkumi antara muka dan operasi asas Display Control: melaraskan kecerahan, volum dan kontras untuk setiap paparan yang disambungkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i Display Control: justere lysstyrke, volum og kontrast for hver tilkoblede skjerm."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cobre a interface e as operações básicas do Display Control: ajuste de brilho, volume e contraste para cada monitor conectado."
+            "value": "Este manual abrange a interface e as operações básicas do Display Control: ajustar o brilho, o volume e o contraste de cada ecrã ligado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base del Controllo display: regolazione di luminosità, volume e contrasto per ciascun display collegato."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale Display Control: ajustarea luminozității, volumului și contrastului pentru fiecare afișaj conectat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje sterowania wyświetlaczem: regulację jasności, głośności i kontrastu dla każdego podłączonego wyświetlacza."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie Display Control: nastavenie jasu, hlasitosti a kontrastu pre každý pripojený displej."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Display Control: adjusting brightness, volume, and contrast for each connected display."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i Display Control: justera ljusstyrka, volym och kontrast för varje ansluten skärm."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В данном руководстве описаны интерфейс и основные операции управления дисплеем: настройка яркости, громкости и контрастности для каждого подключенного дисплея."
+            "value": "Цей посібник охоплює інтерфейс і базові операції Display Control: регулювання яскравості, гучності та контрастності для кожного підключеного дисплея."
           }
         }
       }
@@ -7318,37 +7318,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -7360,67 +7360,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -7550,13 +7550,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumen"
+            "value": "Volum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Objętość"
+            "value": "Svazek"
           }
         },
         "da": {
@@ -7568,7 +7568,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Τόμος"
           }
         },
         "es-419": {
@@ -7580,7 +7580,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Taltio"
           }
         },
         "fr-CA": {
@@ -7592,37 +7592,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "כרך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "वॉल्यूम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Svezak"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Kötet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Volum"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Volum"
           }
         },
         "pt-PT": {
@@ -7634,25 +7634,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Volum"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Objętość"
+            "value": "Zväzok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume"
+            "value": "Volym"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Объем"
+            "value": "Том"
           }
         }
       }

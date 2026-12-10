@@ -369,13 +369,13 @@
         },
         "da": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
@@ -387,7 +387,7 @@
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
@@ -399,25 +399,25 @@
         },
         "he": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
@@ -429,7 +429,7 @@
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
@@ -453,7 +453,7 @@
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld/%2$lld"
           }
         },
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colapso"
+            "value": "Replega"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwiń"
+            "value": "Sbalit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "Skjul"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "Σύμπτυξη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Colapso"
+            "value": "Contraer"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "Kutista"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "כיווץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "संकुचित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "Sažmi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "Összecsukás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Runtuh"
+            "value": "Runtuhkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "Skjul"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crollo"
+            "value": "Restrânge"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwiń"
+            "value": "Zbaliť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Collapse"
+            "value": "Fäll ihop"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Свернуть"
+            "value": "Згорнути"
           }
         }
       }
@@ -1054,37 +1054,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continuar en una nueva conversación"
+            "value": "Continua en una conversa nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontynuuj w nowej rozmowie"
+            "value": "Pokračovat v nové konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "Fortsæt i en ny samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "Συνέχεια σε νέα συνομιλία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continuar en una nueva conversación"
+            "value": "Continuar en una conversación nueva"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "Jatka uudessa keskustelussa"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "המשך בשיחה חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "नई बातचीत में जारी रखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "Nastavi u novom razgovoru"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "Folytatás új beszélgetésben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lanjutkan dalam percakapan baru"
+            "value": "Teruskan dalam perbualan baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "Fortsett i en ny samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continuar em uma nova conversa"
+            "value": "Continuar numa nova conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continua in una nuova conversazione"
+            "value": "Continuă într-o conversație nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontynuuj w nowej rozmowie"
+            "value": "Pokračovať v novej konverzácii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Continue in a new conversation"
+            "value": "Fortsätt i en ny konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Продолжить в новом разговоре"
+            "value": "Продовжити в новій розмові"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción"
+            "value": "Descripció"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opis"
+            "value": "Popis"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "Beskrivelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "Περιγραφή"
           }
         },
         "es-419": {
@@ -1316,49 +1316,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "Kuvaus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descriptif"
+            "value": "Description"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "תיאור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "विवरण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "Opis"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "Leírás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deskripsi"
+            "value": "Penerangan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "Beskrivelse"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descrizione"
+            "value": "Descriere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opis"
+            "value": "Popis"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Description"
+            "value": "Beskrivning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Описание"
+            "value": "Опис"
           }
         }
       }
@@ -1518,37 +1518,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar objetivo"
+            "value": "Edita l'objectiu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj cel"
+            "value": "Upravit cíl"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "Rediger mål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "Επεξεργασία στόχου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar objetivo"
+            "value": "Editar el objetivo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "Muokkaa tavoitetta"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "עריכת מטרה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "लक्ष्य संपादित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "Uredi cilj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "Cél szerkesztése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sunting tujuan"
+            "value": "Edit matlamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "Rediger mål"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar meta"
+            "value": "Editar o objetivo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica obiettivo"
+            "value": "Editează obiectivul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj cel"
+            "value": "Upraviť cieľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit goal"
+            "value": "Redigera mål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменить цель"
+            "value": "Редагувати ціль"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expandir"
+            "value": "Expandeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiń"
+            "value": "Rozbalit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "Udvid"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "Ανάπτυξη"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "Laajenna"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "הרחב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "विस्तृत करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "Proširi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "Kibontás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perluas"
+            "value": "Kembangkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "Utvid"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espandi"
+            "value": "Extinde"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiń"
+            "value": "Rozbaliť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Expand"
+            "value": "Expandera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Развернуть"
+            "value": "Розгорнути"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Objetivo"
+            "value": "Objectiu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cel"
+            "value": "Cíl"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "Mål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "Στόχος"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "Tavoite"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "מטרה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "लक्ष्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "Cilj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "Cél"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tujuan"
+            "value": "Matlamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "Mål"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obiettivo"
+            "value": "Obiectiv"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cel"
+            "value": "Cieľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal"
+            "value": "Mål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Цель"
+            "value": "Мета"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Objetivo y tareas"
+            "value": "Objectiu i tasques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cel i zadania"
+            "value": "Cíl a úkoly"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "Mål og opgaver"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "Στόχος και εργασίες"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "Tavoite ja tehtävät"
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "מטרה ומשימות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "लक्ष्य और कार्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "Cilj i zadaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "Cél és feladatok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tujuan & Tugas"
+            "value": "Matlamat & Tugas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "Mål og oppgaver"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Meta e Tarefas"
+            "value": "Objetivo e tarefas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obiettivo e compiti"
+            "value": "Obiectiv și sarcini"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cel i zadania"
+            "value": "Cieľ a úlohy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal & Tasks"
+            "value": "Mål och uppgifter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Цель и задачи"
+            "value": "Мета й завдання"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestión de metas y tareas para objetivos de varios pasos."
+            "value": "Gestió d'objectius i tasques per a objectius de diversos passos."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzanie celami i zadaniami dla celów wieloetapowych."
+            "value": "Správa cílů a úkolů pro vícekrokové záměry."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "Mål- og opgavehåndtering til mål med flere trin."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "Διαχείριση στόχων και εργασιών για πολυβηματικούς στόχους."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestión de metas y tareas para objetivos de varios pasos."
+            "value": "Gestión de objetivos y tareas para objetivos de varios pasos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "Tavoitteiden ja tehtävien hallinta monivaiheisiin tavoitteisiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestion des buts et des tâches pour des objectifs en plusieurs étapes."
+            "value": "Gestion des objectifs et des tâches pour les objectifs à plusieurs étapes."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "ניהול מטרות ומשימות ליעדים מרובי-שלבים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "बहु-चरणीय लक्ष्यों के लिए लक्ष्य और कार्य प्रबंधन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "Upravljanje ciljevima i zadacima za višekoračne ciljeve."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "Cél- és feladatkezelés több lépéses célokhoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajemen tujuan dan tugas untuk tujuan multi-langkah."
+            "value": "Pengurusan matlamat dan tugas untuk objektif berbilang langkah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "Mål- og oppgavebehandling for mål med flere trinn."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciamento de metas e tarefas para objetivos de várias etapas."
+            "value": "Gestão de objetivos e tarefas para objetivos de vários passos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestione degli obiettivi e delle attività per obiettivi in più fasi."
+            "value": "Gestionarea obiectivelor și sarcinilor pentru obiective cu mai mulți pași."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzanie celami i zadaniami dla celów wieloetapowych."
+            "value": "Správa cieľov a úloh pre viackrokové zámery."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal and task management for multi-step objectives."
+            "value": "Mål- och uppgiftshantering för mål med flera steg."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление целями и задачами для многоэтапных задач."
+            "value": "Керування цілями й завданнями для багатокрокових цілей."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detalles del objetivo"
+            "value": "Detalls de l'objectiu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegóły celu"
+            "value": "Podrobnosti cíle"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "Måldetaljer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "Λεπτομέρειες στόχου"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "Tavoitteen tiedot"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "פרטי המטרה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "लक्ष्य विवरण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "Pojedinosti cilja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "Cél részletei"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detail tujuan"
+            "value": "Butiran matlamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "Måldetaljer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detalhes da meta"
+            "value": "Detalhes do objetivo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dettagli dell'obiettivo"
+            "value": "Detalii obiectiv"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegóły celu"
+            "value": "Podrobnosti cieľa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goal details"
+            "value": "Måldetaljer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Детали цели"
+            "value": "Деталі мети"
           }
         }
       }
@@ -2910,13 +2910,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "ObjetivoTarea"
+            "value": "GoalTask"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "CelZadanie"
+            "value": "GoalTask"
           }
         },
         "da": {
@@ -2934,7 +2934,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "ObjetivoTarea"
+            "value": "GoalTask"
           }
         },
         "fi": {
@@ -2946,7 +2946,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "ObjectifTâche"
+            "value": "GoalTask"
           }
         },
         "he": {
@@ -2976,7 +2976,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tugas Sasaran"
+            "value": "GoalTask"
           }
         },
         "nb": {
@@ -2988,19 +2988,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "MetaTask"
+            "value": "GoalTask"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ObiettivoCompito"
+            "value": "GoalTask"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "CelZadanie"
+            "value": "GoalTask"
           }
         },
         "sv": {
@@ -3012,7 +3012,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ЦельЗадача"
+            "value": "GoalTask"
           }
         }
       }
@@ -3142,37 +3142,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Metas"
+            "value": "Objectius"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cele"
+            "value": "Cíle"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "Mål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "Στόχοι"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Metas"
+            "value": "Objetivos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "Tavoitteet"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "מטרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "लक्ष्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "Ciljevi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "Célok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tujuan"
+            "value": "Matlamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "Mål"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Metas"
+            "value": "Objetivos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obiettivi"
+            "value": "Obiective"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cele"
+            "value": "Ciele"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goals"
+            "value": "Mål"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Цели"
+            "value": "Цілі"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay goles"
+            "value": "Encara no hi ha objectius"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych celów"
+            "value": "Zatím žádné cíle"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "Endnu ingen mål"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "Δεν υπάρχουν ακόμη στόχοι"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay goles"
+            "value": "Aún no hay objetivos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "Ei vielä tavoitteita"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore de but"
+            "value": "Aucun objectif pour l'instant"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "אין עדיין מטרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "अभी तक कोई लक्ष्य नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "Još nema ciljeva"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "Még nincsenek célok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada gol"
+            "value": "Belum ada matlamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "Ingen mål ennå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda não há metas"
+            "value": "Ainda não há objetivos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun obiettivo ancora"
+            "value": "Încă niciun obiectiv"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych celów"
+            "value": "Zatiaľ žiadne ciele"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No goals yet"
+            "value": "Inga mål än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Целей пока нет"
+            "value": "Ще немає цілей"
           }
         }
       }
@@ -3606,79 +3606,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tareas destacadas"
+            "value": "Tasques pendents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybitne zadania"
+            "value": "Nevyřízené úkoly"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "Uafsluttede opgaver"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "Εκκρεμείς εργασίες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tareas destacadas"
+            "value": "Tareas pendientes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "Avoimet tehtävät"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tâches exceptionnelles"
+            "value": "Tâches en cours"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "משימות פתוחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "बाकी कार्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "Otvoreni zadaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "Függő feladatok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tugas yang luar biasa"
+            "value": "Tugasan belum selesai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "Utestående oppgaver"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Compiti eccezionali"
+            "value": "Sarcini în așteptare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybitne zadania"
+            "value": "Nevybavené úlohy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outstanding tasks"
+            "value": "Utestående uppgifter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выдающиеся задачи"
+            "value": "Невиконані завдання"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar"
+            "value": "Desa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Arkivér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Αποθήκευση"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Tallenna"
           }
         },
         "fr-CA": {
@@ -3880,25 +3880,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spremi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Mentés"
           }
         },
         "ms": {
@@ -3910,37 +3910,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar"
+            "value": "Guardar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva"
+            "value": "Salvează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить"
+            "value": "Зберегти"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Criterios de éxito"
+            "value": "Criteris d'èxit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kryteria sukcesu"
+            "value": "Kritéria úspěchu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "Succeskriterier"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "Κριτήρια επιτυχίας"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "Onnistumiskriteerit"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "קריטריוני הצלחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "सफलता मानदंड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "Kriteriji uspjeha"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "Sikerességi kritériumok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kriteria keberhasilan"
+            "value": "Kriteria Kejayaan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "Suksesskriterier"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Criteri di successo"
+            "value": "Criterii de succes"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kryteria sukcesu"
+            "value": "Kritériá úspechu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Success criteria"
+            "value": "Framgångskriterier"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Критерии успеха"
+            "value": "Критерії успіху"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Título"
+            "value": "Títol"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł"
+            "value": "Název"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Titel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Τίτλος"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Otsikko"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "כותרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "शीर्षक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Naslov"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Cím"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Judul"
+            "value": "Tajuk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Tittel"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titolo"
+            "value": "Titlu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł"
+            "value": "Názov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Titel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Название"
+            "value": "Заголовок"
           }
         }
       }

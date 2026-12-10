@@ -601,13 +601,13 @@
         },
         "da": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
@@ -619,7 +619,7 @@
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
@@ -631,25 +631,25 @@
         },
         "he": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
@@ -661,7 +661,7 @@
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
@@ -685,7 +685,7 @@
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "· %1$lld %2$@"
           }
         },
@@ -1055,25 +1055,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambios"
+            "value": "Canvis"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany"
+            "value": "Změny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Ændringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Αλλαγές"
           }
         },
         "es-419": {
@@ -1085,37 +1085,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Muutokset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changements"
+            "value": "Modifications"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "שינויים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "परिवर्तन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Promjene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Módosítások"
           }
         },
         "ms": {
@@ -1127,37 +1127,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mudanças"
+            "value": "Alterações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiamenti"
+            "value": "Modificări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany"
+            "value": "Zmeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения"
+            "value": "Зміни"
           }
         }
       }
@@ -1288,13 +1288,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se compromete"
+            "value": "Commits"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdza"
+            "value": "Commity"
           }
         },
         "da": {
@@ -1312,49 +1312,49 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se compromete"
+            "value": "Commits"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits"
+            "value": "Commitit"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "S'engage"
+            "value": "Commits"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits"
+            "value": "קומיטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits"
+            "value": "कमिट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits"
+            "value": "Commitovi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commits"
+            "value": "Commitok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berkomitmen"
+            "value": "Komit"
           }
         },
         "nb": {
@@ -1366,19 +1366,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmações"
+            "value": "Commits"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si impegna"
+            "value": "Commituri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatwierdza"
+            "value": "Commity"
           }
         },
         "sv": {
@@ -1390,7 +1390,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "фиксирует"
+            "value": "Коміти"
           }
         }
       }
@@ -1521,25 +1521,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "archivos"
+            "value": "fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "pliki"
+            "value": "soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "αρχεία"
           }
         },
         "es-419": {
@@ -1551,7 +1551,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "tiedostot"
           }
         },
         "fr-CA": {
@@ -1563,67 +1563,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "קבצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "फ़ाइलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "fájlok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "file"
+            "value": "fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "arquivos"
+            "value": "ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "file"
+            "value": "fișiere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "pliki"
+            "value": "súbory"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "files"
+            "value": "filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "файлы"
+            "value": "файли"
           }
         }
       }
@@ -1754,67 +1754,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambios en Git"
+            "value": "Canvis de Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany w Gicie"
+            "value": "Změny v Gitu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Git-ændringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Αλλαγές Git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambios en Git"
+            "value": "Cambios de Git"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Git-muutokset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifications de Git"
+            "value": "Modifications Git"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "שינויי Git"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Git परिवर्तन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Git promjene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Git-módosítások"
           }
         },
         "ms": {
@@ -1826,37 +1826,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Git-endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mudanças no Git"
+            "value": "Alterações Git"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifiche Git"
+            "value": "Modificări Git"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany w Gicie"
+            "value": "Zmeny v Gite"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Changes"
+            "value": "Git-ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения в Git"
+            "value": "Зміни Git"
           }
         }
       }
@@ -1987,37 +1987,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cambios"
+            "value": "Cap canvi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zmian"
+            "value": "Žádné změny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "Ingen ændringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "Καμία αλλαγή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cambios"
+            "value": "Ningún cambio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "Ei muutoksia"
           }
         },
         "fr-CA": {
@@ -2029,67 +2029,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "אין שינויים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "कोई बदलाव नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "Nema promjena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "Nincsenek változások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Perubahan"
+            "value": "Tiada Perubahan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "Ingen endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem alterações"
+            "value": "Nenhuma alteração"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna modifica"
+            "value": "Nicio modificare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zmian"
+            "value": "Žiadne zmeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Changes"
+            "value": "Inga ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Без изменений"
+            "value": "Немає змін"
           }
         }
       }
@@ -2220,109 +2220,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin compromisos"
+            "value": "Cap commit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych zatwierdzeń"
+            "value": "Žádné commity"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "Ingen commits"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "Καμία δέσμευση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin compromisos"
+            "value": "Ningún commit"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "Ei committeja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun engagement"
+            "value": "Aucun commit"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "אין קומיטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "कोई कमिट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "Nema commitova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "Nincsenek commitek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanpa Komitmen"
+            "value": "Tiada Commit"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "Ingen commits"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem compromissos"
+            "value": "Nenhum commit"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun impegno"
+            "value": "Niciun commit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych zatwierdzeń"
+            "value": "Žiadne commity"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Commits"
+            "value": "Inga commits"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никаких коммитов"
+            "value": "Немає комітів"
           }
         }
       }
@@ -2453,109 +2453,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de confirmación rápida y cambios en el árbol de trabajo en la barra de herramientas del chat."
+            "value": "Llista ràpida de commits i canvis de l'arbre de treball a la barra d'eines del xat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybka lista zatwierdzeń i zmiany w drzewie roboczym na pasku narzędzi czatu."
+            "value": "Rychlý seznam commitů a změny pracovního stromu na panelu nástrojů chatu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "Hurtig commitliste og ændringer i arbejdstræet på chatværktøjslinjen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "Γρήγορη λίστα commits και αλλαγές του δέντρου εργασίας στη γραμμή εργαλείων της συνομιλίας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de confirmación rápida y cambios en el árbol de trabajo en la barra de herramientas del chat."
+            "value": "Lista rápida de commits y cambios del árbol de trabajo en la barra de herramientas del chat."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "Nopea commit-luettelo ja työpuun muutokset chat-työkalurivillä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste de validation rapide et modifications de l'arborescence de travail dans la barre d'outils de discussion."
+            "value": "Liste rapide des commits et modifications de l'arbre de travail dans la barre d'outils de la conversation."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "רשימת קומיטים מהירה ושינויי עץ העבודה בסרגל הכלים של הצ'אט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "चैट टूलबार में त्वरित कमिट सूची और कार्यशील ट्री के बदलाव।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "Brzi popis commitova i promjene radnog stabla na alatnoj traci razgovora."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "Gyors commitlista és munkafa-módosítások a csevegés eszköztárán."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar komit cepat dan perubahan pohon kerja di bilah alat obrolan."
+            "value": "Senarai komit pantas dan perubahan pokok kerja dalam bar alat sembang."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "Hurtig commit-liste og endringer i arbeidstreet på verktøylinjen for samtalen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de commits rápidos e alterações na árvore de trabalho na barra de ferramentas do chat."
+            "value": "Lista rápida de commits e alterações da árvore de trabalho na barra de ferramentas da conversa."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco di commit rapido e modifiche all'albero di lavoro nella barra degli strumenti della chat."
+            "value": "Listă rapidă de commituri și modificări ale arborelui de lucru în bara de instrumente a chatului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybka lista zatwierdzeń i zmiany w drzewie roboczym na pasku narzędzi czatu."
+            "value": "Rýchly zoznam commitov a zmeny pracovného stromu na paneli nástrojov konverzácie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick commit list and working tree changes in the chat toolbar."
+            "value": "Snabb commit-lista och ändringar i arbetsträdet i chattens verktygsfält."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список быстрых коммитов и изменения рабочего дерева на панели инструментов чата."
+            "value": "Швидкий список комітів і зміни робочого дерева на панелі інструментів чату."
           }
         }
       }
@@ -2686,25 +2686,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
@@ -2716,7 +2716,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -2728,37 +2728,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segarkan"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -2770,25 +2770,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -3020,7 +3020,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "С"
+            "value": "S"
           }
         }
       }
@@ -3151,25 +3151,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo está limpio."
+            "value": "L'arbre de treball està net."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze jest czyste."
+            "value": "Pracovní strom je čistý."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "Arbejdstræet er rent."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "Το δέντρο εργασίας είναι καθαρό."
           }
         },
         "es-419": {
@@ -3181,7 +3181,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "Työpuu on puhdas."
           }
         },
         "fr-CA": {
@@ -3193,37 +3193,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "עץ העבודה נקי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "वर्किंग ट्री साफ़ है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "Radno stablo je čisto."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "A munkafa tiszta."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pohon yang berfungsi bersih."
+            "value": "Pokok kerja bersih."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "Arbeidstreet er rent."
           }
         },
         "pt-PT": {
@@ -3235,25 +3235,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'albero funzionante è pulito."
+            "value": "Arborele de lucru este curat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze jest czyste."
+            "value": "Pracovný strom je čistý."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The working tree is clean."
+            "value": "Arbetsträdet är rent."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рабочее дерево чистое."
+            "value": "Робоче дерево чисте."
           }
         }
       }
@@ -3384,25 +3384,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este repositorio aún no tiene confirmaciones."
+            "value": "Aquest repositori encara no té comissions."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "To repozytorium nie ma jeszcze żadnych zatwierdzeń."
+            "value": "Tento repozitář zatím nemá žádné commity."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "Dette repository har endnu ingen commits."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "Αυτό το αποθετήριο δεν έχει ακόμη commit."
           }
         },
         "es-419": {
@@ -3414,49 +3414,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "Tässä tietovarastossa ei ole vielä committeja."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce référentiel n'a pas encore de commits."
+            "value": "Ce dépôt n'a pas encore de commits."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "למאגר הזה אין עדיין קומיטים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "इस रिपॉज़िटरी में अभी तक कोई कमिट नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "Ovaj repozitorij još nema commitova."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "Ennek a tárolónak még nincsenek commitjai."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repositori ini belum memiliki komitmen."
+            "value": "Repositori ini belum mempunyai komit."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "Dette repositoriet har ennå ingen commits."
           }
         },
         "pt-PT": {
@@ -3468,25 +3468,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo repository non ha ancora commit."
+            "value": "Acest depozit nu are încă commit-uri."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "To repozytorium nie ma jeszcze żadnych zatwierdzeń."
+            "value": "Tento repozitár zatiaľ nemá žiadne commity."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This repository has no commits yet."
+            "value": "Det här förrådet har ännu inga commits."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом репозитории еще нет коммитов."
+            "value": "Цей репозиторій ще не має комітів."
           }
         }
       }

@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un registro cambiado entra en vigor para nuevas instalaciones."
+            "value": "Un registre canviat s'aplica a les instal·lacions noves."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełączony rejestr obowiązuje w przypadku nowych instalacji."
+            "value": "Přepnutý registr se projeví u nových instalací."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "Et skiftet register træder i kraft ved nye installationer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "Ένα αλλαγμένο μητρώο ισχύει για νέες εγκαταστάσεις."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un registro cambiado entra en vigor para nuevas instalaciones."
+            "value": "Un registro cambiado se aplica a las instalaciones nuevas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "Vaihdettu rekisteri otetaan käyttöön uusissa asennuksissa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un registre commuté prend effet pour les nouvelles installations."
+            "value": "Un registre changé prend effet pour les nouvelles installations."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "מאגר שהוחלף נכנס לתוקף בהתקנות חדשות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "बदला गया रजिस्ट्री नई इंस्टॉल पर लागू होता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "Promijenjeni registar primjenjuje se na nove instalacije."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "A váltott beállításjegyzék az új telepítésekre lép életbe."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registri yang dialihkan berlaku untuk instalasi baru."
+            "value": "Daftar yang ditukar berkuat kuasa untuk pemasangan baharu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "Et byttet register trer i kraft for nye installasjoner."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um registro comutado entra em vigor para novas instalações."
+            "value": "Um registo alterado aplica-se às novas instalações."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un registro cambiato diventa effettivo per le nuove installazioni."
+            "value": "Un registru schimbat se aplică pentru instalările noi."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełączony rejestr obowiązuje w przypadku nowych instalacji."
+            "value": "Prepnutý register sa prejaví pri nových inštaláciách."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A switched registry takes effect for new installations."
+            "value": "Ett bytt register gäller för nya installationer."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключенный реестр вступает в силу для новых установок."
+            "value": "Змінений реєстр застосовується до нових інсталяцій."
           }
         }
       }
@@ -590,37 +590,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Después de cambiar el registro de Docker, reinicie Docker Desktop."
+            "value": "Després de canviar el registre de Docker, reinicia Docker Desktop."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Po przełączeniu rejestru Dockera uruchom ponownie Docker Desktop."
+            "value": "Po přepnutí registru Docker restartujte Docker Desktop."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "Genstart Docker Desktop efter skift af Docker-registret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "Μετά την αλλαγή του μητρώου Docker, επανεκκινήστε το Docker Desktop."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Después de cambiar el registro de Docker, reinicie Docker Desktop."
+            "value": "Tras cambiar el registro de Docker, reinicia Docker Desktop."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "Käynnistä Docker Desktop uudelleen vaihdettuasi Docker-rekisterin."
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "לאחר החלפת מאגר Docker, הפעילו מחדש את Docker Desktop."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "Docker रजिस्ट्री बदलने के बाद, Docker Desktop पुनः आरंभ करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "Nakon promjene Docker registra ponovno pokrenite Docker Desktop."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "A Docker-beállításjegyzék váltása után indítsa újra a Docker Desktopot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Setelah mengganti registri Docker, mulai ulang Docker Desktop."
+            "value": "Selepas menukar daftar Docker, mulakan semula Docker Desktop."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "Etter bytte av Docker-register, start Docker Desktop på nytt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Depois de mudar o registro do Docker, reinicie o Docker Desktop."
+            "value": "Após mudar o registo do Docker, reinicia o Docker Desktop."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dopo aver cambiato il registro Docker, riavvia Docker Desktop."
+            "value": "După schimbarea registrului Docker, repornește Docker Desktop."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Po przełączeniu rejestru Dockera uruchom ponownie Docker Desktop."
+            "value": "Po prepnutí registra Docker reštartujte Docker Desktop."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "After switching the Docker registry, restart Docker Desktop."
+            "value": "Starta om Docker Desktop efter bytet av Docker-register."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "После переключения реестра Docker перезапустите Docker Desktop."
+            "value": "Після зміни реєстру Docker перезапустіть Docker Desktop."
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Metadatos del paquete en caché para un acceso más rápido"
+            "value": "Emmagatzema les metadades dels paquets per a un accés més ràpid"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buforuje metadane pakietu w celu szybszego dostępu"
+            "value": "Ukládá metadata balíčků pro rychlejší přístup"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "Cacherer pakkemetadata for hurtigere adgang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "Αποθηκεύει προσωρινά μεταδεδομένα πακέτων για ταχύτερη πρόσβαση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Metadatos del paquete en caché para un acceso más rápido"
+            "value": "Almacena en caché los metadatos de los paquetes para un acceso más rápido"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "Välimuistittaa pakettien metatiedot nopeampaa käyttöä varten"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Met en cache les métadonnées du package pour un accès plus rapide"
+            "value": "Met en cache les métadonnées des paquets pour un accès plus rapide"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "שומר במטמון מטא-נתוני חבילות לגישה מהירה יותר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "तेज़ पहुँच के लिए पैकेज मेटाडेटा कैश करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "Predmemorira metapodatke paketa za brži pristup"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "A gyorsabb hozzáférés érdekében gyorsítótárazza a csomagok metaadatait"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyimpan metadata paket untuk akses lebih cepat"
+            "value": "Cache metadata pakej untuk akses lebih pantas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "Bufrer pakkemetadata for raskere tilgang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Armazena metadados de pacotes em cache para acesso mais rápido"
+            "value": "Armazena em cache os metadados dos pacotes para acesso mais rápido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memorizza nella cache i metadati del pacchetto per un accesso più rapido"
+            "value": "Stochează în cache metadatele pachetelor pentru acces mai rapid"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buforuje metadane pakietu w celu szybszego dostępu"
+            "value": "Ukladá metadáta balíčkov do vyrovnávacej pamäte pre rýchlejší prístup"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caches package metadata for faster access"
+            "value": "Cachelagrar paketmetadata för snabbare åtkomst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Кэширует метаданные пакета для более быстрого доступа."
+            "value": "Кешує метадані пакетів для швидшого доступу"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuadrícula de tarjetas"
+            "value": "Quadrícula de targetes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siatka kart"
+            "value": "Mřížka karet"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "Kortgitter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "Πλέγμα καρτών"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "Korttiruudukko"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "רשת כרטיסים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "कार्ड ग्रिड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "Mreža kartica"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "Kártyarács"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kotak Kartu"
+            "value": "Grid Kad"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "Kortrutenett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grade de cartões"
+            "value": "Grelha de cartões"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Griglia di carte"
+            "value": "Grilă de carduri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siatka kart"
+            "value": "Mriežka kariet"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card Grid"
+            "value": "Kortrutnät"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карточная сетка"
+            "value": "Сітка карток"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuadrícula de tarjetas: una tarjeta por tipo de registro, como NPM, Yarn, PNPM, Docker, Pip y Go Proxy."
+            "value": "Quadrícula de targetes: una targeta per tipus de registre, com ara NPM, Yarn, PNPM, Docker, Pip i Go Proxy."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siatka kart: jedna karta na każdy typ rejestru, taki jak NPM, Yarn, PNPM, Docker, Pip i Go Proxy."
+            "value": "Mřížka karet: jedna karta pro každý typ registru, například NPM, Yarn, PNPM, Docker, Pip a Go Proxy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "Kortgitter: ét kort pr. registreringstype, f.eks. NPM, Yarn, PNPM, Docker, Pip og Go Proxy."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "Πλέγμα καρτών: μία κάρτα ανά τύπο μητρώου, όπως NPM, Yarn, PNPM, Docker, Pip και Go Proxy."
           }
         },
         "es-419": {
@@ -1548,79 +1548,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "Korttiruudukko: yksi kortti rekisterityyppiä kohden, kuten NPM, Yarn, PNPM, Docker, Pip ja Go Proxy."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grille de cartes : une carte par type de registre, tel que NPM, Yarn, PNPM, Docker, Pip et Go Proxy."
+            "value": "Grille de cartes : une carte par type de registre, comme NPM, Yarn, PNPM, Docker, Pip et Go Proxy."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "רשת כרטיסים: כרטיס אחד לכל סוג מאגר, כגון NPM, Yarn, PNPM, Docker, Pip ו-Go Proxy."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "कार्ड ग्रिड: प्रति रजिस्ट्री प्रकार एक कार्ड, जैसे NPM, Yarn, PNPM, Docker, Pip और Go Proxy।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "Mreža kartica: jedna kartica po vrsti registra, npr. NPM, Yarn, PNPM, Docker, Pip i Go Proxy."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "Kártyarács: egy kártya minden beállításjegyzék-típushoz, például NPM, Yarn, PNPM, Docker, Pip és Go Proxy."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kisi kartu: satu kartu per jenis registri, seperti NPM, Yarn, PNPM, Docker, Pip, dan Go Proxy."
+            "value": "Grid kad: satu kad bagi setiap jenis daftar, seperti NPM, Yarn, PNPM, Docker, Pip dan Go Proxy."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "Kortrutenett: ett kort per registertype, for eksempel NPM, Yarn, PNPM, Docker, Pip og Go Proxy."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grade de cartões: um cartão por tipo de registro, como NPM, Yarn, PNPM, Docker, Pip e Go Proxy."
+            "value": "Grelha de cartões: um cartão por tipo de registo, como NPM, Yarn, PNPM, Docker, Pip e Go Proxy."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Griglia delle carte: una carta per tipo di registro, come NPM, Yarn, PNPM, Docker, Pip e Go Proxy."
+            "value": "Grilă de carduri: un card pentru fiecare tip de registru, cum ar fi NPM, Yarn, PNPM, Docker, Pip și Go Proxy."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siatka kart: jedna karta na każdy typ rejestru, taki jak NPM, Yarn, PNPM, Docker, Pip i Go Proxy."
+            "value": "Mriežka kariet: jedna karta pre každý typ registra, napríklad NPM, Yarn, PNPM, Docker, Pip a Go Proxy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card grid: one card per registry type, such as NPM, Yarn, PNPM, Docker, Pip, and Go Proxy."
+            "value": "Kortrutnät: ett kort per registertyp, till exempel NPM, Yarn, PNPM, Docker, Pip och Go Proxy."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сетка карточек: по одной карточке на каждый тип реестра, например NPM, Yarn, PNPM, Docker, Pip и Go Proxy."
+            "value": "Сітка карток: одна картка на кожен тип реєстру, як-от NPM, Yarn, PNPM, Docker, Pip і Go Proxy."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encabezado de la tarjeta: el icono y el nombre del registro, con un botón de actualización a la derecha."
+            "value": "Capçalera de la targeta: la icona i el nom del registre, amb un botó d'actualització a la dreta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagłówek karty: ikona i nazwa rejestru oraz przycisk odświeżania po prawej stronie."
+            "value": "Záhlaví karty: ikona a název registru s tlačítkem aktualizace vpravo."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "Kortets sidehoved: registreringens ikon og navn med en opdateringsknap til højre."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "Κεφαλίδα κάρτας: το εικονίδιο και το όνομα του μητρώου, με κουμπί ανανέωσης στα δεξιά."
           }
         },
         "es-419": {
@@ -1780,79 +1780,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "Kortin ylätunniste: rekisterin kuvake ja nimi sekä päivityspainike oikealla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "En-tête de la carte : l'icône et le nom du registre, avec un bouton d'actualisation à droite."
+            "value": "En-tête de carte : l'icône et le nom du registre, avec un bouton d'actualisation à droite."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "כותרת הכרטיס: סמל המאגר ושמו, עם כפתור רענון בצד ימין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "कार्ड शीर्षलेख: रजिस्ट्री आइकन और नाम, दाईं ओर रीफ़्रेश बटन के साथ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "Zaglavlje kartice: ikona i naziv registra, s gumbom za osvježavanje desno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "Kártyafejléc: a beállításjegyzék ikonja és neve, jobb oldalon frissítés gombbal."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header kartu: ikon dan nama registri, dengan tombol segarkan di sebelah kanan."
+            "value": "Pengepala kad: ikon dan nama daftar, dengan butang muat semula di sebelah kanan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "Kortets topptekst: registerets ikon og navn, med en oppdater-knapp til høyre."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cabeçalho do cartão: o ícone e o nome do registro, com um botão de atualização à direita."
+            "value": "Cabeçalho do cartão: o ícone e o nome do registo, com um botão de atualização à direita."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Intestazione della carta: l'icona e il nome del registro, con un pulsante di aggiornamento sulla destra."
+            "value": "Antetul cardului: pictograma și numele registrului, cu un buton de reîmprospătare în dreapta."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagłówek karty: ikona i nazwa rejestru oraz przycisk odświeżania po prawej stronie."
+            "value": "Záhlavie karty: ikona a názov registra s tlačidlom obnovenia vpravo."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Card header: the registry icon and name, with a refresh button on the right."
+            "value": "Kortets sidhuvud: registrets ikon och namn, med en uppdatera-knapp till höger."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Заголовок карты: значок и имя реестра с кнопкой обновления справа."
+            "value": "Заголовок картки: іконка й назва реєстру, а праворуч — кнопка оновлення."
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija un espejo en el menú Cambiar fuente para cambiar el registro."
+            "value": "Tria un mirall al menú Canvia la font per canviar el registre."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz kopię lustrzaną z menu Przełącz źródło, aby przełączyć rejestr."
+            "value": "Zvolte zrcadlo v nabídce Přepnout zdroj pro změnu registru."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "Vælg et spejl i menuen Skift kilde for at skifte register."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "Επιλέξτε έναν καθρέφτη από το μενού Αλλαγή πηγής για να αλλάξετε το μητρώο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija un espejo en el menú Cambiar fuente para cambiar el registro."
+            "value": "Elige un espejo en el menú Cambiar origen para cambiar el registro."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "Valitse peilipalvelin Vaihda lähde -valikosta rekisterin vaihtamiseksi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez un miroir dans le menu Changer de source pour changer de registre."
+            "value": "Choisissez un miroir dans le menu Changer de source pour changer le registre."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "בחרו מראה בתפריט החלפת מקור כדי להחליף את המאגר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "रजिस्ट्री बदलने के लिए स्रोत बदलें मेन्यू से मिरर चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "Odaberite zrcalo u izborniku Promijeni izvor za promjenu registra."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "Válasszon tükröt a Forrás váltása menüből a beállításjegyzék váltásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih mirror dari menu Switch Source untuk mengganti registri."
+            "value": "Pilih cermin daripada menu Tukar Sumber untuk menukar daftar."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "Velg et speil i menyen Bytt kilde for å bytte register."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha um espelho no menu Alternar fonte para alternar o registro."
+            "value": "Escolhe um espelho no menu Mudar origem para mudar o registo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli un mirror dal menu Cambia origine per cambiare il registro."
+            "value": "Alegeți o oglindă din meniul Schimbă sursa pentru a schimba registrul."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz kopię lustrzaną z menu Przełącz źródło, aby przełączyć rejestr."
+            "value": "Zvoľte zrkadlo v ponuke Prepnúť zdroj na zmenu registra."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a mirror from the Switch Source menu to switch the registry."
+            "value": "Välj en spegel i menyn Byt källa för att byta register."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите зеркало в меню «Переключить источник», чтобы переключить реестр."
+            "value": "Виберіть дзеркало в меню «Змінити джерело», щоб змінити реєстр."
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en la dirección del Registro actual para copiarla; un brindis confirma la copia."
+            "value": "Fes clic a l'adreça del registre actual per copiar-la; un avís confirma la còpia."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij adres bieżącego rejestru, aby go skopiować; toast potwierdza kopię."
+            "value": "Kliknutím na adresu aktuálního registru ji zkopírujete; zobrazení potvrzení kopírování."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "Klik på den aktuelle registreringsadresse for at kopiere den; en toast bekræfter kopieringen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "Κάντε κλικ στη διεύθυνση του τρέχοντος μητρώου για αντιγραφή· μια ειδοποίηση επιβεβαιώνει την αντιγραφή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en la dirección del Registro actual para copiarla; un brindis confirma la copia."
+            "value": "Haz clic en la dirección del registro actual para copiarla; un aviso confirma la copia."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "Kopioi nykyisen rekisterin osoite napsauttamalla sitä; ilmoitus vahvistaa kopioinnin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur l'adresse du registre actuel pour la copier ; un toast confirme la copie."
+            "value": "Cliquez sur l'adresse du registre actuel pour la copier ; une notification confirme la copie."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "לחצו על כתובת המאגר הנוכחי כדי להעתיק אותה; הודעה קופצת מאשרת את ההעתקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "कॉपी करने के लिए वर्तमान रजिस्ट्री पता क्लिक करें; एक टोस्ट कॉपी की पुष्टि करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "Kliknite adresu trenutnog registra da biste je kopirali; obavijest potvrđuje kopiranje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "Kattintson az aktuális beállításjegyzék-címre a másoláshoz; egy felugró értesítés visszaigazolja a másolást."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik alamat Registri Saat Ini untuk menyalinnya; bersulang mengkonfirmasi salinannya."
+            "value": "Klik alamat Daftar Semasa untuk menyalinnya; toast mengesahkan salinan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "Klikk gjeldende registeradresse for å kopiere den; en varselmelding bekrefter kopien."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique no endereço do Registro Atual para copiá-lo; um brinde confirma a cópia."
+            "value": "Clica no endereço do registo atual para o copiar; um aviso confirma a cópia."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic sull'indirizzo del registro corrente per copiarlo; un brindisi conferma la copia."
+            "value": "Faceți clic pe adresa registrului curent pentru a o copia; o notificare confirmă copierea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij adres bieżącego rejestru, aby go skopiować; toast potwierdza kopię."
+            "value": "Kliknutím na adresu aktuálneho registra ju skopírujete; zobrazenie potvrdenia kopírovanie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the Current Registry address to copy it; a toast confirms the copy."
+            "value": "Klicka på den aktuella registeradressen för att kopiera den; en avisering bekräftar kopian."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите адрес текущего реестра, чтобы скопировать его; тост подтверждает копию."
+            "value": "Клацніть адресу поточного реєстру, щоб скопіювати її; сповіщення підтвердить копіювання."
           }
         }
       }
@@ -2446,37 +2446,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en el botón Actualizar en una tarjeta para volver a leer ese registro."
+            "value": "Fes clic al botó d'actualització d'una targeta per tornar a llegir aquell registre."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk odświeżania na karcie, aby ponownie odczytać ten rejestr."
+            "value": "Kliknutím na tlačítko aktualizace na kartě znovu načtete daný registr."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "Klik på opdateringsknappen på et kort for at genlæse det pågældende register."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "Κάντε κλικ στο κουμπί ανανέωσης σε μια κάρτα για να ξαναδιαβάσετε αυτό το μητρώο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en el botón Actualizar en una tarjeta para volver a leer ese registro."
+            "value": "Haz clic en el botón de actualización de una tarjeta para volver a leer ese registro."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "Lue rekisteri uudelleen napsauttamalla kortin päivityspainiketta."
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "לחצו על כפתור הרענון בכרטיס כדי לקרוא מחדש את המאגר הזה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "उस रजिस्ट्री को फिर से पढ़ने के लिए कार्ड पर रीफ़्रेश बटन पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "Kliknite gumb za osvježavanje na kartici da biste ponovno pročitali taj registar."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "Kattintson egy kártya frissítés gombjára a beállításjegyzék újraolvasásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik tombol segarkan pada kartu untuk membaca ulang registri tersebut."
+            "value": "Klik butang muat semula pada kad untuk membaca semula daftar itu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "Klikk oppdateringsknappen på et kort for å lese det registeret på nytt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique no botão atualizar em um cartão para reler esse registro."
+            "value": "Clica no botão de atualização de um cartão para voltar a ler esse registo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic sul pulsante di aggiornamento su una scheda per rileggere il registro."
+            "value": "Faceți clic pe butonul de reîmprospătare de pe un card pentru a reciti acel registru."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk odświeżania na karcie, aby ponownie odczytać ten rejestr."
+            "value": "Kliknutím na tlačidlo obnovenia na karte znova načítate daný register."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click the refresh button on a card to re-read that registry."
+            "value": "Klicka på uppdateringsknappen på ett kort för att läsa om det registret."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите кнопку обновления на карте, чтобы перечитать этот реестр."
+            "value": "Клацніть кнопку оновлення на картці, щоб повторно зчитати цей реєстр."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar la autenticación para registros privados"
+            "value": "Configura l'autenticació per als registres privats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj uwierzytelnianie dla rejestrów prywatnych"
+            "value": "Nakonfigurovat ověření pro soukromé registry"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "Konfigurer godkendelse for private registre"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "Ρύθμιση ταυτοποίησης για ιδιωτικά μητρώα"
           }
         },
         "es-419": {
@@ -2708,79 +2708,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "Määritä yksityisten rekisterien todennus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurer l'authentification pour les registres privés"
+            "value": "Configurer l'authentification des registres privés"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "הגדרת אימות עבור מאגרים פרטיים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "निजी रजिस्ट्रियों के लिए प्रमाणीकरण कॉन्फ़िगर करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "Konfiguriraj autentifikaciju za privatne registre"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "Hitelesítés beállítása privát beállításjegyzékekhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasikan autentikasi untuk registri pribadi"
+            "value": "Konfigurasikan pengesahan untuk daftar peribadi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "Konfigurer autentisering for private registre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar autenticação para registros privados"
+            "value": "Configurar a autenticação para registos privados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurare l'autenticazione per i registri privati"
+            "value": "Configurați autentificarea pentru registrele private"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj uwierzytelnianie dla rejestrów prywatnych"
+            "value": "Nakonfigurovať overenie pre súkromné registre"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure authentication for private registries"
+            "value": "Konfigurera autentisering för privata register"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройка аутентификации для частных реестров"
+            "value": "Налаштувати автентифікацію для приватних реєстрів"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure espejos de registro para un mejor rendimiento"
+            "value": "Configura miralls del registre per a un millor rendiment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj kopie lustrzane rejestru, aby uzyskać lepszą wydajność"
+            "value": "Nakonfigurovat zrcadla registru pro lepší výkon"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "Konfigurer registerspejle for bedre ydeevne"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "Ρύθμιση κατόπτρων μητρώου για καλύτερη απόδοση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure espejos de registro para un mejor rendimiento"
+            "value": "Configurar espejos del registro para un mejor rendimiento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "Määritä rekisteripeilit paremman suorituskyvyn saavuttamiseksi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurer les miroirs de registre pour de meilleures performances"
+            "value": "Configurer des miroirs de registre pour de meilleures performances"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "הגדרת מראות מאגר לביצועים טובים יותר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "बेहतर प्रदर्शन के लिए रजिस्ट्री मिरर कॉन्फ़िगर करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "Konfiguriraj zrcala registra za bolju izvedbu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "Beállításjegyzék-tükrök beállítása a jobb teljesítményért"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasikan cermin registri untuk kinerja yang lebih baik"
+            "value": "Konfigurasikan cermin daftar untuk prestasi lebih baik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "Konfigurer registerspeil for bedre ytelse"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure espelhos de registro para melhor desempenho"
+            "value": "Configurar espelhos de registo para melhor desempenho"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura i mirror del registro per prestazioni migliori"
+            "value": "Configurați oglinzi de registru pentru performanțe mai bune"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj kopie lustrzane rejestru, aby uzyskać lepszą wydajność"
+            "value": "Nakonfigurovať zrkadlá registra pre lepší výkon"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure registry mirrors for better performance"
+            "value": "Konfigurera registerspeglar för bättre prestanda"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте зеркала реестра для повышения производительности"
+            "value": "Налаштувати дзеркала реєстру для кращої продуктивності"
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura espejos según su región y preferencias"
+            "value": "Configura miralls segons la teva regió i preferències"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguruje serwery lustrzane w oparciu o Twój region i preferencje"
+            "value": "Nakonfiguruje zrcadla podle vašeho regionu a preferencí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "Konfigurerer spejle ud fra din region og dine præferencer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "Ρυθμίζει καθρέφτες με βάση την περιοχή και τις προτιμήσεις σας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura espejos según su región y preferencias"
+            "value": "Configura espejos según tu región y preferencias"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "Määrittää peilit alueesi ja mieltymystesi mukaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure les miroirs en fonction de votre région et de vos préférences"
+            "value": "Configure des miroirs selon votre région et vos préférences"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "מגדיר מראות בהתאם לאזור ולהעדפות שלך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "आपके क्षेत्र और प्राथमिकताओं के आधार पर मिरर कॉन्फ़िगर करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "Konfigurira zrcala prema vašoj regiji i postavkama"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "A régiója és beállításai alapján konfigurálja a tükröket"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengonfigurasi cermin berdasarkan wilayah dan preferensi Anda"
+            "value": "Mengkonfigurasikan cermin berdasarkan wilayah dan pilihan anda"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "Konfigurerer speil basert på region og innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura espelhos com base na sua região e preferências"
+            "value": "Configura espelhos com base na tua região e preferências"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configura i mirror in base alla tua regione e alle tue preferenze"
+            "value": "Configurează oglinzi în funcție de regiunea și preferințele dvs."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguruje serwery lustrzane w oparciu o Twój region i preferencje"
+            "value": "Nakonfiguruje zrkadlá podľa vášho regiónu a preferencií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configures mirrors based on your region and preferences"
+            "value": "Konfigurerar speglar baserat på din region och dina inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настраивает зеркала в зависимости от вашего региона и предпочтений."
+            "value": "Налаштовує дзеркала відповідно до вашого регіону та вподобань"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se conecta a registros de paquetes para resolución de dependencias"
+            "value": "Es connecta als registres de paquets per resoldre dependències"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Łączy się z rejestrami pakietów w celu rozwiązania zależności"
+            "value": "Připojuje se k registrům balíčků pro řešení závislostí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "Forbinder til pakkeregistre til afhængighedsopløsning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "Συνδέεται με μητρώα πακέτων για επίλυση εξαρτήσεων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se conecta a registros de paquetes para resolución de dependencias"
+            "value": "Se conecta a los registros de paquetes para resolver dependencias"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "Yhdistää pakettirekistereihin riippuvuuksien ratkaisemiseksi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se connecte aux registres de packages pour la résolution des dépendances"
+            "value": "Se connecte aux registres de paquets pour résoudre les dépendances"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "מתחבר למאגרי חבילות לפתרון תלויות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "निर्भरता समाधान के लिए पैकेज रजिस्ट्रियों से जुड़ता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "Povezuje se s registrima paketa za rješavanje ovisnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "Csomagregiszterekhez csatlakozik a függőségek feloldásához"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terhubung ke registri paket untuk resolusi ketergantungan"
+            "value": "Menyambung ke daftar pakej untuk penyelesaian kebergantungan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "Kobler til pakkeregistre for avhengighetsløsning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conecta-se a registros de pacotes para resolução de dependências"
+            "value": "Liga-se aos registos de pacotes para resolução de dependências"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si connette ai registri dei pacchetti per la risoluzione delle dipendenze"
+            "value": "Se conectează la registrele de pachete pentru rezolvarea dependențelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Łączy się z rejestrami pakietów w celu rozwiązania zależności"
+            "value": "Pripája sa k registrom balíčkov na riešenie závislostí"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connects to package registries for dependency resolution"
+            "value": "Ansluter till paketregister för beroendeupplösning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подключается к реестрам пакетов для разрешения зависимостей."
+            "value": "Підключається до реєстрів пакунків для розв'язання залежностей"
           }
         }
       }
@@ -3607,25 +3607,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiado al portapapeles"
+            "value": "Copiat al porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiowano do schowka"
+            "value": "Zkopírováno do schránky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopieret til udklipsholder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Αντιγράφηκε στο πρόχειρο"
           }
         },
         "es-419": {
@@ -3637,7 +3637,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopioitu leikepöydälle"
           }
         },
         "fr-CA": {
@@ -3649,37 +3649,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "הועתק ללוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "क्लिपबोर्ड पर कॉपी किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopirano u međuspremnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Vágólapra másolva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disalin ke papan klip"
+            "value": "Disalin ke papan keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopiert til utklippstavlen"
           }
         },
         "pt-PT": {
@@ -3691,25 +3691,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiato negli appunti"
+            "value": "Copiat în clipboard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiowano do schowka"
+            "value": "Skopírované do schránky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copied to clipboard"
+            "value": "Kopierat till urklipp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скопировано в буфер обмена"
+            "value": "Скопійовано до буфера обміну"
           }
         }
       }
@@ -3839,25 +3839,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro actual"
+            "value": "Registre actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny rejestr"
+            "value": "Aktuální registr"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "Aktuelt register"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "Τρέχον μητρώο"
           }
         },
         "es-419": {
@@ -3869,7 +3869,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "Nykyinen rekisteri"
           }
         },
         "fr-CA": {
@@ -3881,67 +3881,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "המאגר הנוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "वर्तमान रजिस्ट्री"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "Trenutačni registar"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "Jelenlegi beállításjegyzék"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registri Saat Ini"
+            "value": "Daftar semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "Gjeldende register"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro Atual"
+            "value": "Registo atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro attuale"
+            "value": "Registru curent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny rejestr"
+            "value": "Aktuálny register"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry"
+            "value": "Aktuellt register"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий реестр"
+            "value": "Поточний реєстр"
           }
         }
       }
@@ -4071,109 +4071,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro Actual: la dirección de registro en uso; haga clic en él para copiar la dirección al portapapeles."
+            "value": "Registre actual: l'adreça del registre en ús; fes-hi clic per copiar l'adreça al porta-retalls."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżący rejestr: używany adres rejestru; kliknij, aby skopiować adres do schowka."
+            "value": "Aktuální registr: adresa registrovaného úložiště v použití; kliknutím ji zkopírujete do schránky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "Aktuelt register: den registeradresse, der er i brug; klik på den for at kopiere adressen til udklipsholderen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "Τρέχον μητρώο: η διεύθυνση μητρώου που χρησιμοποιείται· κάντε κλικ για αντιγραφή της διεύθυνσης στο πρόχειρο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro Actual: la dirección de registro en uso; haga clic en él para copiar la dirección al portapapeles."
+            "value": "Registro actual: la dirección del registro en uso; haz clic para copiar la dirección al portapapeles."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "Nykyinen rekisteri: käytössä oleva rekisteriosoite; napsauta kopioidaksesi osoitteen leikepöydälle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registre actuel : l'adresse du registre utilisée ; cliquez dessus pour copier l'adresse dans le presse-papiers."
+            "value": "Registre actuel : l'adresse du registre utilisée ; cliquez dessus pour copier l'adresse dans le presse-papiers."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "המאגר הנוכחי: כתובת המאגר שבשימוש; לחצו עליה כדי להעתיק את הכתובת ללוח."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "वर्तमान रजिस्ट्री: उपयोग में आने वाला रजिस्ट्री पता; पता क्लिपबोर्ड पर कॉपी करने के लिए उस पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "Trenutačni registar: adresa registra koja se koristi; kliknite je za kopiranje adrese u međuspremnik."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "Jelenlegi beállításjegyzék: a használatban lévő beállításjegyzék-cím; kattintson rá a cím vágólapra másolásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registri Saat Ini: alamat registri yang digunakan; klik untuk menyalin alamat ke clipboard."
+            "value": "Daftar semasa: alamat daftar yang sedang digunakan; klik padanya untuk menyalin alamat ke papan keratan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "Gjeldende register: registeradressen som brukes; klikk på den for å kopiere adressen til utklippstavlen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cadastro Atual: endereço de cadastro em uso; clique nele para copiar o endereço para a área de transferência."
+            "value": "Registo atual: o endereço do registo em uso; clica nele para copiar o endereço para a área de transferência."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro Attuale: l'indirizzo del registro in uso; fare clic per copiare l'indirizzo negli appunti."
+            "value": "Registru curent: adresa registrului în uz; faceți clic pe ea pentru a copia adresa în clipboard."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżący rejestr: używany adres rejestru; kliknij, aby skopiować adres do schowka."
+            "value": "Aktuálny register: používaná adresa registra; kliknutím ju skopírujete do schránky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Registry: the registry address in use; click it to copy the address to the clipboard."
+            "value": "Aktuellt register: registeradressen som används; klicka på den för att kopiera adressen till urklipp."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий реестр: используемый адрес реестра; щелкните по нему, чтобы скопировать адрес в буфер обмена."
+            "value": "Поточний реєстр: адреса реєстру, що використовується; клацніть її, щоб скопіювати адресу до буфера обміну."
           }
         }
       }
@@ -4303,109 +4303,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro de Docker actualizado. Reinicie Docker Desktop."
+            "value": "Registre Docker actualitzat. Reinicia el Docker Desktop."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizowano rejestr Dockera. Uruchom ponownie Docker Desktop."
+            "value": "Registr Docker aktualizován. Restartujte prosím Docker Desktop."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Docker-register opdateret. Genstart Docker Desktop."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Το μητρώο Docker ενημερώθηκε. Επανεκκινήστε το Docker Desktop."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro de Docker actualizado. Reinicie Docker Desktop."
+            "value": "Registro de Docker actualizado. Reinicia Docker Desktop."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Docker-rekisteri päivitetty. Käynnistä Docker Desktop uudelleen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registre Docker mis à jour. Veuillez redémarrer Docker Desktop."
+            "value": "Registre Docker mis à jour. Redémarrez Docker Desktop."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "מאגר Docker עודכן. הפעילו מחדש את Docker Desktop."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Docker रजिस्ट्री अपडेट हो गई। कृपया Docker Desktop पुनः आरंभ करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Docker registar ažuriran. Ponovno pokrenite Docker Desktop."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Docker beállításjegyzék frissítve. Indítsa újra a Docker Desktopot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registri Docker diperbarui. Silakan mulai ulang Docker Desktop."
+            "value": "Daftar Docker dikemas kini. Sila mulakan semula Docker Desktop."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Docker-register oppdatert. Start Docker Desktop på nytt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro do Docker atualizado. Reinicie o Docker Desktop."
+            "value": "Registo Docker atualizado. Reinicia o Docker Desktop."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro Docker aggiornato. Riavviare Docker Desktop."
+            "value": "Registrul Docker a fost actualizat. Reporniți Docker Desktop."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizowano rejestr Dockera. Uruchom ponownie Docker Desktop."
+            "value": "Register Docker aktualizovaný. Reštartujte Docker Desktop."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docker registry updated. Please restart Docker Desktop."
+            "value": "Docker-registret uppdaterat. Starta om Docker Desktop."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Реестр Docker обновлен. Пожалуйста, перезапустите Docker Desktop."
+            "value": "Реєстр Docker оновлено. Перезапустіть Docker Desktop."
           }
         }
       }
@@ -4535,109 +4535,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Garantice conexiones seguras a los registros de paquetes"
+            "value": "Assegura connexions segures als registres de paquets"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnij bezpieczne połączenia z rejestrami pakietów"
+            "value": "Zajistit zabezpečená připojení k registrům balíčků"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "Sikr sikre forbindelser til pakkeregistre"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "Διασφάλιση ασφαλών συνδέσεων με μητρώα πακέτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Garantice conexiones seguras a los registros de paquetes"
+            "value": "Asegurar conexiones seguras a los registros de paquetes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "Varmista turvalliset yhteydet pakettirekistereihin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Assurer des connexions sécurisées aux registres de packages"
+            "value": "Garantir des connexions sécurisées aux registres de paquets"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "הבטח חיבורים מאובטחים למאגרי חבילות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "पैकेज रजिस्ट्रियों के साथ सुरक्षित कनेक्शन सुनिश्चित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "Osiguraj sigurne veze s registrima paketa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "Biztosítson biztonságos kapcsolatot a csomagregiszterekkel"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pastikan koneksi aman ke registri paket"
+            "value": "Pastikan sambungan selamat ke daftar pakej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "Sørg for sikre tilkoblinger til pakkeregistre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Garanta conexões seguras com registros de pacotes"
+            "value": "Garantir ligações seguras aos registos de pacotes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Garantire connessioni sicure ai registri dei pacchetti"
+            "value": "Asigură conexiuni sigure la registrele de pachete"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnij bezpieczne połączenia z rejestrami pakietów"
+            "value": "Zabezpečiť zabezpečené pripojenia k registrom balíčkov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ensure secure connections to package registries"
+            "value": "Säkerställ säkra anslutningar till paketregister"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обеспечьте безопасные соединения с реестрами пакетов."
+            "value": "Забезпечити безпечні з'єднання з реєстрами пакунків"
           }
         }
       }
@@ -4767,109 +4767,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo configurar {tipo}: {error}"
+            "value": "No s'ha pogut establir {type}: {error}"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się ustawić {type}: {błąd}"
+            "value": "Nepodařilo se nastavit {type}: {error}"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "Kunne ikke angive {type}: {error}"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "Δεν ήταν δυνατός ο ορισμός {type}: {error}"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo configurar {tipo}: {error}"
+            "value": "No se ha podido establecer {type}: {error}"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "Kohteen {type} asettaminen epäonnistui: {error}"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la définition de {type} : {erreur}"
+            "value": "Impossible de définir {type} : {error}"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "לא ניתן להגדיר {type}: {error}"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "{type} सेट करने में विफल: {error}"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "Nije moguće postaviti {type}: {error}"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "Nem sikerült beállítani a(z) {type} értéket: {error}"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal menyetel {type}: {error}"
+            "value": "Gagal menetapkan {type}: {error}"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "Kunne ikke angi {type}: {error}"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao definir {type}: {error}"
+            "value": "Não foi possível definir {type}: {error}"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile impostare {tipo}: {errore}"
+            "value": "Nu s-a putut seta {type}: {error}"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się ustawić {type}: {błąd}"
+            "value": "Nepodarilo sa nastaviť {type}: {error}"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to set {type}: {error}"
+            "value": "Det gick inte att ange {type}: {error}"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось установить {тип}: {ошибка}"
+            "value": "Не вдалося встановити {type}: {error}"
           }
         }
       }
@@ -4999,109 +4999,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: {error}"
+            "value": "Ha fallat: {error}"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się: {błąd}"
+            "value": "Selhalo: {error}"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "Mislykkedes: {error}"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "Απέτυχε: {error}"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: {error}"
+            "value": "Falló: {error}"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "Epäonnistui: {error}"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec : {erreur}"
+            "value": "Échec : {error}"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "נכשל: {error}"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "विफल: {error}"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "Nije uspjelo: {error}"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "Sikertelen: {error}"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal: {kesalahan}"
+            "value": "Gagal: {error}"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "Mislyktes: {error}"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha: {erro}"
+            "value": "Falhou: {error}"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non riuscito: {errore}"
+            "value": "Eșuat: {error}"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się: {błąd}"
+            "value": "Zlyhalo: {error}"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed: {error}"
+            "value": "Misslyckades: {error}"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось: {ошибка}"
+            "value": "Не вдалося: {error}"
           }
         }
       }
@@ -5231,109 +5231,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposició de la interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázek 1: rozvržení rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: Grænsefladelayout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Εικόνα 1: διάταξη διεπαφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposición de la interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Kuva 1: käyttöliittymän asettelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1 : Disposition de l'interface"
+            "value": "Figure 1 : disposition de l'interface"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "איור 1: פריסת הממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "चित्र 1: इंटरफ़ेस लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Slika 1: raspored sučelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "1. ábra: felületelrendezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar 1: Tata letak antarmuka"
+            "value": "Rajah 1: susun atur antara muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: grensesnittoppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Layout da interface"
+            "value": "Figura 1: disposição da interface"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: layout dell'interfaccia"
+            "value": "Figura 1: aspectul interfeței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázok 1: rozloženie rozhrania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: gränssnittslayout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рисунок 1: Схема интерфейса"
+            "value": "Рисунок 1: компонування інтерфейсу"
           }
         }
       }
@@ -5463,25 +5463,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -5493,7 +5493,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
@@ -5505,37 +5505,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako funkcionira"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -5547,25 +5547,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -5695,25 +5695,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -5725,7 +5725,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -5737,37 +5737,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -5779,25 +5779,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -5927,109 +5927,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administre todos sus registros de paquetes en un solo lugar"
+            "value": "Gestiona tots els registres de paquets en un sol lloc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj wszystkimi rejestrami pakietów w jednym miejscu"
+            "value": "Spravujte všechny registry balíčků na jednom místě"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "Administrer alle dine pakkeregistre ét sted"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "Διαχειριστείτε όλα τα μητρώα πακέτων σας σε ένα μέρος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administre todos sus registros de paquetes en un solo lugar"
+            "value": "Gestiona todos tus registros de paquetes en un solo lugar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "Hallitse kaikkia pakettirekistereitäsi yhdessä paikassa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gérez tous vos registres de colis en un seul endroit"
+            "value": "Gérez tous vos registres de paquets au même endroit"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "ניהול כל רישומי החבילות שלכם במקום אחד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "अपनी सभी पैकेज रजिस्ट्रियाँ एक ही स्थान पर प्रबंधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "Upravljajte svim registrima paketa na jednom mjestu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "Az összes csomagregiszter kezelése egy helyen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola semua registrasi paket Anda di satu tempat"
+            "value": "Urus semua daftar pakej anda di satu tempat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "Administrer alle pakkeregistrene dine på ett sted"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerencie todos os seus registros de pacotes em um só lugar"
+            "value": "Gere todos os teus registos de pacotes num só lugar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisci tutti i registri dei tuoi pacchetti in un unico posto"
+            "value": "Gestionați toate registrele de pachete într-un singur loc"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj wszystkimi rejestrami pakietów w jednym miejscu"
+            "value": "Spravujte všetky registre balíkov na jednom mieste"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage all your package registries in one place"
+            "value": "Hantera alla dina paketregister på ett ställe"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управляйте всеми своими реестрами пакетов в одном месте"
+            "value": "Керуйте всіма реєстрами пакетів в одному місці"
           }
         }
       }
@@ -6159,109 +6159,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administre y configure registros Lumi para la administración de paquetes"
+            "value": "Gestiona i configura els registres de Lumi per a la gestió de paquets"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj i konfiguruj rejestry Lumi do zarządzania pakietami"
+            "value": "Spravujte a konfigurujte registry Lumi pro správu balíčků"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "Administrer og konfigurer Lumi-registre til pakkehåndtering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "Διαχειριστείτε και ρυθμίστε τα μητρώα Lumi για διαχείριση πακέτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administre y configure registros Lumi para la administración de paquetes"
+            "value": "Gestiona y configura los registros de Lumi para la gestión de paquetes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "Hallitse ja määritä Lumin rekistereitä pakettien hallintaa varten"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gérer et configurer les registres Lumi pour la gestion des packages"
+            "value": "Gérez et configurez les registres Lumi pour la gestion des paquets"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "ניהול והגדרת רישומי Lumi לניהול חבילות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "पैकेज प्रबंधन के लिए Lumi रजिस्ट्रियाँ प्रबंधित और कॉन्फ़िगर करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "Upravljajte i konfigurirajte Lumi registre za upravljanje paketima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "A Lumi nyilvántartások kezelése és beállítása csomagkezeléshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola dan konfigurasikan registri Lumi untuk manajemen paket"
+            "value": "Urus dan konfigurasikan daftar Lumi untuk pengurusan pakej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "Administrer og konfigurer Lumi-registre for pakkehåndtering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciar e configurar registros Lumi para gerenciamento de pacotes"
+            "value": "Gere e configura os registos do Lumi para a gestão de pacotes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisci e configura i registri Lumi per la gestione dei pacchetti"
+            "value": "Gestionați și configurați registrele Lumi pentru gestionarea pachetelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj i konfiguruj rejestry Lumi do zarządzania pakietami"
+            "value": "Spravujte a konfigurujte registre Lumi na správu balíkov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage and configure Lumi registries for package management"
+            "value": "Hantera och konfigurera Lumi-register för pakethantering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление и настройка реестров Lumi для управления пакетами."
+            "value": "Керуйте реєстрами Lumi та налаштовуйте їх для керування пакетами"
           }
         }
       }
@@ -6391,37 +6391,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración de espejo"
+            "value": "Configuració de rèplica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja lustrzana"
+            "value": "Konfigurace zrcadla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "Spejlingskonfiguration"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "Ρύθμιση κατόπτρου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración de espejo"
+            "value": "Configuración de réplica"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "Peilausasetukset"
           }
         },
         "fr-CA": {
@@ -6433,25 +6433,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "תצורת מראה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "मिरर कॉन्फ़िगरेशन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "Konfiguracija zrcala"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "Tükörmásolat-beállítás"
           }
         },
         "ms": {
@@ -6463,7 +6463,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "Speilkonfigurasjon"
           }
         },
         "pt-PT": {
@@ -6475,25 +6475,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurazione dello specchio"
+            "value": "Configurație oglindă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfiguracja lustrzana"
+            "value": "Konfigurácia zrkadla"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mirror Configuration"
+            "value": "Speglingskonfiguration"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конфигурация зеркала"
+            "value": "Налаштування дзеркала"
           }
         }
       }
@@ -6623,25 +6623,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -6653,49 +6653,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -6713,19 +6713,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -6855,109 +6855,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Administrador de registro; el registro actual de cada tipo se lee automáticamente."
+            "value": "Obre la pestanya Gestor de registres; el registre actual de cada tipus es llegeix automàticament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz zakładkę Menedżer rejestru; bieżący rejestr każdego typu jest odczytywany automatycznie."
+            "value": "Otevřete kartu Správce registrů; aktuální registr každého typu se načítá automaticky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Åbn fanen Registreringsstyring; det aktuelle register for hver type læses automatisk."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Ανοίξτε την καρτέλα Διαχείριση μητρώου· το τρέχον μητρώο κάθε τύπου διαβάζεται αυτόματα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Administrador de registro; el registro actual de cada tipo se lee automáticamente."
+            "value": "Abre la pestaña Gestor de registros; el registro actual de cada tipo se lee automáticamente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Avaa Rekisterin hallinta -välilehti; kunkin tyypin nykyinen rekisteri luetaan automaattisesti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrez l'onglet Gestionnaire de registre ; le registre actuel de chaque type est lu automatiquement."
+            "value": "Ouvrez l'onglet Gestionnaire de registres ; le registre actuel de chaque type est lu automatiquement."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "פתחו את לשונית מנהל המאגר; המאגר הנוכחי של כל סוג נקרא אוטומטית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Registry Manager टैब खोलें; प्रत्येक प्रकार का वर्तमान रजिस्ट्री स्वचालित रूप से पढ़ा जाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Otvorite karticu Upravitelj registara; trenutačni registar svake vrste čita se automatski."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Nyissa meg a Nyilvántartás-kezelő lapot; az egyes típusok aktuális nyilvántartása automatikusan beolvasásra kerül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka tab Manajer Registri; registri saat ini dari setiap jenis dibaca secara otomatis."
+            "value": "Buka tab Pengurus Daftar; daftar semasa setiap jenis dibaca secara automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Åpne fanen Registerhåndtering; gjeldende register for hver type leses automatisk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra a aba Gerenciador de Registro; o registro atual de cada tipo é lido automaticamente."
+            "value": "Abre o separador Gestor de registos; o registo atual de cada tipo é lido automaticamente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la scheda Gestione Registro; il registro corrente di ciascun tipo viene letto automaticamente."
+            "value": "Deschideți fila Manager de registre; registrul curent al fiecărui tip este citit automat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz zakładkę Menedżer rejestru; bieżący rejestr każdego typu jest odczytywany automatycznie."
+            "value": "Otvorte kartu Správca registrov; aktuálny register každého typu sa načíta automaticky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Registry Manager tab; the current registry of each type is read automatically."
+            "value": "Öppna fliken Registerhanterare; aktuellt register för varje typ läses automatiskt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте вкладку «Диспетчер реестра»; текущий реестр каждого типа считывается автоматически."
+            "value": "Відкрийте вкладку «Менеджер реєстрів»; поточний реєстр кожного типу зчитується автоматично."
           }
         }
       }
@@ -7087,109 +7087,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimice las velocidades de descarga de paquetes con réplicas regionales"
+            "value": "Optimitza la velocitat de descàrrega dels paquets amb miralls regionals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zoptymalizuj prędkość pobierania pakietów za pomocą regionalnych serwerów lustrzanych"
+            "value": "Optimalizujte rychlost stahování balíčků pomocí regionálních zrcadel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "Optimer pakkedownloadhastigheden med regionale spejle"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "Βελτιστοποιήστε την ταχύτητα λήψης πακέτων με περιφερειακά κατοπτρικά"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimice las velocidades de descarga de paquetes con réplicas regionales"
+            "value": "Optimiza la velocidad de descarga de paquetes con réplicas regionales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "Optimoi pakettien latausnopeutta alueellisilla peileillä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimisez les vitesses de téléchargement des packages avec des miroirs régionaux"
+            "value": "Optimisez la vitesse de téléchargement des paquets avec des miroirs régionaux"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "מיטבו מהירויות הורדת חבילות עם מראות אזוריות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "क्षेत्रीय मिरर के साथ पैकेज डाउनलोड गति अनुकूलित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "Optimizirajte brzinu preuzimanja paketa regionalnim zrcalima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "Optimalizálja a csomagok letöltési sebességét regionális tükrökkel"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimalkan kecepatan pengunduhan paket dengan mirror regional"
+            "value": "Optimumkan kelajuan muat turun pakej dengan cermin serantau"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "Optimaliser pakkenes nedlastingshastighet med regionale speil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otimize as velocidades de download de pacotes com espelhos regionais"
+            "value": "Otimiza a velocidade de transferência dos pacotes com espelhos regionais"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottimizza la velocità di download dei pacchetti con i mirror regionali"
+            "value": "Optimizați viteza de descărcare a pachetelor cu oglinzi regionale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zoptymalizuj prędkość pobierania pakietów za pomocą regionalnych serwerów lustrzanych"
+            "value": "Optimalizujte rýchlosť sťahovania balíčkov pomocou regionálnych zrkadiel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimize package download speeds with regional mirrors"
+            "value": "Optimera paketets nedladdningshastighet med regionala speglar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Оптимизируйте скорость загрузки пакетов с помощью региональных зеркал."
+            "value": "Оптимізуйте швидкість завантаження пакетів за допомогою регіональних дзеркал"
           }
         }
       }
@@ -7319,37 +7319,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -7361,37 +7361,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -7403,25 +7403,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -7551,25 +7551,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimización del rendimiento"
+            "value": "Optimització del rendiment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optymalizacja wydajności"
+            "value": "Optimalizace výkonu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "Ydelsesoptimering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "Βελτιστοποίηση απόδοσης"
           }
         },
         "es-419": {
@@ -7581,7 +7581,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "Suorituskyvyn optimointi"
           }
         },
         "fr-CA": {
@@ -7593,67 +7593,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "אופטימיזציית ביצועים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "प्रदर्शन अनुकूलन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "Optimizacija izvedbe"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "Teljesítményoptimalizálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optimasi Kinerja"
+            "value": "Pengoptimuman Prestasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "Ytelsesoptimalisering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otimização de desempenho"
+            "value": "Otimização do desempenho"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottimizzazione delle prestazioni"
+            "value": "Optimizarea performanței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optymalizacja wydajności"
+            "value": "Optimalizácia výkonu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Performance Optimization"
+            "value": "Prestandaoptimering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Оптимизация производительности"
+            "value": "Оптимізація продуктивності"
           }
         }
       }
@@ -7783,109 +7783,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona una interfaz unificada para la gestión de registros."
+            "value": "Ofereix una interfície unificada per a la gestió de registres"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia ujednolicony interfejs do zarządzania rejestrami"
+            "value": "Poskytuje jednotné rozhraní pro správu registrů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "Tilbyder en ensartet grænseflade til registerstyring"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "Παρέχει ενοποιημένη διεπαφή για τη διαχείριση μητρώου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proporciona una interfaz unificada para la gestión de registros."
+            "value": "Ofrece una interfaz unificada para la gestión de registros"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "Tarjoaa yhtenäisen käyttöliittymän rekisterien hallintaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fournit une interface unifiée pour la gestion du registre"
+            "value": "Offre une interface unifiée pour la gestion des registres"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "מספק ממשק אחיד לניהול מאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "रजिस्ट्री प्रबंधन के लिए एकीकृत इंटरफ़ेस प्रदान करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "Pruža objedinjeno sučelje za upravljanje registrima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "Egységes felületet biztosít a nyilvántartás kezeléséhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menyediakan antarmuka terpadu untuk manajemen registri"
+            "value": "Menyediakan antara muka bersatu untuk pengurusan daftar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "Tilbyr et enhetlig grensesnitt for registerhåndtering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornece uma interface unificada para gerenciamento de registro"
+            "value": "Oferece uma interface unificada para a gestão de registos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornisce un'interfaccia unificata per la gestione del registro"
+            "value": "Oferă o interfață unificată pentru gestionarea registrelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapewnia ujednolicony interfejs do zarządzania rejestrami"
+            "value": "Poskytuje jednotné rozhranie na správu registrov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provides a unified interface for registry management"
+            "value": "Erbjuder ett enhetligt gränssnitt för registerhantering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предоставляет унифицированный интерфейс для управления реестром."
+            "value": "Надає уніфікований інтерфейс для керування реєстрами"
           }
         }
       }
@@ -8015,25 +8015,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
@@ -8045,7 +8045,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -8057,37 +8057,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segarkan"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -8099,25 +8099,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -8247,109 +8247,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestión de Registro"
+            "value": "Gestió de registres"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzanie rejestrami"
+            "value": "Správa registrů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "Registerstyring"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "Διαχείριση μητρώου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestión de Registro"
+            "value": "Gestión de registros"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "Rekisterien hallinta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestion du registre"
+            "value": "Gestion des registres"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "ניהול מאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "रजिस्ट्री प्रबंधन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "Upravljanje registrima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "Nyilvántartás-kezelés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajemen Registri"
+            "value": "Pengurusan Daftar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "Registerhåndtering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciamento de Registro"
+            "value": "Gestão de registos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestione del registro"
+            "value": "Gestionarea registrelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzanie rejestrami"
+            "value": "Správa registrov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Management"
+            "value": "Registerhantering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление реестром"
+            "value": "Керування реєстрами"
           }
         }
       }
@@ -8479,109 +8479,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de Registro"
+            "value": "Gestor de registres"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer rejestru"
+            "value": "Správce registrů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "Registerstyring"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "Διαχειριστής μητρώου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de Registro"
+            "value": "Administrador de registros"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "Rekisterien hallinta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionnaire de registre"
+            "value": "Gestionnaire de registres"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "מנהל מאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "रजिस्ट्री प्रबंधक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "Upravitelj registara"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "Nyilvántartás-kezelő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajer Registri"
+            "value": "Pengurus Daftar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "Registerbehandling"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciador de registro"
+            "value": "Gestor de registos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Responsabile del registro"
+            "value": "Manager de registre"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer rejestru"
+            "value": "Správca registrov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registry Manager"
+            "value": "Registerhanterare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Менеджер реестра"
+            "value": "Менеджер реєстрів"
           }
         }
       }
@@ -8711,109 +8711,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualice periódicamente la caché del registro para obtener los paquetes más recientes"
+            "value": "Actualitza periòdicament la memòria cau del registre per tenir els paquets més recents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularnie aktualizuj pamięć podręczną rejestru, aby uzyskać najnowsze pakiety"
+            "value": "Pravidelně aktualizujte mezipaměť registru pro nejnovější balíčky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "Opdater registercachen regelmæssigt for de nyeste pakker"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "Ενημερώνετε τακτικά την προσωρινή μνήμη μητρώου για τα πιο πρόσφατα πακέτα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualice periódicamente la caché del registro para obtener los paquetes más recientes"
+            "value": "Actualiza periódicamente la caché del registro para tener los paquetes más recientes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "Päivitä rekisterin välimuisti säännöllisesti uusimpia paketteja varten"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mettre régulièrement à jour le cache du registre pour les derniers packages"
+            "value": "Mettez régulièrement à jour le cache du registre pour les derniers paquets"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "עדכנו באופן קבוע את מטמון המאגר לחבילות העדכניות ביותר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "नवीनतम पैकेजों के लिए रजिस्ट्री कैश नियमित रूप से अपडेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "Redovito ažurirajte predmemoriju registra za najnovije pakete"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "Rendszeresen frissítse a nyilvántartás gyorsítótárát a legújabb csomagokhoz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perbarui cache registri secara teratur untuk paket terbaru"
+            "value": "Kemas kini cache daftar secara berkala untuk pakej terkini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "Oppdater registerbufferen regelmessig for de nyeste pakkene"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atualize regularmente o cache do registro para os pacotes mais recentes"
+            "value": "Atualiza regularmente a cache do registo para obter os pacotes mais recentes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna regolarmente la cache del registro per i pacchetti più recenti"
+            "value": "Actualizați periodic memoria cache a registrului pentru cele mai noi pachete"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularnie aktualizuj pamięć podręczną rejestru, aby uzyskać najnowsze pakiety"
+            "value": "Pravidelne aktualizujte vyrovnávaciu pamäť registra pre najnovšie balíčky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regularly update registry cache for latest packages"
+            "value": "Uppdatera registercachen regelbundet för de senaste paketen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Регулярно обновляйте кеш реестра для получения последних пакетов."
+            "value": "Регулярно оновлюйте кеш реєстру для найновіших пакетів"
           }
         }
       }
@@ -8943,25 +8943,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conexiones seguras"
+            "value": "Connexions segures"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bezpieczne połączenia"
+            "value": "Zabezpečená připojení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "Sikre forbindelser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "Ασφαλείς συνδέσεις"
           }
         },
         "es-419": {
@@ -8973,7 +8973,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "Suojatut yhteydet"
           }
         },
         "fr-CA": {
@@ -8985,67 +8985,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "חיבורים מאובטחים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "सुरक्षित कनेक्शन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "Sigurne veze"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "Biztonságos kapcsolatok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Koneksi Aman"
+            "value": "Sambungan Selamat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "Sikre tilkoblinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conexões seguras"
+            "value": "Ligações seguras"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Connessioni sicure"
+            "value": "Conexiuni securizate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bezpieczne połączenia"
+            "value": "Zabezpečené pripojenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secure Connections"
+            "value": "Säkra anslutningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Безопасные соединения"
+            "value": "Захищені з'єднання"
           }
         }
       }
@@ -9175,109 +9175,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar fuente"
+            "value": "Canvia la font"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz źródło"
+            "value": "Přepnout zdroj"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "Skift kilde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "Αλλαγή πηγής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar fuente"
+            "value": "Cambiar origen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "Vaihda lähde"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changer de source"
+            "value": "Changer la source"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "החלף מקור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "स्रोत बदलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "Promijeni izvor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "Forrás váltása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ganti Sumber"
+            "value": "Tukar Sumber"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "Bytt kilde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mudar fonte"
+            "value": "Mudar origem"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia sorgente"
+            "value": "Schimbă sursa"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz źródło"
+            "value": "Prepnúť zdroj"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source"
+            "value": "Byt källa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключить источник"
+            "value": "Змінити джерело"
           }
         }
       }
@@ -9407,109 +9407,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar fuente: un menú de espejos preestablecidos; el que está en uso está marcado con una marca de verificación."
+            "value": "Canvia la font: un menú de miralls predefinits; el que s'està fent servir es marca amb una marca de verificació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz źródło: menu gotowych kopii lustrzanych; używany jest oznaczony znacznikiem wyboru."
+            "value": "Přepnout zdroj: nabídka přednastavených zrcadel; používané je označeno zaškrtnutím."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "Skift kilde: en menu med forudindstillede spejle; det aktive er markeret med et flueben."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "Αλλαγή πηγής: μενού με προκαθορισμένους κατοπτρισμούς· αυτός που χρησιμοποιείται επισημαίνεται με σημάδι επιλογής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar fuente: un menú de espejos preestablecidos; el que está en uso está marcado con una marca de verificación."
+            "value": "Cambiar origen: un menú de espejos predefinidos; el que está en uso se marca con una marca de verificación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "Vaihda lähde: valmiiden peilien valikko; käytössä oleva on merkitty valintamerkillä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source : un menu de miroirs prédéfinis ; celui utilisé est marqué d’une coche."
+            "value": "Changer la source : un menu de miroirs prédéfinis ; celui utilisé est marqué d'une coche."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "החלף מקור: תפריט של מראות מוגדרות מראש; זה שבשימוש מסומן בסימן ביקורת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "स्रोत बदलें: पूर्वनिर्धारित मिरर का मेन्यू; जो उपयोग में है वह चेकमार्क से चिह्नित है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "Promijeni izvor: izbornik unaprijed postavljenih zrcala; ono koje se koristi označeno je kvačicom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "Forrás váltása: előre beállított tükrök menüje; a használatban lévő pipával van jelölve."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: menu cermin preset; yang sedang digunakan ditandai dengan tanda centang."
+            "value": "Tukar Sumber: menu cermin pratetap; yang sedang digunakan ditandakan dengan tanda semak."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "Bytt kilde: en meny med forhåndsinnstilte speil; det som er i bruk er merket med en hake."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: um menu de espelhos predefinidos; aquele em uso está marcado com uma marca de seleção."
+            "value": "Mudar origem: um menu de espelhos predefinidos; o que está a ser utilizado está marcado com uma marca de verificação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: un menu di specchi preimpostati; quello in uso è contrassegnato da un segno di spunta."
+            "value": "Schimbă sursa: un meniu de oglinzi prestabilite; cel utilizat este marcat cu o bifă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz źródło: menu gotowych kopii lustrzanych; używany jest oznaczony znacznikiem wyboru."
+            "value": "Prepnúť zdroj: ponuka predvolených zrkadiel; používané je označené zaškrtnutím."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: a menu of preset mirrors; the one in use is marked with a checkmark."
+            "value": "Byt källa: en meny med förinställda speglar; den som används är markerad med en bock."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch Source: меню предустановленных зеркал; тот, который используется, отмечен галочкой."
+            "value": "Змінити джерело: меню попередньо заданих дзеркал; те, що використовується, позначене галочкою."
           }
         }
       }
@@ -9639,109 +9639,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se cambió el registro de {tipo} a {nombre}"
+            "value": "S'ha canviat el registre {type} a {name}"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmieniono rejestr {type} na {name}"
+            "value": "Registr {type} přepnut na {name}"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "Skiftede {type}-registret til {name}"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "Το μητρώο {type} άλλαξε σε {name}"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se cambió el registro de {tipo} a {nombre}"
+            "value": "Registro {type} cambiado a {name}"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "Rekisteri {type} vaihdettu kohteeseen {name}"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remplacement du registre {type} par {name}"
+            "value": "Registre {type} changé pour {name}"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "הרישום {type} הוחלף ל-{name}"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "{type} रजिस्ट्री को {name} पर बदला गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "Registar {type} prebačen na {name}"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "A(z) {type} beállításjegyzék átváltva erre: {name}"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengalihkan registri {type} ke {name}"
+            "value": "Daftar {type} ditukar kepada {name}"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "Byttet {type}-registeret til {name}"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro {type} alterado para {name}"
+            "value": "Registo {type} alterado para {name}"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ho cambiato il registro {type} in {name}"
+            "value": "Registrul {type} a fost schimbat în {name}"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmieniono rejestr {type} na {name}"
+            "value": "Register {type} prepnutý na {name}"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switched {type} registry to {name}"
+            "value": "Bytte {type}-registret till {name}"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Реестр {type} переключен на {name}."
+            "value": "Реєстр {type} змінено на {name}"
           }
         }
       }
@@ -9871,109 +9871,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Administrador de Registro: ver el registro actual de cada administrador de paquetes y cambiarlo a un espejo preestablecido."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques del Registry Manager: veure el registre actual de cada gestor de paquets i canviar-lo a un mirall predefinit."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera rejestru: przeglądanie bieżącego rejestru każdego menedżera pakietów i przełączanie go na wstępnie ustawione lustro."
+            "value": "Tento manuál popisuje rozhraní a základní operace Registry Manageru: zobrazení aktuálního registru každého správce balíčků a přepnutí na přednastavené zrcadlo."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i Registry Manager: visning af det aktuelle register for hver pakkehåndtering og skift til et forudindstillet spejl."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του Registry Manager: προβολή του τρέχοντος μητρώου κάθε διαχειριστή πακέτων και εναλλαγή σε προεπιλεγμένο καθρέφτη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Administrador de Registro: ver el registro actual de cada administrador de paquetes y cambiarlo a un espejo preestablecido."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de Registry Manager: ver el registro actual de cada gestor de paquetes y cambiarlo a un espejo predefinido."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "Tämä käsikirja kattaa Registry Managerin käyttöliittymän ja perustoiminnot: kunkin paketinhallinnan nykyisen rekisterin tarkasteleminen ja vaihtaminen esiasetettuun peilipalvelimeen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base du gestionnaire de registre : afficher le registre actuel de chaque gestionnaire de packages et le basculer vers un miroir prédéfini."
+            "value": "Ce manuel couvre l'interface et les opérations de base de Registry Manager : consulter le registre actuel de chaque gestionnaire de paquets et le basculer vers un miroir prédéfini."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של Registry Manager: צפייה במאגר הנוכחי של כל מנהל חבילות והחלפתו למראה מוגדרת מראש."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "यह मैन्युअल Registry Manager के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: प्रत्येक पैकेज मैनेजर का वर्तमान रजिस्ट्री देखना और उसे किसी प्रीसेट मिरर पर स्विच करना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u Registry Manageru: pregled trenutačnog registra svakog upravitelja paketa i prebacivanje na unaprijed postavljeno zrcalo."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "Ez a kézikönyv a Registry Manager felületét és alapvető műveleteit ismerteti: az egyes csomagkezelők jelenlegi beállításjegyzékének megtekintése és átváltása előre beállított tükörre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan operasi dasar Manajer Registri: melihat registri terkini dari setiap manajer paket dan mengalihkannya ke cermin yang telah ditetapkan sebelumnya."
+            "value": "Manual ini merangkumi antara muka dan operasi asas Registry Manager: melihat daftar semasa setiap pengurus pakej dan menukarnya kepada cermin pratetap."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i Registry Manager: vise gjeldende register for hver pakkebehandler og bytte til et forhåndsinnstilt speil."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cobre a interface e as operações básicas do Gerenciador de Registro: visualizar o registro atual de cada gerenciador de pacotes e alterná-lo para um espelho predefinido."
+            "value": "Este manual abrange a interface e as operações básicas do Registry Manager: ver o registo atual de cada gestor de pacotes e mudá-lo para um espelho predefinido."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base del Gestore del registro: visualizzazione del registro corrente di ciascun gestore di pacchetti e passaggio a un mirror preimpostato."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale Registry Manager: vizualizarea registrului curent al fiecărui manager de pachete și comutarea acestuia pe o oglindă prestabilită."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera rejestru: przeglądanie bieżącego rejestru każdego menedżera pakietów i przełączanie go na wstępnie ustawione lustro."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie Registry Manager: zobrazenie aktuálneho registra každého správcu balíkov a prepnutie na predvolené zrkadlo."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Registry Manager: viewing the current registry of each package manager and switching it to a preset mirror."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i Registry Manager: visa varje pakethanterares aktuella register och byta det till en förinställd spegel."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом руководстве описаны интерфейс и основные операции менеджера реестра: просмотр текущего реестра каждого менеджера пакетов и переключение его на предустановленное зеркало."
+            "value": "Цей посібник охоплює інтерфейс і базові операції Registry Manager: перегляд поточного реєстру кожного менеджера пакетів і перемикання його на попередньо налаштоване дзеркало."
           }
         }
       }
@@ -10103,25 +10103,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consejos"
+            "value": "Consells"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki"
+            "value": "Tipy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Tip"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Συμβουλές"
           }
         },
         "es-419": {
@@ -10133,7 +10133,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Vinkit"
           }
         },
         "fr-CA": {
@@ -10145,31 +10145,31 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "טיפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "सुझाव"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Savjeti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Tippek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kiat"
+            "value": "Petua"
           }
         },
         "nb": {
@@ -10181,19 +10181,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dicas"
+            "value": "Sugestões"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggerimenti"
+            "value": "Sfaturi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki"
+            "value": "Tipy"
           }
         },
         "sv": {
@@ -10205,7 +10205,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Советы"
+            "value": "Поради"
           }
         }
       }
@@ -10335,37 +10335,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilice espejos regionales para descargas más rápidas"
+            "value": "Utilitza miralls regionals per a descàrregues més ràpides"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użyj regionalnych serwerów lustrzanych, aby przyspieszyć pobieranie"
+            "value": "Používejte regionální zrcadla pro rychlejší stahování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Brug regionale spejle for hurtigere downloads"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Χρησιμοποιήστε περιφερειακούς καθρέφτες για ταχύτερες λήψεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilice espejos regionales para descargas más rápidas"
+            "value": "Usa espejos regionales para descargas más rápidas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Käytä alueellisia peilejä nopeampiin latauksiin"
           }
         },
         "fr-CA": {
@@ -10377,67 +10377,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "השתמש במראות אזוריות להורדות מהירות יותר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "तेज़ डाउनलोड के लिए क्षेत्रीय मिरर उपयोग करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Koristite regionalna zrcala za brže preuzimanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Használjon regionális tükröket a gyorsabb letöltésekhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Gunakan cermin serantau untuk muat turun lebih pantas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Bruk regionale speil for raskere nedlastinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use espelhos regionais para downloads mais rápidos"
+            "value": "Utilize espelhos regionais para transferências mais rápidas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizza i mirror regionali per download più veloci"
+            "value": "Folosiți oglinzi regionale pentru descărcări mai rapide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Użyj regionalnych serwerów lustrzanych, aby przyspieszyć pobieranie"
+            "value": "Používajte regionálne zrkadlá na rýchlejšie sťahovanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use regional mirrors for faster downloads"
+            "value": "Använd regionala speglar för snabbare nedladdningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Используйте региональные зеркала для более быстрой загрузки."
+            "value": "Використовуйте регіональні дзеркала для швидшого завантаження"
           }
         }
       }
@@ -10567,37 +10567,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -10609,67 +10609,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }

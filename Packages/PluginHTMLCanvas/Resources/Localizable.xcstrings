@@ -137,13 +137,13 @@
         },
         "da": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
@@ -155,7 +155,7 @@
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
@@ -167,25 +167,25 @@
         },
         "he": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
@@ -197,7 +197,7 @@
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
@@ -221,7 +221,7 @@
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$lld × %2$lld"
           }
         },
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lienzo HTML"
+            "value": "Llenç HTML"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Płótno HTML"
+            "value": "HTML plátno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "HTML-lærred"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "Κανβάς HTML"
           }
         },
         "es-419": {
@@ -388,37 +388,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "HTML-kangas"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toile HTML"
+            "value": "Canevas HTML"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "קנבס HTML"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "HTML कैनवास"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "HTML platno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "HTML vászon"
           }
         },
         "ms": {
@@ -430,7 +430,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "HTML-lerret"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tela HTML"
+            "value": "Canvas HTML"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Płótno HTML"
+            "value": "HTML plátno"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Canvas"
+            "value": "HTML-canvas"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML-холст"
+            "value": "HTML-полотно"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El contenido HTML ya no está disponible"
+            "value": "El contingut HTML ja no està disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Treść HTML nie jest już dostępna"
+            "value": "Obsah HTML už není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "HTML-indhold er ikke længere tilgængeligt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "Το περιεχόμενο HTML δεν είναι πλέον διαθέσιμο"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "HTML-sisältö ei ole enää saatavilla"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "תוכן ה-HTML אינו זמין עוד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "HTML सामग्री अब उपलब्ध नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "HTML sadržaj više nije dostupan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "A HTML-tartalom már nem érhető el"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konten HTML tidak lagi tersedia"
+            "value": "Kandungan HTML tidak lagi tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "HTML-innhold er ikke lenger tilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O conteúdo HTML não está mais disponível"
+            "value": "O conteúdo HTML já não está disponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il contenuto HTML non è più disponibile"
+            "value": "Conținutul HTML nu mai este disponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Treść HTML nie jest już dostępna"
+            "value": "Obsah HTML už nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML content is no longer available"
+            "value": "HTML-innehållet är inte längre tillgängligt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML-контент больше не доступен"
+            "value": "Вміст HTML більше недоступний"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vista previa HTML"
+            "value": "Previsualització HTML"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podgląd HTML"
+            "value": "Náhled HTML"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "HTML-forhåndsvisning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "Προεπισκόπηση HTML"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "HTML-esikatselu"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "תצוגה מקדימה של HTML"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "HTML पूर्वावलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "HTML pretpregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "HTML-előnézet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pratinjau HTML"
+            "value": "Pratonton HTML"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "HTML-forhåndsvisning"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualização HTML"
+            "value": "Pré-visualização HTML"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anteprima HTML"
+            "value": "Previzualizare HTML"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podgląd HTML"
+            "value": "Náhľad HTML"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "HTML Preview"
+            "value": "HTML-förhandsgranskning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предварительный просмотр HTML"
+            "value": "Попередній перегляд HTML"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar interfaces HTML en el chat. El Agente representa el HTML que usted escribe y lo muestra como una tarjeta."
+            "value": "Mostra interfícies HTML al xat. L'Agent renderitza l'HTML que escrius i el mostra com a targeta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż interfejsy HTML na czacie. Agent renderuje zapisany kod HTML i wyświetla go jako kartę."
+            "value": "Zobrazovat HTML rozhraní v chatu. Agent vykreslí HTML, které napíšete, a zobrazí ho jako kartu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "Vis HTML-grænseflader i chatten. Agent gengiver den HTML, du skriver, og viser den som et kort."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "Εμφάνιση διεπαφών HTML στη συνομιλία. Το Agent αποδίδει το HTML που γράφετε και το εμφανίζει ως κάρτα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar interfaces HTML en el chat. El Agente representa el HTML que usted escribe y lo muestra como una tarjeta."
+            "value": "Mostrar interfaces HTML en el chat. El Agent renderiza el HTML que escribes y lo muestra como una tarjeta."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "Näytä HTML-käyttöliittymät chatissa. Agent renderöi kirjoittamasi HTML:n ja näyttää sen korttina."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher les interfaces HTML dans le chat. L'agent restitue le code HTML que vous écrivez et l'affiche sous forme de carte."
+            "value": "Afficher les interfaces HTML dans la discussion. L'Agent interprète le HTML que vous écrivez et l'affiche sous forme de carte."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "הצג ממשקי HTML בצ'אט. ה-Agent מרנדר את ה-HTML שתכתוב ומציג אותו ככרטיס."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "चैट में HTML इंटरफ़ेस दिखाएँ। Agent आपके लिखे HTML को रेंडर करके कार्ड के रूप में दिखाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "Prikaži HTML sučelja u chatu. Agent prikazuje HTML koji napišete kao karticu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "HTML-felületek megjelenítése a csevegésben. Az Agent rendereli az általad írt HTML-t, és kártyaként jeleníti meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan antarmuka HTML dalam obrolan. Agen merender HTML yang Anda tulis dan menampilkannya sebagai kartu."
+            "value": "Tunjukkan antara muka HTML dalam sembang. Agent memaparkan HTML yang anda tulis sebagai kad."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "Vis HTML-grensesnitt i chatten. Agent gjengir HTML-en du skriver, og viser den som et kort."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostre interfaces HTML no chat. O Agente renderiza o HTML que você escreve e o exibe como um cartão."
+            "value": "Mostrar interfaces HTML no chat. O Agent processa o HTML que escreve e apresenta-o como um cartão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra le interfacce HTML nella chat. L'agente esegue il rendering dell'HTML che scrivi e lo visualizza come una scheda."
+            "value": "Afișează interfețe HTML în chat. Agentul randează HTML-ul scris de dvs. și îl afișează ca un card."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż interfejsy HTML na czacie. Agent renderuje zapisany kod HTML i wyświetla go jako kartę."
+            "value": "Zobrazovať HTML rozhrania v chate. Agent vykreslí HTML, ktoré napíšete, a zobrazí ho ako kartu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+            "value": "Visa HTML-gränssnitt i chatten. Agent renderar HTML:en du skriver och visar den som ett kort."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показывать HTML-интерфейсы в чате. Агент визуализирует написанный вами HTML-код и отображает его в виде карточки."
+            "value": "Показувати інтерфейси HTML у чаті. Agent відображає написаний вами HTML як картку."
           }
         }
       }

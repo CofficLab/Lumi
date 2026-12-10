@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los archivos %lld tienen cambios no confirmados"
+            "value": "%lld fitxers tenen canvis sense confirmar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki %lld zawierają niezatwierdzone zmiany"
+            "value": "%lld souborů má nepotvrzené změny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld filer har ikke-committede ændringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld αρχεία έχουν μη καταχωρισμένες αλλαγές"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los archivos %lld tienen cambios no confirmados"
+            "value": "%lld archivos tienen cambios sin confirmar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld tiedostossa on committaamattomia muutoksia"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les fichiers %lld ont des modifications non validées"
+            "value": "%lld fichiers ont des modifications non validées"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld קבצים עם שינויים לא מקומיטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld फ़ाइलों में बिना कमिट किए परिवर्तन हैं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld datoteka ima nepotvrđene promjene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld fájlnak van nem commitolt módosítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld file memiliki perubahan yang belum dikomit"
+            "value": "%lld fail mempunyai perubahan belum dikomit"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld filer har ucommittede endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld arquivos possuem alterações não confirmadas"
+            "value": "%lld ficheiros têm alterações por confirmar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "I file %lld presentano modifiche non salvate"
+            "value": "%lld fișiere au modificări neconfirmate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki %lld zawierają niezatwierdzone zmiany"
+            "value": "%lld súborov má nepotvrdené zmeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files have uncommitted changes"
+            "value": "%lld filer har ej genomförda ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld файлов имеют незафиксированные изменения"
+            "value": "%lld файлів мають незакомічені зміни"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld mensajes en los últimos %lld días"
+            "value": "%lld missatges els darrers %lld dies"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld wiadomości z ostatnich %lld dni"
+            "value": "%lld zpráv za posledních %lld dní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld beskeder de sidste %lld dage"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld μηνύματα τις τελευταίες %lld ημέρες"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld viestiä viimeisten %lld päivän aikana"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld הודעות ב-%lld הימים האחרונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld संदेश पिछले %lld दिनों में"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld poruka u posljednjih %lld dana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld üzenet az elmúlt %lld napban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld pesan dalam %lld hari terakhir"
+            "value": "%lld mesej dalam %lld hari terakhir"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld meldinger de siste %lld dagene"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messaggi negli ultimi %lld giorni"
+            "value": "%lld mesaje în ultimele %lld zile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld wiadomości z ostatnich %lld dni"
+            "value": "%lld správ za posledných %lld dní"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages in the last %lld days"
+            "value": "%lld meddelanden de senaste %lld dagarna"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld сообщений за последние %lld дней"
+            "value": "%lld повідомлень за останні %lld днів"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld mensajes en los últimos %2$lld días · %3$@ tokens"
+            "value": "%1$lld missatges els darrers %2$lld dies · %3$@ tokens"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld wiadomości w ciągu ostatnich %2$lld dni · %3$@ tokenów"
+            "value": "%1$lld zpráv za posledních %2$lld dní · %3$@ tokenů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld beskeder de sidste %2$lld dage · %3$@ tokens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld μηνύματα τις τελευταίες %2$lld ημέρες · %3$@ tokens"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld viestiä viimeisten %2$lld päivän aikana · %3$@ tokenia"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld הודעות ב-%2$lld הימים האחרונים · %3$@ אסימונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld संदेश पिछले %2$lld दिनों में · %3$@ टोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld poruka u posljednjih %2$lld dana · %3$@ tokena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld üzenet az elmúlt %2$lld napban · %3$@ token"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld pesan dalam %2$lld hari terakhir · %3$@ token"
+            "value": "%1$lld mesej dalam %2$lld hari terakhir · %3$@ token"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld meldinger de siste %2$lld dagene · %3$@ tokens"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messaggi negli ultimi %2$lld giorni · %3$@ token"
+            "value": "%1$lld mesaje în ultimele %2$lld zile · %3$@ tokenuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld wiadomości w ciągu ostatnich %2$lld dni · %3$@ tokenów"
+            "value": "%1$lld správ za posledných %2$lld dní · %3$@ tokenov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld messages in the last %2$lld days · %3$@ tokens"
+            "value": "%1$lld meddelanden de senaste %2$lld dagarna · %3$@ tokens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%1$lld сообщений за последние %2$lld дней · %3$@ токенов"
+            "value": "%1$lld повідомлень за останні %2$lld днів · %3$@ токенів"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos los proyectos"
+            "value": "Tots els projectes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie projekty"
+            "value": "Všechny projekty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Alle projekter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Όλα τα έργα"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Kaikki projektit"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "כל הפרויקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "सभी प्रोजेक्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Svi projekti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Minden projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Semua proyek"
+            "value": "Semua projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Alle prosjekter"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutti i progetti"
+            "value": "Toate proiectele"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie projekty"
+            "value": "Všetky projekty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Alla projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Все проекты"
+            "value": "Усі проєкти"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversaciones"
+            "value": "Converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy"
+            "value": "Konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Συνομιλίες"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Keskustelut"
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "बातचीत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Razgovori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Beszélgetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan"
+            "value": "Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Samtaler"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazioni"
+            "value": "Conversații"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy"
+            "value": "Konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговоры"
+            "value": "Розмови"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gráfico de consumo diario de tokens"
+            "value": "Gràfic del consum diari de tokens"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienny wykres zużycia tokenów"
+            "value": "Graf denní spotřeby tokenů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "Diagram over dagligt tokenforbrug"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "Γράφημα ημερήσιας κατανάλωσης tokens"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gráfico de consumo diario de tokens"
+            "value": "Gráfico del consumo diario de tokens"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "Päivittäisen tokenkulutuksen kaavio"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tableau de consommation quotidienne des jetons"
+            "value": "Graphique de la consommation quotidienne de tokens"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "תרשים צריכת טוקנים יומית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "दैनिक टोकन खपत का चार्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "Grafikon dnevne potrošnje tokena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "Napi tokenfelhasználás diagram"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grafik konsumsi token harian"
+            "value": "Carta penggunaan token harian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "Diagram over daglig tokenbruk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gráfico diário de consumo de tokens"
+            "value": "Gráfico do consumo diário de tokens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grafico del consumo giornaliero di token"
+            "value": "Graficul consumului zilnic de tokenuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienny wykres zużycia tokenów"
+            "value": "Graf dennej spotreby tokenov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily token consumption chart"
+            "value": "Diagram över daglig tokenförbrukning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "График ежедневного потребления токенов"
+            "value": "Графік щоденного споживання токенів"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo abrir el proyecto"
+            "value": "No s'ha pogut obrir el projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się otworzyć projektu"
+            "value": "Projekt se nepodařilo otevřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "Projektet kunne ikke åbnes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "Δεν ήταν δυνατό το άνοιγμα του έργου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo abrir el proyecto"
+            "value": "No se ha podido abrir el proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "Projektin avaaminen epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'ouverture du projet"
+            "value": "Impossible d'ouvrir le projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "לא ניתן לפתוח את הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "प्रोजेक्ट खोलने में विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "Projekt nije moguće otvoriti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "A projekt megnyitása sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal Membuka Proyek"
+            "value": "Gagal membuka Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "Kunne ikke åpne prosjektet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao abrir o projeto"
+            "value": "Não foi possível abrir o projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile aprire il progetto"
+            "value": "Proiectul nu a putut fi deschis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się otworzyć projektu"
+            "value": "Projekt sa nepodarilo otvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Open Project"
+            "value": "Det gick inte att öppna projektet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось открыть проект"
+            "value": "Не вдалося відкрити проєкт"
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para 「%@」, ¿en qué puedo ayudarte?"
+            "value": "Per a 「%@」, en què et puc ajudar?"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W czym mogę pomóc 「%@」?"
+            "value": "Pro 「%@」, s čím vám mohu pomoci?"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "For 「%@」, hvad kan jeg hjælpe dig med?"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "Για 「%@」, πώς μπορώ να σας βοηθήσω;"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para 「%@」, ¿en qué puedo ayudarte?"
+            "value": "Para 「%@」, ¿en qué te puedo ayudar?"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "Kohteelle 「%@」, miten voin auttaa?"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pour 「%@」, en quoi puis-je vous aider ?"
+            "value": "Pour 「%@」, comment puis-je vous aider ?"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "עבור 「%@」, במה אוכל לעזור?"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "「%@」 के लिए, मैं आपकी क्या सहायता कर सकता हूँ?"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "Za 「%@」, kako vam mogu pomoći?"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "A 「%@」 kapcsán miben segíthetek?"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Untuk 「%@」, ada yang bisa saya bantu?"
+            "value": "Untuk 「%@」, apa yang boleh saya bantu?"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "For 「%@」, hva kan jeg hjelpe deg med?"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para 「%@」, em que posso ajudar?"
+            "value": "Para 「%@」, em que te posso ajudar?"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per 「%@」, in cosa posso aiutarti?"
+            "value": "Pentru 「%@」, cu ce vă pot ajuta?"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W czym mogę pomóc 「%@」?"
+            "value": "Pre 「%@」, s čím vám môžem pomôcť?"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "For 「%@」, what can I help you with?"
+            "value": "För 「%@」, vad kan jag hjälpa dig med?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Что касается 「%@」, чем я могу тебе помочь?"
+            "value": "Для 「%@」, чим я можу допомогти?"
           }
         }
       }
@@ -2446,37 +2446,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Cómo puedo ayudarte hoy?"
+            "value": "En què et puc ajudar avui?"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak mogę Ci dzisiaj pomóc?"
+            "value": "S čím vám dnes mohu pomoci?"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "Hvordan kan jeg hjælpe dig i dag?"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "Πώς μπορώ να σας βοηθήσω σήμερα;"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Cómo puedo ayudarte hoy?"
+            "value": "¿En qué te puedo ayudar hoy?"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "Miten voin auttaa sinua tänään?"
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "במה אוכל לעזור לך היום?"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "आज मैं आपकी क्या सहायता कर सकता हूँ?"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "Kako vam danas mogu pomoći?"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "Miben segíthetek ma?"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apa yang bisa saya bantu hari ini?"
+            "value": "Bagaimana saya boleh membantu anda hari ini?"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "Hvordan kan jeg hjelpe deg i dag?"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Como posso ajudá-lo hoje?"
+            "value": "Como te posso ajudar hoje?"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come posso aiutarti oggi?"
+            "value": "Cu ce vă pot ajuta astăzi?"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak mogę Ci dzisiaj pomóc?"
+            "value": "S čím vám dnes môžem pomôcť?"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help you today?"
+            "value": "Hur kan jag hjälpa dig idag?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чем я могу помочь вам сегодня?"
+            "value": "Чим я можу допомогти вам сьогодні?"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En este proyecto, %lld mensajes en los últimos %lld días"
+            "value": "En aquest projecte, %lld missatges els últims %lld dies"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W tym projekcie %lld wiadomości z ostatnich %lld dni"
+            "value": "V tomto projektu %lld zpráv za posledních %lld dní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "I dette projekt %lld beskeder inden for de sidste %lld dage"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "Σε αυτό το έργο, %lld μηνύματα τις τελευταίες %lld ημέρες"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "Tässä projektissa %lld viestiä viimeisten %lld päivän aikana"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "בפרויקט זה, %lld הודעות ב-%lld הימים האחרונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "इस प्रोजेक्ट में, पिछले %lld दिनों में %lld संदेश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "U ovom projektu %lld poruka u posljednjih %lld dana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "Ebben a projektben %lld üzenet az elmúlt %lld napban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dalam proyek ini, %lld pesan dalam %lld hari terakhir"
+            "value": "Dalam projek ini, %lld mesej dalam %lld hari lepas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "I dette prosjektet %lld meldinger de siste %lld dagene"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In questo progetto, %lld messaggi negli ultimi %lld giorni"
+            "value": "În acest proiect, %lld mesaje în ultimele %lld zile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W tym projekcie %lld wiadomości z ostatnich %lld dni"
+            "value": "V tomto projekte %lld správ za posledných %lld dní"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days"
+            "value": "I det här projektet %lld meddelanden de senaste %lld dagarna"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом проекте %lld сообщений за последние %lld дней."
+            "value": "У цьому проєкті %lld повідомлень за останні %lld днів"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En este proyecto, %lld mensajes en los últimos %lld días · %@ tokens"
+            "value": "En aquest projecte, %lld missatges els últims %lld dies · %@ tokens"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W tym projekcie %lld wiadomości w ciągu ostatnich %lld dni · %@ tokenów"
+            "value": "V tomto projektu %lld zpráv za posledních %lld dní · %@ tokens"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "I dette projekt %lld beskeder inden for de sidste %lld dage · %@ tokens"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "Σε αυτό το έργο, %lld μηνύματα τις τελευταίες %lld ημέρες · %@ tokens"
           }
         },
         "es-419": {
@@ -2940,49 +2940,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "Tässä projektissa %lld viestiä viimeisten %lld päivän aikana · %@ tokens"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dans ce projet, %lld messages au cours des %lld derniers jours · %@ jetons"
+            "value": "Dans ce projet, %lld messages au cours des %lld derniers jours · %@ tokens"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "בפרויקט זה, %lld הודעות ב-%lld הימים האחרונים · %@ טוקנים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "इस प्रोजेक्ट में, पिछले %lld दिनों में %lld संदेश · %@ tokens"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "U ovom projektu %lld poruka u posljednjih %lld dana · %@ tokens"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "Ebben a projektben %lld üzenet az elmúlt %lld napban · %@ token"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dalam proyek ini, %lld pesan dalam %lld hari terakhir · %@ token"
+            "value": "Dalam projek ini, %lld mesej dalam %lld hari lepas · %@ token"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "I dette prosjektet %lld meldinger de siste %lld dagene · %@ tokens"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In questo progetto, %lld messaggi negli ultimi %lld giorni · %@ token"
+            "value": "În acest proiect, %lld mesaje în ultimele %lld zile · %@ tokenuri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W tym projekcie %lld wiadomości w ciągu ostatnich %lld dni · %@ tokenów"
+            "value": "V tomto projekte %lld správ za posledných %lld dní · %@ tokenov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "In this project, %lld messages in the last %lld days · %@ tokens"
+            "value": "I det här projektet %lld meddelanden de senaste %lld dagarna · %@ tokens"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом проекте %lld сообщений за последние %lld дней · %@ токенов"
+            "value": "У цьому проєкті %lld повідомлень за останні %lld днів · %@ токенів"
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos %lld indexados"
+            "value": "S'han indexat %lld fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowane pliki %lld"
+            "value": "Indexováno %lld souborů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "Indekserede %lld filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "Ευρετηριάστηκαν %lld αρχεία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos %lld indexados"
+            "value": "Se han indexado %lld archivos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "Indeksoitiin %lld tiedostoa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fichiers %lld indexés"
+            "value": "%lld fichiers indexés"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "אונדקסו %lld קבצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "%lld फ़ाइलें इंडेक्स की गईं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "Indeksirano %lld datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "%lld fájl indexelve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File %lld yang diindeks"
+            "value": "%lld fail diindeks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "Indekserte %lld filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld arquivos indexados"
+            "value": "%lld ficheiros indexados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "File %lld indicizzati"
+            "value": "%lld fișiere indexate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowane pliki %lld"
+            "value": "Indexovaných %lld súborov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexed %lld files"
+            "value": "Indexerade %lld filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проиндексированные файлы %lld"
+            "value": "Проіндексовано файлів: %lld"
           }
         }
       }
@@ -3374,37 +3374,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexación…"
+            "value": "S'estan indexant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowanie…"
+            "value": "Indexování…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "Indekserer…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "Ευρετηρίαση…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexación…"
+            "value": "Indexando…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "Indeksoidaan…"
           }
         },
         "fr-CA": {
@@ -3416,67 +3416,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "מאנדקס…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "इंडेक्स हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "Indeksiranje…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "Indexelés…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengindeksan…"
+            "value": "Mengindeks…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "Indekserer…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexação…"
+            "value": "A indexar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicizzazione..."
+            "value": "Se indexează…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowanie…"
+            "value": "Indexuje sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing…"
+            "value": "Indexerar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Индексирование…"
+            "value": "Індексування…"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Última conversación"
+            "value": "Darrera conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnia rozmowa"
+            "value": "Poslední konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "Seneste samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "Τελευταία συνομιλία"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "Viimeisin keskustelu"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "השיחה האחרונה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "अंतिम बातचीत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "Posljednji razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "Utolsó beszélgetés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan terakhir"
+            "value": "Perbualan terakhir"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "Siste samtale"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ultima conversazione"
+            "value": "Ultima conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnia rozmowa"
+            "value": "Posledná konverzácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last conversation"
+            "value": "Senaste konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Последний разговор"
+            "value": "Остання розмова"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Última vez aquí: %@"
+            "value": "Darrera vegada aquí: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatni raz tutaj: %@"
+            "value": "Naposledy zde: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "Sidst her: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "Τελευταία φορά εδώ: %@"
           }
         },
         "es-419": {
@@ -3868,49 +3868,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "Viimeksi täällä: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La dernière fois ici : %@"
+            "value": "Dernière fois ici : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "פעם אחרונה כאן: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "यहाँ पिछली बार: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "Posljednji put ovdje: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "Utoljára itt: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terakhir kali di sini: %@"
+            "value": "Kali terakhir di sini: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "Sist her: %@"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'ultima volta qui: %@"
+            "value": "Ultima dată aici: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatni raz tutaj: %@"
+            "value": "Naposledy tu: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last time here: %@"
+            "value": "Senast här: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Последний раз здесь: %@"
+            "value": "Останній раз тут: %@"
           }
         }
       }
@@ -4070,37 +4070,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay mensajes en este proyecto."
+            "value": "Encara no hi ha missatges en aquest projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych wiadomości w tym projekcie"
+            "value": "V tomto projektu zatím nejsou žádné zprávy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "Endnu ingen beskeder i dette projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "Δεν υπάρχουν ακόμη μηνύματα σε αυτό το έργο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay mensajes en este proyecto."
+            "value": "Aún no hay mensajes en este proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "Ei vielä viestejä tässä projektissa"
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "אין עדיין הודעות בפרויקט הזה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "इस प्रोजेक्ट में अभी तक कोई संदेश नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "U ovom projektu još nema poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "Ebben a projektben még nincsenek üzenetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada pesan dalam proyek ini"
+            "value": "Belum ada mesej dalam projek ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "Ingen meldinger i dette prosjektet ennå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma mensagem neste projeto ainda"
+            "value": "Ainda não há mensagens neste projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun messaggio ancora in questo progetto"
+            "value": "Încă niciun mesaj în acest proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych wiadomości w tym projekcie"
+            "value": "V tomto projekte zatiaľ nie sú žiadne správy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this project yet"
+            "value": "Inga meddelanden i det här projektet än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом проекте пока нет сообщений"
+            "value": "У цьому проєкті ще немає повідомлень"
           }
         }
       }
@@ -4302,7 +4302,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "bien"
+            "value": "OK"
           }
         },
         "cs": {
@@ -4326,7 +4326,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "bien"
+            "value": "OK"
           }
         },
         "fi": {
@@ -4338,7 +4338,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "D'accord"
+            "value": "OK"
           }
         },
         "he": {
@@ -4368,7 +4368,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oke"
+            "value": "OK"
           }
         },
         "nb": {
@@ -4386,7 +4386,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Va bene"
+            "value": "OK"
           }
         },
         "sk": {
@@ -4404,7 +4404,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ОК"
+            "value": "OK"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija un ejemplo o escriba su pregunta a continuación."
+            "value": "Tria un exemple o escriu la teva pregunta a sota."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz przykład lub wpisz pytanie poniżej."
+            "value": "Vyberte příklad nebo níže napište svůj dotaz."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "Vælg et eksempel, eller skriv dit spørgsmål nedenfor."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "Επιλέξτε ένα παράδειγμα ή πληκτρολογήστε την ερώτησή σας παρακάτω."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija un ejemplo o escriba su pregunta a continuación."
+            "value": "Elige un ejemplo o escribe tu pregunta abajo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "Valitse esimerkki tai kirjoita kysymyksesi alle."
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "בחרו דוגמה או הקלידו את השאלה שלכם למטה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "कोई उदाहरण चुनें, या नीचे अपना प्रश्न टाइप करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "Odaberite primjer ili upišite svoje pitanje u nastavku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "Válasszon egy példát, vagy írja be a kérdését lentebb."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih contoh, atau ketik pertanyaan Anda di bawah."
+            "value": "Pilih contoh, atau taip soalan anda di bawah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "Velg et eksempel, eller skriv inn spørsmålet ditt nedenfor."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha um exemplo ou digite sua pergunta abaixo."
+            "value": "Escolhe um exemplo ou escreve a tua pergunta abaixo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli un esempio o digita la tua domanda qui sotto."
+            "value": "Alegeți un exemplu sau tastați întrebarea mai jos."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz przykład lub wpisz pytanie poniżej."
+            "value": "Vyberte príklad alebo nižšie napíšte svoju otázku."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pick an example, or type your question below."
+            "value": "Välj ett exempel eller skriv din fråga nedan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите пример или введите свой вопрос ниже."
+            "value": "Виберіть приклад або введіть своє запитання нижче."
           }
         }
       }
@@ -4766,7 +4766,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyecto"
+            "value": "Projecte"
           }
         },
         "cs": {
@@ -4778,13 +4778,13 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "Projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "Έργο"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "Projekti"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "प्रोजेक्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "Projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "Projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek"
+            "value": "Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "Prosjekt"
           }
         },
         "pt-PT": {
@@ -4850,7 +4850,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progetto"
+            "value": "Proiect"
           }
         },
         "sk": {
@@ -4862,13 +4862,13 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project"
+            "value": "Projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проект"
+            "value": "Проєкт"
           }
         }
       }
@@ -4998,37 +4998,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "este proyecto"
+            "value": "Aquest projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten projekt"
+            "value": "Tento projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "Dette projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "Αυτό το έργο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "este proyecto"
+            "value": "Este proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "Tämä projekti"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "הפרויקט הזה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "यह प्रोजेक्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "Ovaj projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "Ez a projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek ini"
+            "value": "Projek ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "Dette prosjektet"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo progetto"
+            "value": "Acest proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten projekt"
+            "value": "Tento projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This project"
+            "value": "Det här projektet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Этот проект"
+            "value": "Цей проєкт"
           }
         }
       }

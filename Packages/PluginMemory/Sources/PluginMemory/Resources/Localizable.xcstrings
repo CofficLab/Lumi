@@ -127,25 +127,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -157,7 +157,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -169,37 +169,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -211,25 +211,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -360,25 +360,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar"
+            "value": "Suprimeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Smazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Διαγραφή"
           }
         },
         "es-419": {
@@ -390,7 +390,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -402,67 +402,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "מחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Izbriši"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Padam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir"
+            "value": "Eliminar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina"
+            "value": "Șterge"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Radera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -593,25 +593,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar memoria"
+            "value": "Suprimeix la memòria"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń pamięć"
+            "value": "Smazat paměť"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "Slet hukommelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "Διαγραφή μνήμης"
           }
         },
         "es-419": {
@@ -623,7 +623,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "Poista muisti"
           }
         },
         "fr-CA": {
@@ -635,67 +635,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "מחק זכרון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "मेमोरी हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "Izbriši memoriju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "Memória törlése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus Memori"
+            "value": "Padam Memori"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "Slett minne"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir memória"
+            "value": "Eliminar memória"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina memoria"
+            "value": "Șterge memoria"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń pamięć"
+            "value": "Odstrániť pamäť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete Memory"
+            "value": "Radera minne"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить память"
+            "value": "Видалити пам'ять"
           }
         }
       }
@@ -826,109 +826,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Eliminar memoria \"%@\"? Esta acción no se puede deshacer."
+            "value": "Vols suprimir la memòria «%@»? Aquesta acció no es pot desfer."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usunąć pamięć „%@”? Tej akcji nie można cofnąć."
+            "value": "Smazat paměť „%@“? Tuto akci nelze vrátit zpět."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "Slet hukommelsen \"%@\"? Denne handling kan ikke fortrydes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "Διαγραφή μνήμης \"%@\"; Αυτή η ενέργεια δεν αναιρείται."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Eliminar memoria \"%@\"? Esta acción no se puede deshacer."
+            "value": "¿Eliminar la memoria «%@»? Esta acción no se puede deshacer."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "Poistetaanko muisti \"%@\"? Tätä toimintoa ei voi kumota."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer la mémoire « %@ » ? Cette action ne peut pas être annulée."
+            "value": "Supprimer la mémoire « %@ » ? Cette action est irréversible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "למחוק את הזכרון \"%@\"? לא ניתן לבטל פעולה זו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "मेमोरी \"%@\" हटाएँ? यह क्रिया पूर्ववत नहीं की जा सकती।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "Izbrisati memoriju „%@“? Ova se radnja ne može poništiti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "Törli a(z) „%@“ memóriát? Ez a művelet nem vonható vissza."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus memori \"%@\"? Tindakan ini tidak dapat dibatalkan."
+            "value": "Padam memori \"%@\"? Tindakan ini tidak boleh dibatalkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "Slette minnet \"%@\"? Denne handlingen kan ikke angres."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir memória \"%@\"? Esta ação não pode ser desfeita."
+            "value": "Eliminar a memória «%@»? Esta ação não pode ser anulada."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminare la memoria \"%@\"? Questa azione non può essere annullata."
+            "value": "Ștergeți memoria „%@”? Această acțiune nu poate fi anulată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usunąć pamięć „%@”? Tej akcji nie można cofnąć."
+            "value": "Odstrániť pamäť „%@“? Túto akciu nie je možné vrátiť späť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete memory \"%@\"? This action cannot be undone."
+            "value": "Radera minnet \"%@\"? Den här åtgärden kan inte ångras."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить память \"%@\"? Это действие невозможно отменить."
+            "value": "Видалити пам'ять «%@»? Цю дію неможливо скасувати."
           }
         }
       }
@@ -1059,25 +1059,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando..."
+            "value": "S'està carregant..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie..."
+            "value": "Načítání..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "Indlæser..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "Φόρτωση..."
           }
         },
         "es-419": {
@@ -1089,7 +1089,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "Ladataan..."
           }
         },
         "fr-CA": {
@@ -1101,67 +1101,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "טוען..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "लोड हो रहा है..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "Učitavanje..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "Betöltés..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat..."
+            "value": "Memuatkan..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "Laster inn..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando..."
+            "value": "A carregar..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento..."
+            "value": "Se încarcă..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie..."
+            "value": "Načítava sa..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading..."
+            "value": "Läser in..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка..."
+            "value": "Завантаження..."
           }
         }
       }
@@ -1292,25 +1292,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recuerdos"
+            "value": "Memòries"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wspomnienia"
+            "value": "Vzpomínky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "Minder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "Αναμνήσεις"
           }
         },
         "es-419": {
@@ -1322,7 +1322,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "Muistot"
           }
         },
         "fr-CA": {
@@ -1334,37 +1334,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "זיכרונות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "यादें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "Sjećanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "Emlékek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kenangan"
+            "value": "Ingatan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "Minner"
           }
         },
         "pt-PT": {
@@ -1376,25 +1376,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ricordi"
+            "value": "Amintiri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wspomnienia"
+            "value": "Spomienky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memories"
+            "value": "Minnen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Воспоминания"
+            "value": "Спогади"
           }
         }
       }
@@ -1525,25 +1525,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar recuerdos..."
+            "value": "Cerca records..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szukaj wspomnień..."
+            "value": "Hledat vzpomínky..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "Søg i hukommelse..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "Αναζήτηση αναμνήσεων..."
           }
         },
         "es-419": {
@@ -1555,49 +1555,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "Hae muistoista..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rechercher des souvenirs..."
+            "value": "Rechercher dans les souvenirs..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "חפש זיכרונות..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "यादें खोजें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "Pretraži sjećanja..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "Emlékek keresése..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cari kenangan..."
+            "value": "Cari memori..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "Søk i minner..."
           }
         },
         "pt-PT": {
@@ -1609,25 +1609,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca ricordi..."
+            "value": "Caută amintiri..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szukaj wspomnień..."
+            "value": "Hľadať spomienky..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search memories..."
+            "value": "Sök minnen..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск воспоминаний..."
+            "value": "Пошук спогадів..."
           }
         }
       }

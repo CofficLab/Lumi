@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Texto sin formato"
+            "value": "Text sense format"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwykły tekst"
+            "value": "Prostý text"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "Ren tekst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "Απλό κείμενο"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "Pelkkä teksti"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "טקסט רגיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "सादा टेक्स्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "Običan tekst"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "Egyszerű szöveg"
           }
         },
         "ms": {
@@ -198,37 +198,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "Ren tekst"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Texto Simples"
+            "value": "Texto simples"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testo semplice"
+            "value": "Text simplu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zwykły tekst"
+            "value": "Čistý text"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plain Text"
+            "value": "Oformaterad text"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обычный текст"
+            "value": "Звичайний текст"
           }
         }
       }

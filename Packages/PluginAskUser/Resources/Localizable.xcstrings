@@ -127,109 +127,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La pregunta es obligatoria y no puede estar vacía."
+            "value": "La pregunta és obligatòria i no pot estar buida"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "pytanie jest wymagane i nie może być puste"
+            "value": "Otázka je povinná a nesmí být prázdná"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "Spørgsmålet er påkrævet og må ikke være tomt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "Η ερώτηση είναι υποχρεωτική και δεν μπορεί να είναι κενή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La pregunta es obligatoria y no puede estar vacía."
+            "value": "La pregunta es obligatoria y no puede estar vacía"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "Kysymys vaaditaan eikä se voi olla tyhjä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "la question est obligatoire et ne peut pas être vide"
+            "value": "La question est requise et ne peut pas être vide"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "השאלה נדרשת ואינה יכולה להיות ריקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "प्रश्न आवश्यक है और खाली नहीं हो सकता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "Pitanje je obavezno i ne može biti prazno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "A kérdés kötelező, és nem lehet üres"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "pertanyaan wajib diisi dan tidak boleh kosong"
+            "value": "Soalan diperlukan dan tidak boleh kosong"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "Spørsmålet er påkrevd og kan ikke være tomt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "a pergunta é obrigatória e não pode ficar vazia"
+            "value": "A pergunta é obrigatória e não pode estar vazia"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "la domanda è obbligatoria e non può essere vuota"
+            "value": "Întrebarea este obligatorie și nu poate fi goală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "pytanie jest wymagane i nie może być puste"
+            "value": "Otázka je povinná a nesmie byť prázdna"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "question is required and cannot be empty"
+            "value": "Frågan krävs och får inte vara tom"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "вопрос обязателен и не может быть пустым"
+            "value": "Запитання обов'язкове і не може бути порожнім"
           }
         }
       }
@@ -360,25 +360,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribe tu respuesta…"
+            "value": "Escriu la teva resposta…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz swoją odpowiedź…"
+            "value": "Zadejte odpověď…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "Skriv dit svar…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "Πληκτρολογήστε την απάντησή σας…"
           }
         },
         "es-419": {
@@ -390,79 +390,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "Kirjoita vastauksesi…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tapez votre réponse…"
+            "value": "Saisissez votre réponse…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "הקלד את התשובה שלך…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "अपना उत्तर टाइप करें…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "Upišite svoj odgovor…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "Írja be a válaszát…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketik jawaban Anda…"
+            "value": "Taip jawapan anda…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "Skriv svaret ditt…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digite sua resposta…"
+            "value": "Escreva a sua resposta…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digita la tua risposta..."
+            "value": "Tastați răspunsul dvs.…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz swoją odpowiedź…"
+            "value": "Zadajte svoju odpoveď…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type your answer…"
+            "value": "Skriv ditt svar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите ответ…"
+            "value": "Введіть свою відповідь…"
           }
         }
       }

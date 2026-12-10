@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar mensaje pendiente"
+            "value": "Cancel·la el missatge pendent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj oczekującą wiadomość"
+            "value": "Zrušit čekající zprávu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "Annuller ventende besked"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "Ακύρωση εκκρεμούς μηνύματος"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "Peruuta odottava viesti"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "ביטול הודעה ממתינה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "लंबित संदेश रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "Otkaži poruku na čekanju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "Függő üzenet megszakítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan Pesan yang Tertunda"
+            "value": "Batal Mesej Tertunda"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "Avbryt ventende melding"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla il messaggio in sospeso"
+            "value": "Anulează mesajul în așteptare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj oczekującą wiadomość"
+            "value": "Zrušiť čakajúcu správu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel Pending Message"
+            "value": "Avbryt väntande meddelande"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отменить ожидающее сообщение"
+            "value": "Скасувати відкладене повідомлення"
           }
         }
       }

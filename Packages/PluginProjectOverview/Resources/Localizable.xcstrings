@@ -126,37 +126,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general del proyecto"
+            "value": "Resum del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd projektu"
+            "value": "Přehled projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "Projektoversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "Επισκόπηση έργου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general del proyecto"
+            "value": "Resumen del proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "Projektin yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "סקירת הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "प्रोजेक्ट अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "Pregled projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "Projektáttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar Proyek"
+            "value": "Gambaran Keseluruhan Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "Prosjektoversikt"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica del progetto"
+            "value": "Prezentare generală a proiectului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd projektu"
+            "value": "Prehľad projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Overview"
+            "value": "Projektöversikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор проекта"
+            "value": "Огляд проєкту"
           }
         }
       }
@@ -358,13 +358,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general del proyecto"
+            "value": "ProjectOverview"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd projektu"
+            "value": "ProjectOverview"
           }
         },
         "da": {
@@ -382,7 +382,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general del proyecto"
+            "value": "ProjectOverview"
           }
         },
         "fi": {
@@ -394,7 +394,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "ProjectVue d'ensemble"
+            "value": "ProjectOverview"
           }
         },
         "he": {
@@ -424,7 +424,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar Proyek"
+            "value": "ProjectOverview"
           }
         },
         "nb": {
@@ -436,19 +436,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visão geral do projeto"
+            "value": "ProjectOverview"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica del progetto"
+            "value": "ProjectOverview"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd projektu"
+            "value": "ProjectOverview"
           }
         },
         "sv": {
@@ -460,7 +460,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор проекта"
+            "value": "ProjectOverview"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obtenga una descripción general del proyecto"
+            "value": "Obtén una visió general del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uzyskaj przegląd projektu"
+            "value": "Získat přehled projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "Få et projektoverblik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "Λήψη επισκόπησης έργου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obtenga una descripción general del proyecto"
+            "value": "Obtener una visión general del proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "Hae projektin yleiskatsaus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obtenez un aperçu du projet"
+            "value": "Obtenir un aperçu du projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "קבל סקירת פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "प्रोजेक्ट अवलोकन प्राप्त करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "Dohvati pregled projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "Projektáttekintés lekérése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dapatkan ikhtisar proyek"
+            "value": "Dapatkan gambaran keseluruhan projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "Få en prosjektoversikt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obtenha uma visão geral do projeto"
+            "value": "Obter uma visão geral do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottieni una panoramica del progetto"
+            "value": "Obține o prezentare generală a proiectului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uzyskaj przegląd projektu"
+            "value": "Získať prehľad projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Get a project overview"
+            "value": "Få en projektöversikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Получить обзор проекта"
+            "value": "Отримати огляд проєкту"
           }
         }
       }

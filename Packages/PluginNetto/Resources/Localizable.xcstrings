@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permitir"
+            "value": "Permet"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zezwól"
+            "value": "Povolit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "Tillad"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "Να επιτρέπεται"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "Salli"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "אפשר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "अनुमति दें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "Dopusti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "Engedélyezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izinkan"
+            "value": "Benarkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "Tillat"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consenti"
+            "value": "Permite"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zezwól"
+            "value": "Povoliť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow"
+            "value": "Tillåt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разрешить"
+            "value": "Дозволити"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cualquiera"
+            "value": "Qualsevol"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dowolny"
+            "value": "Jakýkoli"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "Enhver"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "Οποιοδήποτε"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "Mikä tahansa"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "כלשהו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "कोई भी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "Bilo koji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "Bármely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apa saja"
+            "value": "Mana-mana"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "Enhver"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Qualunque"
+            "value": "Oricare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dowolny"
+            "value": "Akýkoľvek"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Any"
+            "value": "Vilken som helst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Любой"
+            "value": "Будь-який"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control a nivel de aplicación"
+            "value": "Control a nivell d'app"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrola na poziomie aplikacji"
+            "value": "Ovládání na úrovni aplikace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "Styring på appniveau"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "Έλεγχος σε επίπεδο εφαρμογής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control a nivel de aplicación"
+            "value": "Control a nivel de app"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "Sovelluskohtainen hallinta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contrôle au niveau de l'application"
+            "value": "Contrôle au niveau de l'app"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "שליטה ברמת האפליקציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "ऐप-स्तरीय नियंत्रण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "Kontrola na razini aplikacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "Alkalmazásszintű vezérlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrol Tingkat Aplikasi"
+            "value": "Kawalan Peringkat Apl"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "Styring på appnivå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controle em nível de aplicativo"
+            "value": "Controlo ao nível da app"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controllo a livello di app"
+            "value": "Control la nivel de aplicație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrola na poziomie aplikacji"
+            "value": "Ovládanie na úrovni aplikácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "App-Level Control"
+            "value": "Appnivåstyrning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контроль на уровне приложений"
+            "value": "Контроль на рівні програми"
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplica reglas basadas en su configuración."
+            "value": "Aplica regles segons la teva configuració"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stosuje reguły na podstawie konfiguracji"
+            "value": "Používá pravidla podle vaší konfigurace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "Anvender regler ud fra din konfiguration"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "Εφαρμόζει κανόνες βάσει της διαμόρφωσής σας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplica reglas basadas en su configuración."
+            "value": "Aplica reglas según tu configuración"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "Soveltaa sääntöjä määritystesi mukaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applique des règles en fonction de votre configuration"
+            "value": "Applique des règles selon votre configuration"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "מחיל כללים בהתאם לתצורה שלך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "आपके कॉन्फ़िगरेशन के आधार पर नियम लागू करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "Primjenjuje pravila prema vašoj konfiguraciji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "A konfigurációja alapján alkalmazza a szabályokat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menerapkan aturan berdasarkan konfigurasi Anda"
+            "value": "Menggunakan peraturan berdasarkan konfigurasi anda"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "Bruker regler basert på konfigurasjonen din"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplica regras com base na sua configuração"
+            "value": "Aplica regras com base na tua configuração"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applica le regole in base alla configurazione"
+            "value": "Aplică reguli în funcție de configurația dvs."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stosuje reguły na podstawie konfiguracji"
+            "value": "Uplatňuje pravidlá podľa vašej konfigurácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applies rules based on your configuration"
+            "value": "Tillämpar regler baserat på din konfiguration"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Применяет правила на основе вашей конфигурации."
+            "value": "Застосовує правила відповідно до вашої конфігурації"
           }
         }
       }
@@ -1518,13 +1518,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicaciones"
+            "value": "Apps"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacje"
+            "value": "Aplikace"
           }
         },
         "da": {
@@ -1536,91 +1536,91 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "Εφαρμογές"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicaciones"
+            "value": "Apps"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "Sovellukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Apps"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "אפליקציות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "ऐप"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "Aplikacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "Alkalmazások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikasi"
+            "value": "Apl"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "Apper"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicativos"
+            "value": "Apps"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "App"
+            "value": "Aplicații"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacje"
+            "value": "Aplikácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps"
+            "value": "Appar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Приложения"
+            "value": "Програми"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de aplicaciones: cada aplicación con su icono, nombre e identificador de paquete; el interruptor en cada fila controla su permiso de red."
+            "value": "Llista d'apps: cada app amb la seva icona, nom i identificador de paquet; l'interruptor de cada fila controla el permís de xarxa."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista aplikacji: każda aplikacja z jej ikoną, nazwą i identyfikatorem pakietu; przełącznik w każdym rzędzie kontroluje uprawnienia sieciowe."
+            "value": "Seznam aplikací: každá aplikace s ikonou, názvem a identifikátorem balíčku; přepínač v každém řádku řídí síťové oprávnění."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "Appliste: hver app med ikon, navn og bundle-id; kontakten på hver række styrer netværkstilladelsen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "Λίστα εφαρμογών: κάθε εφαρμογή με το εικονίδιο, το όνομα και το αναγνωριστικό πακέτου της· ο διακόπτης σε κάθε γραμμή ελέγχει την άδεια δικτύου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de aplicaciones: cada aplicación con su icono, nombre e identificador de paquete; el interruptor en cada fila controla su permiso de red."
+            "value": "Lista de apps: cada app con su icono, nombre e identificador de paquete; el interruptor de cada fila controla su permiso de red."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "Sovellusluettelo: kukin sovellus kuvakkeineen, nimeen ja bundle-tunnisteineen; kunkin rivin kytkin säätelee verkkolupaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste des applications : chaque application avec son icône, son nom et son identifiant de bundle ; le commutateur sur chaque ligne contrôle son autorisation réseau."
+            "value": "Liste des apps : chaque app avec son icône, son nom et son identifiant de bundle ; l'interrupteur de chaque ligne contrôle son autorisation réseau."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "רשימת אפליקציות: כל אפליקציה עם הסמל, השם ומזהה החבילה שלה; המתג בכל שורה שולט בהרשאת הרשת שלה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "ऐप सूची: प्रत्येक ऐप अपने आइकन, नाम और बंडल पहचानकर्ता के साथ; प्रत्येक पंक्ति का स्विच उसकी नेटवर्क अनुमति नियंत्रित करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "Popis aplikacija: svaka aplikacija s ikonom, nazivom i identifikatorom paketa; prekidač u svakom retku kontrolira njezino mrežno dopuštenje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "Alkalmazáslista: minden alkalmazás ikonjával, nevével és csomagazonosítójával; az egyes sorok kapcsolója a hálózati engedélyt szabályozza."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar aplikasi: setiap aplikasi dengan ikon, nama, dan pengidentifikasi paketnya; tombol di setiap baris mengontrol izin jaringannya."
+            "value": "Senarai apl: setiap apl dengan ikon, nama dan pengecam bundelnya; suis pada setiap baris mengawal kebenaran rangkaiannya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "Appliste: hver app med ikon, navn og bundle-ID; bryteren på hver rad styrer nettverkstillatelsen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de aplicativos: cada aplicativo com seu ícone, nome e identificador de pacote; o switch em cada linha controla sua permissão de rede."
+            "value": "Lista de apps: cada app com o seu ícone, nome e identificador de pacote; o interruptor de cada linha controla a permissão de rede."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco delle app: ciascuna app con la relativa icona, nome e identificatore del pacchetto; l'interruttore su ciascuna riga controlla i relativi permessi di rete."
+            "value": "Listă de aplicații: fiecare aplicație cu pictograma, numele și identificatorul de pachet; comutatorul din fiecare rând controlează permisiunea de rețea."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista aplikacji: każda aplikacja z jej ikoną, nazwą i identyfikatorem pakietu; przełącznik w każdym rzędzie kontroluje uprawnienia sieciowe."
+            "value": "Zoznam aplikácií: každá aplikácia s ikonou, názvom a identifikátorom balíčka; prepínač v každom riadku ovláda jej sieťové oprávnenie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apps list: each app with its icon, name, and bundle identifier; the switch on each row controls its network permission."
+            "value": "Applista: varje app med ikon, namn och bundle-identifierare; reglaget på varje rad styr dess nätverksbehörighet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список приложений: каждое приложение со своим значком, названием и идентификатором пакета; переключатель в каждой строке управляет разрешением сети."
+            "value": "Список програм: кожна програма з іконкою, назвою та ідентифікатором пакета; перемикач у кожному рядку керує її дозволом на мережу."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bloquear"
+            "value": "Bloqueja"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blok"
+            "value": "Blokovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "Bloker"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "Αποκλεισμός"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "Estä"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "חסום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "ब्लॉक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "Blokiraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "Blokkolás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blokir"
+            "value": "Sekat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "Blokker"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocca"
+            "value": "Blochează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blok"
+            "value": "Blokovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Block"
+            "value": "Blockera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Блокировать"
+            "value": "Блокувати"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bloquea o permite el tráfico según permisos"
+            "value": "Bloqueja o permet el trànsit segons els permisos"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blokuje lub zezwala na ruch zgodnie z uprawnieniami"
+            "value": "Blokuje nebo povoluje provoz podle oprávnění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "Blokerer eller tillader trafik efter tilladelser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "Αποκλείει ή επιτρέπει την κίνηση ανάλογα με τα δικαιώματα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bloquea o permite el tráfico según permisos"
+            "value": "Bloquea o permite el tráfico según los permisos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "Estää tai sallii liikenteen käyttöoikeuksien mukaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bloque ou autorise le trafic en fonction des autorisations"
+            "value": "Bloque ou autorise le trafic selon les autorisations"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "חוסם או מתיר תעבורה בהתאם להרשאות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "अनुमतियों के अनुसार ट्रैफ़िक ब्लॉक या अनुमत करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "Blokira ili dopušta promet prema dopuštenjima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "Az engedélyektől függően blokkolja vagy engedélyezi a forgalmat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memblokir atau mengizinkan lalu lintas sesuai dengan izin"
+            "value": "Menyekat atau membenarkan trafik mengikut kebenaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "Blokkerer eller tillater trafikk etter tillatelser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bloqueia ou permite tráfego de acordo com as permissões"
+            "value": "Bloqueia ou permite o tráfego conforme as permissões"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocca o consente il traffico in base alle autorizzazioni"
+            "value": "Blochează sau permite traficul în funcție de permisiuni"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blokuje lub zezwala na ruch zgodnie z uprawnieniami"
+            "value": "Blokuje alebo povoľuje prevádzku podľa oprávnení"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Blocks or allows traffic according to permissions"
+            "value": "Blockerar eller tillåter trafik enligt behörigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Блокирует или разрешает трафик в соответствии с разрешениями"
+            "value": "Блокує або дозволяє трафік відповідно до дозволів"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Iniciar en el encabezado para iniciar el firewall; la insignia de estado muestra el estado actual."
+            "value": "Fes clic a Inicia a la capçalera per engegar el tallafoc; la insígnia d'estat mostra l'estat actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk Start w nagłówku, aby uruchomić zaporę; plakietka stanu pokazuje bieżący stan."
+            "value": "Kliknutím na Spustit v záhlaví spustíte firewall; odznak stavu zobrazuje aktuální stav."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "Klik på Start i sidehovedet for at starte firewalle; statusmærket viser den aktuelle tilstand."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "Κάντε κλικ στο Έναρξη στην κεφαλίδα για να εκκινήσετε το τείχος προστασίας· το σήμα κατάστασης δείχνει την τρέχουσα κατάσταση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Iniciar en el encabezado para iniciar el firewall; la insignia de estado muestra el estado actual."
+            "value": "Haz clic en Iniciar en el encabezado para activar el cortafuegos; la insignia de estado muestra el estado actual."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "Käynnistä palomuuri napsauttamalla ylätunnisteen Aloita; tilamerkki näyttää nykyisen tilan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur Démarrer dans l'en-tête pour démarrer le pare-feu ; le badge d'état indique l'état actuel."
+            "value": "Cliquez sur Démarrer dans l'en-tête pour lancer le pare-feu ; le badge d'état affiche l'état actuel."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "לחצו על התחלה בכותרת כדי להפעיל את חומת האש; תג המצב מציג את המצב הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "फ़ायरवॉल प्रारंभ करने के लिए शीर्षलेख में प्रारंभ पर क्लिक करें; स्थिति बैज वर्तमान स्थिति दिखाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "Kliknite Pokreni u zaglavlju da biste pokrenuli vatrozid; značka statusa prikazuje trenutno stanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "Kattintson a fejléc Indítás gombjára a tűzfal indításához; az állapotjelvény az aktuális állapotot mutatja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik Mulai di header untuk memulai firewall; lencana status menunjukkan keadaan saat ini."
+            "value": "Klik Mula dalam pengepala untuk memulakan tembok api; lencana status menunjukkan keadaan semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "Klikk Start i toppteksten for å starte brannmuren; statusmerket viser gjeldende tilstand."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique em Iniciar no cabeçalho para iniciar o firewall; o emblema de status mostra o estado atual."
+            "value": "Clica em Iniciar no cabeçalho para ativar a firewall; o indicador de estado mostra o estado atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic su Avvia nell'intestazione per avviare il firewall; il badge di stato mostra lo stato attuale."
+            "value": "Faceți clic pe Start în antet pentru a porni paravanul de protecție; insigna de stare arată starea curentă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk Start w nagłówku, aby uruchomić zaporę; plakietka stanu pokazuje bieżący stan."
+            "value": "Kliknutím na Spustiť v záhlaví spustíte firewall; odznak stavu zobrazuje aktuálny stav."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Start in the header to start the firewall; the status badge shows the current state."
+            "value": "Klicka på Start i sidhuvudet för att starta brandväggen; statusmärket visar det aktuella läget."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите «Пуск» в заголовке, чтобы запустить брандмауэр; значок состояния показывает текущее состояние."
+            "value": "Натисніть «Почати» в заголовку, щоб запустити брандмауер; індикатор стану показує поточний стан."
           }
         }
       }
@@ -2910,37 +2910,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Detener en el encabezado cuando ya no necesite el firewall."
+            "value": "Fes clic a Atura a la capçalera quan ja no necessitis el tallafoc."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk Zatrzymaj w nagłówku, gdy zapora sieciowa nie będzie już potrzebna."
+            "value": "Klikněte na Zastavit v záhlaví, když už firewall nepotřebujete."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "Klik på Stop i sidehovedet, når du ikke længere har brug for firewalle."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "Κάντε κλικ στο Διακοπή στην κεφαλίδα όταν δεν χρειάζεστε πλέον το τείχος προστασίας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Detener en el encabezado cuando ya no necesite el firewall."
+            "value": "Haz clic en Detener en el encabezado cuando ya no necesites el cortafuegos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "Napsauta ylätunnisteen Lopeta, kun et enää tarvitse palomuuria."
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "לחצו על עצור בכותרת כשאין לכם עוד צורך בחומת האש."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "जब आपको फ़ायरवॉल की आवश्यकता न हो तो शीर्षलेख में रोकें पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "Kliknite Zaustavi u zaglavlju kada vam vatrozid više nije potreban."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "Kattintson a fejléc Leállítás gombjára, amikor már nincs szüksége a tűzfalra."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik Berhenti di header ketika Anda tidak lagi memerlukan firewall."
+            "value": "Klik Henti dalam pengepala apabila anda tidak lagi memerlukan tembok api."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "Klikk Stopp i toppteksten når du ikke lenger trenger brannmuren."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique em Parar no cabeçalho quando não precisar mais do firewall."
+            "value": "Clica em Parar no cabeçalho quando já não precisares da firewall."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fai clic su Interrompi nell'intestazione quando non hai più bisogno del firewall."
+            "value": "Faceți clic pe Oprește în antet când nu mai aveți nevoie de paravanul de protecție."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij przycisk Zatrzymaj w nagłówku, gdy zapora sieciowa nie będzie już potrzebna."
+            "value": "Kliknite Zastaviť v záhlaví, keď už firewall nepotrebujete."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Stop in the header when you no longer need the firewall."
+            "value": "Klicka på Stopp i sidhuvudet när du inte längre behöver brandväggen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите «Стоп» в заголовке, когда брандмауэр вам больше не нужен."
+            "value": "Натисніть «Зупинити» в заголовку, коли брандмауер більше не потрібен."
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlar qué aplicaciones pueden acceder a la red"
+            "value": "Controla quines aplicacions poden accedir a la xarxa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontroluj, które aplikacje mogą uzyskać dostęp do sieci"
+            "value": "Ovládat, které aplikace mohou přistupovat k síti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "Styr, hvilke programmer der kan få netværksadgang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "Έλεγχος ποιες εφαρμογές έχουν πρόσβαση στο δίκτυο"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "Hallitse, mitkä sovellukset voivat käyttää verkkoa"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "שליטה באילו יישומים יכולים לגשת לרשת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "नियंत्रित करें कि कौन-से ऐप नेटवर्क एक्सेस कर सकते हैं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "Upravljajte koje aplikacije mogu pristupati mreži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "Szabályozza, mely alkalmazások érhetik el a hálózatot"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontrol aplikasi mana yang dapat mengakses jaringan"
+            "value": "Kawal aplikasi mana yang boleh mengakses rangkaian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "Styr hvilke apper som har nettverkstilgang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controle quais aplicativos podem acessar a rede"
+            "value": "Controla que aplicações podem aceder à rede"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla quali applicazioni possono accedere alla rete"
+            "value": "Controlați ce aplicații pot accesa rețeaua"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontroluj, które aplikacje mogą uzyskać dostęp do sieci"
+            "value": "Ovládať, ktoré aplikácie môžu pristupovať k sieti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Control which applications can access the network"
+            "value": "Styr vilka appar som får åtkomst till nätverket"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контролируйте, какие приложения могут получить доступ к сети"
+            "value": "Керуйте, які програми можуть отримувати доступ до мережі"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cree y cambie entre diferentes perfiles de reglas de firewall"
+            "value": "Crea perfils de regles de tallafoc diferents i canvia'n entre ells"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twórz i przełączaj się między różnymi profilami reguł zapory sieciowej"
+            "value": "Vytvářejte různé profily pravidel firewallu a přepínejte mezi nimi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "Opret og skift mellem forskellige firewallregelprofiler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "Δημιουργήστε και εναλλάξτε διαφορετικά προφίλ κανόνων τείχους προστασίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cree y cambie entre diferentes perfiles de reglas de firewall"
+            "value": "Crea perfiles de reglas de cortafuegos diferentes y cambia entre ellos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "Luo erilaisia palomuurisääntöprofiileja ja vaihda niiden välillä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Créer et basculer entre différents profils de règles de pare-feu"
+            "value": "Créez et basculez entre différents profils de règles de pare-feu"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "צרו פרופילי כללי חומת אש שונים ועברו ביניהם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "अलग-अलग फ़ायरवॉल नियम प्रोफ़ाइल बनाएँ और उनके बीच स्विच करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "Stvarajte različite profile pravila vatrozida i prebacujte se među njima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "Hozzon létre különböző tűzfal-szabályprofilokat, és váltson köztük"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membuat dan beralih di antara profil aturan firewall yang berbeda"
+            "value": "Cipta dan tukar antara profil peraturan tembok api yang berbeza"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "Lag og bytt mellom ulike brannmurregelprofiler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crie e alterne entre diferentes perfis de regras de firewall"
+            "value": "Cria e alterna entre diferentes perfis de regras da firewall"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea e passa tra diversi profili di regole firewall"
+            "value": "Creați și comutați între profiluri diferite de reguli de firewall"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Twórz i przełączaj się między różnymi profilami reguł zapory sieciowej"
+            "value": "Vytvárajte rôzne profily pravidiel firewallu a prepínajte medzi nimi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create and switch between different firewall rule profiles"
+            "value": "Skapa och växla mellan olika brandväggsregelprofiler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создание и переключение между различными профилями правил брандмауэра"
+            "value": "Створюйте різні профілі правил брандмауера й перемикайтеся між ними"
           }
         }
       }
@@ -3606,109 +3606,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposició de la interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázek 1: rozvržení rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: Grænsefladelayout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Εικόνα 1: διάταξη διεπαφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposición de la interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Kuva 1: käyttöliittymän asettelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1 : Disposition de l'interface"
+            "value": "Figure 1 : disposition de l'interface"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "איור 1: פריסת הממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "चित्र 1: इंटरफ़ेस लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Slika 1: raspored sučelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "1. ábra: felületelrendezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar 1: Tata letak antarmuka"
+            "value": "Rajah 1: susun atur antara muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: grensesnittoppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Layout da interface"
+            "value": "Figura 1: disposição da interface"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: layout dell'interfaccia"
+            "value": "Figura 1: aspectul interfeței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázok 1: rozloženie rozhrania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: gränssnittslayout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рисунок 1: Схема интерфейса"
+            "value": "Рисунок 1: компонування інтерфейсу"
           }
         }
       }
@@ -3838,37 +3838,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "encabezado"
+            "value": "Capçalera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagłówek"
+            "value": "Záhlaví"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "Sidehoved"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "Κεφαλίδα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "encabezado"
+            "value": "Encabezado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "Ylätunniste"
           }
         },
         "fr-CA": {
@@ -3880,37 +3880,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "כותרת עליונה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "हैडर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "Zaglavlje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "Fejléc"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tajuk"
+            "value": "Pengepala"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "Topptekst"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Intestazione"
+            "value": "Antet"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagłówek"
+            "value": "Hlavička"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header"
+            "value": "Sidhuvud"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Заголовок"
+            "value": "Верхній колонтитул"
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encabezado: el título del complemento, una insignia de estado que muestra el estado del firewall y el botón Iniciar/Detener."
+            "value": "Capçalera: el títol del connector, una insígnia d'estat que mostra l'estat del tallafoc i el botó Inicia/Atura."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagłówek: tytuł wtyczki, plakietka stanu pokazująca stan zapory sieciowej i przycisk Start/Stop."
+            "value": "Záhlaví: název pluginu, odznak stavu zobrazující stav firewallu a tlačítko Spustit/zastavit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "Sidehoved: plugin-titlen, et statusmærke, der viser firewallens tilstand, og knappen Start/Stop."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "Κεφαλίδα: ο τίτλος του πρόσθετου, ένα σήμα κατάστασης που δείχνει την κατάσταση του τείχους προστασίας και το κουμπί Έναρξη/Διακοπή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encabezado: el título del complemento, una insignia de estado que muestra el estado del firewall y el botón Iniciar/Detener."
+            "value": "Encabezado: el título del complemento, una insignia de estado que muestra el estado del cortafuegos y el botón Iniciar/Detener."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "Ylätunniste: liitännäisen otsikko, palomuurin tilan näyttävä tilamerkki ja Käynnistä/Pysäytä-painike."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "En-tête : le titre du plugin, un badge d'état indiquant l'état du pare-feu et le bouton Démarrer/Arrêter."
+            "value": "En-tête : le titre du plugiciel, un badge d'état indiquant l'état du pare-feu et le bouton Démarrer/Arrêter."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "כותרת: שם התוסף, תג סטטוס המציג את מצב חומת האש וכפתור הפעלה/עצירה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "हैडर: प्लगइन शीर्षक, फ़ायरवॉल स्थिति दिखाने वाला स्थिति बैज और प्रारंभ/रोकें बटन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "Zaglavlje: naslov dodatka, značka stanja koja prikazuje stanje vatrozida i gumb Pokreni/Zaustavi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "Fejléc: a beépülő modul címe, a tűzfal állapotát mutató állapotjelvény és a Indítás/Leállítás gomb."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: judul plugin, lencana status yang menunjukkan status firewall, dan tombol Mulai/Berhenti."
+            "value": "Pengepala: tajuk pemalam, lencana status yang menunjukkan keadaan tembok api dan butang Mula/Henti."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "Topptekst: plugin-tittelen, et statusmerke som viser brannmurstatus, og Start/Stopp-knappen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cabeçalho: o título do plugin, um emblema de status mostrando o estado do firewall e o botão Iniciar/Parar."
+            "value": "Cabeçalho: o título do plug-in, um selo de estado que mostra o estado da firewall e o botão Iniciar/Parar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Intestazione: il titolo del plugin, un badge di stato che mostra lo stato del firewall e il pulsante Start/Stop."
+            "value": "Antet: titlul pluginului, un ecuson de stare care arată starea firewall-ului și butonul Pornire/Oprire."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagłówek: tytuł wtyczki, plakietka stanu pokazująca stan zapory sieciowej i przycisk Start/Stop."
+            "value": "Hlavička: názov pluginu, odznak stavu zobrazujúci stav firewalu a tlačidlo Spustiť/zastaviť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Header: the plugin title, a status badge showing the firewall state, and the Start / Stop button."
+            "value": "Sidhuvud: pluginets titel, en statusbricka som visar brandväggens tillstånd och knappen Starta/Stoppa."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Заголовок: название плагина, значок состояния, показывающий состояние брандмауэра, и кнопка «Пуск/Стоп»."
+            "value": "Заголовок: назва плагіна, значок стану, що показує стан брандмауера, і кнопка «Запустити/Зупинити»."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako funkcionira"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -4534,109 +4534,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En la lista de aplicaciones, active el interruptor de una aplicación para permitir el acceso a la red o apáguelo para denegarlo."
+            "value": "A la llista d'apps, activa el commutador d'una app per permetre'n l'accés a la xarxa, o desactiva'l per denegar-lo."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na liście aplikacji włącz przełącznik aplikacji, aby zezwolić jej na dostęp do sieci, lub wyłącz go, aby mu odmówić."
+            "value": "V seznamu aplikací zapněte přepínač aplikace, abyste jí povolili síťový přístup, nebo jej vypněte, abyste přístup odepřeli."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "I applisten skal du slå en apps kontakt til for at tillade dens netværksadgang eller slå den fra for at nægte den."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "Στη λίστα Εφαρμογών, ενεργοποιήστε τον διακόπτη μιας εφαρμογής για να επιτρέψετε την πρόσβασή της στο δίκτυο ή απενεργοποιήστε τον για να την αρνηθείτε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "En la lista de aplicaciones, active el interruptor de una aplicación para permitir el acceso a la red o apáguelo para denegarlo."
+            "value": "En la lista de apps, activa el interruptor de una app para permitir su acceso a la red, o desactívalo para denegarlo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "Salli sovelluksen verkkoyhteys kytkemällä sen kytkin päälle Apps-luettelossa tai estä se kytkemällä se pois."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dans la liste des applications, activez le commutateur d'une application pour autoriser son accès au réseau, ou désactivez-le pour le refuser."
+            "value": "Dans la liste des apps, activez le commutateur d'une app pour autoriser son accès au réseau, ou désactivez-le pour le refuser."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "ברשימת האפליקציות, הפעילו את המתג של אפליקציה כדי לאפשר את גישתה לרשת, או כבו אותו כדי לחסום אותה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "ऐप्स सूची में, किसी ऐप की नेटवर्क पहुँच की अनुमति देने के लिए उसका स्विच चालू करें, या अस्वीकार करने के लिए बंद करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "Na popisu aplikacija uključite prekidač aplikacije da biste joj dopustili mrežni pristup ili ga isključite da biste ga odbili."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "Az alkalmazások listájában kapcsolja be egy alkalmazás kapcsolóját a hálózati hozzáférés engedélyezéséhez, vagy kapcsolja ki a megtagadáshoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Di daftar Aplikasi, hidupkan tombol aplikasi untuk mengizinkan akses jaringannya, atau matikan untuk menolaknya."
+            "value": "Dalam senarai Aplikasi, hidupkan suis aplikasi untuk membenarkan akses rangkaiannya, atau matikannya untuk menafikannya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "I applisten slår du på en apps bryter for å tillate nettverkstilgangen, eller slår den av for å nekte den."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na lista Aplicativos, ative o botão de um aplicativo para permitir seu acesso à rede ou desligue-o para negá-lo."
+            "value": "Na lista de apps, ativa o interruptor de uma app para permitir o acesso à rede ou desativa-o para o negar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nell'elenco delle app, attiva l'interruttore di un'app per consentirne l'accesso alla rete oppure disattivalo per negarlo."
+            "value": "În lista de aplicații, activați comutatorul unei aplicații pentru a-i permite accesul la rețea sau dezactivați-l pentru a-l refuza."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na liście aplikacji włącz przełącznik aplikacji, aby zezwolić jej na dostęp do sieci, lub wyłącz go, aby mu odmówić."
+            "value": "V zozname aplikácií zapnite prepínač aplikácie, aby ste jej povolili prístup k sieti, alebo ho vypnite, aby ste ho odopreli."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "In the Apps list, turn on an app's switch to allow its network access, or turn it off to deny it."
+            "value": "I applistan slår du på en apps växel för att tillåta dess nätverksåtkomst, eller stänger av den för att neka den."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В списке приложений включите переключатель приложения, чтобы разрешить ему доступ к сети, или выключите его, чтобы запретить его."
+            "value": "У списку застосунків увімкніть перемикач застосунку, щоб дозволити його доступ до мережі, або вимкніть, щоб заборонити."
           }
         }
       }
@@ -4766,37 +4766,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "entrante"
+            "value": "Entrant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przychodzące"
+            "value": "Příchozí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "Indgående"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "Εισερχόμενο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "entrante"
+            "value": "Entrante"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "Saapuva"
           }
         },
         "fr-CA": {
@@ -4808,25 +4808,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "נכנס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "इनकमिंग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "Dolazno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "Bejövő"
           }
         },
         "ms": {
@@ -4838,37 +4838,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "Innkommende"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrada"
+            "value": "Recebido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In arrivo"
+            "value": "Intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przychodzące"
+            "value": "Prichádzajúce"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Incoming"
+            "value": "Inkommande"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Входящий"
+            "value": "Вхідні"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registra la actividad de la red para su revisión"
+            "value": "Enregistra l'activitat de xarxa per revisar-la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rejestruje aktywność sieciową w celu sprawdzenia"
+            "value": "Zaznamenává síťovou aktivitu k prohlédnutí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "Logger netværksaktivitet til gennemgang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "Καταγράφει τη δραστηριότητα δικτύου για έλεγχο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registra la actividad de la red para su revisión"
+            "value": "Registra la actividad de red para revisión"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "Kirjaa verkkotoiminnan tarkistettavaksi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enregistre l'activité du réseau pour examen"
+            "value": "Enregistre l'activité réseau pour examen"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "מתעד פעילות רשת לסקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "समीक्षा के लिए नेटवर्क गतिविधि लॉग करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "Bilježi mrežnu aktivnost za pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "Naplózza a hálózati tevékenységet áttekintéshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mencatat aktivitas jaringan untuk ditinjau"
+            "value": "Log aktiviti rangkaian untuk semakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "Logger nettverksaktivitet for gjennomgang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registra atividades de rede para revisão"
+            "value": "Regista a atividade de rede para revisão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registra l'attività di rete per la revisione"
+            "value": "Înregistrează activitatea de rețea pentru revizuire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rejestruje aktywność sieciową w celu sprawdzenia"
+            "value": "Zaznamenáva sieťovú aktivitu na prezretie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Logs network activity for review"
+            "value": "Loggar nätverksaktivitet för granskning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Регистрирует сетевую активность для просмотра"
+            "value": "Записує мережеву активність для перегляду"
           }
         }
       }
@@ -5462,109 +5462,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervisar el tráfico de red y los intentos de conexión."
+            "value": "Supervisa el trànsit de xarxa i els intents de connexió"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruj ruch sieciowy i próby połączeń"
+            "value": "Sledujte síťový provoz a pokusy o připojení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "Overvåg netværkstrafik og forbindelsesforsøg"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "Παρακολουθήστε την κίνηση δικτύου και τις απόπειρες σύνδεσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervisar el tráfico de red y los intentos de conexión."
+            "value": "Supervisa el tráfico de red y los intentos de conexión"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "Seuraa verkkoliikennettä ja yhteysyrityksiä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surveiller le trafic réseau et les tentatives de connexion"
+            "value": "Surveillez le trafic réseau et les tentatives de connexion"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "ניטור תעבורת רשת וניסיונות התחברות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "नेटवर्क ट्रैफ़िक और कनेक्शन प्रयासों की निगरानी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "Nadzirite mrežni promet i pokušaje povezivanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "Figyelje a hálózati forgalmat és a kapcsolódási kísérleteket"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pantau lalu lintas jaringan dan upaya koneksi"
+            "value": "Pantau trafik rangkaian dan percubaan sambungan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "Overvåk nettverkstrafikk og tilkoblingsforsøk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitore o tráfego de rede e as tentativas de conexão"
+            "value": "Monitoriza o tráfego de rede e as tentativas de ligação"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitorare il traffico di rete e i tentativi di connessione"
+            "value": "Monitorizați traficul de rețea și încercările de conectare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruj ruch sieciowy i próby połączeń"
+            "value": "Sledujte sieťovú prevádzku a pokusy o pripojenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor network traffic and connection attempts"
+            "value": "Övervaka nätverkstrafik och anslutningsförsök"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Мониторинг сетевого трафика и попыток подключения"
+            "value": "Відстежуйте мережевий трафік і спроби з'єднання"
           }
         }
       }
@@ -5694,37 +5694,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervisa las solicitudes de conexión de red de las aplicaciones."
+            "value": "Supervisa les sol·licituds de connexió de xarxa de les aplicacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruje żądania połączeń sieciowych z aplikacji"
+            "value": "Sleduje požadavky aplikací na síťové připojení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "Overvåger apps' anmodninger om netværksforbindelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "Παρακολουθεί τα αιτήματα σύνδεσης δικτύου από εφαρμογές"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervisa las solicitudes de conexión de red de las aplicaciones."
+            "value": "Supervisa las solicitudes de conexión de red de las aplicaciones"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "Seuraa sovellusten verkkoyhteyspyyntöjä"
           }
         },
         "fr-CA": {
@@ -5736,67 +5736,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "מנטר בקשות חיבור לרשת מאפליקציות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "एप्लिकेशन के नेटवर्क कनेक्शन अनुरोधों की निगरानी करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "Nadzire zahtjeve aplikacija za mrežno povezivanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "Figyeli az alkalmazások hálózati kapcsolódási kéréseit"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memantau permintaan koneksi jaringan dari aplikasi"
+            "value": "Memantau permintaan sambungan rangkaian daripada aplikasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "Overvåker appers forespørsler om nettverkstilkobling"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitora solicitações de conexão de rede de aplicativos"
+            "value": "Monitoriza os pedidos de ligação de rede das aplicações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitora le richieste di connessione di rete dalle applicazioni"
+            "value": "Monitorizează cererile de conexiune la rețea ale aplicațiilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruje żądania połączeń sieciowych z aplikacji"
+            "value": "Sleduje požiadavky aplikácií na sieťové pripojenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitors network connection requests from applications"
+            "value": "Övervakar appars begäranden om nätverksanslutning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отслеживает запросы сетевых подключений от приложений"
+            "value": "Відстежує запити застосунків на мережеве з'єднання"
           }
         }
       }
@@ -5926,13 +5926,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cortafuegos Netto"
+            "value": "Netto Firewall"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapora sieciowa Netto"
+            "value": "Netto Firewall"
           }
         },
         "da": {
@@ -5950,7 +5950,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cortafuegos Netto"
+            "value": "Netto Firewall"
           }
         },
         "fi": {
@@ -5962,7 +5962,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pare-feu Netto"
+            "value": "Netto Firewall"
           }
         },
         "he": {
@@ -5992,7 +5992,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firewall Netto"
+            "value": "Netto Firewall"
           }
         },
         "nb": {
@@ -6004,7 +6004,7 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firewall líquido"
+            "value": "Netto Firewall"
           }
         },
         "ro": {
@@ -6016,7 +6016,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapora sieciowa Netto"
+            "value": "Netto Firewall"
           }
         },
         "sv": {
@@ -6028,7 +6028,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нетто Брандмауэр"
+            "value": "Netto Firewall"
           }
         }
       }
@@ -6158,13 +6158,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Complemento de firewall Netto"
+            "value": "Netto Firewall Plugin"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka zapory sieciowej Netto"
+            "value": "Netto Firewall Plugin"
           }
         },
         "da": {
@@ -6182,7 +6182,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Complemento de firewall Netto"
+            "value": "Netto Firewall Plugin"
           }
         },
         "fi": {
@@ -6194,7 +6194,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin de pare-feu Netto"
+            "value": "Netto Firewall Plugin"
           }
         },
         "he": {
@@ -6224,7 +6224,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Firewall Netto"
+            "value": "Netto Firewall Plugin"
           }
         },
         "nb": {
@@ -6236,19 +6236,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plug-in Netto Firewall"
+            "value": "Netto Firewall Plugin"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plug-in firewall Netto"
+            "value": "Netto Firewall Plugin"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka zapory sieciowej Netto"
+            "value": "Netto Firewall Plugin"
           }
         },
         "sv": {
@@ -6260,7 +6260,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Плагин брандмауэра Netto"
+            "value": "Netto Firewall Plugin"
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestión de permisos de red"
+            "value": "Gestió de permisos de xarxa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzanie uprawnieniami sieciowymi"
+            "value": "Správa síťových oprávnění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "Styring af netværkstilladelser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "Διαχείριση άδειων δικτύου"
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "Verkko-oikeuksien hallinta"
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "ניהול הרשאות רשת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "नेटवर्क अनुमति प्रबंधन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "Upravljanje mrežnim dopuštenjima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "Hálózati engedélyek kezelése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajemen Izin Jaringan"
+            "value": "Pengurusan Kebenaran Rangkaian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "Behandling av nettverkstillatelser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciamento de permissões de rede"
+            "value": "Gestão de permissões de rede"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestione dei permessi di rete"
+            "value": "Gestionarea permisiunilor de rețea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzanie uprawnieniami sieciowymi"
+            "value": "Správa sieťových oprávnení"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Network Permission Management"
+            "value": "Hantering av nätverksbehörigheter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управление сетевыми разрешениями"
+            "value": "Керування дозволами мережі"
           }
         }
       }
@@ -6622,25 +6622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nueva solicitud de conexión"
+            "value": "Sol·licitud de connexió nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowe żądanie połączenia"
+            "value": "Nová žádost o připojení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "Ny forbindelsesanmodning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "Νέο αίτημα σύνδεσης"
           }
         },
         "es-419": {
@@ -6652,7 +6652,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "Uusi yhteyspyyntö"
           }
         },
         "fr-CA": {
@@ -6664,67 +6664,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "בקשת חיבור חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "नया कनेक्शन अनुरोध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "Novi zahtjev za povezivanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "Új kapcsolódási kérés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permintaan Koneksi Baru"
+            "value": "Permintaan Sambungan Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "Ny tilkoblingsforespørsel"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nova solicitação de conexão"
+            "value": "Novo pedido de ligação"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuova richiesta di connessione"
+            "value": "Cerere de conectare nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowe żądanie połączenia"
+            "value": "Nová žiadosť o pripojenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Connection Request"
+            "value": "Ny anslutningsbegäran"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новый запрос на подключение"
+            "value": "Новий запит на з'єднання"
           }
         }
       }
@@ -6854,25 +6854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -6884,49 +6884,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -6944,19 +6944,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -7086,37 +7086,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "saliente"
+            "value": "Sortint"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wychodzące"
+            "value": "Odchozí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "Udgående"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "Εξερχόμενο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "saliente"
+            "value": "Saliente"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "Lähtevä"
           }
         },
         "fr-CA": {
@@ -7128,25 +7128,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "יוצא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "आउटगोइंग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "Odlazno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "Kimenő"
           }
         },
         "ms": {
@@ -7158,7 +7158,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "Utgående"
           }
         },
         "pt-PT": {
@@ -7170,25 +7170,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In uscita"
+            "value": "Ieșire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wychodzące"
+            "value": "Odchádzajúce"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Outgoing"
+            "value": "Utgående"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Исходящий"
+            "value": "Вихідні"
           }
         }
       }
@@ -7318,37 +7318,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -7360,37 +7360,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -7402,25 +7402,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -7550,109 +7550,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios de permisos entran en vigor inmediatamente mientras el firewall está en ejecución."
+            "value": "Els canvis de permisos s'apliquen immediatament mentre el tallafoc està en marxa."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany uprawnień zaczynają obowiązywać natychmiast po uruchomieniu zapory."
+            "value": "Změny oprávnění se projeví okamžitě, dokud je firewall spuštěn."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "Ændringer i tilladelser træder i kraft med det samme, mens firewallen kører."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "Οι αλλαγές δικαιωμάτων ισχύουν αμέσως όσο το τείχος προστασίας είναι σε λειτουργία."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los cambios de permisos entran en vigor inmediatamente mientras el firewall está en ejecución."
+            "value": "Los cambios de permisos se aplican de inmediato mientras el firewall está en ejecución."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "Käyttöoikeusmuutokset tulevat voimaan heti, kun palomuuri on käynnissä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les modifications d'autorisation prennent effet immédiatement pendant l'exécution du pare-feu."
+            "value": "Les modifications d'autorisation prennent effet immédiatement tant que le pare-feu fonctionne."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "שינויי הרשאות נכנסים לתוקף מיד כל עוד חומת האש פועלת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "फ़ायरवॉल चलने के दौरान अनुमति परिवर्तन तुरंत प्रभावी होते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "Promjene dopuštenja stupaju na snagu odmah dok je vatrozid pokrenut."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "Az engedélymódosítások azonnal életbe lépnek, amíg a tűzfal fut."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perubahan izin akan langsung berlaku saat firewall sedang berjalan."
+            "value": "Perubahan kebenaran berkuat kuasa serta-merta selagi tembok api berjalan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "Endringer i tillatelser trer i kraft umiddelbart mens brannmuren kjører."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As alterações de permissão entram em vigor imediatamente enquanto o firewall está em execução."
+            "value": "As alterações de permissões aplicam-se imediatamente enquanto a firewall está a funcionar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le modifiche alle autorizzazioni hanno effetto immediato mentre il firewall è in esecuzione."
+            "value": "Modificările de permisiuni se aplică imediat cât timp firewallul rulează."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany uprawnień zaczynają obowiązywać natychmiast po uruchomieniu zapory."
+            "value": "Zmeny povolení sa prejavia okamžite, kým je firewall spustený."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permission changes take effect immediately while the firewall is running."
+            "value": "Ändringar av behörigheter träder i kraft omedelbart medan brandväggen körs."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения разрешений вступают в силу немедленно, пока работает брандмауэр."
+            "value": "Зміни дозволів набувають чинності негайно, поки брандмауер працює."
           }
         }
       }
@@ -7782,25 +7782,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eventos recientes"
+            "value": "Esdeveniments recents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie wydarzenia"
+            "value": "Poslední události"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "Seneste hændelser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "Πρόσφατα συμβάντα"
           }
         },
         "es-419": {
@@ -7812,7 +7812,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "Viimeisimmät tapahtumat"
           }
         },
         "fr-CA": {
@@ -7824,37 +7824,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "אירועים אחרונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "हाल की घटनाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "Nedavni događaji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "Legutóbbi események"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acara Terkini"
+            "value": "Peristiwa Terkini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "Nylige hendelser"
           }
         },
         "pt-PT": {
@@ -7866,25 +7866,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eventi recenti"
+            "value": "Evenimente recente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie wydarzenia"
+            "value": "Posledné udalosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events"
+            "value": "Senaste händelser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Недавние события"
+            "value": "Недавні події"
           }
         }
       }
@@ -8014,109 +8014,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de eventos recientes: conexiones recientes con una marca permitida o denegada, la dirección y el puerto, la aplicación y la hora."
+            "value": "Llista d'esdeveniments recents: connexions recents amb una marca de permesa o denegada, l'adreça i el port, l'app i l'hora."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista ostatnich zdarzeń: ostatnie połączenia ze znacznikiem dozwolonych lub zabronionych, adres i port, aplikacja i godzina."
+            "value": "Seznam posledních událostí: nedávná připojení s označením povoleno nebo zakázáno, adresa a port, aplikace a čas."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "Liste over seneste hændelser: seneste forbindelser med et mærke for tilladt eller afvist, adressen og porten, appen og tidspunktet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "Λίστα πρόσφατων συμβάντων: πρόσφατες συνδέσεις με ένδειξη επιτρεπόμενης ή απορριφθείσας, η διεύθυνση και η θύρα, η εφαρμογή και η ώρα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de eventos recientes: conexiones recientes con una marca permitida o denegada, la dirección y el puerto, la aplicación y la hora."
+            "value": "Lista de eventos recientes: conexiones recientes con una marca de permitida o denegada, la dirección y el puerto, la app y la hora."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "Viimeisimpien tapahtumien luettelo: viimeisimmät yhteydet sallittu- tai estetty-merkinnällä, osoite ja portti, sovellus ja aika."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste des événements récents : connexions récentes avec une marque autorisée ou refusée, l'adresse et le port, l'application et l'heure."
+            "value": "Liste des événements récents : connexions récentes avec une marque d'autorisé ou de refusé, l'adresse et le port, l'app et l'heure."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "רשימת אירועים אחרונים: חיבורים אחרונים עם סימון מותר או חסום, הכתובת והפורט, האפליקציה והשעה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "हाल की घटनाओं की सूची: अनुमत या अस्वीकृत चिह्न के साथ हाल के कनेक्शन, पता और पोर्ट, ऐप और समय।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "Popis nedavnih događaja: nedavne veze s oznakom dopušteno ili odbijeno, adresa i port, aplikacija i vrijeme."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "Legutóbbi események listája: legutóbbi kapcsolatok engedélyezett vagy elutasított jelöléssel, a cím és a port, az alkalmazás és az időpont."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar Acara Terkini: koneksi terkini dengan tanda diizinkan atau ditolak, alamat dan port, aplikasi, dan waktu."
+            "value": "Senarai peristiwa terkini: sambungan terkini dengan tanda dibenarkan atau dinafikan, alamat dan port, aplikasi dan masa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "Liste over nylige hendelser: nylige tilkoblinger med merke for tillatt eller avslått, adressen og porten, appen og tidspunktet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de eventos recentes: conexões recentes com marca de permissão ou negação, endereço e porta, aplicativo e hora."
+            "value": "Lista de eventos recentes: ligações recentes com uma marca de permitida ou negada, o endereço e a porta, a app e a hora."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco eventi recenti: connessioni recenti con contrassegno consentito o negato, indirizzo e porta, app e ora."
+            "value": "Lista evenimentelor recente: conexiuni recente cu o marcă de permis sau refuzat, adresa și portul, aplicația și ora."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista ostatnich zdarzeń: ostatnie połączenia ze znacznikiem dozwolonych lub zabronionych, adres i port, aplikacja i godzina."
+            "value": "Zoznam posledných udalostí: nedávne pripojenia s označením povolené alebo zakázané, adresa a port, aplikácia a čas."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Events list: recent connections with an allowed or denied mark, the address and port, the app, and the time."
+            "value": "Lista över senaste händelser: senaste anslutningar med markering för tillåten eller nekad, adressen och porten, appen och tiden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список последних событий: последние соединения с пометкой «разрешено» или «запрещено», адресом и портом, приложением и временем."
+            "value": "Список недавніх подій: недавні з'єднання з позначкою дозволено чи відхилено, адреса й порт, застосунок і час."
           }
         }
       }
@@ -8246,109 +8246,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revisar registros para identificar accesos innecesarios a la red"
+            "value": "Revisa els registres per identificar accessos de xarxa innecessaris"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzyj dzienniki, aby zidentyfikować niepotrzebny dostęp do sieci"
+            "value": "Zkontrolujte protokoly a zjistěte zbytečný síťový přístup"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "Gennemgå logfiler for at finde unødvendig netværksadgang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "Ελέγξτε τα αρχεία καταγραφής για να εντοπίσετε περιττή πρόσβαση δικτύου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revisar registros para identificar accesos innecesarios a la red"
+            "value": "Revisa los registros para identificar accesos de red innecesarios"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "Tarkastele lokeja tarpeettoman verkkoyhteyden tunnistamiseksi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Examiner les journaux pour identifier les accès réseau inutiles"
+            "value": "Examinez les journaux pour repérer les accès réseau inutiles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "סקרו יומנים כדי לזהות גישה לרשת שאינה נדרשת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "अनावश्यक नेटवर्क पहुँच की पहचान करने के लिए लॉग की समीक्षा करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "Pregledajte zapisnike kako biste uočili nepotreban mrežni pristup"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "Tekintse át a naplókat a szükségtelen hálózati hozzáférés azonosításához"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tinjau log untuk mengidentifikasi akses jaringan yang tidak diperlukan"
+            "value": "Semak log untuk mengenal pasti akses rangkaian yang tidak perlu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "Gå gjennom logger for å finne unødvendig nettverkstilgang"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revise os registros para identificar acessos desnecessários à rede"
+            "value": "Reveja os registos para identificar acessos de rede desnecessários"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esaminare i registri per identificare gli accessi alla rete non necessari"
+            "value": "Examinați jurnalele pentru a identifica accesul la rețea inutil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzyj dzienniki, aby zidentyfikować niepotrzebny dostęp do sieci"
+            "value": "Skontrolujte záznamy a identifikujte nepotrebný sieťový prístup"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review logs to identify unnecessary network access"
+            "value": "Granska loggar för att identifiera onödvändig nätverksåtkomst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите журналы, чтобы определить ненужный доступ к сети."
+            "value": "Перегляньте журнали, щоб виявити непотрібний доступ до мережі"
           }
         }
       }
@@ -8478,109 +8478,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revise la lista de Eventos recientes para verificar qué conexiones se permitieron o denegaron."
+            "value": "Revisa la llista d'esdeveniments recents per comprovar quines connexions s'han permès o denegat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzyj listę Ostatnie zdarzenia, aby sprawdzić, które połączenia zostały dozwolone, a które odrzucone."
+            "value": "Zkontrolujte seznam posledních událostí a zjistěte, která připojení byla povolena nebo zakázána."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "Gennemgå listen over seneste hændelser for at se, hvilke forbindelser der blev tilladt eller afvist."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "Ελέγξτε τη λίστα πρόσφατων συμβάντων για να δείτε ποιες συνδέσεις επιτράπηκαν ή απορρίφθηκαν."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revise la lista de Eventos recientes para verificar qué conexiones se permitieron o denegaron."
+            "value": "Revisa la lista de eventos recientes para comprobar qué conexiones se permitieron o denegaron."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "Tarkastele viimeisimpien tapahtumien luetteloa ja tarkista, mitkä yhteydet sallittiin tai estettiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consultez la liste des événements récents pour vérifier quelles connexions ont été autorisées ou refusées."
+            "value": "Examinez la liste des événements récents pour voir quelles connexions ont été autorisées ou refusées."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "סקרו את רשימת האירועים האחרונים כדי לבדוק אילו חיבורים אושרו או נחסמו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "हाल की घटनाओं की सूची की समीक्षा करें और देखें कि कौन-से कनेक्शन अनुमत या अस्वीकृत हुए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "Pregledajte popis nedavnih događaja kako biste vidjeli koje su veze dopuštene ili odbijene."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "Tekintse át a legutóbbi események listáját, hogy lássa, mely kapcsolatok engedélyezettek vagy lettek elutasítva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tinjau daftar Peristiwa Terkini untuk memeriksa koneksi mana yang diizinkan atau ditolak."
+            "value": "Semak senarai peristiwa terkini untuk melihat sambungan yang dibenarkan atau dinafikan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "Gå gjennom listen over nylige hendelser for å se hvilke tilkoblinger som ble tillatt eller avslått."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revise a lista Eventos Recentes para verificar quais conexões foram permitidas ou negadas."
+            "value": "Reveja a lista de eventos recentes para ver que ligações foram permitidas ou negadas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esamina l'elenco Eventi recenti per verificare quali connessioni sono state consentite o negate."
+            "value": "Examinați lista evenimentelor recente pentru a vedea ce conexiuni au fost permise sau refuzate."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przejrzyj listę Ostatnie zdarzenia, aby sprawdzić, które połączenia zostały dozwolone, a które odrzucone."
+            "value": "Skontrolujte zoznam posledných udalostí a zistite, ktoré pripojenia boli povolené alebo zakázané."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Review the Recent Events list to check which connections were allowed or denied."
+            "value": "Granska listan över senaste händelser för att se vilka anslutningar som tilläts eller nekades."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите список последних событий, чтобы проверить, какие соединения были разрешены или запрещены."
+            "value": "Перегляньте список недавніх подій, щоб дізнатися, які з'єднання дозволено чи відхилено."
           }
         }
       }
@@ -8710,25 +8710,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perfiles de reglas"
+            "value": "Perfils de regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Profile reguł"
+            "value": "Profily pravidel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "Regelprofiler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "Προφίλ κανόνων"
           }
         },
         "es-419": {
@@ -8740,7 +8740,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "Sääntöprofiilit"
           }
         },
         "fr-CA": {
@@ -8752,37 +8752,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "פרופילי כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "नियम प्रोफ़ाइल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "Profili pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "Szabályprofilok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Profil Aturan"
+            "value": "Profil Peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "Regelprofiler"
           }
         },
         "pt-PT": {
@@ -8794,25 +8794,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Profili delle regole"
+            "value": "Profiluri de reguli"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Profile reguł"
+            "value": "Profily pravidiel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rule Profiles"
+            "value": "Regelprofiler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Профили правил"
+            "value": "Профілі правил"
           }
         }
       }
@@ -8942,37 +8942,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Establecer permisos de red para aplicaciones individuales"
+            "value": "Defineix permisos de xarxa per a aplicacions individuals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustaw uprawnienia sieciowe dla poszczególnych aplikacji"
+            "value": "Nastavit síťová oprávnění pro jednotlivé aplikace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "Angiv netværkstilladelser for individuelle programmer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "Ορίστε δικτυακά δικαιώματα για μεμονωμένες εφαρμογές"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Establecer permisos de red para aplicaciones individuales"
+            "value": "Establece permisos de red para aplicaciones individuales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "Aseta verkko-oikeudet yksittäisille sovelluksille"
           }
         },
         "fr-CA": {
@@ -8984,67 +8984,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "הגדר הרשאות רשת לאפליקציות בודדות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "व्यक्तिगत ऐप्स के लिए नेटवर्क अनुमतियाँ सेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "Postavite mrežna dopuštenja za pojedine aplikacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "Hálózati engedélyek beállítása egyes alkalmazásokhoz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tetapkan izin jaringan untuk masing-masing aplikasi"
+            "value": "Tetapkan kebenaran rangkaian untuk aplikasi individu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "Angi nettverkstillatelser for enkelte apper"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Defina permissões de rede para aplicativos individuais"
+            "value": "Definir permissões de rede para aplicações individuais"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imposta le autorizzazioni di rete per le singole applicazioni"
+            "value": "Setați permisiuni de rețea pentru aplicații individuale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustaw uprawnienia sieciowe dla poszczególnych aplikacji"
+            "value": "Nastaviť sieťové povolenia pre jednotlivé aplikácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Set network permissions for individual applications"
+            "value": "Ange nätverksbehörigheter för enskilda appar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Установите сетевые разрешения для отдельных приложений"
+            "value": "Установити мережеві дозволи для окремих програм"
           }
         }
       }
@@ -9174,13 +9174,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empezar"
+            "value": "Inicia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij"
+            "value": "Spustit"
           }
         },
         "da": {
@@ -9192,55 +9192,55 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Έναρξη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empezar"
+            "value": "Iniciar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Aloita"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commencer"
+            "value": "Démarrer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "התחל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "प्रारंभ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Pokreni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Indítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulai"
+            "value": "Mula"
           }
         },
         "nb": {
@@ -9252,31 +9252,31 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Começar"
+            "value": "Iniciar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizia"
+            "value": "Pornește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij"
+            "value": "Spustiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Starta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Старт"
+            "value": "Почати"
           }
         }
       }
@@ -9406,79 +9406,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comience con un perfil permisivo y ajuste las reglas gradualmente"
+            "value": "Comença amb un perfil permissiu i endurireix les regles gradualment"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij od profilu liberalnego i stopniowo zaostrzaj zasady"
+            "value": "Začněte s benevolentním profilem a pravidla postupně utahujte"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "Start med en eftergivende profil og stram reglerne gradvist til"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "Ξεκινήστε με ένα επιτρεπτικό προφίλ και αυστηροποιήστε σταδιακά τους κανόνες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comience con un perfil permisivo y ajuste las reglas gradualmente"
+            "value": "Empieza con un perfil permisivo y endurece las reglas gradualmente"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "Aloita sallivalla profiililla ja kiristä sääntöjä vähitellen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commencez avec un profil permissif et resserrez progressivement les règles"
+            "value": "Commencez avec un profil permissif, puis resserrez les règles graduellement"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "התחל עם פרופיל מתירני והחמר בהדרגה את הכללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "अनुमोदनशील प्रोफ़ाइल से शुरू करें और नियमों को धीरे-धीरे कड़ा करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "Započnite s popustljivim profilom i postupno pojačavajte pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "Kezdjen egy megengedő profillal, és fokozatosan szigorítsa a szabályokat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulailah dengan profil yang permisif dan perketat aturan secara bertahap"
+            "value": "Mulakan dengan profil permisif dan ketatkan peraturan secara beransur-ansur"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "Start med en ettergivende profil og stram inn reglene gradvis"
           }
         },
         "pt-PT": {
@@ -9490,25 +9490,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizia con un profilo permissivo e inasprisci gradualmente le regole"
+            "value": "Începeți cu un profil permisiv și înăspriți regulile treptat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij od profilu liberalnego i stopniowo zaostrzaj zasady"
+            "value": "Začnite s benevolentným profilom a pravidlá postupne sprísňujte"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start with a permissive profile and tighten rules gradually"
+            "value": "Börja med en tillåtande profil och skärp reglerna gradvis"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Начните с разрешающего профиля и постепенно ужесточайте правила."
+            "value": "Почніть із дозвільного профілю та поступово посилюйте правила"
           }
         }
       }
@@ -9638,13 +9638,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detener"
+            "value": "Atura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatrzymaj się"
+            "value": "Zastavit"
           }
         },
         "da": {
@@ -9656,7 +9656,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Διακοπή"
           }
         },
         "es-419": {
@@ -9668,7 +9668,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Lopeta"
           }
         },
         "fr-CA": {
@@ -9680,67 +9680,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "עצור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "रोकें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Zaustavi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Leállítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berhenti"
+            "value": "Hentikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Stopp"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pare"
+            "value": "Parar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fermare"
+            "value": "Oprește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatrzymaj się"
+            "value": "Zastaviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Stoppa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стоп"
+            "value": "Зупинити"
           }
         }
       }
@@ -9870,109 +9870,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de Netto Firewall: iniciar y detener el firewall, configurar permisos de red para aplicaciones individuales y revisar eventos recientes."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques del Netto Firewall: iniciar i aturar el tallafoc, configurar permisos de xarxa per a apps individuals i revisar els esdeveniments recents."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Netto Firewall: uruchamianie i zatrzymywanie firewalla, ustawianie uprawnień sieciowych dla poszczególnych aplikacji oraz przeglądanie ostatnich zdarzeń."
+            "value": "Tento manuál popisuje rozhraní a základní operace Netto Firewallu: spouštění a zastavování firewallu, nastavení síťových oprávnění pro jednotlivé aplikace a kontrolu nedávných událostí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i Netto Firewall: start og stop af firewallen, indstilling af netværkstilladelser for enkelte programmer og gennemgang af nylige hændelser."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του Netto Firewall: εκκίνηση και διακοπή του τείχους προστασίας, ρύθμιση δικαιωμάτων δικτύου για μεμονωμένες εφαρμογές και ανασκόπηση πρόσφατων συμβάντων."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de Netto Firewall: iniciar y detener el firewall, configurar permisos de red para aplicaciones individuales y revisar eventos recientes."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de Netto Firewall: iniciar y detener el cortafuegos, configurar permisos de red para apps individuales y revisar los eventos recientes."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "Tämä käsikirja kattaa Netto Firewallin käyttöliittymän ja perustoiminnot: palomuurin käynnistäminen ja pysäyttäminen, verkkolupien määrittäminen yksittäisille sovelluksille ja viimeaikaisten tapahtumien tarkasteleminen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base du pare-feu Netto : démarrage et arrêt du pare-feu, définition des autorisations réseau pour des applications individuelles et examen des événements récents."
+            "value": "Ce manuel couvre l'interface et les opérations de base de Netto Firewall : démarrer et arrêter le pare-feu, définir les autorisations réseau pour chaque application et consulter les événements récents."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של Netto Firewall: הפעלה ועצירה של חומת האש, הגדרת הרשאות רשת לאפליקציות בודדות וסקירת אירועים אחרונים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "यह मैन्युअल Netto Firewall के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: फ़ायरवॉल प्रारंभ और बंद करना, अलग-अलग ऐप के लिए नेटवर्क अनुमतियाँ सेट करना और हाल की घटनाएँ समीक्षित करना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u Netto Firewallu: pokretanje i zaustavljanje vatrozida, postavljanje mrežnih dopuštenja za pojedinačne aplikacije i pregled nedavnih događaja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "Ez a kézikönyv a Netto Firewall felületét és alapvető műveleteit ismerteti: a tűzfal indítása és leállítása, hálózati jogosultságok beállítása egyes alkalmazásokhoz és a legutóbbi események áttekintése."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan pengoperasian dasar Netto Firewall: memulai dan menghentikan firewall, mengatur izin jaringan untuk masing-masing aplikasi, dan meninjau kejadian terkini."
+            "value": "Manual ini merangkumi antara muka dan operasi asas Netto Firewall: memulakan dan menghentikan tembok api, menetapkan kebenaran rangkaian untuk apl individu dan menyemak peristiwa terkini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i Netto Firewall: starte og stoppe brannmuren, angi nettverkstillatelser for enkelte programmer og gjennomgå nylige hendelser."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual aborda a interface e as operações básicas do Netto Firewall: iniciar e parar o firewall, definir permissões de rede para aplicativos individuais e revisar eventos recentes."
+            "value": "Este manual abrange a interface e as operações básicas do Netto Firewall: iniciar e parar a firewall, definir permissões de rede para aplicações individuais e rever os eventos recentes."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base di Netto Firewall: avvio e arresto del firewall, impostazione delle autorizzazioni di rete per singole app e revisione degli eventi recenti."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale Netto Firewall: pornirea și oprirea firewall-ului, setarea permisiunilor de rețea pentru aplicații individuale și revizuirea evenimentelor recente."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Netto Firewall: uruchamianie i zatrzymywanie firewalla, ustawianie uprawnień sieciowych dla poszczególnych aplikacji oraz przeglądanie ostatnich zdarzeń."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie Netto Firewall: spúšťanie a zastavovanie firewallu, nastavenie sieťových povolení pre jednotlivé aplikácie a kontrolu nedávnych udalostí."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Netto Firewall: starting and stopping the firewall, setting network permissions for individual apps, and reviewing recent events."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i Netto Firewall: starta och stoppa brandväggen, ställa in nätverksbehörigheter för enskilda program och granska nyliga händelser."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом руководстве описываются интерфейс и основные операции брандмауэра Netto: запуск и остановка брандмауэра, настройка сетевых разрешений для отдельных приложений и просмотр последних событий."
+            "value": "Цей посібник охоплює інтерфейс і базові операції Netto Firewall: запуск і зупинка брандмауера, налаштування мережевих дозволів для окремих програм і перегляд останніх подій."
           }
         }
       }
@@ -10102,25 +10102,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consejos"
+            "value": "Consells"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki"
+            "value": "Tipy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Tip"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Συμβουλές"
           }
         },
         "es-419": {
@@ -10132,7 +10132,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Vinkit"
           }
         },
         "fr-CA": {
@@ -10144,31 +10144,31 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "טיפים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "सुझाव"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Savjeti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tips"
+            "value": "Tippek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kiat"
+            "value": "Petua"
           }
         },
         "nb": {
@@ -10180,19 +10180,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dicas"
+            "value": "Sugestões"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggerimenti"
+            "value": "Sfaturi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wskazówki"
+            "value": "Tipy"
           }
         },
         "sv": {
@@ -10204,7 +10204,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Советы"
+            "value": "Поради"
           }
         }
       }
@@ -10334,25 +10334,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoreo de tráfico"
+            "value": "Monitoratge del trànsit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitorowanie ruchu"
+            "value": "Monitorování provozu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "Trafikovervågning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "Παρακολούθηση κίνησης"
           }
         },
         "es-419": {
@@ -10364,7 +10364,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "Liikenteen seuranta"
           }
         },
         "fr-CA": {
@@ -10376,67 +10376,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "ניטור תעבורה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "ट्रैफ़िक निगरानी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "Nadzor prometa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "Forgalomfigyelés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pemantauan Lalu Lintas"
+            "value": "Pemantauan Trafik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "Trafikkovervåking"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoramento de tráfego"
+            "value": "Monitorização de tráfego"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoraggio del traffico"
+            "value": "Monitorizare trafic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitorowanie ruchu"
+            "value": "Monitorovanie prevádzky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traffic Monitoring"
+            "value": "Trafikövervakning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Мониторинг трафика"
+            "value": "Моніторинг трафіку"
           }
         }
       }
@@ -10566,25 +10566,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desconocido"
+            "value": "Desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany"
+            "value": "Neznámé"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Ukendt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Άγνωστο"
           }
         },
         "es-419": {
@@ -10596,7 +10596,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Tuntematon"
           }
         },
         "fr-CA": {
@@ -10608,25 +10608,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "לא ידוע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "अज्ञात"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Nepoznato"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Ismeretlen"
           }
         },
         "ms": {
@@ -10638,7 +10638,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Ukjent"
           }
         },
         "pt-PT": {
@@ -10650,25 +10650,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sconosciuto"
+            "value": "Necunoscut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany"
+            "value": "Neznáme"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown"
+            "value": "Okänt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неизвестно"
+            "value": "Невідомо"
           }
         }
       }
@@ -10798,109 +10798,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilice perfiles para diferentes entornos de red"
+            "value": "Utilitza perfils per a diferents entorns de xarxa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Używaj profili dla różnych środowisk sieciowych"
+            "value": "Používejte profily pro různá síťová prostředí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Brug profiler til forskellige netværksmiljøer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Χρησιμοποιήστε προφίλ για διαφορετικά περιβάλλοντα δικτύου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilice perfiles para diferentes entornos de red"
+            "value": "Usa perfiles para distintos entornos de red"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Käytä profiileja eri verkkoympäristöihin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utiliser des profils pour différents environnements réseau"
+            "value": "Utilisez des profils pour différents environnements réseau"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "השתמש בפרופילים עבור סביבות רשת שונות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "विभिन्न नेटवर्क वातावरणों के लिए प्रोफ़ाइल उपयोग करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Koristite profile za različita mrežna okruženja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Használjon profilokat különböző hálózati környezetekhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Gunakan profil untuk persekitaran rangkaian berbeza"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Bruk profiler for ulike nettverksmiljøer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use perfis para diferentes ambientes de rede"
+            "value": "Utilize perfis para diferentes ambientes de rede"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilizza profili per diversi ambienti di rete"
+            "value": "Folosiți profiluri pentru diferite medii de rețea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Używaj profili dla różnych środowisk sieciowych"
+            "value": "Používajte profily pre rôzne sieťové prostredia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use profiles for different network environments"
+            "value": "Använd profiler för olika nätverksmiljöer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Используйте профили для разных сетевых сред"
+            "value": "Використовуйте профілі для різних мережевих середовищ"
           }
         }
       }
@@ -11030,37 +11030,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -11072,67 +11072,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -11262,37 +11262,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando se detiene el firewall, no se aplican las reglas por aplicación."
+            "value": "Quan el tallafoc està aturat, les regles per aplicació no s'apliquen."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdy zapora jest zatrzymana, reguły dotyczące poszczególnych aplikacji nie są egzekwowane."
+            "value": "Je-li firewall zastaven, pravidla pro jednotlivé aplikace se nevynucují."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "Når firewallen er stoppet, håndhæves reglerne pr. app ikke."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "Όταν το τείχος προστασίας είναι σταματημένο, οι κανόνες ανά εφαρμογή δεν εφαρμόζονται."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando se detiene el firewall, no se aplican las reglas por aplicación."
+            "value": "Cuando el cortafuegos está detenido, las reglas por aplicación no se aplican."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "Kun palomuuri on pysäytetty, sovelluskohtaisia sääntöjä ei noudateta."
           }
         },
         "fr-CA": {
@@ -11304,67 +11304,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "כשחומת האש מופסקת, כללי כל יישום אינם נאכפים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "जब फ़ायरवॉल रोका गया हो, तो प्रति-ऐप नियम लागू नहीं होते।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "Kada je vatrozid zaustavljen, pravila po aplikaciji se ne provode."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "Ha a tűzfal le van állítva, az alkalmazásonkénti szabályok nem lépnek életbe."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saat firewall dihentikan, aturan per aplikasi tidak diterapkan."
+            "value": "Apabila tembok api dihentikan, peraturan setiap apl tidak dikuatkuasakan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "Når brannmuren er stoppet, håndheves ikke reglene per app."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando o firewall é interrompido, as regras por aplicativo não são aplicadas."
+            "value": "Quando a firewall está parada, as regras por aplicação não são aplicadas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando il firewall viene arrestato, le regole per app non vengono applicate."
+            "value": "Când paravanul de protecție este oprit, regulile per aplicație nu se aplică."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdy zapora jest zatrzymana, reguły dotyczące poszczególnych aplikacji nie są egzekwowane."
+            "value": "Ak je firewall zastavený, pravidlá pre jednotlivé aplikácie sa nevynucujú."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "When the firewall is stopped, the per-app rules are not enforced."
+            "value": "När brandväggen är stoppad tillämpas inte reglerna per app."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Когда брандмауэр остановлен, правила для каждого приложения не применяются."
+            "value": "Коли брандмауер зупинено, правила для окремих програм не застосовуються."
           }
         }
       }

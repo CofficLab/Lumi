@@ -127,25 +127,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuevo chat"
+            "value": "Xat nou"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy czat"
+            "value": "Nový chat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "Ny chat"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "Νέα συνομιλία"
           }
         },
         "es-419": {
@@ -157,79 +157,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "Uusi keskustelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nouvelle discussion"
+            "value": "Nouveau clavardage"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "צ'אט חדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "नया चैट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "Novi razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "Új csevegés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obrolan Baru"
+            "value": "Sembang Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "Ny chat"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Novo bate-papo"
+            "value": "Novo chat"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuova chiacchierata"
+            "value": "Chat nou"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy czat"
+            "value": "Nový chat"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Chat"
+            "value": "Ny chatt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новый чат"
+            "value": "Новий чат"
           }
         }
       }
@@ -359,25 +359,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nueva conversación"
+            "value": "Conversa nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowa rozmowa"
+            "value": "Nová konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "Ny samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "Νέα συζήτηση"
           }
         },
         "es-419": {
@@ -389,7 +389,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "Uusi keskustelu"
           }
         },
         "fr-CA": {
@@ -401,37 +401,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "שיחה חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "नई बातचीत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "Novi razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "Új beszélgetés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan baru"
+            "value": "Perbualan baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "Ny samtale"
           }
         },
         "pt-PT": {
@@ -443,25 +443,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuova conversazione"
+            "value": "Conversație nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowa rozmowa"
+            "value": "Nová konverzácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New conversation"
+            "value": "Ny konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новый разговор"
+            "value": "Нова розмова"
           }
         }
       }
@@ -591,25 +591,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abierto"
+            "value": "Obert"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarty"
+            "value": "Otevřeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "Åbnet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "Ανοιχτό"
           }
         },
         "es-419": {
@@ -621,7 +621,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "Avattu"
           }
         },
         "fr-CA": {
@@ -633,25 +633,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "נפתח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "खोला गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "Otvoreno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "Megnyitva"
           }
         },
         "ms": {
@@ -663,7 +663,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "Åpnet"
           }
         },
         "pt-PT": {
@@ -675,25 +675,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aperto"
+            "value": "Deschis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwarty"
+            "value": "Otvorené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opened"
+            "value": "Öppnad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыто"
+            "value": "Відкрито"
           }
         }
       }
@@ -823,37 +823,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparar nueva conversación"
+            "value": "Prepara una conversa nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przygotuj nową rozmowę"
+            "value": "Připravit novou konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "Forbered ny samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "Προετοιμασία νέας συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparar nueva conversación"
+            "value": "Preparar conversación nueva"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "Valmistele uusi keskustelu"
           }
         },
         "fr-CA": {
@@ -865,67 +865,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "הכנת שיחה חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "नई बातचीत तैयार करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "Pripremi novi razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "Új beszélgetés előkészítése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Siapkan percakapan baru"
+            "value": "Sediakan perbualan baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "Forbered ny samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare uma nova conversa"
+            "value": "Preparar conversa nova"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepara una nuova conversazione"
+            "value": "Pregătește o conversație nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przygotuj nową rozmowę"
+            "value": "Pripraviť novú konverzáciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prepare new conversation"
+            "value": "Förbered ny konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подготовьте новый разговор"
+            "value": "Підготувати нову розмову"
           }
         }
       }
@@ -1055,109 +1055,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comience en una nueva conversación"
+            "value": "Inicia en una conversa nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozpocznij w nowej rozmowie"
+            "value": "Zahájit v nové konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "Start i ny samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "Έναρξη σε νέα συνομιλία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comience en una nueva conversación"
+            "value": "Iniciar en una conversación nueva"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "Aloita uudessa keskustelussa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commencer dans une nouvelle conversation"
+            "value": "Démarrer dans une nouvelle conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "התחל בשיחה חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "नई बातचीत में शुरू करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "Započni u novom razgovoru"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "Indítás új beszélgetésben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulailah Percakapan Baru"
+            "value": "Mulakan dalam Perbualan Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "Start i ny samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comece em uma nova conversa"
+            "value": "Iniciar numa nova conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizia in una nuova conversazione"
+            "value": "Începe într-o conversație nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozpocznij w nowej rozmowie"
+            "value": "Začať v novej konverzácii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in New Conversation"
+            "value": "Starta i ny konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Начать новый разговор"
+            "value": "Почати в новій розмові"
           }
         }
       }
@@ -1287,109 +1287,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar una nueva conversación"
+            "value": "Inicia en una conversa nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij od nowej rozmowy"
+            "value": "Zahájit v nové konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "Start i ny samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "Έναρξη σε νέα συνομιλία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar una nueva conversación"
+            "value": "Iniciar en una conversación nueva"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "Aloita uudessa keskustelussa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commencer une nouvelle conversation"
+            "value": "Démarrer dans une nouvelle conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "התחל בשיחה חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "नई बातचीत में शुरू करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "Započni u novom razgovoru"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "Indítás új beszélgetésben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulailah percakapan baru"
+            "value": "Mulakan dalam perbualan baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "Start i ny samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar uma nova conversa"
+            "value": "Iniciar numa nova conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inizia una nuova conversazione"
+            "value": "Începe într-o conversație nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zacznij od nowej rozmowy"
+            "value": "Začať v novej konverzácii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start in a new conversation"
+            "value": "Starta i en ny konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Начать новый разговор"
+            "value": "Почати в новій розмові"
           }
         }
       }
@@ -1519,109 +1519,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empezando…"
+            "value": "S'està iniciant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaczynam…"
+            "value": "Spouští se…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "Starter…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "Έναρξη…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Empezando…"
+            "value": "Iniciando…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "Aloitetaan…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commencer…"
+            "value": "Démarrage…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "מתחיל…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "प्रारंभ हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "Pokretanje…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "Indítás…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulai…"
+            "value": "Memulakan…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "Starter…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Começando…"
+            "value": "A iniciar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "A partire…"
+            "value": "Se pornește…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaczynam…"
+            "value": "Spúšťa sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starting…"
+            "value": "Startar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Начало…"
+            "value": "Запуск…"
           }
         }
       }
@@ -1751,37 +1751,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuevo tema sugerido"
+            "value": "Tema nou suggerit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sugerowany nowy temat"
+            "value": "Navrhované nové téma"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "Foreslået nyt emne"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "Προτεινόμενο νέο θέμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuevo tema sugerido"
+            "value": "Tema nuevo sugerido"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "Ehdotettu uusi aihe"
           }
         },
         "fr-CA": {
@@ -1793,37 +1793,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "נושא חדש מוצע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "सुझाया गया नया विषय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "Predložena nova tema"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "Javasolt új téma"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disarankan Topik Baru"
+            "value": "Topik Baharu Dicadangkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "Foreslått nytt emne"
           }
         },
         "pt-PT": {
@@ -1835,25 +1835,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuovo argomento suggerito"
+            "value": "Subiect nou sugerat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sugerowany nowy temat"
+            "value": "Navrhovaná nová téma"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suggested New Topic"
+            "value": "Föreslaget nytt ämne"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предлагаемая новая тема"
+            "value": "Запропонована нова тема"
           }
         }
       }

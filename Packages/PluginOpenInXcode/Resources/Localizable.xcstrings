@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir en Xcode"
+            "value": "Obre a l'Xcode"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w Xcode"
+            "value": "Otevřít v Xcode"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Åbn i Xcode"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Άνοιγμα στο Xcode"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Avaa Xcodessa"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "פתח ב-Xcode"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Xcode में खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Otvori u Xcodeu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Megnyitás az Xcode-ban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Di Xcode"
+            "value": "Buka dalam Xcode"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Åpne i Xcode"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri in Xcode"
+            "value": "Deschide în Xcode"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w Xcode"
+            "value": "Otvoriť v Xcode"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open In Xcode"
+            "value": "Öppna i Xcode"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть в Xcode"
+            "value": "Відкрити в Xcode"
           }
         }
       }
@@ -358,79 +358,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permita que LLM abra proyectos en Xcode."
+            "value": "Permet que el LLM obri projectes a l'Xcode."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zezwól LLM na otwieranie projektów w Xcode."
+            "value": "Povolit LLM otevírat projekty v Xcode."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "Tillad LLM at åbne projekter i Xcode."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "Να επιτρέπεται στο LLM να ανοίγει έργα στο Xcode."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permita que LLM abra proyectos en Xcode."
+            "value": "Permitir que el LLM abra proyectos en Xcode."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "Salli LLM:n avata projekteja Xcodessa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autorisez LLM à ouvrir des projets dans Xcode."
+            "value": "Autoriser le LLM à ouvrir des projets dans Xcode."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "לאפשר ל-LLM לפתוח פרויקטים ב-Xcode."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "LLM को Xcode में प्रोजेक्ट खोलने दें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "Dopusti LLM-u otvaranje projekata u Xcodeu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "Engedélyezze az LLM-nek projektek megnyitását az Xcode-ban."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izinkan LLM membuka proyek di Xcode."
+            "value": "Benarkan LLM membuka projek dalam Xcode."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "Tillat at LLM åpner prosjekter i Xcode."
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consenti a LLM di aprire progetti in Xcode."
+            "value": "Permite LLM-ului să deschidă proiecte în Xcode."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zezwól LLM na otwieranie projektów w Xcode."
+            "value": "Povoliť LLM otvárať projekty v Xcode."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Allow LLM to open projects in Xcode."
+            "value": "Tillåt att LLM öppnar projekt i Xcode."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разрешить LLM открывать проекты в Xcode."
+            "value": "Дозволити LLM відкривати проєкти в Xcode."
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se puede abrir el proyecto"
+            "value": "No es pot obrir el projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć projektu"
+            "value": "Projekt nelze otevřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "Kan ikke åbne projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "Δεν είναι δυνατό το άνοιγμα του έργου"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "Projektia ei voi avata"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "לא ניתן לפתוח את הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "प्रोजेक्ट नहीं खोला जा सकता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "Nije moguće otvoriti projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "A projekt nem nyitható meg"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat membuka proyek"
+            "value": "Projek tidak dapat dibuka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "Kan ikke åpne prosjektet"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile aprire il progetto"
+            "value": "Proiectul nu poate fi deschis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć projektu"
+            "value": "Projekt nie je možné otvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cannot open project"
+            "value": "Det går inte att öppna projektet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не могу открыть проект"
+            "value": "Не вдається відкрити проєкт"
           }
         }
       }

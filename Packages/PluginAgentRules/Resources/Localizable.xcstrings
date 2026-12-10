@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld reglas"
+            "value": "%lld regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasady %lld"
+            "value": "%lld pravidel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld κανόνες"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld sääntöä"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld नियम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld szabály"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld aturan"
+            "value": "%lld peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld regler"
           }
         },
         "pt-PT": {
@@ -442,19 +442,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regole %lld"
+            "value": "%lld reguli"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasady %lld"
+            "value": "%lld pravidiel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rules"
+            "value": "%lld regler"
           }
         },
         "uk": {
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld reglas disponibles"
+            "value": "%lld regles disponibles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld dostępnych reguł"
+            "value": "%lld dostupných pravidel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld tilgængelige regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld διαθέσιμοι κανόνες"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld käytettävissä olevaa sääntöä"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld כללים זמינים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld उपलब्ध नियम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld dostupnih pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld elérhető szabály"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld aturan yang tersedia"
+            "value": "%lld peraturan tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld tilgjengelige regler"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld regole disponibili"
+            "value": "%lld reguli disponibile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld dostępnych reguł"
+            "value": "%lld dostupných pravidiel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld 个可用规则"
+            "value": "%lld tillgängliga regler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld доступных правил"
+            "value": "%lld доступних правил"
           }
         }
       }
@@ -823,25 +823,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruta absoluta al directorio del proyecto que contiene la carpeta .lumi/rules."
+            "value": "Camí absolut al directori del projecte que conté la carpeta .lumi/rules."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka bezwzględna do katalogu projektu zawierającego folder .lumi/rules."
+            "value": "Absolutní cesta k adresáři projektu obsahujícímu složku .lumi/rules."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "Absolut sti til projektmappen, der indeholder .lumi/rules-mappen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "Απόλυτη διαδρομή προς τον κατάλογο έργου που περιέχει τον φάκελο .lumi/rules."
           }
         },
         "es-419": {
@@ -853,7 +853,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "Absoluuttinen polku projektikansioon, joka sisältää .lumi/rules-kansion."
           }
         },
         "fr-CA": {
@@ -865,37 +865,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "נתיב מוחלט לספריית הפרויקט המכילה את התיקייה .lumi/rules."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "प्रोजेक्ट निर्देशिका का पूर्ण पथ जिसमें .lumi/rules फ़ोल्डर है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "Apsolutna putanja do direktorija projekta koji sadrži mapu .lumi/rules."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "Abszolút útvonal a .lumi/rules mappát tartalmazó projektkönyvtárhoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalur absolut ke direktori proyek yang berisi folder .lumi/rules."
+            "value": "Laluan mutlak ke direktori projek yang mengandungi folder .lumi/rules."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "Absolutt sti til prosjektkatalogen som inneholder .lumi/rules-mappen."
           }
         },
         "pt-PT": {
@@ -907,25 +907,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percorso assoluto alla directory del progetto contenente la cartella .lumi/rules."
+            "value": "Cale absolută către directorul proiectului care conține folderul .lumi/rules."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka bezwzględna do katalogu projektu zawierającego folder .lumi/rules."
+            "value": "Absolútna cesta k adresáru projektu obsahujúcemu priečinok .lumi/rules."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Absolute path to the project directory containing .lumi/rules folder."
+            "value": "Absolut sökväg till projektkatalogen som innehåller mappen .lumi/rules."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Абсолютный путь к каталогу проекта, содержащему папку .lumi/rules."
+            "value": "Абсолютний шлях до каталогу проєкту, що містить теку .lumi/rules."
           }
         }
       }
@@ -1055,25 +1055,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reglas del agente"
+            "value": "Regles de l'agent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regulamin agenta"
+            "value": "Pravidla agenta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "Agentregler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "Κανόνες πράκτορα"
           }
         },
         "es-419": {
@@ -1085,73 +1085,73 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "Agentin säännöt"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Règles des agents"
+            "value": "Règles de l'agent"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "כללי הסוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "एजेंट नियम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "Pravila agenta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "Ügynökszabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aturan Agen"
+            "value": "Peraturan Ejen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "Agentregler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regras do Agente"
+            "value": "Regras do agente"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regole dell'agente"
+            "value": "Reguli agent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regulamin agenta"
+            "value": "Pravidlá agenta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Rules"
+            "value": "Agentregler"
           }
         },
         "uk": {
@@ -1287,37 +1287,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cree un nuevo documento de reglas en el directorio .lumi/rules de un proyecto. El documento se creará como un archivo Markdown con el título y contenido especificados."
+            "value": "Crea un document de regles nou al directori .lumi/rules d'un projecte. El document es crearà com a fitxer Markdown amb el títol i el contingut especificats."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz nowy dokument reguł w katalogu .lumi/rules projektu. Dokument zostanie utworzony jako plik Markdown z określonym tytułem i zawartością."
+            "value": "Vytvořte nový dokument pravidel v adresáři .lumi/rules projektu. Dokument bude vytvořen jako soubor Markdown se zadaným názvem a obsahem."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "Opret et nyt regeldokument i et projekts .lumi/rules-mappe. Dokumentet oprettes som en Markdown-fil med den angivne titel og det angivne indhold."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "Δημιουργήστε νέο έγγραφο κανόνων στον κατάλογο .lumi/rules ενός έργου. Το έγγραφο θα δημιουργηθεί ως αρχείο Markdown με τον καθορισμένο τίτλο και περιεχόμενο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cree un nuevo documento de reglas en el directorio .lumi/rules de un proyecto. El documento se creará como un archivo Markdown con el título y contenido especificados."
+            "value": "Crea un documento de reglas nuevo en el directorio .lumi/rules de un proyecto. El documento se creará como archivo Markdown con el título y el contenido especificados."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "Luo uusi sääntödokumentti projektin .lumi/rules-hakemistoon. Dokumentti luodaan Markdown-tiedostona annetulla otsikolla ja sisällöllä."
           }
         },
         "fr-CA": {
@@ -1329,67 +1329,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "צרו מסמך כללים חדש בתיקיית .lumi/rules של פרויקט. המסמך ייווצר כקובץ Markdown עם הכותרת והתוכן שצוינו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "किसी प्रोजेक्ट की .lumi/rules निर्देशिका में नया नियम दस्तावेज़ बनाएँ। दस्तावेज़ निर्दिष्ट शीर्षक और सामग्री के साथ Markdown फ़ाइल के रूप में बनाया जाएगा।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "Stvorite novi dokument pravila u direktoriju .lumi/rules projekta. Dokument će se stvoriti kao Markdown datoteka s navedenim naslovom i sadržajem."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "Hozzon létre új szabálydokumentumot egy projekt .lumi/rules könyvtárában. A dokumentum Markdown-fájlként jön létre a megadott címmel és tartalommal."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buat dokumen aturan baru di direktori .lumi/rules proyek. Dokumen akan dibuat sebagai file Markdown dengan judul dan konten yang ditentukan."
+            "value": "Cipta dokumen peraturan baharu dalam direktori .lumi/rules projek. Dokumen akan dicipta sebagai fail Markdown dengan tajuk dan kandungan yang ditentukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "Opprett et nytt regeldokument i et prosjekts .lumi/rules-mappe. Dokumentet opprettes som en Markdown-fil med angitt tittel og innhold."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crie um novo documento de regras no diretório .lumi/rules de um projeto. O documento será criado como um arquivo Markdown com título e conteúdo especificados."
+            "value": "Cria um novo documento de regras no diretório .lumi/rules de um projeto. O documento será criado como ficheiro Markdown com o título e o conteúdo especificados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea un nuovo documento di regola nella directory .lumi/rules di un progetto. Il documento verrà creato come file Markdown con il titolo e il contenuto specificati."
+            "value": "Creați un document nou de reguli în directorul .lumi/rules al unui proiect. Documentul va fi creat ca fișier Markdown cu titlul și conținutul specificate."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz nowy dokument reguł w katalogu .lumi/rules projektu. Dokument zostanie utworzony jako plik Markdown z określonym tytułem i zawartością."
+            "value": "Vytvorte nový dokument pravidiel v adresári .lumi/rules projektu. Dokument sa vytvorí ako súbor Markdown so zadaným názvom a obsahom."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create a new rule document in the .lumi/rules directory of a project. The document will be created as a Markdown file with the specified title and content."
+            "value": "Skapa ett nytt regeldokument i ett projekts .lumi/rules-katalog. Dokumentet skapas som en Markdown-fil med angiven titel och innehåll."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создайте новый документ правила в каталоге .lumi/rules проекта. Документ будет создан как файл Markdown с указанным заголовком и содержимым."
+            "value": "Створіть новий документ правил у каталозі .lumi/rules проєкту. Документ буде створено як файл Markdown із зазначеними заголовком і вмістом."
           }
         }
       }
@@ -1519,109 +1519,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumere todos los documentos de reglas en el directorio .lumi/rules de un proyecto. Devuelve metadatos que incluyen nombre de archivo, título, descripción, tamaño de archivo y fecha de modificación para cada documento de regla."
+            "value": "Llista tots els documents de regles del directori .lumi/rules d'un projecte. Retorna metadades com el nom del fitxer, el títol, la descripció, la mida i la data de modificació de cada document de regles."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista wszystkich dokumentów reguł w katalogu .lumi/rules projektu. Zwraca metadane, w tym nazwę pliku, tytuł, opis, rozmiar pliku i datę modyfikacji dla każdego dokumentu reguły."
+            "value": "Vypíše všechny dokumenty pravidel v adresáři .lumi/rules projektu. Vrací metadata včetně názvu souboru, titulku, popisu, velikosti souboru a data úpravy každého dokumentu pravidel."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "Vis alle regeldokumenter i en projektmappe .lumi/rules. Returnerer metadata inklusive filnavn, titel, beskrivelse, filstørrelse og ændringsdato for hvert regeldokument."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "Εμφανίζει όλα τα έγγραφα κανόνων στον κατάλογο .lumi/rules ενός έργου. Επιστρέφει μεταδεδομένα που περιλαμβάνουν όνομα αρχείου, τίτλο, περιγραφή, μέγεθος αρχείου και ημερομηνία τροποποίησης για κάθε έγγραφο κανόνων."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumere todos los documentos de reglas en el directorio .lumi/rules de un proyecto. Devuelve metadatos que incluyen nombre de archivo, título, descripción, tamaño de archivo y fecha de modificación para cada documento de regla."
+            "value": "Lista todos los documentos de reglas del directorio .lumi/rules de un proyecto. Devuelve metadatos como el nombre del archivo, el título, la descripción, el tamaño y la fecha de modificación de cada documento de reglas."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "Luettelee projektin .lumi/rules-hakemiston kaikki sääntödokumentit. Palauttaa metatiedot, mukaan lukien tiedostonimen, otsikon, kuvauksen, tiedostokoon ja muokkauspäivämäärän kullekin sääntödokumentille."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Répertoriez tous les documents de règles dans le répertoire .lumi/rules d'un projet. Renvoie les métadonnées, notamment le nom de fichier, le titre, la description, la taille du fichier et la date de modification pour chaque document de règles."
+            "value": "Liste tous les documents de règles du répertoire .lumi/rules d'un projet. Renvoie des métadonnées incluant le nom de fichier, le titre, la description, la taille et la date de modification de chaque document de règles."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "מפרט את כל מסמכי הכללים בספריית .lumi/rules של פרויקט. מחזיר מטא-נתונים הכוללים שם קובץ, כותרת, תיאור, גודל קובץ ותאריך שינוי עבור כל מסמך כללים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "किसी प्रोजेक्ट की .lumi/rules निर्देशिका में सभी नियम दस्तावेज़ सूचीबद्ध करता है। प्रत्येक नियम दस्तावेज़ के लिए फ़ाइल नाम, शीर्षक, विवरण, फ़ाइल आकार और संशोधन तिथि सहित मेटाडेटा लौटाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "Navodi sve dokumente pravila u mapi .lumi/rules projekta. Vraća metapodatke uključujući naziv datoteke, naslov, opis, veličinu datoteke i datum izmjene za svaki dokument pravila."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "Kilistázza egy projekt .lumi/rules könyvtárában lévő összes szabálydokumentumot. Metaadatokat ad vissza, beleértve a fájlnevet, a címet, a leírást, a fájlméretet és a módosítás dátumát minden szabálydokumentumhoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cantumkan semua dokumen aturan di direktori .lumi/rules suatu proyek. Mengembalikan metadata termasuk nama file, judul, deskripsi, ukuran file, dan tanggal modifikasi untuk setiap dokumen aturan."
+            "value": "Senaraikan semua dokumen peraturan dalam direktori .lumi/rules sesuatu projek. Memulangkan metadata termasuk nama fail, tajuk, penerangan, saiz fail dan tarikh pengubahsuaian bagi setiap dokumen peraturan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "Viser alle regeldokumenter i .lumi/rules-katalogen til et prosjekt. Returnerer metadata inkludert filnavn, tittel, beskrivelse, filstørrelse og endringsdato for hvert regeldokument."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste todos os documentos de regras no diretório .lumi/rules de um projeto. Retorna metadados incluindo nome do arquivo, título, descrição, tamanho do arquivo e data de modificação para cada documento de regra."
+            "value": "Lista todos os documentos de regras no diretório .lumi/rules de um projeto. Devolve metadados, incluindo nome do ficheiro, título, descrição, tamanho e data de modificação de cada documento de regras."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenca tutti i documenti delle regole nella directory .lumi/rules di un progetto. Restituisce metadati inclusi nome file, titolo, descrizione, dimensione file e data di modifica per ciascun documento di regola."
+            "value": "Listează toate documentele de reguli din directorul .lumi/rules al unui proiect. Returnează metadate, inclusiv numele fișierului, titlul, descrierea, dimensiunea fișierului și data modificării pentru fiecare document de reguli."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista wszystkich dokumentów reguł w katalogu .lumi/rules projektu. Zwraca metadane, w tym nazwę pliku, tytuł, opis, rozmiar pliku i datę modyfikacji dla każdego dokumentu reguły."
+            "value": "Vypíše všetky dokumenty pravidiel v adresári .lumi/rules projektu. Vracia metadáta vrátane názvu súboru, titulu, popisu, veľkosti súboru a dátumu úpravy pre každý dokument pravidiel."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "List all rule documents in the .lumi/rules directory of a project. Returns metadata including filename, title, description, file size, and modification date for each rule document."
+            "value": "Listar alla regeldokument i ett projekts .lumi/rules-katalog. Returnerar metadata inklusive filnamn, titel, beskrivning, filstorlek och ändringsdatum för varje regeldokument."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перечислите все документы правил в каталоге .lumi/rules проекта. Возвращает метаданные, включая имя файла, заголовок, описание, размер файла и дату изменения для каждого документа правила."
+            "value": "Перелічує всі документи правил у каталозі .lumi/rules проєкту. Повертає метадані, зокрема ім'я файлу, заголовок, опис, розмір файлу та дату змінення кожного документа правил."
           }
         }
       }
@@ -1751,109 +1751,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Número máximo de reglas para devolver (predeterminado: todas)."
+            "value": "Nombre màxim de regles a retornar (per defecte: totes)."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maksymalna liczba reguł do zwrócenia (domyślnie: wszystkie)."
+            "value": "Maximální počet pravidel k vrácení (výchozí: vše)."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "Maksimalt antal regler, der skal returneres (standard: alle)."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "Μέγιστος αριθμός κανόνων προς επιστροφή (προεπιλογή: όλοι)."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Número máximo de reglas para devolver (predeterminado: todas)."
+            "value": "Número máximo de reglas a devolver (predeterminado: todas)."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "Palautettavien sääntöjen enimmäismäärä (oletus: kaikki)."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre maximum de règles à renvoyer (par défaut : toutes)."
+            "value": "Nombre maximal de règles à renvoyer (par défaut : toutes)."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "מספר כללים מקסימלי להחזרה (ברירת מחדל: הכול)."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "लौटाने के लिए नियमों की अधिकतम संख्या (डिफ़ॉल्ट: सभी)।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "Najveći broj pravila za vraćanje (zadano: sva)."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "A visszaadható szabályok maximális száma (alapértelmezett: összes)."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jumlah maksimum aturan yang akan dikembalikan (default: semua)."
+            "value": "Bilangan maksimum peraturan untuk dipulangkan (lalai: semua)."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "Maksimalt antall regler som returneres (standard: alle)."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Número máximo de regras a serem retornadas (padrão: todas)."
+            "value": "Número máximo de regras a devolver (predefinido: todas)."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Numero massimo di regole da restituire (impostazione predefinita: tutte)."
+            "value": "Număr maxim de reguli de returnat (implicit: toate)."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maksymalna liczba reguł do zwrócenia (domyślnie: wszystkie)."
+            "value": "Maximálny počet pravidiel na vrátenie (predvolené: všetky)."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maximum number of rules to return (default: all)."
+            "value": "Maximalt antal regler att returnera (standard: alla)."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Максимальное количество возвращаемых правил (по умолчанию: все)."
+            "value": "Максимальна кількість правил для повернення (типово: усі)."
           }
         }
       }
@@ -1983,25 +1983,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay proyectos"
+            "value": "Encara no hi ha projectes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych projektów"
+            "value": "Zatím žádné projekty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Endnu ingen projekter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Δεν υπάρχουν ακόμη έργα"
           }
         },
         "es-419": {
@@ -2013,7 +2013,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Ei vielä projekteja"
           }
         },
         "fr-CA": {
@@ -2025,37 +2025,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "אין עדיין פרויקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "अभी तक कोई प्रोजेक्ट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Još nema projekata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Még nincsenek projektek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada proyek"
+            "value": "Belum ada projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Ingen prosjekter ennå"
           }
         },
         "pt-PT": {
@@ -2067,25 +2067,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun progetto ancora"
+            "value": "Încă niciun proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych projektów"
+            "value": "Zatiaľ žiadne projekty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No projects yet"
+            "value": "Inga projekt än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пока нет проектов"
+            "value": "Ще немає проєктів"
           }
         }
       }
@@ -2215,25 +2215,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin reglas"
+            "value": "Cap regla"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zasad"
+            "value": "Žádná pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "Ingen regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "Κανένας κανόνας"
           }
         },
         "es-419": {
@@ -2245,7 +2245,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "Ei sääntöjä"
           }
         },
         "fr-CA": {
@@ -2257,37 +2257,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "אין כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "कोई नियम नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "Nema pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "Nincsenek szabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Aturan"
+            "value": "Tiada Peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "Ingen regler"
           }
         },
         "pt-PT": {
@@ -2299,25 +2299,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna regola"
+            "value": "Nicio regulă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zasad"
+            "value": "Žiadne pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Rules"
+            "value": "Inga regler"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет правил"
+            "value": "Немає правил"
           }
         }
       }
@@ -2447,25 +2447,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay reglas disponibles para el proyecto actual."
+            "value": "No hi ha regles disponibles per al projecte actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak dostępnych reguł dla bieżącego projektu."
+            "value": "Pro aktuální projekt nejsou k dispozici žádná pravidla."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "Ingen regler tilgængelige for det aktuelle projekt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "Δεν υπάρχουν διαθέσιμοι κανόνες για το τρέχον έργο."
           }
         },
         "es-419": {
@@ -2477,79 +2477,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "Nykyiselle projektille ei ole sääntöjä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucune règle disponible pour le projet en cours."
+            "value": "Aucune règle disponible pour le projet actuel."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "אין כללים זמינים לפרויקט הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "वर्तमान प्रोजेक्ट के लिए कोई नियम उपलब्ध नहीं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "Za trenutačni projekt nema dostupnih pravila."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "Az aktuális projekthez nem érhetők el szabályok."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada aturan yang tersedia untuk proyek saat ini."
+            "value": "Tiada peraturan tersedia untuk projek semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "Ingen regler tilgjengelig for gjeldende prosjekt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma regra disponível para o projeto atual."
+            "value": "Não há regras disponíveis para o projeto atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna regola disponibile per il progetto corrente."
+            "value": "Nicio regulă disponibilă pentru proiectul curent."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak dostępnych reguł dla bieżącego projektu."
+            "value": "Pre aktuálny projekt nie sú dostupné žiadne pravidlá."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules available for the current project."
+            "value": "Inga regler tillgängliga för det aktuella projektet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для текущего проекта нет доступных правил."
+            "value": "Для поточного проєкту немає доступних правил."
           }
         }
       }
@@ -2679,25 +2679,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay reglas"
+            "value": "Encara no hi ha regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych zasad"
+            "value": "Zatím žádná pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "Endnu ingen regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "Δεν υπάρχουν ακόμη κανόνες"
           }
         },
         "es-419": {
@@ -2709,49 +2709,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "Ei vielä sääntöjä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore de règles"
+            "value": "Aucune règle pour l'instant"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "אין עדיין כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "अभी तक कोई नियम नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "Još nema pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "Még nincsenek szabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada aturan"
+            "value": "Belum ada peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "Ingen regler ennå"
           }
         },
         "pt-PT": {
@@ -2763,25 +2763,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna regola ancora"
+            "value": "Încă nicio regulă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych zasad"
+            "value": "Zatiaľ žiadne pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No rules yet"
+            "value": "Inga regler än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Правил пока нет"
+            "value": "Ще немає правил"
           }
         }
       }
@@ -2911,37 +2911,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Directorio de reglas abiertas"
+            "value": "Obre el directori de regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz katalog reguł"
+            "value": "Otevřít adresář pravidel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "Åbn regelmappen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "Άνοιγμα καταλόγου κανόνων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Directorio de reglas abiertas"
+            "value": "Abrir el directorio de reglas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "Avaa sääntökansio"
           }
         },
         "fr-CA": {
@@ -2953,67 +2953,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "פתח תיקיית כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "नियम डायरेक्टरी खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "Otvori direktorij pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "Szabálykönyvtár megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Direktori Aturan"
+            "value": "Buka Direktori Peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "Åpne regelkatalogen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir diretório de regras"
+            "value": "Abrir o diretório de regras"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la directory delle regole"
+            "value": "Deschide directorul de reguli"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz katalog reguł"
+            "value": "Otvoriť adresár pravidiel"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Rules Directory"
+            "value": "Öppna regelkatalogen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть каталог правил"
+            "value": "Відкрити каталог правил"
           }
         }
       }
@@ -3143,25 +3143,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
@@ -3173,7 +3173,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -3185,37 +3185,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segarkan"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -3227,25 +3227,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -3376,25 +3376,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reglas"
+            "value": "Regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasady"
+            "value": "Pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Κανόνες"
           }
         },
         "es-419": {
@@ -3406,7 +3406,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Säännöt"
           }
         },
         "fr-CA": {
@@ -3418,37 +3418,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "नियम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Szabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aturan"
+            "value": "Peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Regler"
           }
         },
         "pt-PT": {
@@ -3460,19 +3460,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regole"
+            "value": "Reguli"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasady"
+            "value": "Pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Regler"
           }
         },
         "uk": {
@@ -3608,25 +3608,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar"
+            "value": "Cerca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szukaj"
+            "value": "Hledat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Søg"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Αναζήτηση"
           }
         },
         "es-419": {
@@ -3638,49 +3638,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Haku"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recherche"
+            "value": "Rechercher"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "חיפוש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Pretraži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Keresés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mencari"
+            "value": "Cari"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Søk"
           }
         },
         "pt-PT": {
@@ -3692,25 +3692,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ricerca"
+            "value": "Caută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szukaj"
+            "value": "Hľadať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search"
+            "value": "Sök"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск"
+            "value": "Пошук"
           }
         }
       }
@@ -3840,109 +3840,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un proyecto"
+            "value": "Selecciona un projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt"
+            "value": "Vybrat projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Vælg et projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Επιλογή έργου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un proyecto"
+            "value": "Seleccionar un proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Valitse projekti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez un projet"
+            "value": "Sélectionner un projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "בחר פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "प्रोजेक्ट चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Odaberi projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Projekt kijelölése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih proyek"
+            "value": "Pilih projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Velg et prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um projeto"
+            "value": "Selecionar um projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un progetto"
+            "value": "Selectează un proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt"
+            "value": "Vybrať projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a project"
+            "value": "Välj ett projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите проект"
+            "value": "Вибрати проєкт"
           }
         }
       }
@@ -4072,25 +4072,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El contenido del documento de reglas en formato Markdown. Si está vacío, solo se creará el encabezado del título."
+            "value": "El contingut del document de regles en format Markdown. Si està buit, només es crearà l'encapçalament del títol."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Treść dokumentu reguły w formacie Markdown. Jeśli jest pusty, utworzony zostanie tylko nagłówek tytułu."
+            "value": "Obsah dokumentu pravidel ve formátu Markdown. Pokud je prázdný, vytvoří se pouze nadpis."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "Indholdet af regeldokumentet i Markdown-format. Hvis det er tomt, oprettes kun titeloverskriften."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "Το περιεχόμενο του εγγράφου κανόνων σε μορφή Markdown. Αν είναι κενό, θα δημιουργηθεί μόνο η επικεφαλίδα τίτλου."
           }
         },
         "es-419": {
@@ -4102,79 +4102,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "Sääntöasiakirjan sisältö Markdown-muodossa. Jos se on tyhjä, luodaan vain otsikko."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le contenu du document de règles au format Markdown. S'il est vide, seul l'en-tête du titre sera créé."
+            "value": "Le contenu du document de règles au format Markdown. S'il est vide, seule l'en-tête du titre sera créée."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "תוכן מסמך הכללים בפורמט Markdown. אם ריק, תיווצר רק הכותרת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "Markdown प्रारूप में नियम दस्तावेज़ की सामग्री। यदि खाली है, तो केवल शीर्षक हेडिंग बनाई जाएगी।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "Sadržaj dokumenta pravila u formatu Markdown. Ako je prazan, stvorit će se samo naslovno zaglavlje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "A szabálydokumentum tartalma Markdown formátumban. Ha üres, csak a cím fejléc jön létre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Isi dokumen aturan dalam format penurunan harga. Jika kosong maka yang dibuat hanya judul judulnya saja."
+            "value": "Kandungan dokumen peraturan dalam format Markdown. Jika kosong, hanya tajuk akan dicipta."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "Innholdet i regeldokumentet i Markdown-format. Hvis det er tomt, opprettes bare titteloverskriften."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O conteúdo do documento de regras no formato Markdown. Se estiver vazio, apenas o título do título será criado."
+            "value": "O conteúdo do documento de regras no formato Markdown. Se estiver vazio, apenas o cabeçalho do título será criado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il contenuto del documento della regola in formato Markdown. Se vuoto, verrà creata solo l'intestazione del titolo."
+            "value": "Conținutul documentului de reguli în format Markdown. Dacă este gol, se va crea doar titlul."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Treść dokumentu reguły w formacie Markdown. Jeśli jest pusty, utworzony zostanie tylko nagłówek tytułu."
+            "value": "Obsah dokumentu pravidiel vo formáte Markdown. Ak je prázdny, vytvorí sa iba nadpis."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The content of the rule document in Markdown format. If empty, only the title heading will be created."
+            "value": "Innehållet i regeldokumentet i Markdown-format. Om det är tomt skapas bara titelrubriken."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Содержимое документа правила в формате Markdown. Если пусто, будет создан только заголовок."
+            "value": "Вміст документа правил у форматі Markdown. Якщо порожній, буде створено лише заголовок."
           }
         }
       }
@@ -4304,109 +4304,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El nombre de archivo del nuevo documento de reglas (sin extensión .md, se agregará automáticamente). Utilice la convención de nomenclatura kebab-case o Snake_case."
+            "value": "El nom de fitxer del document de regles nou (sense l'extensió .md; s'afegirà automàticament). Utilitza la convenció kebab-case o snake_case."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa pliku nowego dokumentu reguły (bez rozszerzenia .md, zostanie dodana automatycznie). Użyj konwencji nazewnictwa kebab-case lub Snake_case."
+            "value": "Název souboru nového dokumentu pravidel (bez přípony .md, přidá se automaticky). Použijte konvenci kebab-case nebo snake_case."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "Filnavnet til det nye regeldokument (uden .md-endelsen, den tilføjes automatisk). Brug navngivningskonventionen kebab-case eller snake_case."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "Το όνομα αρχείου του νέου εγγράφου κανόνων (χωρίς την επέκταση .md, θα προστεθεί αυτόματα). Χρησιμοποιήστε τη σύμβαση ονομασίας kebab-case ή snake_case."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El nombre de archivo del nuevo documento de reglas (sin extensión .md, se agregará automáticamente). Utilice la convención de nomenclatura kebab-case o Snake_case."
+            "value": "El nombre de archivo del nuevo documento de reglas (sin la extensión .md; se agregará automáticamente). Usa la convención kebab-case o snake_case."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "Uuden sääntöasiakirjan tiedostonimi (ilman .md-päätettä, se lisätään automaattisesti). Käytä kebab-case- tai snake_case-nimeämiskäytäntöä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le nom de fichier du nouveau document de règles (sans l'extension .md, sera ajouté automatiquement). Utilisez la convention de dénomination kebab-case ou Snake_case."
+            "value": "Le nom de fichier du nouveau document de règles (sans l'extension .md, ajoutée automatiquement). Utilisez la convention kebab-case ou snake_case."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "שם הקובץ של מסמך הכללים החדש (ללא סיומת .md, תתווסף אוטומטית). השתמש במוסכמת השמות kebab-case או snake_case."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "नए नियम दस्तावेज़ का फ़ाइल नाम (.md एक्सटेंशन के बिना, यह स्वतः जोड़ा जाएगा)। kebab-case या snake_case नामकरण परंपरा का उपयोग करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "Naziv datoteke novog dokumenta pravila (bez nastavka .md, dodat će se automatski). Koristite kebab-case ili snake_case konvenciju imenovanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "Az új szabálydokumentum fájlneve (.md kiterjesztés nélkül, a rendszer automatikusan hozzáadja). Használjon kebab-case vagy snake_case elnevezési konvenciót."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nama file untuk dokumen aturan baru (tanpa ekstensi .md, akan ditambahkan secara otomatis). Gunakan konvensi penamaan kebab-case atau Snake_case."
+            "value": "Nama fail untuk dokumen peraturan baharu (tanpa sambungan .md, akan ditambah secara automatik). Gunakan konvensyen penamaan kebab-case atau snake_case."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "Filnavnet for det nye regeldokumentet (uten .md-utvidelsen, den legges til automatisk). Bruk navnekonvensjonen kebab-case eller snake_case."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O nome do arquivo do novo documento de regra (sem extensão .md, será adicionado automaticamente). Use a convenção de nomenclatura kebab-case ou snake_case."
+            "value": "O nome do ficheiro do novo documento de regras (sem a extensão .md, que será adicionada automaticamente). Utilize a convenção kebab-case ou snake_case."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il nome file per il nuovo documento regola (senza estensione .md, verrà aggiunto automaticamente). Utilizza la convenzione di denominazione kebab-case o snake_case."
+            "value": "Numele fișierului noului document de reguli (fără extensia .md, care va fi adăugată automat). Folosiți convenția kebab-case sau snake_case."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa pliku nowego dokumentu reguły (bez rozszerzenia .md, zostanie dodana automatycznie). Użyj konwencji nazewnictwa kebab-case lub Snake_case."
+            "value": "Názov súboru nového dokumentu pravidiel (bez prípony .md, pridá sa automaticky). Použite konvenciu kebab-case alebo snake_case."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The filename for the new rule document (without .md extension, will be added automatically). Use kebab-case or snake_case naming convention."
+            "value": "Filnamnet för det nya regeldokumentet (utan .md-tillägget, det läggs till automatiskt). Använd namngivningskonventionen kebab-case eller snake_case."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Имя файла для нового документа правила (без расширения .md будет добавлено автоматически). Используйте соглашение об именовании kebab-case или Snake_case."
+            "value": "Ім'я файлу нового документа правил (без розширення .md, його буде додано автоматично). Використовуйте конвенцію kebab-case або snake_case."
           }
         }
       }
@@ -4536,25 +4536,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El título del documento de reglas (se agregará como encabezado de nivel 1)."
+            "value": "El títol del document de regles (s'afegirà com a encapçalament de nivell 1)."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł dokumentu reguły (zostanie dodany jako nagłówek poziomu 1)."
+            "value": "Název dokumentu pravidel (přidá se jako nadpis úrovně 1)."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "Titlen på regeldokumentet (tilføjes som overskrift på niveau 1)."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "Ο τίτλος του εγγράφου κανόνων (θα προστεθεί ως επικεφαλίδα επιπέδου 1)."
           }
         },
         "es-419": {
@@ -4566,79 +4566,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "Sääntöasiakirjan otsikko (lisätään tason 1 otsikkona)."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le titre du document de règles (sera ajouté comme en-tête de niveau 1)."
+            "value": "Le titre du document de règles (sera ajouté comme titre de niveau 1)."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "הכותרת של מסמך הכללים (תווסף ככותרת ברמה 1)."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "नियम दस्तावेज़ का शीर्षक (स्तर 1 की हेडिंग के रूप में जोड़ा जाएगा)।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "Naslov dokumenta pravila (dodat će se kao naslov razine 1)."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "A szabálydokumentum címe (1. szintű címsorként kerül hozzáadásra)."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Judul dokumen aturan (akan ditambahkan sebagai judul level 1)."
+            "value": "Tajuk dokumen peraturan (akan ditambah sebagai tajuk aras 1)."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "Tittelen på regeldokumentet (legges til som overskrift på nivå 1)."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O título do documento de regras (será adicionado como título de nível 1)."
+            "value": "O título do documento de regras (será adicionado como cabeçalho de nível 1)."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il titolo del documento della regola (verrà aggiunto come intestazione di livello 1)."
+            "value": "Titlul documentului de reguli (va fi adăugat ca titlu de nivel 1)."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł dokumentu reguły (zostanie dodany jako nagłówek poziomu 1)."
+            "value": "Názov dokumentu pravidiel (pridá sa ako nadpis úrovne 1)."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The title of the rule document (will be added as a level 1 heading)."
+            "value": "Titeln på regeldokumentet (läggs till som rubrik på nivå 1)."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Название документа правила (будет добавлено как заголовок уровня 1)."
+            "value": "Заголовок документа правил (буде додано як заголовок рівня 1)."
           }
         }
       }
@@ -4768,109 +4768,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver y administrar documentos de reglas en el directorio .lumi/rules"
+            "value": "Visualitza i gestiona els documents de regles del directori .lumi/rules"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj i zarządzaj dokumentami reguł w katalogu .lumi/rules"
+            "value": "Zobrazení a správa dokumentů pravidel v adresáři .lumi/rules"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "Se og administrer regeldokumenter i mappen .lumi/rules"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "Προβολή και διαχείριση εγγράφων κανόνων στον κατάλογο .lumi/rules"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver y administrar documentos de reglas en el directorio .lumi/rules"
+            "value": "Ver y gestionar documentos de reglas en el directorio .lumi/rules"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "Näytä ja hallitse sääntöasiakirjoja .lumi/rules-kansiossa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher et gérer les documents de règles dans le répertoire .lumi/rules"
+            "value": "Afficher et gérer les documents de règles dans le dossier .lumi/rules"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "הצג ונהל מסמכי כללים בתיקייה .lumi/rules"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": ".lumi/rules निर्देशिका में नियम दस्तावेज़ देखें और प्रबंधित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "Prikaži i upravljaj dokumentima pravila u direktoriju .lumi/rules"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "Szabálydokumentumok megtekintése és kezelése a .lumi/rules könyvtárban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Melihat dan mengelola dokumen aturan di direktori .lumi/rules"
+            "value": "Lihat dan urus dokumen peraturan dalam direktori .lumi/rules"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "Vis og administrer regeldokumenter i mappen .lumi/rules"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualize e gerencie documentos de regras no diretório .lumi/rules"
+            "value": "Ver e gerir documentos de regras no diretório .lumi/rules"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza e gestisci i documenti delle regole nella directory .lumi/rules"
+            "value": "Vizualizați și gestionați documentele de reguli din directorul .lumi/rules"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj i zarządzaj dokumentami reguł w katalogu .lumi/rules"
+            "value": "Zobrazenie a správa dokumentov pravidiel v adresári .lumi/rules"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View and manage rule documents in .lumi/rules directory"
+            "value": "Visa och hantera regel­dokument i mappen .lumi/rules"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотр документов правил и управление ими в каталоге .lumi/rules."
+            "value": "Перегляньте документи правил і керуйте ними в каталозі .lumi/rules"
           }
         }
       }
@@ -5000,25 +5000,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay reglas disponibles"
+            "value": "No hi ha regles disponibles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak dostępnych zasad"
+            "value": "Nejsou k dispozici žádná pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "Ingen regler tilgængelige"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "Δεν υπάρχουν διαθέσιμοι κανόνες"
           }
         },
         "es-419": {
@@ -5030,7 +5030,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "Sääntöjä ei ole saatavilla"
           }
         },
         "fr-CA": {
@@ -5042,67 +5042,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "אין כללים זמינים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "कोई नियम उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "Nema dostupnih pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "Nincsenek elérhető szabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada aturan yang tersedia"
+            "value": "Tiada peraturan tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "Ingen regler tilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma regra disponível"
+            "value": "Não há regras disponíveis"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna regola disponibile"
+            "value": "Nu există reguli disponibile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak dostępnych zasad"
+            "value": "Nie sú k dispozícii žiadne pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "无可用规则"
+            "value": "Inga regler tillgängliga"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет доступных правил"
+            "value": "Немає доступних правил"
           }
         }
       }

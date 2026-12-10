@@ -127,37 +127,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "cortar"
+            "value": "Retalla"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cięcie"
+            "value": "Vyjmout"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "Klip"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "Αποκοπή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "cortar"
+            "value": "Cortar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "Leikkaa"
           }
         },
         "fr-CA": {
@@ -169,25 +169,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "גזור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "काटें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "Izreži"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "Kivágás"
           }
         },
         "ms": {
@@ -199,7 +199,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "Klipp ut"
           }
         },
         "pt-PT": {
@@ -211,25 +211,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Taglia"
+            "value": "Decupează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cięcie"
+            "value": "Vystrihnúť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cut"
+            "value": "Klipp ut"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вырезать"
+            "value": "Вирізати"
           }
         }
       }
@@ -360,25 +360,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar"
+            "value": "Copia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj"
+            "value": "Kopírovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Αντιγραφή"
           }
         },
         "es-419": {
@@ -390,37 +390,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopioi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copie"
+            "value": "Copier"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "העתק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Másolás"
           }
         },
         "ms": {
@@ -432,7 +432,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopier"
           }
         },
         "pt-PT": {
@@ -444,25 +444,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia"
+            "value": "Copiază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj"
+            "value": "Kopírovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Копировать"
+            "value": "Копіювати"
           }
         }
       }
@@ -593,25 +593,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pegar"
+            "value": "Enganxa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasta"
+            "value": "Vložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "Sæt ind"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "Επικόλληση"
           }
         },
         "es-419": {
@@ -623,7 +623,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "Liitä"
           }
         },
         "fr-CA": {
@@ -635,37 +635,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "הדבק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "पेस्ट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "Zalijepi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "Beillesztés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasta"
+            "value": "Tampal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "Lim inn"
           }
         },
         "pt-PT": {
@@ -677,25 +677,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impasto"
+            "value": "Lipește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasta"
+            "value": "Prilepiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paste"
+            "value": "Klistra in"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вставить"
+            "value": "Вставити"
           }
         }
       }

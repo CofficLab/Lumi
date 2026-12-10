@@ -824,25 +824,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversaciones"
+            "value": "%lld converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rozmów"
+            "value": "%lld konverzací"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld συνομιλίες"
           }
         },
         "es-419": {
@@ -854,7 +854,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld keskustelua"
           }
         },
         "fr-CA": {
@@ -866,37 +866,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld बातचीत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld beszélgetés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld percakapan"
+            "value": "%lld perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld samtaler"
           }
         },
         "pt-PT": {
@@ -908,25 +908,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversazioni"
+            "value": "%lld conversații"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld rozmów"
+            "value": "%lld konverzácií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld conversations"
+            "value": "%lld konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld разговоров"
+            "value": "%lld розмов"
           }
         }
       }
@@ -1057,25 +1057,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos los proyectos"
+            "value": "Tots els projectes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie projekty"
+            "value": "Všechny projekty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Alle projekter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Όλα τα έργα"
           }
         },
         "es-419": {
@@ -1087,7 +1087,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Kaikki projektit"
           }
         },
         "fr-CA": {
@@ -1099,37 +1099,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "כל הפרויקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "सभी प्रोजेक्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Svi projekti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Minden projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Semua proyek"
+            "value": "Semua projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Alle prosjekter"
           }
         },
         "pt-PT": {
@@ -1141,25 +1141,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutti i progetti"
+            "value": "Toate proiectele"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie projekty"
+            "value": "Všetky projekty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "All projects"
+            "value": "Alla projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Все проекты"
+            "value": "Усі проєкти"
           }
         }
       }
@@ -1290,25 +1290,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1320,7 +1320,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1332,37 +1332,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1374,25 +1374,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1523,13 +1523,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Charlas"
+            "value": "Xats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czaty"
+            "value": "Chaty"
           }
         },
         "da": {
@@ -1541,19 +1541,19 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "Συνομιλίες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Charlas"
+            "value": "Chats"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "Chatit"
           }
         },
         "fr-CA": {
@@ -1565,67 +1565,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "צ׳אטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "चैट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "Chatovi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "Csevegések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obrolan"
+            "value": "Sembang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "Chatter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bate-papos"
+            "value": "Chats"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Chaturi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czaty"
+            "value": "Chaty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chats"
+            "value": "Chattar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чаты"
+            "value": "Чати"
           }
         }
       }
@@ -1756,37 +1756,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpiar viejas conversaciones"
+            "value": "Neteja les converses antigues"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść stare rozmowy"
+            "value": "Vyčistit staré konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "Ryd gamle samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "Καθαρισμός παλιών συνομιλιών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpiar viejas conversaciones"
+            "value": "Limpia las conversaciones antiguas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "Siivoa vanhat keskustelut"
           }
         },
         "fr-CA": {
@@ -1798,67 +1798,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "ניקוי שיחות ישנות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "पुरानी बातचीत साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "Očisti stare razgovore"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "Régi beszélgetések tisztítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bersihkan percakapan lama"
+            "value": "Bersihkan perbualan lama"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "Rensk opp gamle samtaler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpe conversas antigas"
+            "value": "Limpa as conversas antigas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pulisci le vecchie conversazioni"
+            "value": "Curăță conversațiile vechi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść stare rozmowy"
+            "value": "Vyčistiť staré konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clean up old conversations"
+            "value": "Rensa gamla konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистите старые разговоры"
+            "value": "Очистити старі розмови"
           }
         }
       }
@@ -1989,25 +1989,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se limpiaron %lld conversaciones"
+            "value": "S'han netejat %lld converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyszczono %lld rozmów"
+            "value": "Vyčištěno %lld konverzací"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "Ryddede %lld samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "Καθαρίστηκαν %lld συνομιλίες"
           }
         },
         "es-419": {
@@ -2019,7 +2019,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "Siivottiin %lld keskustelua"
           }
         },
         "fr-CA": {
@@ -2031,67 +2031,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "נקו %lld שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "%lld बातचीत साफ़ की गईं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "Očišćeno %lld razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "%lld beszélgetés tisztítva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membersihkan %lld percakapan"
+            "value": "%lld perbualan dibersihkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "Rensket opp %lld samtaler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpamos %lld conversas"
+            "value": "%lld conversas limpas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazioni di %lld ripulite"
+            "value": "%lld conversații curățate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyszczono %lld rozmów"
+            "value": "Vyčistených %lld konverzácií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaned up %lld conversations"
+            "value": "Rensade %lld konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очищено %lld разговоров."
+            "value": "Очищено %lld розмов"
           }
         }
       }
@@ -2222,37 +2222,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpieza…"
+            "value": "S'està netejant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Čištění…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Rydder…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Καθαρισμός…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpieza…"
+            "value": "Limpiando…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Tyhjennetään…"
           }
         },
         "fr-CA": {
@@ -2264,25 +2264,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "מנקה…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "सफ़ाई हो रही है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Čišćenje…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Tisztítás…"
           }
         },
         "ms": {
@@ -2294,37 +2294,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Rensker…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpeza…"
+            "value": "A limpar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pulizia…"
+            "value": "Se curăță…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Čistenie…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cleaning…"
+            "value": "Rensar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уборка…"
+            "value": "Очищення…"
           }
         }
       }
@@ -2455,109 +2455,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estadísticas de conversación"
+            "value": "Estadístiques de la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Statystyki rozmów"
+            "value": "Statistiky konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "Samtalestatistik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "Στατιστικά συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estadísticas de conversación"
+            "value": "Estadísticas de la conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "Keskustelutilastot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Statistiques des conversations"
+            "value": "Statistiques de la conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "סטטיסטיקות שיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "बातचीत आँकड़े"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "Statistika razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "Beszélgetési statisztikák"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Statistik percakapan"
+            "value": "Statistik perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "Samtalestatistikk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estatísticas de conversa"
+            "value": "Estatísticas da conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Statistiche di conversazione"
+            "value": "Statistici conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Statystyki rozmów"
+            "value": "Štatistiky konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation statistics"
+            "value": "Konversationsstatistik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Статистика разговоров"
+            "value": "Статистика розмови"
           }
         }
       }
@@ -2688,37 +2688,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversaciones de todos los proyectos."
+            "value": "Converses de tots els projectes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy ze wszystkich projektów"
+            "value": "Konverzace ze všech projektů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "Samtaler fra alle projekter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "Συνομιλίες από όλα τα έργα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversaciones de todos los proyectos."
+            "value": "Conversaciones de todos los proyectos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "Kaikkien projektien keskustelut"
           }
         },
         "fr-CA": {
@@ -2730,37 +2730,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "שיחות מכל הפרויקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "सभी प्रोजेक्ट की बातचीत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "Razgovori iz svih projekata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "Beszélgetések az összes projektből"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan dari semua proyek"
+            "value": "Perbualan daripada semua projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "Samtaler fra alle prosjekter"
           }
         },
         "pt-PT": {
@@ -2772,25 +2772,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazioni da tutti i progetti"
+            "value": "Conversații din toate proiectele"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy ze wszystkich projektów"
+            "value": "Konverzácie zo všetkých projektov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations from all projects"
+            "value": "Konversationer från alla projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговоры со всех проектов"
+            "value": "Розмови з усіх проєктів"
           }
         }
       }
@@ -2921,109 +2921,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las conversaciones que tengan más de %lld días se eliminarán permanentemente. Esto no se puede deshacer."
+            "value": "Les converses de més de %lld dies se suprimiran permanentment. Això no es pot desfer."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wątki starsze niż %lld dni zostaną trwale usunięte. Tego nie można cofnąć."
+            "value": "Konverzace starší než %lld dní budou trvale smazány. Tuto akci nelze vrátit zpět."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "Samtaler ældre end %lld dage slettes permanent. Dette kan ikke fortrydes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "Οι συνομιλίες παλαιότερες από %lld ημέρες θα διαγραφούν οριστικά. Αυτό δεν αναιρείται."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las conversaciones que tengan más de %lld días se eliminarán permanentemente. Esto no se puede deshacer."
+            "value": "Las conversaciones de más de %lld días se eliminarán de forma permanente. Esto no se puede deshacer."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "Yli %lld päivää vanhat keskustelut poistetaan pysyvästi. Tätä ei voi kumota."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les conversations datant de plus de %lld jours seront définitivement supprimées. Cela ne peut pas être annulé."
+            "value": "Les conversations de plus de %lld jours seront définitivement supprimées. Cette action est irréversible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "שיחות בנות יותר מ-%lld ימים יימחקו לצמיתות. לא ניתן לבטל פעולה זו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "%lld दिनों से पुरानी बातचीत स्थायी रूप से हटा दी जाएँगी। इसे पूर्ववत नहीं किया जा सकता।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "Razgovori stariji od %lld dana bit će trajno izbrisani. To se ne može poništiti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "A %lld napnál régebbi beszélgetések véglegesen törlődnek. Ez nem vonható vissza."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan yang lebih lama dari %lld hari akan dihapus secara permanen. Hal ini tidak dapat dibatalkan."
+            "value": "Perbualan yang lebih lama daripada %lld hari akan dipadam secara kekal. Ini tidak boleh dibatalkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "Samtaler eldre enn %lld dager slettes permanent. Dette kan ikke angres."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As conversas com mais de %lld dias serão excluídas permanentemente. Isto não pode ser desfeito."
+            "value": "As conversas com mais de %lld dias serão eliminadas permanentemente. Isto não pode ser anulado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le conversazioni più vecchie di %lld giorni verranno eliminate definitivamente. Questa operazione non può essere annullata."
+            "value": "Conversațiile mai vechi de %lld zile vor fi șterse definitiv. Această acțiune nu poate fi anulată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wątki starsze niż %lld dni zostaną trwale usunięte. Tego nie można cofnąć."
+            "value": "Konverzácie staršie ako %lld dní budú natrvalo odstránené. Túto akciu nie je možné vrátiť späť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations older than %lld days will be permanently deleted. This cannot be undone."
+            "value": "Konversationer äldre än %lld dagar raderas permanent. Detta kan inte ångras."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговоры старше %lld дней будут удалены без возможности восстановления. Это невозможно отменить."
+            "value": "Розмови, старші за %lld днів, буде остаточно видалено. Цю дію неможливо скасувати."
           }
         }
       }
@@ -3154,25 +3154,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pico diario"
+            "value": "Pic diari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienny szczyt"
+            "value": "Denní špička"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "Daglig top"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "Ημερήσια αιχμή"
           }
         },
         "es-419": {
@@ -3184,49 +3184,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "Päivittäinen huippu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pointe quotidienne"
+            "value": "Pic quotidien"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "שיא יומי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "दैनिक शिखर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "Dnevni vrhunac"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "Napi csúcs"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puncak harian"
+            "value": "Punc harian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "Daglig topp"
           }
         },
         "pt-PT": {
@@ -3238,25 +3238,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Picco giornaliero"
+            "value": "Vârf zilnic"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dzienny szczyt"
+            "value": "Denný vrchol"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily peak"
+            "value": "Daglig topp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Дневной пик"
+            "value": "Денний пік"
           }
         }
       }
@@ -3387,25 +3387,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar"
+            "value": "Suprimeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Smazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Διαγραφή"
           }
         },
         "es-419": {
@@ -3417,7 +3417,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -3429,67 +3429,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "מחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Izbriši"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Padam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir"
+            "value": "Eliminar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina"
+            "value": "Șterge"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Radera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -3620,109 +3620,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar conversaciones de más de %lld días"
+            "value": "Suprimeix les converses de més de %lld dies"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń rozmowy starsze niż %lld dni"
+            "value": "Smazat konverzace starší než %lld dní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "Slet samtaler ældre end %lld dage"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "Διαγραφή συνομιλιών παλαιότερων από %lld ημέρες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar conversaciones de más de %lld días"
+            "value": "Eliminar las conversaciones de más de %lld días"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "Poista yli %lld päivää vanhat keskustelut"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer les conversations datant de plus de %lld jours"
+            "value": "Supprimer les conversations de plus de %lld jours"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "מחק שיחות בנות יותר מ-%lld ימים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "%lld दिनों से पुरानी बातचीत हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "Izbriši razgovore starije od %lld dana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "%lld napnál régebbi beszélgetések törlése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus percakapan yang lebih lama dari %lld hari"
+            "value": "Padam perbualan yang lebih lama daripada %lld hari"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "Slett samtaler eldre enn %lld dager"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir conversas com mais de %lld dias"
+            "value": "Eliminar as conversas com mais de %lld dias"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina le conversazioni più vecchie di %lld giorni"
+            "value": "Șterge conversațiile mai vechi de %lld zile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń rozmowy starsze niż %lld dni"
+            "value": "Odstrániť konverzácie staršie ako %lld dní"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete conversations older than %lld days"
+            "value": "Radera konversationer äldre än %lld dagar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить разговоры старше %lld дней."
+            "value": "Видалити розмови, старші за %lld днів"
           }
         }
       }
@@ -3853,109 +3853,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudieron cargar las conversaciones"
+            "value": "No s'han pogut carregar les converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się załadować rozmów"
+            "value": "Konverzace se nepodařilo načíst"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "Samtaler kunne ikke indlæses"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "Δεν ήταν δυνατή η φόρτωση των συνομιλιών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudieron cargar las conversaciones"
+            "value": "No se han podido cargar las conversaciones"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "Keskustelujen lataaminen epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec du chargement des conversations"
+            "value": "Impossible de charger les conversations"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "לא ניתן לטעון את השיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "बातचीत लोड करने में विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "Razgovore nije moguće učitati"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "A beszélgetések betöltése sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal memuat percakapan"
+            "value": "Gagal memuatkan perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "Kunne ikke laste inn samtaler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao carregar conversas"
+            "value": "Não foi possível carregar as conversas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile caricare le conversazioni"
+            "value": "Conversațiile nu au putut fi încărcate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się załadować rozmów"
+            "value": "Konverzácie sa nepodarilo načítať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to load conversations"
+            "value": "Det gick inte att läsa in konversationerna"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось загрузить разговоры."
+            "value": "Не вдалося завантажити розмови"
           }
         }
       }
@@ -4086,25 +4086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Últimos %lld días"
+            "value": "Últims %lld dies"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie %lld dni"
+            "value": "Posledních %lld dní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "Seneste %lld dage"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "Τελευταίες %lld ημέρες"
           }
         },
         "es-419": {
@@ -4116,7 +4116,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "Viimeiset %lld päivää"
           }
         },
         "fr-CA": {
@@ -4128,37 +4128,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "%lld הימים האחרונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "पिछले %lld दिन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "Posljednjih %lld dana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "Elmúlt %lld nap"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld hari terakhir"
+            "value": "%lld hari lepas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "Siste %lld dager"
           }
         },
         "pt-PT": {
@@ -4170,25 +4170,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ultimi %lld giorni"
+            "value": "Ultimele %lld zile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie %lld dni"
+            "value": "Posledných %lld dní"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Last %lld days"
+            "value": "Senaste %lld dagarna"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Последние %lld дней"
+            "value": "Останні %lld днів"
           }
         }
       }
@@ -4319,37 +4319,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay conversaciones que limpiar"
+            "value": "No hi ha converses per netejar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych rozmów do sprzątania"
+            "value": "Žádné konverzace k vyčištění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "Ingen samtaler at rydde op i"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "Δεν υπάρχουν συζητήσεις προς εκκαθάριση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay conversaciones que limpiar"
+            "value": "No hay conversaciones para limpiar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "Ei siivottavia keskusteluja"
           }
         },
         "fr-CA": {
@@ -4361,37 +4361,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "אין שיחות לניקוי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "साफ़ करने के लिए कोई बातचीत नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "Nema razgovora za čišćenje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "Nincsenek tisztítandó beszélgetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada percakapan yang perlu dibersihkan"
+            "value": "Tiada perbualan untuk dibersihkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "Ingen samtaler å rydde opp"
           }
         },
         "pt-PT": {
@@ -4403,25 +4403,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna conversazione da pulire"
+            "value": "Nicio conversație de curățat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych rozmów do sprzątania"
+            "value": "Žiadne konverzácie na vyčistenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations to clean up"
+            "value": "Inga konversationer att rensa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никаких разговоров, которые нужно убирать"
+            "value": "Немає розмов для очищення"
           }
         }
       }
@@ -4552,25 +4552,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay conversaciones"
+            "value": "Encara no hi ha converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych rozmów"
+            "value": "Zatím žádné konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "Endnu ingen samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "Δεν υπάρχουν ακόμη συζητήσεις"
           }
         },
         "es-419": {
@@ -4582,7 +4582,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "Ei vielä keskusteluja"
           }
         },
         "fr-CA": {
@@ -4594,37 +4594,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "אין עדיין שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "अभी तक कोई बातचीत नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "Još nema razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "Még nincsenek beszélgetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada percakapan"
+            "value": "Belum ada perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "Ingen samtaler ennå"
           }
         },
         "pt-PT": {
@@ -4636,25 +4636,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna conversazione ancora"
+            "value": "Încă nicio conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych rozmów"
+            "value": "Zatiaľ žiadne konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations yet"
+            "value": "Inga konversationer än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пока нет разговоров"
+            "value": "Ще немає розмов"
           }
         }
       }
@@ -4785,67 +4785,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alfiler"
+            "value": "Fixa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przypnij"
+            "value": "Připnout"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Fastgør"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Καρφίτσωμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alfiler"
+            "value": "Fijar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Kiinnitä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Épingle"
+            "value": "Épingler"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "הצמד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "पिन करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Prikvači"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Rögzítés"
           }
         },
         "ms": {
@@ -4857,7 +4857,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Fest"
           }
         },
         "pt-PT": {
@@ -4869,25 +4869,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perno"
+            "value": "Fixează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przypnij"
+            "value": "Pripnúť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Fäst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пин-код"
+            "value": "Закріпити"
           }
         }
       }
@@ -5018,25 +5018,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversaciones del proyecto (%@)"
+            "value": "Converses del projecte (%@)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy projektowe (%@)"
+            "value": "Konverzace projektu (%@)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "Projektsamtaler (%@)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "Συνομιλίες έργου (%@)"
           }
         },
         "es-419": {
@@ -5048,49 +5048,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "Projektin keskustelut (%@)"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations sur le projet (%@)"
+            "value": "Conversations du projet (%@)"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "שיחות הפרויקט (%@)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "प्रोजेक्ट बातचीत (%@)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "Razgovori projekta (%@)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "Projektbeszélgetések (%@)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan proyek (%@)"
+            "value": "Perbualan projek (%@)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "Prosjektsamtaler (%@)"
           }
         },
         "pt-PT": {
@@ -5102,25 +5102,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazioni sul progetto (%@)"
+            "value": "Conversațiile proiectului (%@)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy projektowe (%@)"
+            "value": "Konverzácie projektu (%@)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project conversations (%@)"
+            "value": "Projektkonversationer (%@)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обсуждения проекта (%@)"
+            "value": "Розмови проєкту (%@)"
           }
         }
       }
@@ -5251,7 +5251,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyectos"
+            "value": "Projectes"
           }
         },
         "cs": {
@@ -5263,13 +5263,13 @@
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "Projekter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "Έργα"
           }
         },
         "es-419": {
@@ -5281,7 +5281,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "Projektit"
           }
         },
         "fr-CA": {
@@ -5293,37 +5293,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "פרויקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "प्रोजेक्ट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "Projekti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "Projektek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek"
+            "value": "Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "Prosjekter"
           }
         },
         "pt-PT": {
@@ -5335,7 +5335,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progetti"
+            "value": "Proiecte"
           }
         },
         "sk": {
@@ -5347,13 +5347,13 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projects"
+            "value": "Projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проекты"
+            "value": "Проєкти"
           }
         }
       }
@@ -5484,25 +5484,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reintentar"
+            "value": "Torna-ho a provar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Zkusit znovu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Δοκιμή ξανά"
           }
         },
         "es-419": {
@@ -5514,7 +5514,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Yritä uudelleen"
           }
         },
         "fr-CA": {
@@ -5526,37 +5526,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "נסה שוב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "पुनः प्रयास करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Pokušaj ponovno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Újrapróbálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Coba lagi"
+            "value": "Cuba semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igjen"
           }
         },
         "pt-PT": {
@@ -5568,25 +5568,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riprova"
+            "value": "Reîncearcă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Skúsiť znova"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Försök igen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повторить попытку"
+            "value": "Спробувати знову"
           }
         }
       }
@@ -5717,25 +5717,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detener la conversación actual"
+            "value": "Atura la conversa actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatrzymaj bieżącą rozmowę"
+            "value": "Zastavit aktuální konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "Stop aktuel samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "Διακοπή τρέχουσας συνομιλίας"
           }
         },
         "es-419": {
@@ -5747,79 +5747,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "Lopeta nykyinen keskustelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrêter la conversation en cours"
+            "value": "Arrêter la conversation actuelle"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "עצור את השיחה הנוכחית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "मौजूदा बातचीत रोकें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "Zaustavi trenutačni razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "Az aktuális beszélgetés leállítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hentikan percakapan saat ini"
+            "value": "Hentikan perbualan semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "Stopp gjeldende samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interromper a conversa atual"
+            "value": "Parar a conversa atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interrompi la conversazione corrente"
+            "value": "Oprește conversația curentă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatrzymaj bieżącą rozmowę"
+            "value": "Zastaviť aktuálnu konverzáciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop current conversation"
+            "value": "Stoppa aktuell konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Остановить текущий разговор"
+            "value": "Зупинити поточну розмову"
           }
         }
       }
@@ -5950,25 +5950,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desanclar"
+            "value": "Deixa de fixar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odepnij"
+            "value": "Odepnout"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Frigør"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Αποκαρφίτσωση"
           }
         },
         "es-419": {
@@ -5980,79 +5980,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Poista kiinnitys"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Désépingler"
+            "value": "Détacher"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "בטל הצמדה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "अनपिन करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Otkvači"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Kitűzés megszüntetése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lepas sematan"
+            "value": "Nyahpin"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Løsne"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liberar"
+            "value": "Desafixar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sblocca"
+            "value": "Anulează fixarea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odepnij"
+            "value": "Odopnúť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Frigör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открепить"
+            "value": "Відкріпити"
           }
         }
       }
@@ -6183,37 +6183,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver estadísticas de conversación"
+            "value": "Visualitza les estadístiques de converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl statystyki rozmów"
+            "value": "Zobrazit statistiky konverzací"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Se samtalestatistik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Προβολή στατιστικών συνομιλιών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver estadísticas de conversación"
+            "value": "Ver estadísticas de conversaciones"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Näytä keskustelutilastot"
           }
         },
         "fr-CA": {
@@ -6225,67 +6225,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "הצג סטטיסטיקות שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "बातचीत के आँकड़े देखें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Prikaži statistiku razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Beszélgetési statisztikák megtekintése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Lihat statistik perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Vis samtalestatistikk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver estatísticas de conversa"
+            "value": "Ver estatísticas de conversas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza le statistiche delle conversazioni"
+            "value": "Vizualizați statisticile conversațiilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl statystyki rozmów"
+            "value": "Zobraziť štatistiky konverzácií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View conversation statistics"
+            "value": "Visa samtalsstatistik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Посмотреть статистику разговоров"
+            "value": "Переглянути статистику розмов"
           }
         }
       }

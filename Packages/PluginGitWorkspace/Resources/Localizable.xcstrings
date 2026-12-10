@@ -358,37 +358,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sucursal"
+            "value": "Branca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział"
+            "value": "Větev"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Gren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Διακλάδωση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sucursal"
+            "value": "Rama"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Haara"
           }
         },
         "fr-CA": {
@@ -400,25 +400,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "ענף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "ब्रांच"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Grana"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Ág"
           }
         },
         "ms": {
@@ -430,37 +430,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Gren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Filial"
+            "value": "Ramo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ramo"
+            "value": "Ramură"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oddział"
+            "value": "Vetva"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Branch"
+            "value": "Gren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Филиал"
+            "value": "Гілка"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambios"
+            "value": "Canvis"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany"
+            "value": "Změny"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Ændringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Αλλαγές"
           }
         },
         "es-419": {
@@ -620,37 +620,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Muutokset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changements"
+            "value": "Modifications"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "שינויים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "परिवर्तन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Promjene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Módosítások"
           }
         },
         "ms": {
@@ -662,37 +662,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Endringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mudanças"
+            "value": "Alterações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiamenti"
+            "value": "Modificări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmiany"
+            "value": "Zmeny"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changes"
+            "value": "Ändringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изменения"
+            "value": "Зміни"
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija un proyecto para ver su historial de Git y su árbol de trabajo."
+            "value": "Tria un projecte per veure'n l'historial de Git i l'arbre de treball."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt, aby wyświetlić jego historię Git i drzewo robocze."
+            "value": "Zvolte projekt pro zobrazení historie Gitu a pracovního stromu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "Vælg et projekt for at se dets Git-historik og arbejdstræ."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "Επιλέξτε ένα έργο για να δείτε το ιστορικό Git και το δέντρο εργασίας του."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija un proyecto para ver su historial de Git y su árbol de trabajo."
+            "value": "Elige un proyecto para ver su historial de Git y árbol de trabajo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "Valitse projekti, niin näet sen Git-historian ja työpuun."
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "בחרו פרויקט כדי להציג את היסטוריית ה-Git ועץ העבודה שלו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "किसी प्रोजेक्ट का Git इतिहास और कार्य ट्री देखने के लिए उसे चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "Odaberite projekt za prikaz povijesti Gita i radnog stabla."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "Válasszon projektet a Git-előzmények és a munkafa megtekintéséhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih proyek untuk melihat riwayat Git dan pohon kerjanya."
+            "value": "Pilih projek untuk melihat sejarah Git dan pepohon kerja."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "Velg et prosjekt for å se Git-historikken og arbeidstreet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha um projeto para visualizar seu histórico e árvore de trabalho do Git."
+            "value": "Escolhe um projeto para ver o histórico de Git e a árvore de trabalho."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli un progetto per visualizzarne la cronologia Git e l'albero di lavoro."
+            "value": "Alegeți un proiect pentru a-i vedea istoricul Git și arborele de lucru."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt, aby wyświetlić jego historię Git i drzewo robocze."
+            "value": "Zvoľte projekt na zobrazenie histórie Gitu a pracovného stromu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a project to view its Git history and working tree."
+            "value": "Välj ett projekt för att visa dess Git-historik och arbetsträd."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите проект, чтобы просмотреть его историю Git и рабочее дерево."
+            "value": "Виберіть проєкт, щоб переглянути його історію Git і робоче дерево."
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "CABEZA independiente"
+            "value": "HEAD desvinculat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odłączona GŁOWA"
+            "value": "Odpojený HEAD"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Frakoblet HEAD"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Αποσυνδεδεμένο HEAD"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "CABEZA independiente"
+            "value": "HEAD desacoplado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Irrotettu HEAD"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "TÊTE détachée"
+            "value": "HEAD détaché"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "HEAD מנותק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "विच्छिन्न HEAD"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Odvojeni HEAD"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Leválasztott HEAD"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "KEPALA terpisah"
+            "value": "HEAD Terpisah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Frakoblet HEAD"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "CABEÇA Destacada"
+            "value": "HEAD desanexado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "TESTA staccata"
+            "value": "HEAD detașat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odłączona GŁOWA"
+            "value": "Odpojený HEAD"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detached HEAD"
+            "value": "Frånkopplad HEAD"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отдельная ГОЛОВКА"
+            "value": "Від'єднаний HEAD"
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espacio de trabajo de Git"
+            "value": "Espai de treball Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar roboczy Gita"
+            "value": "Pracovní prostor Git"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Git-arbejdsområde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Χώρος εργασίας Git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espacio de trabajo de Git"
+            "value": "Espacio de trabajo Git"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Git-työtila"
           }
         },
         "fr-CA": {
@@ -1328,25 +1328,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "סביבת עבודה Git"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Git कार्यस्थान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Git radni prostor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Git-munkaterület"
           }
         },
         "ms": {
@@ -1358,37 +1358,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Git-arbeidsområde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espaço de trabalho Git"
+            "value": "Área de trabalho Git"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Area di lavoro Git"
+            "value": "Spațiu de lucru Git"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar roboczy Gita"
+            "value": "Pracovný priestor Git"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Git Workspace"
+            "value": "Git-arbetsyta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рабочая область Git"
+            "value": "Робочий простір Git"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando estado de Git..."
+            "value": "S'està carregant l'estat del Git…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie statusu Gita…"
+            "value": "Načítání stavu Git…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Indlæser Git-status…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Φόρτωση κατάστασης Git…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando estado de Git..."
+            "value": "Cargando el estado de Git…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Ladataan Git-tilaa…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chargement du statut Git…"
+            "value": "Chargement de l'état Git…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "טוען מצב Git…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Git स्थिति लोड हो रही है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Učitavanje Git stanja…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Git-állapot betöltése…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat status Git…"
+            "value": "Memuatkan status Git…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Laster inn Git-status…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando o status do Git…"
+            "value": "A carregar o estado do Git…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento stato Git…"
+            "value": "Se încarcă starea Git…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie statusu Gita…"
+            "value": "Načítava sa stav Git…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Git status…"
+            "value": "Läser in Git-status…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка статуса Git…"
+            "value": "Завантаження стану Git…"
           }
         }
       }
@@ -1750,37 +1750,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay compromisos."
+            "value": "Encara no hi ha cap commit."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych zatwierdzeń."
+            "value": "Zatím žádné commity."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "Endnu ingen commits."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "Δεν υπάρχουν ακόμη δεσμεύσεις."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay compromisos."
+            "value": "Aún no hay commits."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "Ei vielä committeja."
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "אין עדיין קומיטים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "अभी तक कोई कमिट नहीं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "Još nema commitova."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "Még nincsenek commitek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada komitmen."
+            "value": "Belum ada commit."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "Ingen commits ennå."
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun impegno ancora."
+            "value": "Încă niciun commit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze żadnych zatwierdzeń."
+            "value": "Zatiaľ žiadne commity."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No commits yet."
+            "value": "Inga commits än."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никаких коммитов пока нет."
+            "value": "Ще немає комітів."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ningún proyecto seleccionado"
+            "value": "Cap projecte seleccionat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano projektu"
+            "value": "Není vybrán žádný projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Intet projekt valgt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Δεν έχει επιλεγεί έργο"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Ei valittua projektia"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "לא נבחר פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "कोई प्रोजेक्ट चयनित नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Nije odabran projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Nincs kiválasztott projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada proyek yang dipilih"
+            "value": "Tiada projek dipilih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Ingen prosjekt valgt"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun progetto selezionato"
+            "value": "Niciun proiect selectat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano projektu"
+            "value": "Nie je vybratý žiadny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Inget projekt valt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проект не выбран"
+            "value": "Проєкт не вибрано"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ninguno"
+            "value": "Cap"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadne"
+            "value": "Žádné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "Ingen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "Κανένα"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "Ei mitään"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "ללא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "कोई नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "Nijedan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "Egyik sem"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada"
+            "value": "Tiada"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "Ingen"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuno"
+            "value": "Niciunul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadne"
+            "value": "Žiadne"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "None"
+            "value": "Ingen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет"
+            "value": "Немає"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmaciones recientes"
+            "value": "Commits recents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie zobowiązania"
+            "value": "Poslední commity"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "Seneste commits"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "Πρόσφατα commits"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmaciones recientes"
+            "value": "Commits recientes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "Viimeisimmät commitit"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Engagements récents"
+            "value": "Commits récents"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "קומיטים אחרונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "हाल के कमिट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "Nedavni commitovi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "Legutóbbi commitok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komitmen Terbaru"
+            "value": "Komit Terkini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "Nylige commits"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Confirmações recentes"
+            "value": "Commits recentes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impegni recenti"
+            "value": "Commituri recente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ostatnie zobowiązania"
+            "value": "Posledné commity"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recent Commits"
+            "value": "Senaste commits"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Недавние коммиты"
+            "value": "Недавні коміти"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segarkan"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remoto"
+            "value": "Remot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalny"
+            "value": "Vzdálené"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Fjern"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Απομακρυσμένο"
           }
         },
         "es-419": {
@@ -2940,49 +2940,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Etä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "À distance"
+            "value": "Distant"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "מרוחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "रिमोट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Udaljeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Távoli"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terpencil"
+            "value": "Jauh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Ekstern"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remoto"
+            "value": "La distanță"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zdalny"
+            "value": "Vzdialené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remote"
+            "value": "Fjärr"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удаленный"
+            "value": "Віддалений"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado del repositorio"
+            "value": "Estat del repositori"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan repozytorium"
+            "value": "Stav úložiště"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "Repository-status"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "Κατάσταση αποθετηρίου"
           }
         },
         "es-419": {
@@ -3172,37 +3172,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "Tietovaraston tila"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Statut du référentiel"
+            "value": "État du dépôt"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "מצב המאגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "रिपॉज़िटरी स्थिति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "Status repozitorija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "Adattár állapota"
           }
         },
         "ms": {
@@ -3214,37 +3214,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "Repositoriumstatus"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status do repositório"
+            "value": "Estado do repositório"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stato dell'archivio"
+            "value": "Starea depozitului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stan repozytorium"
+            "value": "Stav úložiska"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Repository Status"
+            "value": "Repostatus"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Статус репозитория"
+            "value": "Стан репозиторію"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un proyecto"
+            "value": "Selecciona un projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt"
+            "value": "Vybrat projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "Vælg et projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "Επιλογή έργου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un proyecto"
+            "value": "Seleccionar un proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "Valitse projekti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez un projet"
+            "value": "Sélectionner un projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "בחר פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "प्रोजेक्ट चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "Odaberi projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "Válasszon projektet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih Proyek"
+            "value": "Pilih Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "Velg et prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um projeto"
+            "value": "Selecionar um projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un progetto"
+            "value": "Selectează un proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt"
+            "value": "Vybrať projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a Project"
+            "value": "Välj ett projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите проект"
+            "value": "Вибрати проєкт"
           }
         }
       }
@@ -3606,109 +3606,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "puesta en escena"
+            "value": "Preparat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inscenizacja"
+            "value": "Připraveno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "Klargjort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "Σε προετοιμασία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "puesta en escena"
+            "value": "Preparado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "Valmisteltu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mise en scène"
+            "value": "Indexé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "מוכן לקומיט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "स्टेज किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "Pripremljeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "Előkészítve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dipentaskan"
+            "value": "Disiapkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "Klargjort"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encenado"
+            "value": "Preparado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In scena"
+            "value": "Pregătit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inscenizacja"
+            "value": "Pripravené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Staged"
+            "value": "Klargjord"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Постановочный"
+            "value": "Підготовлено"
           }
         }
       }
@@ -3838,37 +3838,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se puede cargar Git"
+            "value": "No s'ha pogut carregar el Git"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można załadować Gita"
+            "value": "Nelze načíst Git"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "Kan ikke indlæse Git"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "Δεν ήταν δυνατή η φόρτωση του Git"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se puede cargar Git"
+            "value": "No se pudo cargar Git"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "Gitin lataaminen epäonnistui"
           }
         },
         "fr-CA": {
@@ -3880,37 +3880,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "לא ניתן לטעון את Git"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "Git लोड नहीं हो सका"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "Nije moguće učitati Git"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "A Git nem tölthető be"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Dapat Memuat Git"
+            "value": "Tidak dapat memuatkan Git"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "Kan ikke laste inn Git"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile caricare Git"
+            "value": "Nu s-a putut încărca Git"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można załadować Gita"
+            "value": "Nepodarilo sa načítať Git"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unable to Load Git"
+            "value": "Det gick inte att läsa in Git"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Невозможно загрузить Git"
+            "value": "Не вдалося завантажити Git"
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver el historial de confirmaciones del proyecto actual y el estado del árbol de trabajo."
+            "value": "Consulta l'historial de commits i l'estat de l'arbre de treball del projecte actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl historię zatwierdzeń bieżącego projektu i status drzewa roboczego."
+            "value": "Zobrazte historii commitů a stav pracovního stromu aktuálního projektu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "Se commit-historik og working tree-status for det aktuelle projekt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "Προβολή ιστορικού commit και κατάστασης του working tree για το τρέχον έργο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ver el historial de confirmaciones del proyecto actual y el estado del árbol de trabajo."
+            "value": "Consulta el historial de confirmaciones y el estado del árbol de trabajo del proyecto actual."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "Tarkastele nykyisen projektin commit-historiaa ja työpuun tilaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Affichez l'historique des validations du projet en cours et l'état de l'arborescence de travail."
+            "value": "Consultez l'historique des commits et l'état de l'arborescence de travail du projet actuel."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "הצג את היסטוריית ה-commit ומצב עץ העבודה של הפרויקט הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "वर्तमान प्रोजेक्ट का कमिट इतिहास और वर्किंग ट्री स्थिति देखें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "Prikažite povijest commitova i stanje radnog stabla trenutnog projekta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "Az aktuális projekt commit-előzményeinek és munkafa-állapotának megtekintése."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lihat riwayat penerapan proyek saat ini dan status pohon kerja."
+            "value": "Lihat sejarah komit dan status pokok kerja projek semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "Vis commit-historikken og arbeidstrestatusen for gjeldende prosjekt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualize o histórico de commits e o status da árvore de trabalho do projeto atual."
+            "value": "Ver o histórico de commits e o estado da árvore de trabalho do projeto atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza la cronologia dei commit del progetto corrente e lo stato dell'albero di lavoro."
+            "value": "Vizualizați istoricul commit-urilor și starea arborelui de lucru al proiectului curent."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl historię zatwierdzeń bieżącego projektu i status drzewa roboczego."
+            "value": "Zobrazte históriu commitov a stav pracovného stromu aktuálneho projektu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "View the current project's commit history and working tree status."
+            "value": "Visa aktuellt projekts commit-historik och arbetsträdets status."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просмотрите историю коммитов текущего проекта и состояние рабочего дерева."
+            "value": "Перегляньте історію комітів і стан робочого дерева поточного проєкту."
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Árbol de trabajo"
+            "value": "Arbre de treball"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze"
+            "value": "Pracovní strom"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "Working tree"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "Δέντρο εργασίας"
           }
         },
         "es-419": {
@@ -4332,49 +4332,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "Työpuu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arbre de travail"
+            "value": "Arborescence de travail"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "עץ עבודה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "वर्किंग ट्री"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "Radno stablo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "Munkafa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pohon Kerja"
+            "value": "Pokok Kerja"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "Arbeidstre"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Albero di lavoro"
+            "value": "Arbore de lucru"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze"
+            "value": "Pracovný strom"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working Tree"
+            "value": "Arbetsträd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рабочее дерево"
+            "value": "Робоче дерево"
           }
         }
       }
@@ -4534,79 +4534,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo está limpio."
+            "value": "L'arbre de treball està net"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze jest czyste"
+            "value": "Pracovní strom je čistý"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "Working tree er rent"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "Το δέντρο εργασίας είναι καθαρό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El árbol de trabajo está limpio."
+            "value": "El árbol de trabajo está limpio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "Työpuu on puhdas"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'arbre de travail est propre"
+            "value": "L'arborescence de travail est propre"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "עץ העבודה נקי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "वर्किंग ट्री साफ़ है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "Radno stablo je čisto"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "A munkafa tiszta"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pohon yang berfungsi bersih"
+            "value": "Pokok kerja bersih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "Arbeidstreet er rent"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'albero funzionante è pulito"
+            "value": "Arborele de lucru este curat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo robocze jest czyste"
+            "value": "Pracovný strom je čistý"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Working tree is clean"
+            "value": "Arbetsträdet är rent"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рабочее дерево чистое"
+            "value": "Робоче дерево чисте"
           }
         }
       }

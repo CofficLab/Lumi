@@ -126,37 +126,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar"
+            "value": "Afegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Přidat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Tilføj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Προσθήκη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar"
+            "value": "Añadir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lisää"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "הוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Dodaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Hozzáadás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan"
+            "value": "Tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Legg til"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi"
+            "value": "Adaugă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Pridať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lägg till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить"
+            "value": "Додати"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregue aplicaciones y fuentes de entrada correspondientes para cambiar automáticamente los métodos de entrada al cambiar de aplicación"
+            "value": "Afegeix apps i les fonts d'entrada corresponents per canviar automàticament de mètode d'entrada en canviar d'app"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj aplikacje i odpowiednie źródła wprowadzania, aby automatycznie przełączać metody wprowadzania podczas przełączania aplikacji"
+            "value": "Přidejte aplikace a odpovídající vstupní zdroje pro automatické přepínání vstupních metod při přepínání aplikací"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "Tilføj apps og tilsvarende inputkilder for automatisk at skifte inputmetode, når du skifter app"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "Προσθέστε εφαρμογές και αντίστοιχες πηγές εισόδου για αυτόματη εναλλαγή μεθόδων εισαγωγής κατά την αλλαγή εφαρμογών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregue aplicaciones y fuentes de entrada correspondientes para cambiar automáticamente los métodos de entrada al cambiar de aplicación"
+            "value": "Añade apps y sus fuentes de entrada para cambiar automáticamente de método de entrada al cambiar de app"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "Lisää sovellukset ja vastaavat syöttölähteet vaihtaaksesi syöttötapaa automaattisesti sovellusta vaihtaessasi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajoutez des applications et les sources d'entrée correspondantes pour changer automatiquement de méthode de saisie lors du changement d'application."
+            "value": "Ajoutez des apps et les sources d'entrée correspondantes pour basculer automatiquement de méthode de saisie lors du changement d'app"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "הוסיפו אפליקציות ומקורות קלט מתאימים כדי להחליף שיטות קלט אוטומטית בעת מעבר בין אפליקציות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "ऐप बदलते समय इनपुट विधियाँ स्वचालित रूप से बदलने के लिए ऐप और संबंधित इनपुट स्रोत जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "Dodajte aplikacije i odgovarajuće izvore unosa za automatsko prebacivanje metoda unosa pri promjeni aplikacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "Adjon hozzá alkalmazásokat és a hozzájuk tartozó bemeneti forrásokat a beviteli módok automatikus váltásához alkalmazásváltáskor"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan aplikasi dan sumber masukan terkait untuk beralih metode masukan secara otomatis saat berpindah aplikasi"
+            "value": "Tambah apl dan sumber input yang berkaitan untuk menukar kaedah input secara automatik apabila menukar apl"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "Legg til apper og tilhørende inndatakilder for å bytte inndatametode automatisk når du bytter app"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicione aplicativos e fontes de entrada correspondentes para alternar automaticamente os métodos de entrada ao alternar entre aplicativos"
+            "value": "Adiciona apps e as fontes de entrada correspondentes para mudar automaticamente de método de entrada ao mudar de app"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi app e sorgenti di input corrispondenti per cambiare automaticamente i metodi di input quando cambi app"
+            "value": "Adaugă aplicații și sursele de intrare corespunzătoare pentru a schimba automat metoda de introducere la schimbarea aplicațiilor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj aplikacje i odpowiednie źródła wprowadzania, aby automatycznie przełączać metody wprowadzania podczas przełączania aplikacji"
+            "value": "Pridajte aplikácie a zodpovedajúce vstupné zdroje na automatické prepínanie vstupných metód pri prepínaní aplikácií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add apps and corresponding input sources to automatically switch input methods when switching apps"
+            "value": "Lägg till appar och motsvarande inmatningskällor för att automatiskt byta inmatningsmetod när du byter app"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавьте приложения и соответствующие источники ввода для автоматического переключения методов ввода при переключении приложений."
+            "value": "Додайте програми та відповідні джерела введення, щоб автоматично змінювати метод введення під час перемикання програм"
           }
         }
       }
@@ -590,79 +590,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar nueva regla"
+            "value": "Afegeix regla nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj nową regułę"
+            "value": "Přidat nové pravidlo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "Tilføj ny regel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "Προσθήκη νέου κανόνα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar nueva regla"
+            "value": "Añadir regla nueva"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "Lisää uusi sääntö"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ajouter une nouvelle règle"
+            "value": "Ajouter une règle"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "הוספת כלל חדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "नया नियम जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "Dodaj novo pravilo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "Új szabály hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Aturan Baru"
+            "value": "Tambah Peraturan Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "Legg til ny regel"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi nuova regola"
+            "value": "Adaugă regulă nouă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj nową regułę"
+            "value": "Pridať nové pravidlo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add New Rule"
+            "value": "Lägg till ny regel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить новое правило"
+            "value": "Додати нове правило"
           }
         }
       }
@@ -822,109 +822,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de agregar reglas"
+            "value": "Targeta d'afegir regla"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta reguły dodawania"
+            "value": "Karta přidání pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "Kort til tilføjelse af regel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "Κάρτα προσθήκης κανόνα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de agregar reglas"
+            "value": "Tarjeta de añadir regla"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "Säännön lisäyskortti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte d'ajout de règles"
+            "value": "Carte d'ajout de règle"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "כרטיס הוספת כלל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "नियम जोड़ने का कार्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "Kartica dodavanja pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "Szabályhozzáadó kártya"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu tambahan aturan"
+            "value": "Kad tambah peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "Kort for å legge til regel"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de adição de regras"
+            "value": "Cartão de adicionar regra"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda con regole aggiuntive"
+            "value": "Card de adăugare regulă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta reguły dodawania"
+            "value": "Karta pridania pravidla"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card"
+            "value": "Kort för att lägga till regel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить карточку правила"
+            "value": "Картка додавання правила"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta Agregar regla: en 「Agregar nueva regla」, elija una aplicación y una fuente de entrada, luego haga clic en 「Agregar」."
+            "value": "Targeta d'afegir regla: a 「Afegeix regla nova」, tria una aplicació i una font d'entrada i fes clic a 「Afegeix」."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta dodawania reguły: w obszarze 「Dodaj nową regułę」 wybierz aplikację i źródło wprowadzania, a następnie kliknij 「Dodaj」."
+            "value": "Karta přidání pravidla: v 「Přidat nové pravidlo」 vyberte aplikaci a vstupní zdroj a klikněte na 「Přidat」."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "Kort til tilføjelse af regel: under 「Tilføj ny regel」 vælg en app og en inputkilde, og klik på 「Tilføj」."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "Κάρτα προσθήκης κανόνα: στην ενότητα 「Προσθήκη νέου κανόνα」, επιλέξτε εφαρμογή και πηγή εισόδου και κάντε κλικ στο 「Προσθήκη」."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta Agregar regla: en 「Agregar nueva regla」, elija una aplicación y una fuente de entrada, luego haga clic en 「Agregar」."
+            "value": "Tarjeta de añadir regla: en 「Añadir regla nueva」, elige una aplicación y una fuente de entrada y haz clic en 「Añadir」."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "Säännön lisäyskortti: kohdassa 「Lisää uusi sääntö」 valitse sovellus ja syöttölähde ja napsauta 「Lisää」."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte Ajouter une règle : sous 「Ajouter une nouvelle règle」, choisissez une application et une source d'entrée, puis cliquez sur 「Ajouter」."
+            "value": "Carte d'ajout de règle : sous 「Ajouter une règle」, choisissez une application et une source d'entrée, puis cliquez sur 「Ajouter」."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "כרטיס הוספת כלל: תחת 「הוספת כלל חדש」 בחרו אפליקציה ומקור קלט ולחצו על 「הוסף」."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "नियम जोड़ने का कार्ड: 「नया नियम जोड़ें」 के अंतर्गत ऐप और इनपुट स्रोत चुनें, फिर 「जोड़ें」 पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "Kartica dodavanja pravila: pod 「Dodaj novo pravilo」 odaberite aplikaciju i izvor unosa, zatim kliknite 「Dodaj」."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "Szabályhozzáadó kártya: az 「Új szabály hozzáadása」 alatt válasszon alkalmazást és bemeneti forrást, majd kattintson a 「Hozzáadás」 gombra."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu tambahan aturan: di bawah 「Tambahkan Aturan Baru」, pilih aplikasi dan sumber input, lalu klik 「Tambah」."
+            "value": "Kad tambah peraturan: bawah 「Tambah Peraturan Baharu」, pilih apl dan sumber input, kemudian klik 「Tambah」."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "Kort for å legge til regel: under 「Legg til ny regel」 velger du en app og en inndatakilde, og klikker 「Legg til」."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão Adicionar regra: em 「Adicionar nova regra」, escolha um aplicativo e uma fonte de entrada e clique em 「Adicionar」."
+            "value": "Cartão de adicionar regra: em 「Adicionar nova regra」, escolhe uma aplicação e uma fonte de entrada e clica em 「Adicionar」."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda Aggiungi regola: sotto 「Aggiungi nuova regola」, seleziona un'applicazione e una fonte di input, quindi fai clic su 「Aggiungi」."
+            "value": "Card de adăugare regulă: la 「Adaugă regulă nouă」, alegeți o aplicație și o sursă de intrare, apoi faceți clic pe 「Adaugă」."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta dodawania reguły: w obszarze 「Dodaj nową regułę」 wybierz aplikację i źródło wprowadzania, a następnie kliknij 「Dodaj」."
+            "value": "Karta pridania pravidla: v 「Pridať nové pravidlo」 vyberte aplikáciu a vstupný zdroj a kliknite na 「Pridať」."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add-rule card: under 「Add New Rule」, pick an application and an input source, then click 「Add」."
+            "value": "Kort för att lägga till regel: under 「Lägg till ny regel」 väljer du en app och en inmatningskälla och klickar på 「Lägg till」."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карточка добавления правила: в разделе «Добавить новое правило» выберите приложение и источник ввода, затем нажмите «Добавить»."
+            "value": "Картка додавання правила: у 「Додати нове правило」 виберіть програму й джерело введення, потім натисніть 「Додати」."
           }
         }
       }
@@ -1286,67 +1286,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solicitud"
+            "value": "Aplicació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosowanie"
+            "value": "Aplikace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "Applikation"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "Εφαρμογή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solicitud"
+            "value": "Aplicación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "Sovellus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Demande"
+            "value": "Application"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "אפליקציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "एप्लिकेशन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "Aplikacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "Alkalmazás"
           }
         },
         "ms": {
@@ -1358,7 +1358,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "Applikasjon"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applicazione"
+            "value": "Aplicație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastosowanie"
+            "value": "Aplikácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Application"
+            "value": "Applikation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Приложение"
+            "value": "Програма"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambie automáticamente las fuentes de entrada por aplicación."
+            "value": "Canvia automàticament les fonts d'entrada per aplicació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatycznie przełączaj źródła wejściowe dla każdej aplikacji."
+            "value": "Automaticky přepínat vstupní zdroje podle aplikace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "Skift automatisk inputkilder pr. applikation."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "Αυτόματη εναλλαγή πηγών εισόδου ανά εφαρμογή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambie automáticamente las fuentes de entrada por aplicación."
+            "value": "Cambia automáticamente las fuentes de entrada por aplicación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "Vaihda syöttölähteitä automaattisesti sovelluskohtaisesti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changez automatiquement de source d’entrée par application."
+            "value": "Changer automatiquement de source d'entrée selon l'application."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "החלפה אוטומטית של מקורות קלט לפי אפליקציה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "प्रति एप्लिकेशन इनपुट स्रोत स्वतः बदलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "Automatski mijenjaj izvore unosa po aplikaciji."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "Bemeneti források automatikus váltása alkalmazásonként."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Secara otomatis mengganti sumber input per aplikasi."
+            "value": "Tukar sumber input secara automatik bagi setiap apl."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "Bytt inndatakilder automatisk per applikasjon."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterne automaticamente as fontes de entrada por aplicativo."
+            "value": "Mudar automaticamente as fontes de entrada por aplicação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia automaticamente le sorgenti di input per applicazione."
+            "value": "Schimbă automat sursele de intrare per aplicație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatycznie przełączaj źródła wejściowe dla każdej aplikacji."
+            "value": "Automaticky prepínať vstupné zdroje podľa aplikácie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatically switch input sources per application."
+            "value": "Byt inmatningskällor automatiskt per applikation."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автоматическое переключение источников входного сигнала для каждого приложения."
+            "value": "Автоматично перемикати джерела введення для кожної програми."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -1792,67 +1792,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija una fuente de entrada en 「Seleccionar fuente de entrada」."
+            "value": "Tria una font d'entrada a 「Selecciona la font d'entrada」."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz źródło wejściowe z 「Wybierz źródło wejściowe」."
+            "value": "V nabídce 「Vybrat vstupní zdroj」 zvolte vstupní zdroj."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "Vælg en inputkilde i 「Vælg inputkilde」."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "Επιλέξτε πηγή εισόδου από το 「Επιλογή πηγής εισόδου」."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija una fuente de entrada en 「Seleccionar fuente de entrada」."
+            "value": "Elige una fuente de entrada en 「Seleccionar fuente de entrada」."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "Valitse syöttölähde kohdasta 「Valitse syöttölähde」."
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "בחרו מקור קלט ב-「בחירת מקור קלט」."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "「इनपुट स्रोत चुनें」 से इनपुट स्रोत चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "Odaberite izvor unosa u 「Odaberi izvor unosa」."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "Válasszon bemeneti forrást a 「Bemeneti forrás kiválasztása」 menüből."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih sumber input dari 「Pilih Sumber Input」."
+            "value": "Pilih sumber input daripada 「Pilih Sumber Input」."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "Velg en inndatakilde i 「Velg inndatakilde」."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha uma fonte de entrada em 「Selecionar fonte de entrada」."
+            "value": "Escolhe uma fonte de entrada em 「Selecionar fonte de entrada」."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli una sorgente di ingresso da 「Seleziona sorgente di ingresso」."
+            "value": "Alegeți o sursă de intrare din 「Selectați sursa de intrare」."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz źródło wejściowe z 「Wybierz źródło wejściowe」."
+            "value": "V ponuke 「Vybrať vstupný zdroj」 zvoľte vstupný zdroj."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose an input source from 「Select Input Source」."
+            "value": "Välj en inmatningskälla i 「Välj inmatningskälla」."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите источник входного сигнала в меню «Выбрать источник входного сигнала»."
+            "value": "Виберіть джерело введення в 「Вибрати джерело введення」."
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en 「Agregar」; la regla aparece en la lista 「Reglas」."
+            "value": "Fes clic a 「Afegeix」; la regla apareix a la llista 「Regles」."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij 「Dodaj」; reguła pojawi się na liście 「Reguły」."
+            "value": "Klikněte na 「Přidat」; pravidlo se objeví v seznamu 「Pravidla」."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "Klik på 「Tilføj」; reglen vises på listen 「Regler」."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "Κάντε κλικ στο 「Προσθήκη」· ο κανόνας εμφανίζεται στη λίστα 「Κανόνες」."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en 「Agregar」; la regla aparece en la lista 「Reglas」."
+            "value": "Haz clic en 「Añadir」; la regla aparece en la lista 「Reglas」."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "Napsauta 「Lisää」; sääntö ilmestyy 「Säännöt」-luetteloon."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur 「Ajouter」 ; la règle apparaît dans la liste 「Règles」."
+            "value": "Cliquez sur 「Ajouter」 ; la règle apparaît dans la liste 「Règles」."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "לחצו על 「הוסף」; הכלל מופיע ברשימת 「כללים」."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "「जोड़ें」 पर क्लिक करें; नियम 「नियम」 सूची में दिखाई देगा।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "Kliknite 「Dodaj」; pravilo se pojavljuje na popisu 「Pravila」."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "Kattintson a 「Hozzáadás」 gombra; a szabály megjelenik a 「Szabályok」 listán."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik 「Tambahkan」; aturannya muncul di daftar 「Aturan」."
+            "value": "Klik 「Tambah」; peraturan muncul dalam senarai 「Peraturan」."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "Klikk 「Legg til」; regelen vises i listen 「Regler」."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique em 「Adicionar」; a regra aparece na lista 「Regras」."
+            "value": "Clica em 「Adicionar」; a regra aparece na lista 「Regras」."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic su 「Aggiungi」; la regola appare nell'elenco 「Regole」."
+            "value": "Faceți clic pe 「Adaugă」; regula apare în lista 「Reguli」."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij 「Dodaj」; reguła pojawi się na liście 「Reguły」."
+            "value": "Kliknite na 「Pridať」; pravidlo sa objaví v zozname 「Pravidlá」."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click 「Add」; the rule appears in the 「Rules」 list."
+            "value": "Klicka på 「Lägg till」; regeln visas i listan 「Regler」."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите 「Добавить」; правило появится в списке «Правила»."
+            "value": "Клацніть 「Додати」; правило з'явиться у списку 「Правила」."
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar"
+            "value": "Suprimeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Smazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Διαγραφή"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -2488,67 +2488,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "מחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Izbriši"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Padam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir"
+            "value": "Eliminar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina"
+            "value": "Șterge"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Radera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar cambio automático de fuente de entrada"
+            "value": "Activa el canvi automàtic de font d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz automatyczne przełączanie źródła sygnału wejściowego"
+            "value": "Povolit automatické přepínání zdroje vstupu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "Aktivér automatisk skift af inputkilde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "Ενεργοποίηση αυτόματης εναλλαγής πηγής εισόδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar cambio automático de fuente de entrada"
+            "value": "Activar el cambio automático de fuente de entrada"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "Ota automaattinen syöttölähteen vaihto käyttöön"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activer le changement automatique de source d’entrée"
+            "value": "Activer le changement automatique de source de saisie"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "הפעל החלפה אוטומטית של מקור קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "स्वतः इनपुट स्रोत स्विचिंग सक्षम करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "Omogući automatsko prebacivanje izvora unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "Automatikus bevitelifornás-váltás engedélyezése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan Pengalihan Sumber Input Otomatis"
+            "value": "Dayakan Penukaran Sumber Input Automatik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "Aktiver automatisk bytte av inndatakilde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ativar troca automática de fonte de entrada"
+            "value": "Ativar a mudança automática de fonte de entrada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abilita la commutazione automatica della sorgente di ingresso"
+            "value": "Activează comutarea automată a sursei de introducere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz automatyczne przełączanie źródła sygnału wejściowego"
+            "value": "Povoliť automatické prepínanie zdroja vstupu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Auto Input Source Switching"
+            "value": "Aktivera automatiskt byte av inmatningskälla"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включить автоматическое переключение источника входного сигнала"
+            "value": "Увімкнути автоматичне перемикання джерела введення"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposició de la interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázek 1: rozvržení rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: Grænsefladelayout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Εικόνα 1: διάταξη διεπαφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposición de la interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Kuva 1: käyttöliittymän asettelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1 : Disposition de l'interface"
+            "value": "Figure 1 : disposition de l'interface"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "איור 1: פריסת הממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "चित्र 1: इंटरफ़ेस लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Slika 1: raspored sučelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "1. ábra: felületelrendezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar 1: Tata letak antarmuka"
+            "value": "Rajah 1: susun atur antara muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: grensesnittoppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Layout da interface"
+            "value": "Figura 1: disposição da interface"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: layout dell'interfaccia"
+            "value": "Figura 1: aspectul interfeței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázok 1: rozloženie rozhrania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: gränssnittslayout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рисунок 1: Схема интерфейса"
+            "value": "Рисунок 1: компонування інтерфейсу"
           }
         }
       }
@@ -3142,37 +3142,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de entrada"
+            "value": "Gestor d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer wprowadzania"
+            "value": "Správce vstupu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "Input-administrator"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "Διαχείριση εισόδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de entrada"
+            "value": "Gestor de entrada"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "Syötteiden hallinta"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "מנהל קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "इनपुट प्रबंधक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "Upravitelj unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "Bemenetkezelő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajer Masukan"
+            "value": "Pengurus Input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "Inndatahåndtering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciador de entrada"
+            "value": "Gestor de entrada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestore degli ingressi"
+            "value": "Manager de intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer wprowadzania"
+            "value": "Správca vstupu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Manager"
+            "value": "Inmatningshanterare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Менеджер ввода"
+            "value": "Менеджер введення"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fuente de entrada"
+            "value": "Font d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Źródło wejściowe"
+            "value": "Zdroj vstupu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "Inputkilde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "Πηγή εισόδου"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "Syöttölähde"
           }
         },
         "fr-CA": {
@@ -3416,37 +3416,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "מקור קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "इनपुट स्रोत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "Izvor unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "Bemeneti forrás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sumber Masukan"
+            "value": "Sumber Input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "Inndatakilde"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sorgente di ingresso"
+            "value": "Sursă de intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Źródło wejściowe"
+            "value": "Zdroj vstupu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input Source"
+            "value": "Indatakälla"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Источник входного сигнала"
+            "value": "Джерело введення"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestiona el área de entrada del chat y la composición del texto."
+            "value": "Gestiona l'àrea d'entrada del xat i la composició de text."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządza obszarem wprowadzania danych na czacie i kompozycją tekstu."
+            "value": "Spravuje oblast zadávání chatu a skládání textu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "Administrerer chatinputområdet og tekstsammensætning."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "Διαχειρίζεται την περιοχή εισαγωγής συνομιλίας και τη σύνθεση κειμένου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestiona el área de entrada del chat y la composición del texto."
+            "value": "Gestiona el área de entrada del chat y la composición de texto."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "Hallitsee keskustelun syöttöaluetta ja tekstin muodostusta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gère la zone de saisie du chat et la composition du texte."
+            "value": "Gère la zone de saisie du clavardage et la composition de texte."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "מנהל את אזור הקלט של הצ'אט ואת הרכבת הטקסט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "चैट इनपुट क्षेत्र और टेक्स्ट संयोजन का प्रबंधन करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "Upravlja područjem unosa razgovora i sastavljanjem teksta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "A csevegés bemeneti területét és a szöveg-összeállítást kezeli."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengelola area masukan obrolan dan komposisi teks."
+            "value": "Mengurus kawasan input sembang dan gubahan teks."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "Administrerer chat-inndataområdet og tekstsammensetning."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerencia a área de entrada do chat e a composição do texto."
+            "value": "Gere a área de entrada do chat e a composição de texto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestisce l'area di input della chat e la composizione del testo."
+            "value": "Gestionează zona de introducere a chatului și compunerea textului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządza obszarem wprowadzania danych na czacie i kompozycją tekstu."
+            "value": "Spravuje oblasť zadávania chatu a skladanie textu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manages the chat input area and text composition."
+            "value": "Hanterar chattens inmatningsområde och textsammansättning."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управляет областью ввода чата и композицией текста."
+            "value": "Керує областю введення чату й компонуванням тексту."
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin reglas de cambio de fuente de entrada"
+            "value": "Cap regla de canvi de font d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zasad przełączania źródła sygnału wejściowego"
+            "value": "Žádná pravidla přepínání vstupních zdrojů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "Ingen regler for skift af inputkilde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "Κανένας κανόνας εναλλαγής πηγής εισόδου"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "Ei syöttölähteen vaihtosääntöjä"
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "אין כללי החלפת מקור קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "कोई इनपुट स्रोत स्विचिंग नियम नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "Nema pravila za promjenu izvora unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "Nincsenek bemeneti forrásváltási szabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada aturan peralihan sumber input"
+            "value": "Tiada peraturan penukaran sumber input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "Ingen regler for bytte av inndatakilde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma regra de troca de fonte de entrada"
+            "value": "Sem regras de mudança de fonte de entrada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna regola di commutazione della sorgente di ingresso"
+            "value": "Nicio regulă de comutare a sursei de intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zasad przełączania źródła sygnału wejściowego"
+            "value": "Žiadne pravidlá prepínania vstupného zdroja"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No input source switching rules"
+            "value": "Inga regler för byte av inmatningskälla"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет правил переключения источников входного сигнала"
+            "value": "Немає правил перемикання джерела введення"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -4332,49 +4332,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -4392,19 +4392,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Administrador de entrada en la barra lateral."
+            "value": "Obre la pestanya Gestor d'entrada a la barra lateral."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz kartę Menedżer wprowadzania na pasku bocznym."
+            "value": "Otevřete kartu Správce vstupu na postranním panelu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "Åbn fanen Inputstyring i sidepanelet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "Ανοίξτε την καρτέλα Διαχείριση εισόδου στην πλαϊνή στήλη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Administrador de entrada en la barra lateral."
+            "value": "Abre la pestaña Gestor de entrada en la barra lateral."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "Avaa Syötteiden hallinta -välilehti sivupalkissa."
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "פתחו את לשונית מנהל הקלט בסרגל הצד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "साइडबार में इनपुट मैनेजर टैब खोलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "Otvorite karticu Upravitelj unosa na bočnoj traci."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "Nyissa meg a Bemenetkezelő lapot az oldalsávon."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka tab Manajer Input di bar samping."
+            "value": "Buka tab Pengurus Input dalam bar sisi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "Åpne fanen Inndatahåndtering i sidepanelet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra a guia Gerenciador de entrada na barra lateral."
+            "value": "Abre o separador Gestor de entrada na barra lateral."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la scheda Gestione input nella barra laterale."
+            "value": "Deschideți fila Manager de intrare în bara laterală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz kartę Menedżer wprowadzania na pasku bocznym."
+            "value": "Otvorte kartu Správca vstupu na bočnom paneli."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Input Manager tab in the sidebar."
+            "value": "Öppna fliken Inmatningshanterare i sidofältet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте вкладку «Диспетчер ввода» на боковой панели."
+            "value": "Відкрийте вкладку «Менеджер введення» на бічній панелі."
           }
         }
       }
@@ -4766,37 +4766,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reglas"
+            "value": "Regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasady"
+            "value": "Pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Regler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Κανόνες"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Säännöt"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "नियम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Szabályok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aturan"
+            "value": "Peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Regler"
           }
         },
         "pt-PT": {
@@ -5082,19 +5082,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Regole"
+            "value": "Reguli"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasady"
+            "value": "Pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules"
+            "value": "Regler"
           }
         },
         "uk": {
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de reglas"
+            "value": "Targeta Regles"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta zasad"
+            "value": "Karta Pravidla"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "Regler-kort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "Κάρτα Κανόνες"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de reglas"
+            "value": "Tarjeta Reglas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "Säännöt-kortti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte de règles"
+            "value": "Carte Règles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "כרטיס כללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "नियम कार्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "Kartica Pravila"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "Szabályok kártya"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu peraturan"
+            "value": "Kad Peraturan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "Regler-kort"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de regras"
+            "value": "Cartão Regras"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carta delle regole"
+            "value": "Cardul Reguli"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta zasad"
+            "value": "Karta Pravidlá"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card"
+            "value": "Regler-kort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карточка правил"
+            "value": "Картка «Правила»"
           }
         }
       }
@@ -5462,109 +5462,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de reglas: enumera las reglas; cada fila muestra una aplicación y su fuente de entrada. Haga clic derecho en una fila y elija 「Eliminar」 para eliminarla."
+            "value": "Targeta Regles: llista les regles; cada fila mostra una aplicació i la seva font d'entrada. Fes clic dret en una fila i tria 「Elimina」 per treure-la."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta zasad: zawiera listę zasad; każdy wiersz pokazuje aplikację i jej źródło wejściowe. Kliknij wiersz prawym przyciskiem myszy i wybierz 「Usuń」, aby go usunąć."
+            "value": "Karta Pravidla: vypisuje pravidla; každý řádek zobrazuje aplikaci a její zdroj vstupu. Chcete-li řádek odebrat, klikněte na něj pravým tlačítkem a zvolte 「Odstranit」."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "Regler-kort: viser reglerne; hver række viser en applikation og dens inputkilde. Højreklik på en række, og vælg 「Slet」 for at fjerne den."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "Κάρτα Κανόνες: παραθέτει τους κανόνες· κάθε γραμμή δείχνει μια εφαρμογή και την πηγή εισόδου της. Κάντε δεξί κλικ σε μια γραμμή και επιλέξτε 「Διαγραφή」 για να την αφαιρέσετε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de reglas: enumera las reglas; cada fila muestra una aplicación y su fuente de entrada. Haga clic derecho en una fila y elija 「Eliminar」 para eliminarla."
+            "value": "Tarjeta Reglas: enumera las reglas; cada fila muestra una aplicación y su origen de entrada. Haz clic derecho en una fila y elige 「Eliminar」 para quitarla."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "Säännöt-kortti: luettelee säännöt; jokainen rivi näyttää sovelluksen ja sen syöttölähteen. Poista rivi napsauttamalla sitä hiiren oikealla ja valitsemalla 「Poista」."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte de règles : répertorie les règles ; chaque ligne affiche une application et sa source d'entrée. Faites un clic droit sur une ligne et choisissez 「Supprimer」 pour la supprimer."
+            "value": "Carte Règles : liste les règles ; chaque ligne affiche une application et sa source d'entrée. Cliquez avec le bouton droit sur une ligne et choisissez 「Supprimer」 pour la retirer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "כרטיס כללים: מציג את הכללים; כל שורה מציגה אפליקציה ומקור הקלט שלה. לחצו ימנית על שורה ובחרו 「מחק」 כדי להסיר אותה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "नियम कार्ड: नियमों की सूची दिखाता है; प्रत्येक पंक्ति एक ऐप और उसका इनपुट स्रोत दिखाती है। किसी पंक्ति को हटाने के लिए उस पर राइट-क्लिक करें और 「हटाएँ」 चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "Kartica Pravila: navodi pravila; svaki redak prikazuje aplikaciju i njezin izvor unosa. Desnim klikom na redak odaberite 「Izbriši」 da biste ga uklonili."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "Szabályok kártya: felsorolja a szabályokat; minden sor egy alkalmazást és annak bemeneti forrását mutatja. Távolítson el egy sort a jobb kattintással, majd a(z) 「Törlés」 kiválasztásával."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu aturan: mencantumkan aturan; setiap baris menunjukkan aplikasi dan sumber inputnya. Klik kanan satu baris dan pilih 「Hapus」 untuk menghapusnya."
+            "value": "Kad Peraturan: menyenaraikan peraturan; setiap baris menunjukkan aplikasi dan sumber inputnya. Klik kanan baris dan pilih 「Padam」 untuk membuangnya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "Regler-kort: viser reglene; hver rad viser en applikasjon og inndatakilden. Høyreklikk på en rad og velg 「Slett」 for å fjerne den."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de regras: lista as regras; cada linha mostra um aplicativo e sua fonte de entrada. Clique com o botão direito em uma linha e escolha 「Excluir」 para removê-la."
+            "value": "Cartão Regras: lista as regras; cada linha mostra uma aplicação e a respetiva origem de entrada. Clica com o botão direito numa linha e escolhe 「Eliminar」 para a remover."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda Regole: elenca le regole; ogni riga mostra un'applicazione e la relativa origine di input. Fare clic con il tasto destro su una riga e scegliere 「Elimina」 per rimuoverla."
+            "value": "Cardul Reguli: listează regulile; fiecare rând afișează o aplicație și sursa sa de intrare. Faceți clic dreapta pe un rând și alegeți 「Șterge」 pentru a-l elimina."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta zasad: zawiera listę zasad; każdy wiersz pokazuje aplikację i jej źródło wejściowe. Kliknij wiersz prawym przyciskiem myszy i wybierz 「Usuń」, aby go usunąć."
+            "value": "Karta Pravidlá: vypisuje pravidlá; každý riadok zobrazuje aplikáciu a jej zdroj vstupu. Ak chcete riadok odstrániť, kliknite naň pravým tlačidlom a zvoľte 「Odstrániť」."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules card: lists the rules; each row shows an application and its input source. Right-click a row and choose 「Delete」 to remove it."
+            "value": "Regler-kort: listar reglerna; varje rad visar en app och dess indatakälla. Högerklicka på en rad och välj 「Radera」 för att ta bort den."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карточка правил: содержит список правил; каждая строка показывает приложение и его источник ввода. Щелкните строку правой кнопкой мыши и выберите «Удалить», чтобы удалить ее."
+            "value": "Картка «Правила»: перелічує правила; кожен рядок показує застосунок і джерело введення. Клацніть правою кнопкою на рядку й виберіть 「Видалити」, щоб прибрати його."
           }
         }
       }
@@ -5694,109 +5694,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las reglas sólo entran en vigor mientras el interruptor maestro está activado."
+            "value": "Les regles només s'apliquen mentre l'interruptor principal està activat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reguły obowiązują tylko wtedy, gdy wyłącznik główny jest włączony."
+            "value": "Pravidla platí pouze při zapnutém hlavním přepínači."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "Reglerne træder kun i kraft, mens hovedkontakten er slået til."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "Οι κανόνες ισχύουν μόνο όταν ο κύριος διακόπτης είναι ενεργός."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Las reglas sólo entran en vigor mientras el interruptor maestro está activado."
+            "value": "Las reglas solo se aplican mientras el interruptor principal está activado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "Säännöt ovat voimassa vain, kun pääkytkin on päällä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les règles ne prennent effet que lorsque l'interrupteur principal est activé."
+            "value": "Les règles ne s'appliquent que lorsque l'interrupteur principal est activé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "הכללים חלים רק כשהמתג הראשי פועל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "नियम केवल तभी लागू होते हैं जब मुख्य स्विच चालू हो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "Pravila vrijede samo dok je glavni prekidač uključen."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "A szabályok csak akkor lépnek életbe, ha a fő kapcsoló be van kapcsolva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aturan hanya berlaku ketika saklar utama dalam keadaan hidup."
+            "value": "Peraturan berkuat kuasa hanya semasa suis utama dihidupkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "Reglene trer i kraft bare mens hovedbryteren er på."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "As regras só entram em vigor enquanto a chave mestre estiver ligada."
+            "value": "As regras só se aplicam enquanto o interruptor principal estiver ligado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le regole hanno effetto solo mentre l'interruttore principale è acceso."
+            "value": "Regulile se aplică doar cât timp comutatorul principal este pornit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reguły obowiązują tylko wtedy, gdy wyłącznik główny jest włączony."
+            "value": "Pravidlá platia iba vtedy, keď je hlavný prepínač zapnutý."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rules take effect only while the master switch is on."
+            "value": "Reglerna träder i kraft endast medan huvudreglaget är på."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Правила вступают в силу только тогда, когда включен главный переключатель."
+            "value": "Правила діють лише тоді, коли головний перемикач увімкнено."
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccionar aplicación"
+            "value": "Selecciona aplicació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz opcję Aplikacja"
+            "value": "Vybrat aplikaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "Vælg program"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "Επιλογή εφαρμογής"
           }
         },
         "es-419": {
@@ -5956,37 +5956,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "Valitse sovellus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez une application"
+            "value": "Sélectionner l'application"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "בחר יישום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "एप्लिकेशन चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "Odaberi aplikaciju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "Alkalmazás kijelölése"
           }
         },
         "ms": {
@@ -5998,37 +5998,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "Velg applikasjon"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione o aplicativo"
+            "value": "Selecionar aplicação"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona Applicazione"
+            "value": "Selectează aplicația"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz opcję Aplikacja"
+            "value": "Vybrať aplikáciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Application"
+            "value": "Välj program"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите приложение"
+            "value": "Вибрати застосунок"
           }
         }
       }
@@ -6158,109 +6158,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccionar fuente de entrada"
+            "value": "Selecciona font d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz źródło wejścia"
+            "value": "Vybrat zdroj vstupu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "Vælg inputkilde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "Επιλογή πηγής εισόδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccionar fuente de entrada"
+            "value": "Seleccionar origen de entrada"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "Valitse syöttölähde"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez la source d'entrée"
+            "value": "Sélectionner la source d'entrée"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "בחר מקור קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "इनपुट स्रोत चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "Odaberi izvor unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "Bemeneti forrás kijelölése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih Sumber Masukan"
+            "value": "Pilih Sumber Input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "Velg inndatakilde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione a fonte de entrada"
+            "value": "Selecionar origem de entrada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona Sorgente di ingresso"
+            "value": "Selectează sursa de intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz źródło wejścia"
+            "value": "Vybrať zdroj vstupu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Input Source"
+            "value": "Välj indatakälla"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите источник входного сигнала"
+            "value": "Вибрати джерело введення"
           }
         }
       }
@@ -6390,109 +6390,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar tarjeta"
+            "value": "Targeta del commutador"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmień kartę"
+            "value": "Karta přepínače"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "Kontaktkort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "Κάρτα διακόπτη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar tarjeta"
+            "value": "Tarjeta del interruptor"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "Kytkinkortti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changer de carte"
+            "value": "Carte du commutateur"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "כרטיס מתג"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "स्विच कार्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "Kartica prekidača"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "Kapcsolókártya"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ganti kartu"
+            "value": "Kad Suis"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "Bryterkort"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trocar cartão"
+            "value": "Cartão do interruptor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia carta"
+            "value": "Cardul comutatorului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmień kartę"
+            "value": "Karta prepínača"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card"
+            "value": "Reglagekort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сменить карту"
+            "value": "Картка перемикача"
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar tarjeta: la opción 「Habilitar cambio automático de fuente de entrada」 activa o desactiva la función."
+            "value": "Targeta del commutador: l'opció 「Activa el canvi automàtic d'origen d'entrada」 activa o desactiva la funció."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz kartę: przełącznik 「Włącz automatyczne przełączanie źródła sygnału wejściowego」 włącza i wyłącza tę funkcję."
+            "value": "Karta přepínače: přepínač 「Povolit automatické přepínání vstupního zdroje」 funkci zapíná nebo vypíná."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "Kontaktkort: kontakten 「Aktivér automatisk skift af inputkilde」 slår funktionen til eller fra."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "Κάρτα διακόπτη: ο διακόπτης 「Ενεργοποίηση αυτόματης εναλλαγής πηγής εισόδου」 ενεργοποιεί ή απενεργοποιεί τη λειτουργία."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar tarjeta: la opción 「Habilitar cambio automático de fuente de entrada」 activa o desactiva la función."
+            "value": "Tarjeta del interruptor: el interruptor 「Activar el cambio automático de origen de entrada」 activa o desactiva la función."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "Kytkinkortti: 「Ota automaattinen syöttölähteen vaihto käyttöön」 -kytkin ottaa toiminnon käyttöön tai pois."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changer de carte : la bascule 「Activer la commutation automatique de la source d'entrée」 active ou désactive la fonction."
+            "value": "Carte du commutateur : l'option 「Activer le changement automatique de source d'entrée」 active ou désactive la fonction."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "כרטיס מתג: המתג 「הפעל החלפת מקור קלט אוטומטית」 מפעיל או מכבה את התכונה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "स्विच कार्ड: 「स्वचालित इनपुट स्रोत स्विचिंग सक्षम करें」 टॉगल सुविधा को चालू या बंद करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "Kartica prekidača: prekidač 「Omogući automatsko prebacivanje izvora unosa」 uključuje ili isključuje značajku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "Kapcsolókártya: a(z) 「Automatikus beviteliformás-váltás engedélyezése」 kapcsoló be- vagy kikapcsolja a funkciót."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ganti kartu: tombol 「Aktifkan Pengalihan Sumber Input Otomatis」 akan mengaktifkan atau menonaktifkan fitur."
+            "value": "Kad Suis: togol 「Dayakan Penukaran Sumber Input Automatik」 menghidupkan atau mematikan ciri ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "Bryterkort: bryteren 「Aktiver automatisk bytte av inndatakilde」 slår funksjonen på eller av."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de troca: o botão de alternância 「Ativar troca automática de fonte de entrada」 ativa ou desativa o recurso."
+            "value": "Cartão do interruptor: o botão 「Ativar a mudança automática de origem de entrada」 liga ou desliga a funcionalidade."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia scheda: l'interruttore 「Abilita commutazione automatica sorgente di ingresso」 attiva o disattiva la funzione."
+            "value": "Cardul comutatorului: comutatorul 「Activează schimbarea automată a sursei de intrare」 pornește sau oprește funcția."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz kartę: przełącznik 「Włącz automatyczne przełączanie źródła sygnału wejściowego」 włącza i wyłącza tę funkcję."
+            "value": "Karta prepínača: prepínač 「Povoliť automatické prepínanie vstupného zdroja」 funkciu zapína alebo vypína."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Switch card: the 「Enable Auto Input Source Switching」 toggle turns the feature on or off."
+            "value": "Reglagekort: reglaget 「Aktivera automatiskt byte av inmatningskälla」 slår på eller av funktionen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карта переключения: переключатель «Включить автоматическое переключение источника входного сигнала» включает или выключает эту функцию."
+            "value": "Картка перемикача: перемикач 「Увімкнути автоматичне перемикання джерела введення」 вмикає або вимикає функцію."
           }
         }
       }
@@ -6854,109 +6854,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La fuente de entrada cambia cuando la aplicación correspondiente pasa al primer plano."
+            "value": "L'origen d'entrada canvia quan l'aplicació coincident passa a primer pla."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Źródło wejściowe przełącza się, gdy dopasowana aplikacja pojawia się na pierwszym planie."
+            "value": "Vstupní zdroj se přepne, když se odpovídající aplikace dostane do popředí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "Inputkilden skifter, når det matchede program kommer i forgrunden."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "Η πηγή εισόδου αλλάζει όταν η αντιστοιχισμένη εφαρμογή έρθει στο προσκήνιο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La fuente de entrada cambia cuando la aplicación correspondiente pasa al primer plano."
+            "value": "El origen de entrada cambia cuando la aplicación coincidente pasa al primer plano."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "Syöttölähde vaihtuu, kun vastaava sovellus tulee etualalle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La source d'entrée change lorsque l'application correspondante passe au premier plan."
+            "value": "La source d'entrée change lorsque l'app correspondante passe au premier plan."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "מקור הקלט מתחלף כשהאפליקציה המתאימה עוברת לחזית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "इनपुट स्रोत तब बदलता है जब मिलान करने वाला ऐप अग्रभूमि में आता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "Izvor unosa mijenja se kad se odgovarajuća aplikacija dovede u prvi plan."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "A bemeneti forrás akkor vált, amikor az egyező alkalmazás előtérbe kerül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sumber input beralih ketika aplikasi yang cocok muncul di latar depan."
+            "value": "Sumber input bertukar apabila apl yang sepadan memasuki latar hadapan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "Inndatakilden byttes når det samsvarende programmet kommer i forgrunnen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A fonte de entrada muda quando o aplicativo correspondente chega ao primeiro plano."
+            "value": "A origem de entrada muda quando a aplicação correspondente passa para o primeiro plano."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La sorgente di input cambia quando l'applicazione abbinata viene in primo piano."
+            "value": "Sursa de intrare se schimbă când aplicația potrivită ajunge în prim-plan."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Źródło wejściowe przełącza się, gdy dopasowana aplikacja pojawia się na pierwszym planie."
+            "value": "Vstupný zdroj sa prepne, keď sa zodpovedajúca aplikácia dostane do popredia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The input source switches when the matched application comes to the foreground."
+            "value": "Inmatningskällan byts när det matchande programmet kommer till förgrunden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Источник входного сигнала переключается, когда соответствующее приложение выходит на передний план."
+            "value": "Джерело введення змінюється, коли відповідна програма виходить на передній план."
           }
         }
       }
@@ -7086,109 +7086,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Administrador de entrada: cambiar la fuente de entrada automáticamente para cada aplicación."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques de l'Input Manager: canviar automàticament l'origen d'entrada per a cada aplicació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera wejść: automatyczne przełączanie źródła sygnału wejściowego dla każdej aplikacji."
+            "value": "Tento manuál popisuje rozhraní a základní operace Input Manageru: automatické přepínání vstupního zdroje pro každou aplikaci."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i Input Manager: automatisk skift af inputkilde for hvert program."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του Input Manager: αυτόματη εναλλαγή της πηγής εισόδου για κάθε εφαρμογή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Administrador de entrada: cambiar la fuente de entrada automáticamente para cada aplicación."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de Input Manager: cambiar automáticamente el origen de entrada para cada aplicación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "Tämä käsikirja kattaa Input Managerin käyttöliittymän ja perustoiminnot: syöttölähteen automaattinen vaihtaminen jokaiselle sovellukselle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base d'Input Manager : commutation automatique de la source d'entrée pour chaque application."
+            "value": "Ce manuel couvre l'interface et les opérations de base d'Input Manager : changer automatiquement la source d'entrée pour chaque application."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של Input Manager: החלפה אוטומטית של מקור הקלט עבור כל אפליקציה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "यह मैन्युअल Input Manager के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: प्रत्येक एप्लिकेशन के लिए इनपुट स्रोत को स्वतः बदलना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u Input Manageru: automatsko prebacivanje izvora unosa za svaku aplikaciju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "Ez a kézikönyv az Input Manager felületét és alapvető műveleteit ismerteti: a bemeneti forrás automatikus váltása minden alkalmazáshoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan pengoperasian dasar Manajer Input: mengalihkan sumber input secara otomatis untuk setiap aplikasi."
+            "value": "Manual ini merangkumi antara muka dan operasi asas Input Manager: menukar sumber input secara automatik untuk setiap aplikasi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i Input Manager: bytte inndatakilde automatisk for hvert program."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cobre a interface e as operações básicas do Input Manager: comutação automática da fonte de entrada para cada aplicação."
+            "value": "Este manual abrange a interface e as operações básicas do Input Manager: mudar automaticamente a origem de entrada para cada aplicação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base di Input Manager: commutazione automatica della sorgente di ingresso per ciascuna applicazione."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale Input Manager: schimbarea automată a sursei de intrare pentru fiecare aplicație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera wejść: automatyczne przełączanie źródła sygnału wejściowego dla każdej aplikacji."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie Input Manager: automatické prepínanie vstupného zdroja pre každú aplikáciu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Input Manager: switching the input source automatically for each application."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i Input Manager: byta inmatningskälla automatiskt för varje program."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом руководстве описаны интерфейс и основные операции диспетчера ввода: автоматическое переключение источника входного сигнала для каждого приложения."
+            "value": "Цей посібник охоплює інтерфейс і базові операції Input Manager: автоматичне перемикання джерела введення для кожної програми."
           }
         }
       }
@@ -7318,109 +7318,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para eliminar una regla, haga clic derecho en ella y seleccione 「Eliminar」."
+            "value": "Per eliminar una regla, fes-hi clic dret i tria «Elimina»."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby usunąć regułę, kliknij ją prawym przyciskiem myszy i wybierz 「Usuń」."
+            "value": "Chcete-li pravidlo odebrat, klikněte na něj pravým tlačítkem a zvolte „Smazat“."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "For at fjerne en regel skal du højreklikke på den og vælge \"Slet\"."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "Για να καταργήσετε έναν κανόνα, κάντε δεξί κλικ σε αυτόν και επιλέξτε \"Διαγραφή\"."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para eliminar una regla, haga clic derecho en ella y seleccione 「Eliminar」."
+            "value": "Para quitar una regla, haz clic derecho en ella y elige «Eliminar»."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "Voit poistaa säännön napsauttamalla sitä hiiren oikealla painikkeella ja valitsemalla \"Poista\"."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pour supprimer une règle, cliquez dessus avec le bouton droit et choisissez 「Supprimer」."
+            "value": "Pour supprimer une règle, faites un clic droit dessus et choisissez « Supprimer »."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "כדי להסיר כלל, לחץ עליו לחיצה ימנית ובחר \"מחק\"."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "किसी नियम को हटाने के लिए, उस पर राइट-क्लिक करें और \"हटाएँ\" चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "Da biste uklonili pravilo, kliknite ga desnim klikom i odaberite „Izbriši“."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "Egy szabály eltávolításához kattintson rá jobb gombbal, és válassza a „Törlés” lehetőséget."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Untuk menghapus aturan, klik kanan aturan tersebut dan pilih 「Hapus」."
+            "value": "Untuk mengalih keluar peraturan, klik kanan padanya dan pilih \"Padam\"."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "For å fjerne en regel høyreklikker du på den og velger \"Slett\"."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para remover uma regra, clique com o botão direito e escolha 「Excluir」."
+            "value": "Para remover uma regra, clique com o botão direito nela e escolha «Eliminar»."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per rimuovere una regola, fare clic con il tasto destro e scegliere 「Elimina」."
+            "value": "Pentru a elimina o regulă, faceți clic dreapta pe ea și alegeți „Ștergeți”."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby usunąć regułę, kliknij ją prawym przyciskiem myszy i wybierz 「Usuń」."
+            "value": "Ak chcete odstrániť pravidlo, kliknite naň pravým tlačidlom a vyberte „Odstrániť“."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "To remove a rule, right-click it and choose 「Delete」."
+            "value": "Om du vill ta bort en regel högerklickar du på den och väljer \"Radera\"."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чтобы удалить правило, щелкните его правой кнопкой мыши и выберите «Удалить»."
+            "value": "Щоб видалити правило, клацніть на ньому правою кнопкою та виберіть «Видалити»."
           }
         }
       }
@@ -7550,109 +7550,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active 「Habilitar cambio automático de fuente de entrada」."
+            "value": "Activa «Activa el canvi automàtic de font d'entrada»."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz 「Włącz automatyczne przełączanie źródła wejścia」."
+            "value": "Zapněte „Povolit automatické přepínání vstupního zdroje“."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "Slå \"Aktivér automatisk skift af inputkilde\" til."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "Ενεργοποιήστε το \"Ενεργοποίηση αυτόματης εναλλαγής πηγής εισόδου\"."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active 「Habilitar cambio automático de fuente de entrada」."
+            "value": "Activa «Habilitar el cambio automático de fuente de entrada»."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "Kytke \"Ota automaattinen syöttölähteen vaihto käyttöön\" päälle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activez « Activer le changement automatique de source d'entrée »."
+            "value": "Activez « Activer le changement automatique de source de saisie »."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "הפעל את \"הפעל החלפה אוטומטית של מקור קלט\"."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "\"स्वचालित इनपुट स्रोत स्विचिंग सक्षम करें\" चालू करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "Uključite „Omogući automatsko prebacivanje izvora unosa“."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "Kapcsolja be az „Automatikus beviteli forrásváltás engedélyezése” lehetőséget."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan 「Aktifkan Pengalihan Sumber Input Otomatis」."
+            "value": "Hidupkan \"Dayakan Penukaran Sumber Input Automatik\"."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "Slå på \"Aktiver automatisk bytte av inndatakilde\"."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ative 「Ativar troca automática de fonte de entrada」."
+            "value": "Ative «Ativar a mudança automática de fonte de entrada»."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attiva 「Abilita commutazione automatica sorgente di ingresso」."
+            "value": "Activați „Activează comutarea automată a sursei de intrare”."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz 「Włącz automatyczne przełączanie źródła wejścia」."
+            "value": "Zapnite „Povoliť automatické prepínanie vstupného zdroja“."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn on 「Enable Auto Input Source Switching」."
+            "value": "Slå på \"Aktivera automatiskt byte av inmatningskälla\"."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включите «Включить автоматическое переключение источника входного сигнала»."
+            "value": "Увімкніть «Увімкнути автоматичне перемикання джерела введення»."
           }
         }
       }
@@ -7782,109 +7782,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En 「Agregar nueva regla」, elija una aplicación de 「Seleccionar aplicación」; Se enumeran las aplicaciones en ejecución."
+            "value": "A Sota «Afegeix una regla nova», tria una aplicació a «Selecciona una aplicació»; s'hi llisten les aplicacions en execució."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W 「Dodaj nową regułę」 wybierz aplikację z 「Wybierz aplikację」; uruchomione aplikacje zostaną wyświetlone."
+            "value": "V části „Přidat nové pravidlo“ vyberte aplikaci v „Vybrat aplikaci“; jsou uvedeny spuštěné aplikace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "Under \"Tilføj ny regel\" skal du vælge et program i \"Vælg program\"; kørende programmer er angivet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "Στην ενότητα \"Προσθήκη νέου κανόνα\", επιλέξτε μια εφαρμογή από το \"Επιλογή εφαρμογής\"; παρατίθενται οι εφαρμογές που εκτελούνται."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "En 「Agregar nueva regla」, elija una aplicación de 「Seleccionar aplicación」; Se enumeran las aplicaciones en ejecución."
+            "value": "En «Agregar regla nueva», elige una aplicación en «Seleccionar aplicación»; se enumeran las aplicaciones en ejecución."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "Valitse kohdassa \"Lisää uusi sääntö\" sovellus kohdasta \"Valitse sovellus\"; käynnissä olevat sovellukset luetellaan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sous 「Ajouter une nouvelle règle」, choisissez une application dans 「Sélectionner une application」 ; les applications en cours d'exécution sont répertoriées."
+            "value": "Sous « Ajouter une nouvelle règle », choisissez une application dans « Sélectionner une application » ; les applications en cours d'exécution sont répertoriées."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "תחת \"הוסף כלל חדש\", בחר אפליקציה מתוך \"בחר אפליקציה\"; האפליקציות הפועלות מופיעות ברשימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "\"नया नियम जोड़ें\" के अंतर्गत, \"एप्लिकेशन चुनें\" से कोई एप्लिकेशन चुनें; चल रहे एप्लिकेशन सूचीबद्ध हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "U odjeljku „Dodaj novo pravilo“ odaberite aplikaciju u „Odaberi aplikaciju“; navedene su aplikacije koje su pokrenute."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "Az „Új szabály hozzáadása” alatt válasszon alkalmazást az „Alkalmazás kiválasztása” listából; a futó alkalmazások megjelennek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Di bawah 「Tambahkan Aturan Baru」, pilih aplikasi dari 「Pilih Aplikasi」; aplikasi yang berjalan terdaftar."
+            "value": "Di bawah \"Tambah Peraturan Baharu\", pilih aplikasi daripada \"Pilih Aplikasi\"; aplikasi yang sedang berjalan disenaraikan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "Under \"Legg til ny regel\" velger du et program fra \"Velg program\"; programmer som kjører, listes opp."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Em 「Adicionar Nova Regra」, escolha um aplicativo em 「Selecionar Aplicativo」; os aplicativos em execução são listados."
+            "value": "Em «Adicionar nova regra», escolha uma aplicação em «Selecionar aplicação»; as aplicações em execução são listadas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sotto 「Aggiungi nuova regola」, scegli un'applicazione da 「Seleziona applicazione」; vengono elencate le applicazioni in esecuzione."
+            "value": "La „Adaugă regulă nouă”, alegeți o aplicație din „Selectează aplicația”; aplicațiile care rulează sunt listate."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W 「Dodaj nową regułę」 wybierz aplikację z 「Wybierz aplikację」; uruchomione aplikacje zostaną wyświetlone."
+            "value": "V časti „Pridať nové pravidlo“ vyberte aplikáciu v „Vybrať aplikáciu“; zobrazujú sa spustené aplikácie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Under 「Add New Rule」, choose an application from 「Select Application」; running applications are listed."
+            "value": "Under \"Lägg till ny regel\" väljer du ett program i \"Välj program\"; program som körs listas."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В разделе «Добавить новое правило» выберите приложение из меню «Выбрать приложение»; перечислены запущенные приложения."
+            "value": "У розділі «Додати нове правило» виберіть програму в «Вибрати програму»; показано запущені програми."
           }
         }
       }
@@ -8014,37 +8014,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -8056,67 +8056,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -8246,25 +8246,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin reglas, la lista muestra 「Sin reglas de cambio de fuente de entrada」."
+            "value": "Sense regles, la llista mostra 「Cap regla de canvi de font d'entrada」."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli nie ma żadnych reguł, na liście pojawi się komunikat „Brak reguł przełączania źródła sygnału wejściowego”."
+            "value": "Bez pravidel se v seznamu zobrazí 「Žádná pravidla přepínání vstupních zdrojů」."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "Uden regler viser listen 「Ingen regler for skift af inputkilde」."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "Χωρίς κανόνες, η λίστα εμφανίζει 「Κανένας κανόνας εναλλαγής πηγής εισόδου」."
           }
         },
         "es-419": {
@@ -8276,7 +8276,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "Ilman sääntöjä luettelo näyttää 「Ei syöttölähteen vaihtosääntöjä」."
           }
         },
         "fr-CA": {
@@ -8288,67 +8288,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "בלי כללים, הרשימה מציגה 「אין כללי החלפת מקור קלט」."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "बिना नियमों के, सूची 「कोई इनपुट स्रोत स्विचिंग नियम नहीं」 दिखाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "Bez pravila popis prikazuje 「Nema pravila za promjenu izvora unosa」."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "Szabályok nélkül a lista ezt mutatja: 「Nincsenek bemeneti forrásváltási szabályok」."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanpa aturan, daftar menampilkan 「Tidak ada aturan peralihan sumber input」."
+            "value": "Tanpa peraturan, senarai memaparkan 「Tiada peraturan penukaran sumber input」."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "Uten regler viser listen 「Ingen regler for bytte av inndatakilde」."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem regras, a lista mostra 「Sem regras de troca de fonte de entrada」."
+            "value": "Sem regras, a lista mostra 「Sem regras de mudança de fonte de entrada」."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Senza regole, l'elenco mostra 「Nessuna regola di commutazione della sorgente di ingresso」."
+            "value": "Fără reguli, lista afișează 「Nicio regulă de comutare a sursei de intrare」."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli nie ma żadnych reguł, na liście pojawi się komunikat „Brak reguł przełączania źródła sygnału wejściowego”."
+            "value": "Bez pravidiel sa v zozname zobrazí 「Žiadne pravidlá prepínania vstupného zdroja」."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "With no rules, the list shows 「No input source switching rules」."
+            "value": "Utan regler visar listan 「Inga regler för byte av inmatningskälla」."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если правила отсутствуют, в списке отображается «Нет правил переключения источника входного сигнала»."
+            "value": "Без правил список показує 「Немає правил перемикання джерела введення」."
           }
         }
       }
@@ -8478,25 +8478,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacidades principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernefunktioner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
@@ -8508,49 +8508,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacités de base"
+            "value": "Capacités principales"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjernefunksjoner"
           }
         },
         "pt-PT": {
@@ -8562,25 +8562,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -8710,25 +8710,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dónde encontrarlo"
+            "value": "On trobar-ho"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdzie to znaleźć"
+            "value": "Kde to najít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Hvor du finder det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Πού θα το βρείτε"
           }
         },
         "es-419": {
@@ -8740,7 +8740,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Mistä löydät sen"
           }
         },
         "fr-CA": {
@@ -8752,67 +8752,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "איפה למצוא את זה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "इसे कहाँ खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Gdje to pronaći"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Hol találja"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimana Menemukannya"
+            "value": "Di Mana Menemukannya"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Hvor du finner det"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onde encontrar"
+            "value": "Onde encontrá-lo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dove trovarlo"
+            "value": "Unde îl găsiți"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdzie to znaleźć"
+            "value": "Kde to nájsť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Var du hittar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Где это найти"
+            "value": "Де це знайти"
           }
         }
       }
@@ -8942,25 +8942,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Área de entrada"
+            "value": "Àrea d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar wejściowy"
+            "value": "Vstupní oblast"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "Inputområde"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "Περιοχή εισόδου"
           }
         },
         "es-419": {
@@ -8972,7 +8972,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "Syöttöalue"
           }
         },
         "fr-CA": {
@@ -8984,37 +8984,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "אזור קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "इनपुट क्षेत्र"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "Područje unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "Bemeneti terület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daerah masukan"
+            "value": "Kawasan input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "Inndataområde"
           }
         },
         "pt-PT": {
@@ -9026,25 +9026,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Area di immissione"
+            "value": "Zonă de introducere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obszar wejściowy"
+            "value": "Vstupná oblasť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input area"
+            "value": "Inmatningsområde"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Область ввода"
+            "value": "Область введення"
           }
         }
       }
@@ -9174,25 +9174,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composición"
+            "value": "Composició"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skład"
+            "value": "Skladba"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "Komposition"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "Σύνθεση"
           }
         },
         "es-419": {
@@ -9204,7 +9204,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "Koostumus"
           }
         },
         "fr-CA": {
@@ -9216,25 +9216,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "הרכב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "रचना"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "Sastav"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "Kompozíció"
           }
         },
         "ms": {
@@ -9246,7 +9246,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "Komposisjon"
           }
         },
         "pt-PT": {
@@ -9258,25 +9258,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composizione"
+            "value": "Compoziție"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skład"
+            "value": "Kompozícia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition"
+            "value": "Komposition"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Состав"
+            "value": "Композиція"
           }
         }
       }
@@ -9406,109 +9406,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrada de chat"
+            "value": "Entrada del xat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wejście na czacie"
+            "value": "Vstup chatu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "Chatinput"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "Είσοδος συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrada de chat"
+            "value": "Entrada del chat"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "Chatin syöte"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrée dans le chat"
+            "value": "Saisie du chat"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "קלט הצ׳אט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "चैट इनपुट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "Unos chata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "Csevegésbevitel"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukan Obrolan"
+            "value": "Input Sembang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "Chat-inndata"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrada de bate-papo"
+            "value": "Entrada do chat"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingresso chat"
+            "value": "Introducere în chat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wejście na czacie"
+            "value": "Vstup chatu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat Input"
+            "value": "Chattinmatning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ввод в чат"
+            "value": "Введення чату"
           }
         }
       }
@@ -9638,25 +9638,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El área de entrada principal para redactar mensajes."
+            "value": "L'àrea d'entrada principal per redactar missatges."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Główny obszar wejściowy służący do tworzenia wiadomości."
+            "value": "Hlavní vstupní oblast pro psaní zpráv."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "Hovedindtastningsområdet til at skrive meddelelser."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "Η κύρια περιοχή εισαγωγής για τη σύνταξη μηνυμάτων."
           }
         },
         "es-419": {
@@ -9668,7 +9668,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "Pääsyöttöalue viestien kirjoittamiseen."
           }
         },
         "fr-CA": {
@@ -9680,67 +9680,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "אזור הקלט הראשי לכתיבת הודעות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "संदेश लिखने के लिए मुख्य इनपुट क्षेत्र।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "Glavno područje unosa za sastavljanje poruka."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "A fő beviteli terület az üzenetek megírásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Area masukan utama untuk menulis pesan."
+            "value": "Kawasan input utama untuk mengarang mesej."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "Hovedinndataområdet for å skrive meldinger."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A principal área de entrada para redigir mensagens."
+            "value": "A área de introdução principal para redigir mensagens."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'area di input principale per la composizione dei messaggi."
+            "value": "Zona principală de introducere pentru compunerea mesajelor."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Główny obszar wejściowy służący do tworzenia wiadomości."
+            "value": "Hlavná vstupná oblasť na písanie správ."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The main input area for composing messages."
+            "value": "Det huvudsakliga inmatningsområdet för att skriva meddelanden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основная область ввода для составления сообщений."
+            "value": "Основна область введення для написання повідомлень."
           }
         }
       }
@@ -9870,25 +9870,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composición de texto"
+            "value": "Composició de text"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skład tekstu"
+            "value": "Skládání textu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "Tekstsammensætning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "Σύνθεση κειμένου"
           }
         },
         "es-419": {
@@ -9900,37 +9900,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "Tekstin sommittelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition du texte"
+            "value": "Composition de texte"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "הרכבת טקסט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "टेक्स्ट रचना"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "Sastavljanje teksta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "Szövegkompozíció"
           }
         },
         "ms": {
@@ -9942,7 +9942,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "Tekstsammensetning"
           }
         },
         "pt-PT": {
@@ -9954,25 +9954,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composizione del testo"
+            "value": "Compunere de text"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skład tekstu"
+            "value": "Skladanie textu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Text Composition"
+            "value": "Textkomposition"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текстовая композиция"
+            "value": "Композиція тексту"
           }
         }
       }
@@ -10102,25 +10102,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composición estructurada del texto del usuario."
+            "value": "Composició estructurada del text de l'usuari."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustrukturyzowana kompozycja tekstu użytkownika."
+            "value": "Strukturovaná kompozice uživatelského textu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "Struktureret sammensætning af brugernes tekst."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "Δομημένη σύνθεση κειμένου χρήστη."
           }
         },
         "es-419": {
@@ -10132,79 +10132,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "Käyttäjän tekstin jäsennelty sommittelu."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composition structurée du texte utilisateur."
+            "value": "Composition structurée du texte de l'utilisateur."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "חיבור מובנה של טקסט משתמש."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "उपयोगकर्ता टेक्स्ट की संरचित रचना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "Strukturirana kompozicija korisničkog teksta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "A felhasználói szöveg strukturált kompozíciója."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komposisi terstruktur teks pengguna."
+            "value": "Komposisi berstruktur teks pengguna."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "Strukturert komposisjon av brukertekst."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composição estruturada do texto do usuário."
+            "value": "Composição estruturada do texto do utilizador."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Composizione strutturata del testo utente."
+            "value": "Compoziție structurată a textului utilizatorului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustrukturyzowana kompozycja tekstu użytkownika."
+            "value": "Štruktúrovaná kompozícia používateľského textu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Structured composition of user text."
+            "value": "Strukturerad komposition av användartext."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Структурированная композиция пользовательского текста."
+            "value": "Структурована композиція тексту користувача."
           }
         }
       }
@@ -10334,109 +10334,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz de usuario de entrada"
+            "value": "Interfície d'entrada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs wejściowy"
+            "value": "Vstupní UI"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "Input-UI"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "Διεπαφή εισόδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz de usuario de entrada"
+            "value": "Interfaz de entrada"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "Syöttöliittymä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface utilisateur de saisie"
+            "value": "Interface d'entrée"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "ממשק קלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "इनपुट UI"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "UI unosa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "Bemeneti felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukan UI"
+            "value": "UI Input"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "Inndata-UI"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "IU de entrada"
+            "value": "Interface de entrada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingresso nell'interfaccia utente"
+            "value": "Interfață de intrare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs wejściowy"
+            "value": "Vstupné UI"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Input UI"
+            "value": "Inmatningsgränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Входной интерфейс"
+            "value": "Інтерфейс введення"
           }
         }
       }
@@ -10566,109 +10566,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un contenedor de vista dedicado para la superficie de entrada."
+            "value": "Un contenidor de visualització dedicat per a la superfície d'entrada."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dedykowany kontener widoku dla powierzchni wejściowej."
+            "value": "Vyhrazený kontejner zobrazení pro vstupní plochu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "En dedikeret visningsbeholder til indtastningsfladen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "Ένα ειδικό κοντέινερ προβολής για την επιφάνεια εισαγωγής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un contenedor de vista dedicado para la superficie de entrada."
+            "value": "Un contenedor de visualización dedicado para la superficie de entrada."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "Syöttoalueelle varattu näkymäsäiliö."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un conteneur de vue dédié pour la surface d'entrée."
+            "value": "Un conteneur d'affichage dédié à la surface de saisie."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "מכיל תצוגה ייעודי למשטח הקלט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "इनपुट सतह के लिए एक समर्पित दृश्य कंटेनर।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "Namjenski spremnik prikaza za površinu unosa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "A beviteli felület saját nézetkonténere."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wadah tampilan khusus untuk permukaan masukan."
+            "value": "Bekas paparan khusus untuk permukaan input."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "Beholder dedikert for visning av inndataflaten."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Um contêiner de visualização dedicado para a superfície de entrada."
+            "value": "Um contentor de visualização dedicado à superfície de entrada."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un contenitore di viste dedicato per la superficie di input."
+            "value": "Un container de afișare dedicat suprafeței de introducere."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dedykowany kontener widoku dla powierzchni wejściowej."
+            "value": "Vyhradený kontajner zobrazenia pre vstupnú plochu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "A dedicated view container for the input surface."
+            "value": "En dedikerad visningsbehållare för inmatningsytan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Специальный контейнер представления для поверхности ввода."
+            "value": "Окремий контейнер подання для поверхні введення."
           }
         }
       }
@@ -10798,37 +10798,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de entrada de chat"
+            "value": "Barra d'entrada del xat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek wprowadzania czatu"
+            "value": "Vstupní lišta chatu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "Chatinputlinje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "Γραμμή εισόδου συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de entrada de chat"
+            "value": "Barra de entrada del chat"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "Chatin syöttöpalkki"
           }
         },
         "fr-CA": {
@@ -10840,67 +10840,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "שורת קלט הצ׳אט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "चैट इनपुट पट्टी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "Traka za unos chata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "Csevegésbeviteli sáv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bilah masukan obrolan"
+            "value": "Bar input sembang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "Chat-inndatalinje"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de entrada de bate-papo"
+            "value": "Barra de entrada do chat"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra di input della chat"
+            "value": "Bara de introducere în chat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek wprowadzania czatu"
+            "value": "Vstupná lišta chatu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat input bar"
+            "value": "Chattens inmatningsfält"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Панель ввода чата"
+            "value": "Рядок введення чату"
           }
         }
       }
@@ -11030,37 +11030,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar los métodos de entrada y su comportamiento."
+            "value": "Configura els mètodes d'entrada i el seu comportament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj metody wprowadzania i ich zachowanie."
+            "value": "Nakonfigurujte metody zadávání a jejich chování."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "Konfigurer inputmetoder og deres adfærd."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "Ρυθμίστε τις μεθόδους εισόδου και τη συμπεριφορά τους."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurar los métodos de entrada y su comportamiento."
+            "value": "Configura los métodos de entrada y su comportamiento."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "Määritä syöttötavat ja niiden toiminta."
           }
         },
         "fr-CA": {
@@ -11072,67 +11072,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "הגדירו שיטות קלט ואת ההתנהגות שלהן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "इनपुट विधियाँ और उनका व्यवहार कॉन्फ़िगर करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "Konfigurirajte metode unosa i njihovo ponašanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "Konfigurálja a beviteli módokat és viselkedésüket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konfigurasikan metode masukan dan perilakunya."
+            "value": "Konfigurasikan kaedah input dan tingkah lakunya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "Konfigurer inndatametoder og oppførselen deres."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure métodos de entrada e seu comportamento."
+            "value": "Configura os métodos de entrada e o seu comportamento."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurare i metodi di input e il loro comportamento."
+            "value": "Configurați metodele de introducere și comportamentul lor."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skonfiguruj metody wprowadzania i ich zachowanie."
+            "value": "Nakonfigurujte metódy zadávania a ich správanie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configure input methods and their behavior."
+            "value": "Konfigurera inmatningsmetoder och deras beteende."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройте методы ввода и их поведение."
+            "value": "Налаштуйте способи введення та їхню поведінку."
           }
         }
       }

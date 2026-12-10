@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicaciones"
+            "value": "Aplicacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacje"
+            "value": "Aplikace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Applikationer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Εφαρμογές"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Sovellukset"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "אפליקציות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "एप्लिकेशन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Aplikacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Alkalmazások"
           }
         },
         "ms": {
@@ -198,37 +198,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Applikasjoner"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplicativos"
+            "value": "Aplicações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applicazioni"
+            "value": "Aplicații"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikacje"
+            "value": "Aplikácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Applications"
+            "value": "Applikationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Приложения"
+            "value": "Програми"
           }
         }
       }
@@ -358,67 +358,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pregúntale a la IA"
+            "value": "Pregunta a la IA"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapytaj AI"
+            "value": "Zeptat se AI"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "Spørg AI"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "Ρώτησε το AI"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pregúntale a la IA"
+            "value": "Preguntar a la IA"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "Kysy AI:lta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Demandez à l'IA"
+            "value": "Demander à l'IA"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "שאל את ה-AI"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "AI से पूछें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "Pitaj AI"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "Kérdezd az AI-t"
           }
         },
         "ms": {
@@ -430,37 +430,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "Spør AI"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pergunte à IA"
+            "value": "Perguntar à IA"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiedi all'AI"
+            "value": "Întreabă AI"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapytaj AI"
+            "value": "Opýtať sa AI"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask AI"
+            "value": "Fråga AI"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Спросите ИИ"
+            "value": "Запитати ШІ"
           }
         }
       }
@@ -590,37 +590,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo abrir"
+            "value": "No s'ha pogut obrir"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć"
+            "value": "Nelze otevřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "Kunne ikke åbne"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "Δεν ήταν δυνατό το άνοιγμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo abrir"
+            "value": "No se ha podido abrir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "Ei voitu avata"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "לא ניתן לפתוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "नहीं खोला जा सका"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "Nije moguće otvoriti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "Nem sikerült megnyitni"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat membuka"
+            "value": "Tidak dapat dibuka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "Kunne ikke åpne"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile aprire"
+            "value": "Nu a putut fi deschis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć"
+            "value": "Nepodarilo sa otvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open"
+            "value": "Det gick inte att öppna"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось открыть"
+            "value": "Не вдалося відкрити"
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo ejecutar este elemento"
+            "value": "No s'ha pogut executar aquest element"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można uruchomić tego elementu"
+            "value": "Tuto položku se nepodařilo spustit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "Kunne ikke køre dette element"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "Δεν ήταν δυνατή η εκτέλεση αυτού του στοιχείου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo ejecutar este elemento"
+            "value": "No se ha podido ejecutar este elemento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "Tämän kohteen suorittaminen ei onnistunut"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "לא ניתן להפעיל פריט זה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "यह आइटम नहीं चलाया जा सका"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "Ovu stavku nije moguće pokrenuti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "Ezt az elemet nem sikerült futtatni"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat menjalankan item ini"
+            "value": "Item ini tidak dapat dijalankan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "Kunne ikke kjøre dette elementet"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile eseguire questo elemento"
+            "value": "Elementul nu a putut fi executat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można uruchomić tego elementu"
+            "value": "Túto položku sa nepodarilo spustiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not run this item"
+            "value": "Det gick inte att köra objektet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось запустить этот элемент"
+            "value": "Не вдалося запустити цей елемент"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerrar"
+            "value": "Tanca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Luk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Κλείσιμο"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Sulje"
           }
         },
         "fr-CA": {
@@ -1328,25 +1328,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "סגירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Zatvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Bezárás"
           }
         },
         "ms": {
@@ -1358,7 +1358,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Lukk"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi"
+            "value": "Închide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavrieť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Stäng"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закрыть"
+            "value": "Закрити"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cierra el lanzador"
+            "value": "Tanca l'iniciador"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij program uruchamiający"
+            "value": "Zavřít spouštěč"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "Luk starteren"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "Κλείσιμο εκκινητή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cierra el lanzador"
+            "value": "Cerrar el lanzador"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "Sulje käynnistin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fermez le lanceur"
+            "value": "Fermer le lanceur"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "סגירת המשגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "लॉन्चर बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "Zatvori pokretač"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "Indító bezárása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutup peluncur"
+            "value": "Tutup pelancar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "Lukk oppstarteren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Feche o iniciador"
+            "value": "Fechar o iniciador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi il programma di avvio"
+            "value": "Închide lansatorul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij program uruchamiający"
+            "value": "Zavrieť spúšťač"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close the launcher"
+            "value": "Stäng startaren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закройте лаунчер"
+            "value": "Закрити засіб запуску"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comandos"
+            "value": "Ordres"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Polecenia"
+            "value": "Příkazy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "Kommandoer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "Εντολές"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "Komennot"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "פקודות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "कमांड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "Naredbe"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "Parancsok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perintah"
+            "value": "Arahan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "Kommandoer"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comandi"
+            "value": "Comenzi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Polecenia"
+            "value": "Príkazy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commands"
+            "value": "Kommandon"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Команды"
+            "value": "Команди"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos"
+            "value": "Fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki"
+            "value": "Soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "Filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "Αρχεία"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "Tiedostot"
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "קבצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "फ़ाइलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "Datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "Fájlok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File"
+            "value": "Fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "Filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arquivos"
+            "value": "Ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "File"
+            "value": "Fișiere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki"
+            "value": "Súbory"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files"
+            "value": "Filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Файлы"
+            "value": "Файли"
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos (enfoque)"
+            "value": "Fitxers (Spotlight)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki (w centrum uwagi)"
+            "value": "Soubory (Spotlight)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "Filer (Spotlight)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "Αρχεία (Spotlight)"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos (enfoque)"
+            "value": "Archivos (Spotlight)"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "Tiedostot (Spotlight)"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fichiers (Pleins feux)"
+            "value": "Fichiers (Spotlight)"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "קבצים (Spotlight)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "फ़ाइलें (Spotlight)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "Datoteke (Spotlight)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "Fájlok (Spotlight)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File (Sorotan)"
+            "value": "Fail (Spotlight)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "Filer (Spotlight)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arquivos (destaque)"
+            "value": "Ficheiros (Spotlight)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "File (In evidenza)"
+            "value": "Fișiere (Spotlight)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki (w centrum uwagi)"
+            "value": "Súbory (Spotlight)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files (Spotlight)"
+            "value": "Filer (Spotlight)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Файлы (В центре внимания)"
+            "value": "Файли (Spotlight)"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tecla de acceso rápido global"
+            "value": "Drecera de teclat global"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Globalny klawisz skrótu"
+            "value": "Globální klávesová zkratka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "Global genvejstast"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "Καθολική συντόμευση πληκτρολογίου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tecla de acceso rápido global"
+            "value": "Atajo de teclado global"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "Yleinen pikanäppäin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raccourci global"
+            "value": "Raccourci clavier global"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "מקש קיצור גלובלי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "वैश्विक हॉटकी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "Globalna tipkovnička prečica"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "Globális gyorsbillentyű"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tombol Pintas Global"
+            "value": "Kunci Panas Global"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "Global hurtigtast"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tecla de atalho global"
+            "value": "Atalho de teclado global"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tasto di scelta rapida globale"
+            "value": "Scurtătură de tastatură globală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Globalny klawisz skrótu"
+            "value": "Globálna klávesová skratka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Global Hotkey"
+            "value": "Global snabbtangent"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Глобальная горячая клавиша"
+            "value": "Глобальна гаряча клавіша"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo utilizar"
+            "value": "Com utilitzar-ho"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak używać"
+            "value": "Jak používat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Sådan bruges det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Πώς να το χρησιμοποιήσετε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo utilizar"
+            "value": "Cómo usar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Näin käytät"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "איך להשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "इसका उपयोग कैसे करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Kako koristiti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Használat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Menggunakan"
+            "value": "Cara Guna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Slik bruker du"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Como usar"
+            "value": "Como utilizar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come usare"
+            "value": "Cum se utilizează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak używać"
+            "value": "Ako používať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Så använder du"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как использовать"
+            "value": "Як користуватися"
           }
         }
       }
@@ -2910,37 +2910,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegar por los resultados"
+            "value": "Navega pels resultats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nawiguj po wynikach"
+            "value": "Procházet výsledky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Naviger i resultater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Πλοήγηση στα αποτελέσματα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegar por los resultados"
+            "value": "Navega por los resultados"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Selaa tuloksia"
           }
         },
         "fr-CA": {
@@ -2952,25 +2952,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "ניווט בתוצאות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "परिणामों में नेविगेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Navigiraj rezultatima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Találatok közti navigálás"
           }
         },
         "ms": {
@@ -2982,37 +2982,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Naviger i resultater"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue pelos resultados"
+            "value": "Navegar pelos resultados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esplora i risultati"
+            "value": "Navigați printre rezultate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nawiguj po wynikach"
+            "value": "Prechádzať výsledky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Navigera i resultat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Навигация по результатам"
+            "value": "Переміщатися результатами"
           }
         }
       }
@@ -3142,37 +3142,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay resultados coincidentes"
+            "value": "Cap resultat coincident"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak pasujących wyników"
+            "value": "Žádné odpovídající výsledky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "Ingen matchende resultater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "Κανένα αντίστοιχο αποτέλεσμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay resultados coincidentes"
+            "value": "Sin resultados coincidentes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "Ei vastaavia tuloksia"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "אין תוצאות מתאימות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "कोई मेल खाता परिणाम नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "Nema odgovarajućih rezultata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "Nincsenek egyező találatok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada hasil yang cocok"
+            "value": "Tiada hasil sepadan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "Ingen samsvarende resultater"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum resultado correspondente"
+            "value": "Sem resultados correspondentes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun risultato corrispondente"
+            "value": "Niciun rezultat potrivit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak pasujących wyników"
+            "value": "Žiadne zodpovedajúce výsledky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching results"
+            "value": "Inga matchande resultat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет соответствующих результатов"
+            "value": "Немає відповідних результатів"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir/ejecutar resultado seleccionado"
+            "value": "Obre / executa el resultat seleccionat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz / wykonaj wybrany wynik"
+            "value": "Otevřít / spustit vybraný výsledek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "Åbn / kør valgt resultat"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "Άνοιγμα / εκτέλεση επιλεγμένου αποτελέσματος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir/ejecutar resultado seleccionado"
+            "value": "Abrir / ejecutar el resultado seleccionado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "Avaa / suorita valittu tulos"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrir/exécuter le résultat sélectionné"
+            "value": "Ouvrir / exécuter le résultat sélectionné"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "פתח / הרץ תוצאה נבחרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "चयनित परिणाम खोलें / निष्पादित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "Otvori / izvrši odabrani rezultat"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "Kiválasztott eredmény megnyitása / futtatása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka / jalankan hasil yang dipilih"
+            "value": "Buka / laksanakan hasil dipilih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "Åpne / kjør valgt resultat"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir/executar o resultado selecionado"
+            "value": "Abrir / executar o resultado selecionado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri/esegui il risultato selezionato"
+            "value": "Deschide / execută rezultatul selectat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz / wykonaj wybrany wynik"
+            "value": "Otvoriť / spustiť vybratý výsledok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open / execute selected result"
+            "value": "Öppna / kör valt resultat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть/выполнить выбранный результат"
+            "value": "Відкрити / виконати вибраний результат"
           }
         }
       }
@@ -3606,109 +3606,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abre el lanzador en cualquier lugar"
+            "value": "Obre l'iniciador a qualsevol lloc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz program uruchamiający w dowolnym miejscu"
+            "value": "Otevřít spouštěč kdekoli"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "Åbn starteren hvor som helst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "Άνοιγμα εκκινητή παντού"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abre el lanzador en cualquier lugar"
+            "value": "Abrir el lanzador en cualquier lugar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "Avaa käynnistin missä tahansa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrez le lanceur n'importe où"
+            "value": "Ouvrir le lanceur n'importe où"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "פתח את המשגר בכל מקום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "लॉन्चर कहीं भी खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "Otvori pokretač bilo gdje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "Indító megnyitása bárhonnan"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka peluncur di mana saja"
+            "value": "Buka pelancar di mana-mana"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "Åpne startprogrammet hvor som helst"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra o iniciador em qualquer lugar"
+            "value": "Abrir o iniciador em qualquer lugar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri il launcher ovunque"
+            "value": "Deschide lansatorul oriunde"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz program uruchamiający w dowolnym miejscu"
+            "value": "Otvoriť spúšťač kdekoľvek"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the launcher anywhere"
+            "value": "Öppna startaren var som helst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте лаунчер где угодно"
+            "value": "Відкрити запускач будь-де"
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefijo con? preguntarle a Lumi directamente"
+            "value": "Posa ? al davant per preguntar directament al Lumi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przedrostek z? aby zapytać bezpośrednio Lumi"
+            "value": "Přidejte na začátek ? a zeptejte se přímo Lumi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Sæt ? foran for at spørge Lumi direkte"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Βάλτε ? στην αρχή για να ρωτήσετε απευθείας το Lumi"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefijo con? preguntarle a Lumi directamente"
+            "value": "Escribe ? al principio para preguntar directamente a Lumi"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Aloita ?-merkillä kysyäksesi suoraan Lumilta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Préfixe avec ? demander directement à Lumi"
+            "value": "Préfixez avec ? pour interroger Lumi directement"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "הוסיפו ? בהתחלה כדי לשאול את Lumi ישירות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Lumi से सीधे पूछने के लिए आगे ? लगाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Stavite ? na početak za izravan upit Lumiju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Kezdje ? jellel, hogy közvetlenül a Lumitól kérdezzen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Awalan dengan ? untuk bertanya langsung pada Lumi"
+            "value": "Awalan dengan ? untuk bertanya kepada Lumi secara terus"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Start med ? for å spørre Lumi direkte"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefixo com? perguntar diretamente a Lumi"
+            "value": "Antecede com ? para perguntar diretamente ao Lumi"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefisso con ? chiedere direttamente a Lumi"
+            "value": "Prefixează cu ? pentru a întreba direct Lumi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przedrostek z? aby zapytać bezpośrednio Lumi"
+            "value": "Začnite znakom ? a opýtajte sa priamo Lumi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prefix with ? to ask Lumi directly"
+            "value": "Inled med ? för att fråga Lumi direkt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Префикс с ? спросить Люми напрямую"
+            "value": "Поставте ? на початку, щоб запитати Lumi напряму"
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pulsa Retorno para preguntarle a Lumi."
+            "value": "Prem Retorn per preguntar al Lumi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Naciśnij Return, aby zapytać Lumi"
+            "value": "Stisknutím Return se zeptáte Lumi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Tryk på Return for at spørge Lumi"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Πατήστε Return για να ρωτήσετε το Lumi"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pulsa Retorno para preguntarle a Lumi."
+            "value": "Pulsa Retorno para preguntar a Lumi"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Kysy Lumilta painamalla Return"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Appuyez sur Retour pour demander à Lumi"
+            "value": "Appuyez sur Retour pour interroger Lumi"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "לחצו על Return כדי לשאול את Lumi"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Lumi से पूछने के लिए Return दबाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Pritisnite Return za upit Lumiju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Nyomja meg a Return billentyűt a Lumi megkérdezéséhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tekan Kembali untuk bertanya pada Lumi"
+            "value": "Tekan Return untuk bertanya kepada Lumi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Trykk på Return for å spørre Lumi"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pressione Return para perguntar a Lumi"
+            "value": "Prime Return para perguntar ao Lumi"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Premi Invio per chiedere a Lumi"
+            "value": "Apăsați Return pentru a întreba Lumi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Naciśnij Return, aby zapytać Lumi"
+            "value": "Stlačením Return sa opýtate Lumi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Return to ask Lumi"
+            "value": "Tryck på Return för att fråga Lumi"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите «Возврат», чтобы задать вопрос Люми."
+            "value": "Натисніть Return, щоб запитати Lumi"
           }
         }
       }
@@ -4302,109 +4302,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presione la tecla de acceso rápido en cualquier lugar para abrir el iniciador. Haga clic en Grabar, luego presione una combinación de teclas con ⌘/⌥/⌃."
+            "value": "Prem la tecla d'accés ràpid a qualsevol lloc per obrir l'iniciador. Fes clic a Enregistra i prem una combinació de tecles amb ⌘/⌥/⌃."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Naciśnij klawisz skrótu w dowolnym miejscu, aby otworzyć program uruchamiający. Kliknij opcję Nagraj, a następnie naciśnij kombinację klawiszy za pomocą ⌘/⌥/⌃."
+            "value": "Stisknutím klávesové zkratky kdekoli otevřete spouštěč. Klikněte na Zaznamenat a potom stiskněte kombinaci kláves s ⌘/⌥/⌃."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "Tryk på genvejen hvor som helst for at åbne starteren. Klik på Optag, og tryk derefter en tastkombination med ⌘/⌥/⌃."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "Πατήστε τη συντόμευση παντού για να ανοίξετε τον εκκινητή. Κάντε κλικ στην Καταγραφή και μετά πατήστε έναν συνδυασμό πλήκτρων με ⌘/⌥/⌃."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presione la tecla de acceso rápido en cualquier lugar para abrir el iniciador. Haga clic en Grabar, luego presione una combinación de teclas con ⌘/⌥/⌃."
+            "value": "Pulsa la tecla de acceso rápido en cualquier lugar para abrir el lanzador. Haz clic en Grabar y luego pulsa una combinación de teclas con ⌘/⌥/⌃."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "Avaa käynnistin painamalla pikanäppäintä missä tahansa. Napsauta Nauhoita ja paina sitten näppäinyhdistelmää, jossa on ⌘/⌥/⌃."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Appuyez sur la touche de raccourci n'importe où pour ouvrir le lanceur. Cliquez sur Enregistrer, puis appuyez sur une combinaison de touches avec ⌘/⌥/⌃."
+            "value": "Appuyez sur le raccourci n'importe où pour ouvrir le lanceur. Cliquez sur Enregistrer, puis appuyez sur une combinaison de touches avec ⌘/⌥/⌃."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "לחצו על מקש הקיצור בכל מקום כדי לפתוח את המשגר. לחצו על הקלטה, ואז לחצו על צירוף מקשים עם ⌘/⌥/⌃."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "कहीं भी हॉटकी दबाकर लॉन्चर खोलें। Record पर क्लिक करें, फिर ⌘/⌥/⌃ वाला कुंजी संयोजन दबाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "Pritisnite tipkovni prečac bilo gdje za otvaranje pokretača. Kliknite Snimi, zatim pritisnite kombinaciju tipki s ⌘/⌥/⌃."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "Nyomja meg a gyorsbillentyűt bárhol az indító megnyitásához. Kattintson a Felvétel elemre, majd nyomjon meg egy ⌘/⌥/⌃ billentyűkombinációt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tekan tombol pintas di mana saja untuk membuka peluncur. Klik Rekam, lalu tekan kombinasi tombol dengan ⌘/⌥/⌃."
+            "value": "Tekan kekunci pintasan di mana-mana untuk membuka pelancar. Klik Rakam, kemudian tekan gabungan kekunci dengan ⌘/⌥/⌃."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "Trykk på hurtigtasten hvor som helst for å åpne startprogrammet. Klikk på Ta opp, og trykk deretter en tastekombinasjon med ⌘/⌥/⌃."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pressione a tecla de atalho em qualquer lugar para abrir o inicializador. Clique em Gravar e pressione uma combinação de teclas com ⌘/⌥/⌃."
+            "value": "Prime a tecla de atalho em qualquer lugar para abrir o iniciador. Clica em Gravar e depois prime uma combinação de teclas com ⌘/⌥/⌃."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Premi il tasto di scelta rapida ovunque per aprire il launcher. Fai clic su Registra, quindi premi una combinazione di tasti con ⌘/⌥/⌃."
+            "value": "Apăsați tasta rapidă oriunde pentru a deschide lansatorul. Faceți clic pe Înregistrare, apoi apăsați o combinație de taste cu ⌘/⌥/⌃."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Naciśnij klawisz skrótu w dowolnym miejscu, aby otworzyć program uruchamiający. Kliknij opcję Nagraj, a następnie naciśnij kombinację klawiszy za pomocą ⌘/⌥/⌃."
+            "value": "Stlačením klávesovej skratky kdekoľvek otvoríte spúšťač. Kliknite na Zaznamenať a potom stlačte kombináciu kláves s ⌘/⌥/⌃."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press the hotkey anywhere to open the launcher. Click Record, then press a key combination with ⌘/⌥/⌃."
+            "value": "Tryck på snabbtangenten var som helst för att öppna startaren. Klicka på Spela in och tryck sedan en tangentkombination med ⌘/⌥/⌃."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите горячую клавишу в любом месте, чтобы открыть панель запуска. Нажмите «Запись», затем нажмите комбинацию клавиш ⌘/⌥/⌃."
+            "value": "Натисніть гарячу клавішу будь-де, щоб відкрити запускач. Натисніть «Записати», а потім комбінацію клавіш із ⌘/⌥/⌃."
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lanzador rápido"
+            "value": "Iniciador ràpid"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybki program uruchamiający"
+            "value": "Rychlé spouštění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "Hurtigstarter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "Γρήγορος εκκινητής"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "Pikakäynnistin"
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "משגר מהיר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "त्वरित लॉन्चर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "Brzi pokretač"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "Gyorsindító"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peluncur Cepat"
+            "value": "Pelancar Pantas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "Hurtigstart"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lançador rápido"
+            "value": "Iniciador rápido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avvio rapido"
+            "value": "Lansator rapid"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybki program uruchamiający"
+            "value": "Rýchle spúšťanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick Launcher"
+            "value": "Snabbstartare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Быстрый запуск"
+            "value": "Швидкий запускач"
           }
         }
       }
@@ -4767,37 +4767,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lanzador global estilo Raycast"
+            "value": "Iniciador global a l'estil de Raycast"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Globalny launcher w stylu Raycast"
+            "value": "Globální spouštěč ve stylu Raycast"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Global starter i Raycast-stil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Καθολικός εκκινητής τύπου Raycast"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lanzador global estilo Raycast"
+            "value": "Lanzador global al estilo de Raycast"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Raycast-tyylinen yleiskäynnistin"
           }
         },
         "fr-CA": {
@@ -4809,67 +4809,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "משגר גלובלי בסגנון Raycast"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Raycast-शैली का ग्लोबल लॉन्चर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Globalni pokretač u stilu Raycasta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Raycast-stílusú globális indító"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peluncur global bergaya Raycast"
+            "value": "Pelancar global gaya Raycast"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Global starter i Raycast-stil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lançador global estilo Raycast"
+            "value": "Iniciador global ao estilo do Raycast"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Launcher globale in stile Raycast"
+            "value": "Lansator global în stil Raycast"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Globalny launcher w stylu Raycast"
+            "value": "Globálne spúšťanie v štýle Raycast"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raycast-style global launcher"
+            "value": "Global startare i Raycast-stil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Глобальный лаунчер в стиле Raycast"
+            "value": "Глобальний запускач у стилі Raycast"
           }
         }
       }
@@ -4999,37 +4999,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro"
+            "value": "Enregistra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagraj"
+            "value": "Zaznamenat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "Optag"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "Εγγραφή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro"
+            "value": "Grabar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "Nauhoita"
           }
         },
         "fr-CA": {
@@ -5041,37 +5041,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "הקלטה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "रिकॉर्ड करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "Snimi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "Rögzítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rekam"
+            "value": "Rakam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "Ta opp"
           }
         },
         "pt-PT": {
@@ -5083,25 +5083,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registra"
+            "value": "Înregistrează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nagraj"
+            "value": "Zaznamenať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Record"
+            "value": "Spela in"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запись"
+            "value": "Записати"
           }
         }
       }
@@ -5231,37 +5231,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reiniciar"
+            "value": "Restableix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zresetuj"
+            "value": "Obnovit výchozí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Nulstil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Επαναφορά"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reiniciar"
+            "value": "Restablecer"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Palauta"
           }
         },
         "fr-CA": {
@@ -5273,67 +5273,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "אפס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "रीसेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Vrati na zadano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Visszaállítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Setel ulang"
+            "value": "Set semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Tilbakestill"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Redefinir"
+            "value": "Repor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ripristina"
+            "value": "Resetează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zresetuj"
+            "value": "Obnoviť predvolené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Återställ"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сброс"
+            "value": "Скинути"
           }
         }
       }
@@ -5463,109 +5463,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Buscar aplicaciones, archivos, comandos o escribir? para preguntarle a la IA..."
+            "value": "Cerca aplicacions, fitxers, ordres, o escriu ? per preguntar a la IA..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj aplikacje, pliki, polecenia lub wpisz ? zapytać AI..."
+            "value": "Hledejte aplikace, soubory, příkazy nebo napište ? a zeptejte se AI..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "Søg efter programmer, filer, kommandoer, eller skriv ? for at spørge AI..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "Αναζητήστε εφαρμογές, αρχεία, εντολές ή πληκτρολογήστε ? για να ρωτήσετε την AI..."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Buscar aplicaciones, archivos, comandos o escribir? para preguntarle a la IA..."
+            "value": "Busca aplicaciones, archivos, comandos o escribe ? para preguntar a la IA..."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "Hae sovelluksia, tiedostoja, komentoja tai kirjoita ? kysyäksesi AI:lta..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recherchez des applications, des fichiers, des commandes ou tapez ? demander à l'IA..."
+            "value": "Recherchez des applications, des fichiers, des commandes, ou tapez ? pour interroger l'IA..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "חפשו אפליקציות, קבצים, פקודות או הקלידו ? כדי לשאול את ה-AI..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "ऐप, फ़ाइलें, कमांड खोजें, या AI से पूछने के लिए ? टाइप करें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "Pretražite aplikacije, datoteke, naredbe ili upišite ? za pitanje AI-ju..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "Keressen alkalmazásokat, fájlokat, parancsokat, vagy írjon ?-t az AI megkérdezéséhez..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cari aplikasi, file, perintah, atau ketik? untuk bertanya pada AI..."
+            "value": "Cari aplikasi, fail, arahan, atau taip ? untuk bertanya kepada AI..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "Søk etter apper, filer, kommandoer, eller skriv ? for å spørre AI..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesquise aplicativos, arquivos, comandos ou digite ? perguntar à IA..."
+            "value": "Pesquisa aplicações, ficheiros, comandos ou escreve ? para perguntar à IA..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca app, file, comandi o digita ? chiedere all'AI..."
+            "value": "Caută aplicații, fișiere, comenzi sau scrie ? pentru a întreba IA..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj aplikacje, pliki, polecenia lub wpisz ? zapytać AI..."
+            "value": "Hľadajte aplikácie, súbory, príkazy alebo napíšte ? a opýtajte sa AI..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search apps, files, commands, or type ? to ask AI..."
+            "value": "Sök appar, filer, kommandon eller skriv ? för att fråga AI..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Искать приложения, файлы, команды или тип? спросить у ИИ..."
+            "value": "Шукайте застосунки, файли, команди або введіть ?, щоб запитати ШІ..."
           }
         }
       }
@@ -5695,109 +5695,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fuentes de búsqueda"
+            "value": "Cerca fonts"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj źródła"
+            "value": "Hledat zdroje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "Søg kilder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "Αναζήτηση πηγών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fuentes de búsqueda"
+            "value": "Buscar fuentes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "Hae lähteitä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sources de recherche"
+            "value": "Rechercher des sources"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "חפש מקורות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "स्रोत खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "Pretraži izvore"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "Források keresése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sumber Pencarian"
+            "value": "Cari Sumber"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "Søk kilder"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fontes de pesquisa"
+            "value": "Pesquisar fontes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca fonti"
+            "value": "Caută surse"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj źródła"
+            "value": "Hľadať zdroje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Sources"
+            "value": "Sök källor"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Источники поиска"
+            "value": "Пошук джерел"
           }
         }
       }
@@ -5927,25 +5927,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alternar lanzador"
+            "value": "Mostra/amaga el llançador"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz program uruchamiający"
+            "value": "Přepnout spouštěč"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "Skift starter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "Εναλλαγή εκκινητή"
           }
         },
         "es-419": {
@@ -5957,7 +5957,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "Vaihda käynnistin"
           }
         },
         "fr-CA": {
@@ -5969,67 +5969,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "החלף משגר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "लॉन्चर टॉगल करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "Prebaci pokretač"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "Indító váltása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alihkan Peluncur"
+            "value": "Togol Pelancar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "Veksle oppstarter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alternar iniciador"
+            "value": "Alternar lançador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attiva/disattiva il programma di avvio"
+            "value": "Comută lansatorul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełącz program uruchamiający"
+            "value": "Prepnúť spúšťač"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle Launcher"
+            "value": "Växla startprogram"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключить панель запуска"
+            "value": "Перемкнути засіб запуску"
           }
         }
       }
@@ -6159,109 +6159,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribe para buscar aplicaciones, archivos y comandos"
+            "value": "Escriu per cercar apps, fitxers i ordres"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz, aby wyszukać aplikacje, pliki i polecenia"
+            "value": "Zadejte hledaný text pro aplikace, soubory a příkazy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "Skriv for at søge efter apps, filer og kommandoer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "Πληκτρολογήστε για αναζήτηση εφαρμογών, αρχείων και εντολών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribe para buscar aplicaciones, archivos y comandos"
+            "value": "Escribe para buscar apps, archivos y comandos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "Hae sovelluksia, tiedostoja ja komentoja kirjoittamalla"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tapez pour rechercher des applications, des fichiers et des commandes"
+            "value": "Saisissez pour rechercher des apps, des fichiers et des commandes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "הקלד כדי לחפש אפליקציות, קבצים ופקודות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "ऐप, फ़ाइलें और कमांड खोजने के लिए टाइप करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "Upišite za pretraživanje aplikacija, datoteka i naredbi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "Írjon az alkalmazások, fájlok és parancsok kereséséhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketik untuk mencari aplikasi, file, dan perintah"
+            "value": "Taip untuk mencari apl, fail dan arahan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "Skriv for å søke etter apper, filer og kommandoer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digite para pesquisar aplicativos, arquivos e comandos"
+            "value": "Escreva para pesquisar aplicações, ficheiros e comandos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digita per cercare app, file e comandi"
+            "value": "Tastați pentru a căuta aplicații, fișiere și comenzi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz, aby wyszukać aplikacje, pliki i polecenia"
+            "value": "Zadaním vyhľadajte aplikácie, súbory a príkazy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type to search apps, files and commands"
+            "value": "Skriv för att söka efter appar, filer och kommandon"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите текст для поиска приложений, файлов и команд."
+            "value": "Введіть текст, щоб шукати програми, файли й команди"
           }
         }
       }
@@ -6391,109 +6391,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el registro de teclas de acceso rápido. Es posible que otra aplicación esté utilizando la combinación."
+            "value": "No s'ha pogut registrar la drecera de teclat. Potser la combinació ja l'utilitza una altra app."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rejestracja skrótu nie powiodła się. Kombinacja może być używana przez inną aplikację."
+            "value": "Registrace klávesové zkratky selhala. Kombinaci možná používá jiná aplikace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "Genvejstasten kunne ikke registreres. Kombinationen bruges muligvis af en anden app."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "Η καταχώριση της συντόμευσης απέτυχε. Ο συνδυασμός μπορεί να χρησιμοποιείται από άλλη εφαρμογή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error en el registro de teclas de acceso rápido. Es posible que otra aplicación esté utilizando la combinación."
+            "value": "No se ha podido registrar el atajo de teclado. Es posible que la combinación la esté usando otra app."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "Pikanäppäimen rekisteröinti epäonnistui. Yhdistelmä saattaa olla toisen sovelluksen käytössä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'enregistrement du raccourci clavier a échoué. La combinaison peut être utilisée par une autre application."
+            "value": "L'enregistrement du raccourci clavier a échoué. La combinaison est peut-être utilisée par une autre app."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "רישום מקש הקיצור נכשל. ייתכן שהצירוף בשימוש על ידי אפליקציה אחרת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "हॉटकी पंजीकरण विफल रहा। हो सकता है कि संयोजन किसी अन्य ऐप द्वारा उपयोग में हो।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "Registracija tipkovničke prečice nije uspjela. Kombinaciju možda koristi druga aplikacija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "A gyorsbillentyű regisztrálása sikertelen. Lehet, hogy a kombinációt egy másik app használja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registrasi hotkey gagal. Kombinasi tersebut mungkin digunakan oleh aplikasi lain."
+            "value": "Pendaftaran kekunci panas gagal. Gabungan ini mungkin digunakan oleh aplikasi lain."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "Hurtigtasten kunne ikke registreres. Kombinasjonen brukes kanskje av en annen app."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha no registro da tecla de atalho. A combinação pode estar sendo usada por outro aplicativo."
+            "value": "O registo do atalho de teclado falhou. A combinação pode estar a ser usada por outra app."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La registrazione dei tasti di scelta rapida non è riuscita. La combinazione potrebbe essere utilizzata da un'altra app."
+            "value": "Înregistrarea scurtăturii de tastatură a eșuat. Combinația poate fi folosită de o altă aplicație."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rejestracja skrótu nie powiodła się. Kombinacja może być używana przez inną aplikację."
+            "value": "Registrácia klávesovej skratky zlyhala. Kombináciu možno používa iná aplikácia."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hotkey registration failed. The combination may be in use by another app."
+            "value": "Registreringen av snabbtangenten misslyckades. Kombinationen används kanske av en annan app."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Регистрация горячих клавиш не удалась. Комбинация может использоваться другим приложением."
+            "value": "Не вдалося зареєструвати гарячу клавішу. Можливо, комбінацію використовує інший застосунок."
           }
         }
       }

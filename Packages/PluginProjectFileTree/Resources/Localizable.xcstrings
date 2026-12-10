@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld archivos"
+            "value": "%lld fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld plików"
+            "value": "%lld souborů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld αρχεία"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld tiedostoa"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld קבצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld फ़ाइलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld fájl"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld file"
+            "value": "%lld fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld arquivos"
+            "value": "%lld ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld file"
+            "value": "%lld fișiere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld plików"
+            "value": "%lld súborov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld files"
+            "value": "%lld filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld файлов"
+            "value": "%lld файлів"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld elementos no se pudieron mover"
+            "value": "%lld elements no s'han pogut moure"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można przenieść %lld elementów"
+            "value": "%lld položek nebylo možné přesunout"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld elementer kunne ikke flyttes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld στοιχεία δεν μπόρεσαν να μετακινηθούν"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld kohdetta ei voitu siirtää"
           }
         },
         "fr-CA": {
@@ -632,25 +632,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld פריטים לא ניתן היה להעביר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld आइटम स्थानांतरित नहीं हो सके"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld stavki nije bilo moguće premjestiti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld elemet nem sikerült áthelyezni"
           }
         },
         "ms": {
@@ -662,7 +662,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld elementer kunne ikke flyttes"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile spostare gli elementi %lld"
+            "value": "%lld elemente nu au putut fi mutate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można przenieść %lld elementów"
+            "value": "%lld položiek nebolo možné presunúť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items could not be moved"
+            "value": "%lld objekt kunde inte flyttas"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld элементов не удалось переместить"
+            "value": "%lld елементів не вдалося перемістити"
           }
         }
       }
@@ -822,109 +822,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Está seguro de que desea eliminar \\\"%@\\\"?"
+            "value": "Segur que vols suprimir \\\"%@\\\"?"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czy na pewno chcesz usunąć \\\"%@\\\"?"
+            "value": "Opravdu chcete smazat \\\"%@\\\"?"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "Er du sikker på, at du vil slette \\\"%@\\\"?"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "Είστε βέβαιοι ότι θέλετε να διαγράψετε το \\\"%@\\\";"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Está seguro de que desea eliminar \\\"%@\\\"?"
+            "value": "¿Seguro que quieres eliminar \\\"%@\\\"?"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "Haluatko varmasti poistaa kohteen \\\"%@\\\"?"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Etes-vous sûr de vouloir supprimer \\\"%@\\\" ?"
+            "value": "Voulez-vous vraiment supprimer \\\"%@\\\" ?"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "האם אתם בטוחים שברצונכם למחוק את \\\"%@\\\"?"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "क्या आप वाकई \\\"%@\\\" हटाना चाहते हैं?"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "Sigurno želite izbrisati \\\"%@\\\"?"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "Biztosan törli a következőt: \\\"%@\\\"?"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apakah Anda yakin ingin menghapus \\\"%@\\\"?"
+            "value": "Adakah anda pasti mahu memadam \\\"%@\\\"?"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "Er du sikker på at du vil slette \\\"%@\\\"?"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tem certeza de que deseja excluir \\\"%@\\\"?"
+            "value": "Tens a certeza de que queres eliminar \\\"%@\\\"?"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sei sicuro di voler eliminare \\\"%@\\\"?"
+            "value": "Sigur doriți să ștergeți \\\"%@\\\"?"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czy na pewno chcesz usunąć \\\"%@\\\"?"
+            "value": "Naozaj chcete odstrániť \\\"%@\\\"?"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete \\\"%@\\\"?"
+            "value": "Är du säker på att du vill radera \\\"%@\\\"?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вы уверены, что хотите удалить \\\"%@\\\"?"
+            "value": "Ви впевнені, що хочете видалити \\\"%@\\\"?"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Está seguro de que desea eliminar %lld elementos?"
+            "value": "Segur que vols suprimir %lld elements?"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czy na pewno chcesz usunąć %lld elementów?"
+            "value": "Opravdu chcete smazat %lld položek?"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "Er du sikker på, at du vil slette %lld elementer?"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "Είστε βέβαιοι ότι θέλετε να διαγράψετε %lld στοιχεία;"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Está seguro de que desea eliminar %lld elementos?"
+            "value": "¿Seguro que quieres eliminar %lld elementos?"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "Haluatko varmasti poistaa %lld kohdetta?"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Êtes-vous sûr de vouloir supprimer %lld éléments ?"
+            "value": "Voulez-vous vraiment supprimer %lld éléments ?"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "האם אתם בטוחים שברצונכם למחוק %lld פריטים?"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "क्या आप वाकई %lld आइटम हटाना चाहते हैं?"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "Sigurno želite izbrisati %lld stavki?"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "Biztosan töröl %lld elemet?"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apakah Anda yakin ingin menghapus %lld item?"
+            "value": "Adakah anda pasti mahu memadam %lld item?"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "Er du sikker på at du vil slette %lld elementer?"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tem certeza de que deseja excluir %lld itens?"
+            "value": "Tens a certeza de que queres eliminar %lld itens?"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sei sicuro di voler eliminare gli elementi %lld?"
+            "value": "Sigur doriți să ștergeți %lld elemente?"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czy na pewno chcesz usunąć %lld elementów?"
+            "value": "Naozaj chcete odstrániť %lld položiek?"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Are you sure you want to delete %lld items?"
+            "value": "Är du säker på att du vill radera %lld objekt?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вы уверены, что хотите удалить элементы %lld?"
+            "value": "Ви впевнені, що хочете видалити %lld елементів?"
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explore archivos de proyecto con estado de Git, arrastrar y soltar y operaciones de archivos en el carril del Explorador."
+            "value": "Navega pels fitxers del projecte amb l'estat de Git, arrossega i deixa anar i operacions de fitxers a la barra Explorador."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj pliki projektu ze statusem Git, przeciągnij i upuść oraz operacjami na plikach w szynie Eksploratora."
+            "value": "Procházejte soubory projektu se stavem Git, přetahováním a operacemi se soubory na liště Průzkumník."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "Gennemse projektfiler med Git-status, træk og slip og filhandlinger i Stifinder-skinnen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "Περιηγηθείτε στα αρχεία του έργου με κατάσταση Git, μεταφορά και απόθεση και λειτουργίες αρχείων στη γραμμή Εξερεύνησης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explore archivos de proyecto con estado de Git, arrastrar y soltar y operaciones de archivos en el carril del Explorador."
+            "value": "Explora los archivos del proyecto con el estado de Git, arrastrar y soltar y operaciones de archivos en la barra del Explorador."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "Selaa projektitiedostoja Git-tilalla, raahaa ja pudota sekä tiedostotoiminnoilla Resurssienhallinta-palkissa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parcourez les fichiers de projet avec le statut Git, les opérations de glisser-déposer et de fichiers dans le rail Explorer."
+            "value": "Parcourez les fichiers du projet avec l'état Git, le glisser-déposer et les opérations sur les fichiers dans la barre Explorateur."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "עיינו בקבצי הפרויקט עם מצב Git, גרירה ושחרור ופעולות קבצים בסרגל הסייר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "एक्सप्लोरर रेल में Git स्थिति, ड्रैग-एंड-ड्रॉप और फ़ाइल संचालन के साथ प्रोजेक्ट फ़ाइलें ब्राउज़ करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "Pregledajte datoteke projekta sa statusom Gita, povlačenjem i ispuštanjem te radnjama s datotekama na traci Explorer."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "Böngéssze a projektfájlokat Git-állapottal, fogd és vidd, valamint fájlműveletekkel az Intéző sávon."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelajahi file proyek dengan status Git, drag-and-drop, dan operasi file di rel Explorer."
+            "value": "Layari fail projek dengan status Git, seret dan lepas serta operasi fail dalam rel Penjelajah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "Bla gjennom prosjektfiler med Git-status, dra og slipp og filoperasjoner i Utforsker-linjen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue pelos arquivos do projeto com status Git, arraste e solte e operações de arquivo no painel do Explorer."
+            "value": "Explora os ficheiros do projeto com o estado do Git, arrastar e largar e operações de ficheiros na barra do Explorador."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sfoglia i file di progetto con lo stato Git, il drag-and-drop e le operazioni sui file nella guida Explorer."
+            "value": "Răsfoiți fișierele proiectului cu starea Git, glisare și plasare și operațiuni cu fișiere în bara Explorer."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj pliki projektu ze statusem Git, przeciągnij i upuść oraz operacjami na plikach w szynie Eksploratora."
+            "value": "Prehľadávajte súbory projektu so stavom Git, pretiahnutím a operáciami so súbormi na páse Prieskumník."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse project files with Git status, drag-and-drop and file operations in the Explorer rail."
+            "value": "Bläddra bland projektfiler med Git-status, dra och släpp samt filåtgärder i Utforskaren-raden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просматривайте файлы проекта с помощью статуса Git, перетаскивания и операций с файлами в проводнике."
+            "value": "Переглядайте файли проєкту зі станом Git, перетягуванням і файловими операціями на панелі «Проводник»."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La entrada de conversación no está disponible."
+            "value": "L'entrada de la conversa no està disponible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wejście do konwersacji jest niedostępne."
+            "value": "Vstup konverzace není k dispozici."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "Samtaleinput er utilgængelig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "Η είσοδος της συνομιλίας δεν είναι διαθέσιμη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La entrada de conversación no está disponible."
+            "value": "La entrada de la conversación no está disponible."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "Keskustelun syöte ei ole käytettävissä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La saisie de la conversation n'est pas disponible."
+            "value": "La saisie de la conversation est indisponible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "קלט השיחה אינו זמין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "बातचीत इनपुट अनुपलब्ध है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "Unos razgovora nije dostupan."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "A beszélgetés bevitele nem érhető el."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukan percakapan tidak tersedia."
+            "value": "Input perbualan tidak tersedia."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "Samtaleinndata er utilgjengelig."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A entrada de conversa não está disponível."
+            "value": "A entrada da conversa não está disponível."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'input della conversazione non è disponibile."
+            "value": "Introducerea conversației nu este disponibilă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wejście do konwersacji jest niedostępne."
+            "value": "Vstup konverzácie nie je k dispozícii."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation input is unavailable."
+            "value": "Konversationens inmatning är otillgänglig."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ввод разговора недоступен."
+            "value": "Введення розмови недоступне."
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar ruta"
+            "value": "Copia la ruta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj ścieżkę"
+            "value": "Kopírovat cestu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "Kopiér sti"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "Αντιγραφή διαδρομής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar ruta"
+            "value": "Copiar la ruta"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "Kopioi polku"
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "העתקת נתיב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "पथ कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "Kopiraj putanju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "Útvonal másolása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salin Jalur"
+            "value": "Salin Laluan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "Kopier sti"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar caminho"
+            "value": "Copiar o caminho"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia percorso"
+            "value": "Copiază calea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj ścieżkę"
+            "value": "Kopírovať cestu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Path"
+            "value": "Kopiera sökväg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Копировать путь"
+            "value": "Копіювати шлях"
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo crear el archivo. Es posible que el nombre no sea válido o que ya exista un archivo con ese nombre."
+            "value": "No s'ha pogut crear el fitxer. Pot ser que el nom no sigui vàlid o que ja existeixi un fitxer amb aquest nom."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można utworzyć pliku. Nazwa może być nieprawidłowa lub plik o tej nazwie już istnieje."
+            "value": "Soubor se nepodařilo vytvořit. Název může být neplatný nebo soubor s tímto názvem již existuje."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "Filen kunne ikke oprettes. Navnet er muligvis ugyldigt, eller der findes allerede en fil med det navn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "Δεν ήταν δυνατή η δημιουργία του αρχείου. Το όνομα μπορεί να είναι μη έγκυρο ή να υπάρχει ήδη αρχείο με αυτό το όνομα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo crear el archivo. Es posible que el nombre no sea válido o que ya exista un archivo con ese nombre."
+            "value": "No se ha podido crear el archivo. Puede que el nombre no sea válido o que ya exista un archivo con ese nombre."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "Tiedostoa ei voitu luoda. Nimi voi olla virheellinen tai samanniminen tiedosto on jo olemassa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossible de créer le fichier. Le nom n'est peut-être pas valide ou un fichier portant ce nom existe déjà."
+            "value": "Impossible de créer le fichier. Le nom est peut-être invalide ou un fichier portant ce nom existe déjà."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "לא ניתן ליצור את הקובץ. ייתכן שהשם אינו חוקי או שקיים כבר קובץ בשם זה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "फ़ाइल नहीं बनाई जा सकी। नाम अमान्य हो सकता है या उस नाम की फ़ाइल पहले से मौजूद है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "Datoteku nije moguće stvoriti. Naziv je možda nevažeći ili datoteka s tim nazivom već postoji."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "A fájl nem hozható létre. A név érvénytelen lehet, vagy már létezik ilyen nevű fájl."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat membuat file. Namanya mungkin tidak valid atau file dengan nama tersebut sudah ada."
+            "value": "Fail tidak dapat dicipta. Nama mungkin tidak sah atau fail dengan nama itu sudah wujud."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "Kunne ikke opprette filen. Navnet kan være ugyldig, eller det finnes allerede en fil med det navnet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não foi possível criar o arquivo. O nome pode ser inválido ou já existe um arquivo com esse nome."
+            "value": "Não foi possível criar o ficheiro. O nome pode ser inválido ou já existir um ficheiro com esse nome."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile creare il file. Il nome potrebbe non essere valido oppure esiste già un file con quel nome."
+            "value": "Fișierul nu a putut fi creat. Numele poate fi nevalid sau există deja un fișier cu acest nume."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można utworzyć pliku. Nazwa może być nieprawidłowa lub plik o tej nazwie już istnieje."
+            "value": "Súbor sa nepodarilo vytvoriť. Názov môže byť neplatný alebo už existuje súbor s týmto názvom."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the file. The name may be invalid or a file with that name already exists."
+            "value": "Det gick inte att skapa filen. Namnet kan vara ogiltigt eller en fil med det namnet finns redan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось создать файл. Имя может быть недопустимым или файл с таким именем уже существует."
+            "value": "Не вдалося створити файл. Можливо, назва недійсна або файл із такою назвою вже існує."
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo crear la carpeta. Es posible que el nombre no sea válido o que ya exista una carpeta con ese nombre."
+            "value": "No s'ha pogut crear la carpeta. Pot ser que el nom no sigui vàlid o que ja existeixi una carpeta amb aquest nom."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można utworzyć folderu. Nazwa może być nieprawidłowa lub folder o tej nazwie już istnieje."
+            "value": "Složku se nepodařilo vytvořit. Název může být neplatný nebo složka s tímto názvem již existuje."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "Mappen kunne ikke oprettes. Navnet er muligvis ugyldigt, eller der findes allerede en mappe med det navn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "Δεν ήταν δυνατή η δημιουργία του φακέλου. Το όνομα μπορεί να είναι μη έγκυρο ή να υπάρχει ήδη φάκελος με αυτό το όνομα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo crear la carpeta. Es posible que el nombre no sea válido o que ya exista una carpeta con ese nombre."
+            "value": "No se ha podido crear la carpeta. Puede que el nombre no sea válido o que ya exista una carpeta con ese nombre."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "Kansiota ei voitu luoda. Nimi voi olla virheellinen tai samanniminen kansio on jo olemassa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossible de créer le dossier. Le nom n'est peut-être pas valide ou un dossier portant ce nom existe déjà."
+            "value": "Impossible de créer le dossier. Le nom est peut-être invalide ou un dossier portant ce nom existe déjà."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "לא ניתן ליצור את התיקייה. ייתכן שהשם אינו חוקי או שקיימת כבר תיקייה בשם זה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "फ़ोल्डर नहीं बनाया जा सका। नाम अमान्य हो सकता है या उस नाम का फ़ोल्डर पहले से मौजूद है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "Mapu nije moguće stvoriti. Naziv je možda nevažeći ili mapa s tim nazivom već postoji."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "A mappa nem hozható létre. A név érvénytelen lehet, vagy már létezik ilyen nevű mappa."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat membuat folder. Namanya mungkin tidak valid atau folder dengan nama tersebut sudah ada."
+            "value": "Folder tidak dapat dicipta. Nama mungkin tidak sah atau folder dengan nama itu sudah wujud."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "Kunne ikke opprette mappen. Navnet kan være ugyldig, eller det finnes allerede en mappe med det navnet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não foi possível criar a pasta. O nome pode ser inválido ou já existe uma pasta com esse nome."
+            "value": "Não foi possível criar a pasta. O nome pode ser inválido ou já existir uma pasta com esse nome."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile creare la cartella. Il nome potrebbe non essere valido oppure esiste già una cartella con quel nome."
+            "value": "Folderul nu a putut fi creat. Numele poate fi nevalid sau există deja un folder cu acest nume."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można utworzyć folderu. Nazwa może być nieprawidłowa lub folder o tej nazwie już istnieje."
+            "value": "Priečinok sa nepodarilo vytvoriť. Názov môže byť neplatný alebo už existuje priečinok s týmto názvom."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not create the folder. The name may be invalid or a folder with that name already exists."
+            "value": "Det gick inte att skapa mappen. Namnet kan vara ogiltigt eller en mapp med det namnet finns redan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось создать папку. Имя может быть недопустимым или папка с таким именем уже существует."
+            "value": "Не вдалося створити теку. Можливо, назва недійсна або тека з такою назвою вже існує."
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo mover el elemento a la Papelera."
+            "value": "No s'ha pogut moure l'element a la paperera."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można przenieść elementu do Kosza."
+            "value": "Položku se nepodařilo přesunout do koše."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "Elementet kunne ikke flyttes til papirkurven."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "Δεν ήταν δυνατή η μετακίνηση του στοιχείου στον Κάδο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo mover el elemento a la Papelera."
+            "value": "No se ha podido mover el elemento a la papelera."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "Kohdetta ei voitu siirtää roskakoriin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossible de déplacer l'élément vers la corbeille."
+            "value": "Impossible de déplacer l'élément dans la corbeille."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "לא ניתן להעביר את הפריט לפח."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "आइटम को कचरे में नहीं ले जाया जा सका।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "Stavku nije moguće premjestiti u smeće."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "Az elemet nem sikerült áthelyezni a Kukába."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat memindahkan item ke Sampah."
+            "value": "Item tidak dapat dipindahkan ke Tong Sampah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "Elementet kunne ikke flyttes til papirkurven."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não foi possível mover o item para a Lixeira."
+            "value": "Não foi possível mover o item para o lixo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile spostare l'elemento nel Cestino."
+            "value": "Elementul nu a putut fi mutat în coș."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można przenieść elementu do Kosza."
+            "value": "Položku sa nepodarilo presunúť do koša."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not move the item to the Trash."
+            "value": "Det gick inte att flytta objektet till papperskorgen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось переместить объект в корзину."
+            "value": "Не вдалося перемістити елемент у кошик."
           }
         }
       }
@@ -2910,37 +2910,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo abrir en VS Code."
+            "value": "No s'ha pogut obrir al VS Code."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć w kodzie VS."
+            "value": "Nelze otevřít ve VS Code."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "Kunne ikke åbne i VS Code."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "Δεν ήταν δυνατό το άνοιγμα στο VS Code."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo abrir en VS Code."
+            "value": "No se ha podido abrir en VS Code."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "Ei voitu avata VS Codessa."
           }
         },
         "fr-CA": {
@@ -2952,37 +2952,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "לא ניתן לפתוח ב-VS Code."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "VS Code में नहीं खोला जा सका।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "Nije moguće otvoriti u VS Codeu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "Nem sikerült megnyitni a VS Code-ban."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat dibuka di VS Code."
+            "value": "Tidak dapat dibuka dalam VS Code."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "Kunne ikke åpne i VS Code."
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile aprire in VS Code."
+            "value": "Nu a putut fi deschis în VS Code."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć w kodzie VS."
+            "value": "Nepodarilo sa otvoriť vo VS Code."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not open in VS Code."
+            "value": "Det gick inte att öppna i VS Code."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось открыть в VS Code."
+            "value": "Не вдалося відкрити у VS Code."
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo cambiar el nombre del artículo. Es posible que el nombre no sea válido o que ya exista un elemento con ese nombre."
+            "value": "No s'ha pogut canviar el nom de l'element. Pot ser que el nom no sigui vàlid o que ja existeixi un element amb aquest nom."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można zmienić nazwy elementu. Nazwa może być nieprawidłowa lub element o tej nazwie już istnieje."
+            "value": "Položku se nepodařilo přejmenovat. Název může být neplatný nebo položka s tímto názvem již existuje."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "Elementet kunne ikke omdøbes. Navnet er muligvis ugyldigt, eller der findes allerede et element med det navn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "Δεν ήταν δυνατή η μετονομασία του στοιχείου. Το όνομα μπορεί να είναι μη έγκυρο ή να υπάρχει ήδη στοιχείο με αυτό το όνομα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo cambiar el nombre del artículo. Es posible que el nombre no sea válido o que ya exista un elemento con ese nombre."
+            "value": "No se ha podido cambiar el nombre del elemento. Puede que el nombre no sea válido o que ya exista un elemento con ese nombre."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "Kohteen uudelleennimeäminen ei onnistunut. Nimi voi olla virheellinen tai samanniminen kohde on jo olemassa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossible de renommer l'élément. Le nom n'est peut-être pas valide ou un élément portant ce nom existe déjà."
+            "value": "Impossible de renommer l'élément. Le nom est peut-être invalide ou un élément portant ce nom existe déjà."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "לא ניתן לשנות את שם הפריט. ייתכן שהשם אינו חוקי או שקיים כבר פריט בשם זה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "आइटम का नाम नहीं बदला जा सका। नाम अमान्य हो सकता है या उस नाम का आइटम पहले से मौजूद है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "Stavku nije moguće preimenovati. Naziv je možda nevažeći ili stavka s tim nazivom već postoji."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "Az elem nem nevezhető át. A név érvénytelen lehet, vagy már létezik ilyen nevű elem."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat mengganti nama item. Nama tersebut mungkin tidak valid atau item dengan nama tersebut sudah ada."
+            "value": "Item tidak dapat dinamakan semula. Nama mungkin tidak sah atau item dengan nama itu sudah wujud."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "Elementet kunne ikke gis nytt navn. Navnet kan være ugyldig, eller det finnes allerede et element med det navnet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não foi possível renomear o item. O nome pode ser inválido ou já existe um item com esse nome."
+            "value": "Não foi possível renomear o item. O nome pode ser inválido ou já existir um item com esse nome."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile rinominare l'elemento. Il nome potrebbe non essere valido oppure esiste già un elemento con quel nome."
+            "value": "Elementul nu a putut fi redenumit. Numele poate fi nevalid sau există deja un element cu acest nume."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można zmienić nazwy elementu. Nazwa może być nieprawidłowa lub element o tej nazwie już istnieje."
+            "value": "Položku sa nepodarilo premenovať. Názov môže byť neplatný alebo už existuje položka s týmto názvom."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not rename the item. The name may be invalid or an item with that name already exists."
+            "value": "Det gick inte att byta namn på objektet. Namnet kan vara ogiltigt eller ett objekt med det namnet finns redan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось переименовать элемент. Имя может быть недопустимым или элемент с таким именем уже существует."
+            "value": "Не вдалося перейменувати елемент. Можливо, назва недійсна або елемент із такою назвою вже існує."
           }
         }
       }
@@ -3374,37 +3374,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "crear"
+            "value": "Crea"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz"
+            "value": "Vytvořit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Opret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Δημιουργία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "crear"
+            "value": "Crear"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Luo"
           }
         },
         "fr-CA": {
@@ -3416,37 +3416,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "צור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "बनाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Stvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Létrehozás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buat"
+            "value": "Cipta"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Opprett"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Crea"
+            "value": "Creează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utwórz"
+            "value": "Vytvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Create"
+            "value": "Skapa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создать"
+            "value": "Створити"
           }
         }
       }
@@ -3606,109 +3606,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingrese el nombre del nuevo archivo."
+            "value": "Introdueix el nom del fitxer nou."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wprowadź nazwę nowego pliku."
+            "value": "Zadejte název nového souboru."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "Indtast navnet på den nye fil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "Εισαγάγετε το όνομα για το νέο αρχείο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingrese el nombre del nuevo archivo."
+            "value": "Introduce el nombre del archivo nuevo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "Anna uuden tiedoston nimi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrez le nom du nouveau fichier."
+            "value": "Saisissez le nom du nouveau fichier."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "הזינו את השם של הקובץ החדש."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "नई फ़ाइल का नाम दर्ज करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "Unesite naziv nove datoteke."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "Adja meg az új fájl nevét."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukkan nama untuk file baru."
+            "value": "Masukkan nama untuk fail baharu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "Skriv inn navnet på den nye filen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digite o nome do novo arquivo."
+            "value": "Introduz o nome do novo ficheiro."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Immettere il nome per il nuovo file."
+            "value": "Introduceți numele noului fișier."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wprowadź nazwę nowego pliku."
+            "value": "Zadajte názov nového súboru."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new file."
+            "value": "Ange namnet på den nya filen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите имя нового файла."
+            "value": "Введіть назву нового файлу."
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingrese el nombre de la nueva carpeta."
+            "value": "Introdueix el nom de la carpeta nova."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wprowadź nazwę nowego folderu."
+            "value": "Zadejte název nové složky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "Indtast navnet på den nye mappe."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "Εισαγάγετε το όνομα για τον νέο φάκελο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingrese el nombre de la nueva carpeta."
+            "value": "Introduce el nombre de la carpeta nueva."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "Anna uuden kansion nimi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entrez le nom du nouveau dossier."
+            "value": "Saisissez le nom du nouveau dossier."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "הזינו את השם של התיקייה החדשה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "नए फ़ोल्डर का नाम दर्ज करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "Unesite naziv nove mape."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "Adja meg az új mappa nevét."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukkan nama untuk folder baru."
+            "value": "Masukkan nama untuk folder baharu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "Skriv inn navnet på den nye mappen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digite o nome da nova pasta."
+            "value": "Introduz o nome da nova pasta."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Immettere il nome per la nuova cartella."
+            "value": "Introduceți numele noului folder."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wprowadź nazwę nowego folderu."
+            "value": "Zadajte názov nového priečinka."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the name for the new folder."
+            "value": "Ange namnet på den nya mappen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите имя новой папки."
+            "value": "Введіть назву нової теки."
           }
         }
       }
@@ -4070,37 +4070,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingrese el nuevo nombre para este artículo."
+            "value": "Introdueix el nom nou per a aquest element."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wprowadź nową nazwę tego elementu."
+            "value": "Zadejte nový název této položky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "Indtast det nye navn til dette element."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "Εισαγάγετε το νέο όνομα για αυτό το στοιχείο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingrese el nuevo nombre para este artículo."
+            "value": "Introduce el nombre nuevo para este elemento."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "Anna uusi nimi tälle kohteelle."
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "הזינו את השם החדש של הפריט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "इस आइटम का नया नाम दर्ज करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "Unesite novi naziv za ovu stavku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "Adja meg az elem új nevét."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Masukkan nama baru untuk item ini."
+            "value": "Masukkan nama baharu untuk item ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "Skriv inn det nye navnet for dette elementet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insira o novo nome para este item."
+            "value": "Introduz o novo nome para este item."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inserisci il nuovo nome per questo elemento."
+            "value": "Introduceți noul nume pentru acest element."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wprowadź nową nazwę tego elementu."
+            "value": "Zadajte nový názov tejto položky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enter the new name for this item."
+            "value": "Ange det nya namnet för det här objektet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите новое имя для этого элемента."
+            "value": "Введіть нову назву для цього елемента."
           }
         }
       }
@@ -4308,19 +4308,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odkrywca"
+            "value": "Průzkumník"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "Stifinder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "Εξερεύνηση"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "Selain"
           }
         },
         "fr-CA": {
@@ -4344,25 +4344,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "סייר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "एक्सप्लोरर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "Preglednik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "Intéző"
           }
         },
         "ms": {
@@ -4374,7 +4374,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "Utforsker"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esploratore"
+            "value": "Explorer"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odkrywca"
+            "value": "Prieskumník"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorer"
+            "value": "Utforskaren"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Исследователь"
+            "value": "Провідник"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "desaparecido"
+            "value": "Absent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak"
+            "value": "Chybí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "Mangler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "Λείπει"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "desaparecido"
+            "value": "Falta"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "Puuttuu"
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "חסר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "अनुपस्थित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "Nedostaje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "Hiányzik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hilang"
+            "value": "Tiada"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "Mangler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desaparecido"
+            "value": "Em falta"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mancante"
+            "value": "Lipsește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak"
+            "value": "Chýba"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Missing"
+            "value": "Saknas"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отсутствует"
+            "value": "Відсутній"
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mover a la papelera"
+            "value": "Mou a la paperera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przenieś do Kosza"
+            "value": "Přesunout do koše"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "Flyt til papirkurv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "Μετακίνηση στον Κάδο"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "Siirrä roskakoriin"
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "העבר לפח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "ट्रैश में ले जाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "Premjesti u smeće"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "Áthelyezés a kukába"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pindah ke Sampah"
+            "value": "Alih ke Tong Sampah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "Flytt til papirkurven"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mover para a lixeira"
+            "value": "Mover para o lixo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sposta nel cestino"
+            "value": "Mută în coș"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przenieś do Kosza"
+            "value": "Presunúť do koša"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Move to Trash"
+            "value": "Flytta till papperskorgen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправить в корзину"
+            "value": "Перемістити в кошик"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Movido a la papelera"
+            "value": "Mogut a la paperera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeniesiono do Kosza"
+            "value": "Přesunuto do koše"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "Flyttet til papirkurven"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "Μετακινήθηκε στον Κάδο"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "Siirretty roskakoriin"
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "הועבר לפח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "ट्रैश में ले जाया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "Premješteno u smeće"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "Kukába helyezve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dipindahkan ke Sampah"
+            "value": "Dialihkan ke Tong Sampah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "Flyttet til papirkurven"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Movido para a Lixeira"
+            "value": "Movido para o lixo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spostato nel cestino"
+            "value": "Mutat în coș"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeniesiono do Kosza"
+            "value": "Presunuté do koša"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Moved to Trash"
+            "value": "Flyttad till papperskorgen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перемещено в корзину"
+            "value": "Переміщено в кошик"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "nombre"
+            "value": "nom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "imię"
+            "value": "název"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "navn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "όνομα"
           }
         },
         "es-419": {
@@ -5260,7 +5260,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "nimi"
           }
         },
         "fr-CA": {
@@ -5272,25 +5272,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "naziv"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "név"
           }
         },
         "ms": {
@@ -5302,7 +5302,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "navn"
           }
         },
         "pt-PT": {
@@ -5314,25 +5314,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "nome"
+            "value": "nume"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "imię"
+            "value": "názov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "name"
+            "value": "namn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "имя"
+            "value": "назва"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuevo archivo"
+            "value": "Fitxer nou"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy plik"
+            "value": "Nový soubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "Ny fil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "Νέο αρχείο"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "Uusi tiedosto"
           }
         },
         "fr-CA": {
@@ -5504,67 +5504,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "קובץ חדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "नई फ़ाइल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "Nova datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "Új fájl"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berkas Baru"
+            "value": "Fail Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "Ny fil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Novo arquivo"
+            "value": "Novo ficheiro"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuovo fascicolo"
+            "value": "Fișier nou"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy plik"
+            "value": "Nový súbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New File"
+            "value": "Ny fil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новый файл"
+            "value": "Новий файл"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nueva carpeta"
+            "value": "Carpeta nova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy folder"
+            "value": "Nová složka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "Ny mappe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "Νέος φάκελος"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "Uusi kansio"
           }
         },
         "fr-CA": {
@@ -5736,37 +5736,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "תיקייה חדשה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "नया फ़ोल्डर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "Nova mapa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "Új mappa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Folder Baru"
+            "value": "Folder Baharu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "Ny mappe"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nuova cartella"
+            "value": "Folder nou"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nowy folder"
+            "value": "Nový priečinok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "New Folder"
+            "value": "Ny mapp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Новая папка"
+            "value": "Нова тека"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ningún proyecto"
+            "value": "Cap projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak projektu"
+            "value": "Žádný projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "Intet projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "Κανένα έργο"
           }
         },
         "es-419": {
@@ -5956,7 +5956,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "Ei projektia"
           }
         },
         "fr-CA": {
@@ -5968,67 +5968,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "אין פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "कोई प्रोजेक्ट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "Nema projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "Nincs projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada proyek"
+            "value": "Tiada projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "Ingen prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum projeto"
+            "value": "Sem projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun progetto"
+            "value": "Niciun proiect"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak projektu"
+            "value": "Žiadny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project"
+            "value": "Inget projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет проекта"
+            "value": "Немає проєкту"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir en Terminal"
+            "value": "Obre al Terminal"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w terminalu"
+            "value": "Otevřít v Terminálu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Åbn i Terminal"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Άνοιγμα στο Terminal"
           }
         },
         "es-419": {
@@ -6188,49 +6188,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Avaa Terminaalissa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrir dans le terminal"
+            "value": "Ouvrir dans le Terminal"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "פתח ב-Terminal"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Terminal में खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Otvori u Terminalu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Megnyitás a Terminálban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka di Terminal"
+            "value": "Buka dalam Terminal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Åpne i Terminal"
           }
         },
         "pt-PT": {
@@ -6242,25 +6242,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri nel terminale"
+            "value": "Deschide în Terminal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w terminalu"
+            "value": "Otvoriť v Termináli"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in Terminal"
+            "value": "Öppna i Terminal"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть в терминале"
+            "value": "Відкрити в Терміналі"
           }
         }
       }
@@ -6390,37 +6390,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir en código VS"
+            "value": "Obre al VS Code"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w kodzie VS"
+            "value": "Otevřít ve VS Code"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "Åbn i VS Code"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "Άνοιγμα στο VS Code"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir en código VS"
+            "value": "Abrir en VS Code"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "Avaa VS Codessa"
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "פתח ב-VS Code"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "VS Code में खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "Otvori u VS Codeu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "Megnyitás a VS Code-ban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka di VS Code"
+            "value": "Buka dalam VS Code"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "Åpne i VS Code"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir no código VS"
+            "value": "Abrir no VS Code"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri in VS Code"
+            "value": "Deschide în VS Code"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz w kodzie VS"
+            "value": "Otvoriť vo VS Code"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open in VS Code"
+            "value": "Öppna i VS Code"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть в VS Code"
+            "value": "Відкрити у VS Code"
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dependencias del paquete"
+            "value": "Dependències dels paquets"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zależności pakietów"
+            "value": "Závislosti balíčků"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "Pakkeafhængigheder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "Εξαρτήσεις πακέτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dependencias del paquete"
+            "value": "Dependencias de paquetes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "Pakettien riippuvuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dépendances du package"
+            "value": "Dépendances des paquets"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "תלויות חבילות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "पैकेज निर्भरताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "Ovisnosti paketa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "Csomagfüggőségek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketergantungan Paket"
+            "value": "Kebergantungan Pakej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "Pakkeavhengigheter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dependências de pacote"
+            "value": "Dependências de pacotes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dipendenze dei pacchetti"
+            "value": "Dependențe de pachete"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zależności pakietów"
+            "value": "Závislosti balíčkov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Package Dependencies"
+            "value": "Paketberoenden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зависимости пакета"
+            "value": "Залежності пакетів"
           }
         }
       }
@@ -6854,25 +6854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruta copiada al portapapeles"
+            "value": "Camí copiat al porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka skopiowana do schowka"
+            "value": "Cesta zkopírována do schránky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "Sti kopieret til udklipsholderen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "Η διαδρομή αντιγράφηκε στο πρόχειρο"
           }
         },
         "es-419": {
@@ -6884,7 +6884,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "Polku kopioitu leikepöydälle"
           }
         },
         "fr-CA": {
@@ -6896,37 +6896,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "הנתיב הועתק ללוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "पथ क्लिपबोर्ड पर कॉपी किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "Putanja kopirana u međuspremnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "Elérési út a vágólapra másolva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalur disalin ke papan klip"
+            "value": "Laluan disalin ke papan keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "Sti kopiert til utklippstavlen"
           }
         },
         "pt-PT": {
@@ -6938,25 +6938,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percorso copiato negli appunti"
+            "value": "Cale copiată în clipboard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka skopiowana do schowka"
+            "value": "Cesta skopírovaná do schránky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Path copied to clipboard"
+            "value": "Sökvägen kopierades till urklipp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Путь скопирован в буфер обмена"
+            "value": "Шлях скопійовано в буфер обміну"
           }
         }
       }
@@ -7086,25 +7086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Árbol de archivos del proyecto"
+            "value": "Arbre de fitxers del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo plików projektu"
+            "value": "Strom souborů projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "Projektfiltræ"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "Δέντρο αρχείων έργου"
           }
         },
         "es-419": {
@@ -7116,79 +7116,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "Projektin tiedostopuu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arborescence des fichiers de projet"
+            "value": "Arborescence des fichiers du projet"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "עץ קבצי הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "प्रोजेक्ट फ़ाइल ट्री"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "Stablo datoteka projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "Projektfájl-fa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pohon File Proyek"
+            "value": "Pokok Fail Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "Prosjektfilstre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Árvore de arquivos do projeto"
+            "value": "Árvore de ficheiros do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Albero dei file di progetto"
+            "value": "Arborele de fișiere al proiectului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drzewo plików projektu"
+            "value": "Strom súborov projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project File Tree"
+            "value": "Projektfilträd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Дерево файлов проекта"
+            "value": "Дерево файлів проєкту"
           }
         }
       }
@@ -7318,37 +7318,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar nombre"
+            "value": "Canvia el nom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmień nazwę"
+            "value": "Přejmenovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Omdøb"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Μετονομασία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambiar nombre"
+            "value": "Renombrar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Nimeä uudelleen"
           }
         },
         "fr-CA": {
@@ -7360,37 +7360,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "שנה שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "नाम बदलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Preimenuj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Átnevezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ganti nama"
+            "value": "Namakan semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Gi nytt navn"
           }
         },
         "pt-PT": {
@@ -7402,25 +7402,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rinominare"
+            "value": "Redenumește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmień nazwę"
+            "value": "Premenovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rename"
+            "value": "Byt namn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переименовать"
+            "value": "Перейменувати"
           }
         }
       }
@@ -7550,25 +7550,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resuelto"
+            "value": "Resolt"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiązano"
+            "value": "Vyřešeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "Løst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "Επιλύθηκε"
           }
         },
         "es-419": {
@@ -7580,7 +7580,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "Selvitetty"
           }
         },
         "fr-CA": {
@@ -7592,37 +7592,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "פוענח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "हल हो गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "Riješeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "Feloldva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terselesaikan"
+            "value": "Diselesaikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "Løst"
           }
         },
         "pt-PT": {
@@ -7634,25 +7634,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Risolto"
+            "value": "Rezolvat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozwiązano"
+            "value": "Vyriešené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resolved"
+            "value": "Löst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Решено"
+            "value": "Визначено"
           }
         }
       }
@@ -7782,109 +7782,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revelar en Finder"
+            "value": "Mostra al Finder"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż w Finderze"
+            "value": "Zobrazit ve Finderu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Vis i Finder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Εμφάνιση στο Finder"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revelar en Finder"
+            "value": "Mostrar en Finder"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Näytä Finderissa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Révéler dans le Finder"
+            "value": "Afficher dans le Finder"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "הצג ב-Finder"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Finder में दिखाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Prikaži u Finderu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Megjelenítés a Finderben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka di Finder"
+            "value": "Tunjukkan dalam Finder"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Vis i Finder"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revelar no Finder"
+            "value": "Mostrar no Finder"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rivela nel Finder"
+            "value": "Afișează în Finder"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż w Finderze"
+            "value": "Zobraziť vo Finderi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Visa i Finder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показать в Finder"
+            "value": "Показати у Finder"
           }
         }
       }
@@ -8014,25 +8014,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar a la conversación"
+            "value": "Envia a la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij do rozmowy"
+            "value": "Odeslat do konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Send til samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Αποστολή στη συνομιλία"
           }
         },
         "es-419": {
@@ -8044,79 +8044,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Lähetä keskusteluun"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoyer à une conversation"
+            "value": "Envoyer à la conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "שלח לשיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "बातचीत में भेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Pošalji u razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Küldés a beszélgetésbe"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kirim ke Percakapan"
+            "value": "Hantar ke Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Send til samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar para conversa"
+            "value": "Enviar para a conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invia a conversazione"
+            "value": "Trimite în conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij do rozmowy"
+            "value": "Odoslať do konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Skicka till konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправить в беседу"
+            "value": "Надіслати в розмову"
           }
         }
       }
@@ -8246,25 +8246,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviado a la conversación"
+            "value": "Enviat a la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysłano do rozmowy"
+            "value": "Odesláno do konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "Sendt til samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "Στάλθηκε στη συνομιλία"
           }
         },
         "es-419": {
@@ -8276,79 +8276,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "Lähetetty keskusteluun"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoyé en conversation"
+            "value": "Envoyé à la conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "נשלח לשיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "बातचीत में भेजा गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "Poslano u razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "Elküldve a beszélgetésbe"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dikirim ke Percakapan"
+            "value": "Dihantar ke Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "Sendt til samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviado para conversa"
+            "value": "Enviado para a conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inviato alla conversazione"
+            "value": "Trimis în conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wysłano do rozmowy"
+            "value": "Odoslané do konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sent to Conversation"
+            "value": "Skickat till konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправлено в беседу"
+            "value": "Надіслано в розмову"
           }
         }
       }
@@ -8478,109 +8478,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este elemento se moverá a la Papelera."
+            "value": "Aquest element es mourà a la paperera."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten element zostanie przeniesiony do Kosza."
+            "value": "Tato položka bude přesunuta do koše."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "Dette element flyttes til papirkurven."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "Αυτό το στοιχείο θα μετακινηθεί στον Κάδο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este elemento se moverá a la Papelera."
+            "value": "Este elemento se moverá a la papelera."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "Tämä kohde siirretään roskakoriin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cet élément sera déplacé vers la corbeille."
+            "value": "Cet élément sera déplacé dans la corbeille."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "פריט זה יועבר לפח האשפה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "यह आइटम ट्रैश में ले जाया जाएगा।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "Ova stavka bit će premještena u smeće."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "Ez az elem a Kukába kerül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item ini akan dipindahkan ke Sampah."
+            "value": "Item ini akan dialihkan ke Tong Sampah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "Dette elementet flyttes til papirkurven."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este item será movido para a Lixeira."
+            "value": "Este item será movido para o lixo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo elemento verrà spostato nel Cestino."
+            "value": "Acest element va fi mutat în coș."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten element zostanie przeniesiony do Kosza."
+            "value": "Táto položka bude presunutá do koša."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This item will be moved to the Trash."
+            "value": "Detta objekt flyttas till papperskorgen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Этот элемент будет перемещен в корзину."
+            "value": "Цей елемент буде переміщено до кошика."
           }
         }
       }
@@ -8710,109 +8710,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estos elementos se moverán a la Papelera."
+            "value": "Aquests elements es mouran a la paperera."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Te elementy zostaną przeniesione do Kosza."
+            "value": "Tyto položky budou přesunuty do koše."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "Disse elementer flyttes til papirkurven."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "Αυτά τα στοιχεία θα μετακινηθούν στον Κάδο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estos elementos se moverán a la Papelera."
+            "value": "Estos elementos se moverán a la papelera."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "Nämä kohteet siirretään roskakoriin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ces éléments seront déplacés vers la corbeille."
+            "value": "Ces éléments seront déplacés dans la corbeille."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "פריטים אלה יועברו לפח האשפה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "ये आइटम ट्रैश में ले जाए जाएँगे।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "Ove stavke bit će premještene u smeće."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "Ezek az elemek a Kukába kerülnek."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item ini akan dipindahkan ke Sampah."
+            "value": "Item ini akan dialihkan ke Tong Sampah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "Disse elementene flyttes til papirkurven."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esses itens serão movidos para a Lixeira."
+            "value": "Estes itens serão movidos para o lixo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questi elementi verranno spostati nel Cestino."
+            "value": "Aceste elemente vor fi mutate în coș."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Te elementy zostaną przeniesione do Kosza."
+            "value": "Tieto položky budú presunuté do koša."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "These items will be moved to the Trash."
+            "value": "Dessa objekt flyttas till papperskorgen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Эти элементы будут перемещены в корзину."
+            "value": "Ці елементи буде переміщено до кошика."
           }
         }
       }
@@ -8942,25 +8942,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin resolver"
+            "value": "Sense resoldre"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nierozwiązany"
+            "value": "Nevyřešeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "Uløst"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "Μη επιλυμένο"
           }
         },
         "es-419": {
@@ -8972,7 +8972,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "Ratkaisematon"
           }
         },
         "fr-CA": {
@@ -8984,37 +8984,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "לא נפתר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "अनसुलझा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "Neriješeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "Megoldatlan"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum terselesaikan"
+            "value": "Tidak diselesaikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "Uløst"
           }
         },
         "pt-PT": {
@@ -9026,25 +9026,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Irrisolto"
+            "value": "Nerezolvat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nierozwiązany"
+            "value": "Nevyriešené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unresolved"
+            "value": "Olöst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "нерешенный"
+            "value": "Невирішено"
           }
         }
       }

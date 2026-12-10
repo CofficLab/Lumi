@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comportamiento"
+            "value": "Comportament"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zachowanie"
+            "value": "Chování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "Adfærd"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "Συμπεριφορά"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "Käyttäytyminen"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "התנהגות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "व्यवहार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "Ponašanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "Viselkedés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perilaku"
+            "value": "Tingkah laku"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "Oppførsel"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comportamento"
+            "value": "Comportament"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zachowanie"
+            "value": "Správanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Behavior"
+            "value": "Beteende"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поведение"
+            "value": "Поведінка"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explore proyectos y edite archivos fuente en un espacio de trabajo estilo VS Code."
+            "value": "Navega pels projectes i edita fitxers font en un espai de treball estil VS Code."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj projekty i edytuj pliki źródłowe w przestrzeni roboczej w stylu VS Code."
+            "value": "Procházejte projekty a upravujte zdrojové soubory v pracovním prostoru ve stylu VS Code."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "Gennemse projekter og rediger kildefiler i et VS Code-lignende arbejdsområde."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "Περιηγηθείτε σε έργα και επεξεργαστείτε αρχεία πηγαίου κώδικα σε χώρο εργασίας τύπου VS Code."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explore proyectos y edite archivos fuente en un espacio de trabajo estilo VS Code."
+            "value": "Explora proyectos y edita archivos de código en un espacio de trabajo estilo VS Code."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "Selaa projekteja ja muokkaa lähdetiedostoja VS Code -tyylisessä työtilassa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parcourez les projets et modifiez les fichiers sources dans un espace de travail de style VS Code."
+            "value": "Parcourez les projets et modifiez les fichiers source dans un espace de travail de type VS Code."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "עיינו בפרויקטים וערכו קובצי מקור בסביבת עבודה בסגנון VS Code."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "VS Code-शैली कार्यक्षेत्र में प्रोजेक्ट ब्राउज़ करें और स्रोत फ़ाइलें संपादित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "Pregledajte projekte i uređujte izvorne datoteke u radnom prostoru u stilu VS Codea."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "Böngésszen projektek között, és szerkessze a forrásfájlokat VS Code-stílusú munkaterületen."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelajahi proyek dan edit file sumber di ruang kerja bergaya VS Code."
+            "value": "Layari projek dan edit fail sumber dalam ruang kerja gaya VS Code."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "Bla gjennom prosjekter og rediger kildefiler i et VS Code-lignende arbeidsområde."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue por projetos e edite arquivos de origem em um espaço de trabalho estilo VS Code."
+            "value": "Explora projetos e edita ficheiros de código num espaço de trabalho ao estilo VS Code."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sfoglia progetti e modifica file sorgente in un'area di lavoro in stile VS Code."
+            "value": "Răsfoiți proiectele și editați fișierele sursă într-un spațiu de lucru în stil VS Code."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj projekty i edytuj pliki źródłowe w przestrzeni roboczej w stylu VS Code."
+            "value": "Prehľadávajte projekty a upravujte zdrojové súbory v pracovnom priestore v štýle VS Code."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse projects and edit source files in a VS Code-style workspace."
+            "value": "Bläddra bland projekt och redigera källfiler i en VS Code-liknande arbetsyta."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просматривайте проекты и редактируйте исходные файлы в рабочей области в стиле VS Code."
+            "value": "Переглядайте проєкти й редагуйте вихідні файли в робочому просторі у стилі VS Code."
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor de código"
+            "value": "Editor de codi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor kodu"
+            "value": "Editor kódu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "Koderedigering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "Επεξεργαστής κώδικα"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "Koodieditori"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "עורך קוד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "कोड एडिटर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "Uređivač koda"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "Kódszerkesztő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Kode"
+            "value": "Editor Kod"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "Koderedigering"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editore di codice"
+            "value": "Editor de cod"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor kodu"
+            "value": "Editor kódu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor"
+            "value": "Kodredigerare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактор кода"
+            "value": "Редактор коду"
           }
         }
       }
@@ -822,109 +822,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor muestra el archivo seleccionado actualmente en el Explorador del proyecto. El Explorador sigue siendo responsable de explorar los archivos; este complemento proporciona la superficie de edición principal."
+            "value": "L'editor de codi mostra el fitxer seleccionat actualment a l'Explorador del projecte. L'Explorador continua encarregant-se de navegar pels fitxers; aquest connector proporciona la superfície d'edició principal."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor kodu wyświetla aktualnie wybrany plik w Eksploratorze projektu. Eksplorator pozostaje odpowiedzialny za przeglądanie plików; ta wtyczka zapewnia główną powierzchnię edycyjną."
+            "value": "Editor kódu zobrazuje soubor aktuálně vybraný v Průzkumníku projektu. Průzkumník nadále slouží k procházení souborů; tento plugin poskytuje hlavní editační plochu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "Koderedigering viser den fil, der aktuelt er valgt i projektets Stifinder. Stifinderen varetager fortsat gennemsyn af filer; dette plugin udgør den primære redigeringsflade."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "Ο επεξεργαστής κώδικα εμφανίζει το αρχείο που είναι επιλεγμένο αυτή τη στιγμή στην Εξερεύνηση έργου. Η Εξερεύνηση εξακολουθεί να είναι υπεύθυνη για την περιήγηση αρχείων· αυτή η προσθήκη παρέχει την κύρια επιφάνεια επεξεργασίας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor muestra el archivo seleccionado actualmente en el Explorador del proyecto. El Explorador sigue siendo responsable de explorar los archivos; este complemento proporciona la superficie de edición principal."
+            "value": "El editor de código muestra el archivo seleccionado actualmente en el Explorador del proyecto. El Explorador sigue encargándose de explorar los archivos; este complemento proporciona la superficie de edición principal."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "Koodieditori näyttää tiedoston, joka on tällä hetkellä valittuna projektin Resurssienhallinnassa. Resurssienhallinta vastaa edelleen tiedostojen selaamisesta; tämä laajennus tarjoaa pääasiallisen muokkauspinnan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'éditeur de code affiche le fichier actuellement sélectionné dans l'explorateur de projet. L'Explorateur reste responsable de la navigation dans les fichiers ; ce plugin fournit la surface d'édition principale."
+            "value": "L'éditeur de code affiche le fichier actuellement sélectionné dans l'Explorateur du projet. L'Explorateur reste responsable de la navigation dans les fichiers ; cette extension fournit la surface d'édition principale."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "עורך הקוד מציג את הקובץ הנבחר כעת בסייר הפרויקט. הסייר ממשיך להיות אחראי על עיון בקבצים; תוסף זה מספק את משטח העריכה הראשי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "कोड एडिटर प्रोजेक्ट एक्सप्लोरर में वर्तमान में चयनित फ़ाइल दिखाता है। एक्सप्लोरर फ़ाइलें ब्राउज़ करने के लिए उत्तरदायी रहता है; यह प्लगइन मुख्य संपादन सतह प्रदान करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "Uređivač koda prikazuje datoteku trenutno odabranu u Exploreru projekta. Explorer i dalje služi za pregledavanje datoteka; ovaj dodatak pruža glavnu površinu za uređivanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "A kódszerkesztő a projekt Intézőjében jelenleg kijelölt fájlt jeleníti meg. Az Intéző továbbra is a fájlok böngészéséért felel; ez a beépülő modul biztosítja a fő szerkesztőfelületet."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor Kode menampilkan file yang sedang dipilih di proyek Explorer. Explorer tetap bertanggung jawab untuk menelusuri file; plugin ini menyediakan permukaan pengeditan utama."
+            "value": "Editor Kod memaparkan fail yang dipilih sekarang dalam Penjelajah projek. Penjelajah kekal bertanggungjawab menyemak imbas fail; pemalam ini menyediakan permukaan penyuntingan utama."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "Koderedigering viser filen som er valgt i prosjektets Utforsker. Utforskeren har fortsatt ansvaret for å bla gjennom filer; dette programtillegget gir hovedredigeringsflaten."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor de código exibe o arquivo atualmente selecionado no Explorer do projeto. O Explorer continua responsável pela navegação dos arquivos; este plugin fornece a superfície de edição principal."
+            "value": "O editor de código mostra o ficheiro atualmente selecionado no Explorador do projeto. O Explorador continua responsável por explorar ficheiros; este plug-in fornece a superfície de edição principal."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'editor del codice visualizza il file attualmente selezionato nell'Esplora progetto. L'Explorer rimane responsabile della navigazione dei file; questo plugin fornisce la superficie di modifica principale."
+            "value": "Editorul de cod afișează fișierul selectat în prezent în Explorerul proiectului. Explorerul rămâne responsabil cu răsfoirea fișierelor; acest plugin oferă suprafața principală de editare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor kodu wyświetla aktualnie wybrany plik w Eksploratorze projektu. Eksplorator pozostaje odpowiedzialny za przeglądanie plików; ta wtyczka zapewnia główną powierzchnię edycyjną."
+            "value": "Editor kódu zobrazuje súbor aktuálne vybraný v Prieskumníkovi projektu. Prieskumník naďalej slúži na prehľadávanie súborov; tento doplnok poskytuje hlavnú editačnú plochu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Code Editor displays the file currently selected in the project Explorer. The Explorer remains responsible for browsing files; this plugin provides the main editing surface."
+            "value": "Kodredigeraren visar filen som för närvarande är vald i projektets Utforskare. Utforskaren ansvarar fortfarande för att bläddra bland filer; det här tillägget tillhandahåller huvudredigeringsytan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактор кода отображает файл, выбранный в данный момент в проводнике проекта. Проводник остается ответственным за просмотр файлов; этот плагин обеспечивает основную поверхность редактирования."
+            "value": "Редактор коду показує файл, вибраний у Проводнику проєкту. Проводник і далі відповідає за перегляд файлів; цей плагін надає основну поверхню редагування."
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacidades principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernefunktioner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
@@ -1084,49 +1084,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacités de base"
+            "value": "Capacités principales"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjernefunksjoner"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivo actual"
+            "value": "Fitxer actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżący plik"
+            "value": "Aktuální soubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "Aktuel fil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "Τρέχον αρχείο"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "Nykyinen tiedosto"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "הקובץ הנוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "वर्तमान फ़ाइल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "Trenutačna datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "Jelenlegi fájl"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berkas Saat Ini"
+            "value": "Fail semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "Gjeldende fil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arquivo atual"
+            "value": "Ficheiro atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "File corrente"
+            "value": "Fișier curent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżący plik"
+            "value": "Aktuálny súbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current File"
+            "value": "Aktuell fil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий файл"
+            "value": "Поточний файл"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Muestra y edita el archivo seleccionado actualmente en el Explorador del proyecto."
+            "value": "Mostra i edita el fitxer seleccionat actualment a l'explorador del projecte."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl i edytuj aktualnie wybrany plik w Eksploratorze projektu."
+            "value": "Zobrazte a upravte soubor aktuálně vybraný v průzkumníku projektu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "Vis og rediger den fil, der aktuelt er valgt i projektets stifinder."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "Προβάλετε και επεξεργαστείτε το αρχείο που είναι επιλεγμένο αυτή τη στιγμή στην εξερεύνηση έργου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Muestra y edita el archivo seleccionado actualmente en el Explorador del proyecto."
+            "value": "Muestra y edita el archivo seleccionado actualmente en el explorador del proyecto."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "Näytä ja muokkaa tiedostoa, joka on parhaillaan valittuna projektin selaimessa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Afficher et modifier le fichier actuellement sélectionné dans l'explorateur de projet."
+            "value": "Affichez et modifiez le fichier actuellement sélectionné dans l'explorateur du projet."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "הצג וערוך את הקובץ שנבחר כעת בסייר הפרויקט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "प्रोजेक्ट एक्सप्लोरर में वर्तमान में चयनित फ़ाइल दिखाएँ और संपादित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "Prikažite i uredite datoteku trenutačno odabranu u pregledniku projekta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "Jelenítse meg és szerkessze a projekt Intézőjében jelenleg kijelölt fájlt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan dan edit file yang saat ini dipilih di proyek Explorer."
+            "value": "Paparkan dan edit fail yang dipilih semasa dalam Penjelajah projek."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "Vis og rediger filen som er valgt i prosjektutforskeren."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exiba e edite o arquivo atualmente selecionado no Explorer do projeto."
+            "value": "Mostra e edita o ficheiro atualmente selecionado no explorador do projeto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizza e modifica il file attualmente selezionato nell'Esplora progetto."
+            "value": "Afișați și editați fișierul selectat în prezent în Explorerul proiectului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl i edytuj aktualnie wybrany plik w Eksploratorze projektu."
+            "value": "Zobrazte a upravte súbor aktuálne vybraný v prieskumníkovi projektu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Display and edit the file currently selected in the project Explorer."
+            "value": "Visa och redigera filen som för närvarande är vald i projektutforskaren."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отобразите и отредактируйте файл, выбранный в данный момент в проводнике проекта."
+            "value": "Перегляньте й відредагуйте файл, вибраний у провіднику проєкту."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar y guardar"
+            "value": "Edita i desa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj i zapisz"
+            "value": "Upravit a uložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "Rediger og gem"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "Επεξεργασία και αποθήκευση"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "Muokkaa ja tallenna"
           }
         },
         "fr-CA": {
@@ -1792,25 +1792,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "עריכה ושמירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "संपादित करें और सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "Uredi i spremi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "Szerkesztés és mentés"
           }
         },
         "ms": {
@@ -1822,37 +1822,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "Rediger og lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editar e salvar"
+            "value": "Editar e guardar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica e salva"
+            "value": "Editează și salvează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj i zapisz"
+            "value": "Upraviť a uložiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit and Save"
+            "value": "Redigera och spara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактировать и сохранить"
+            "value": "Редагувати й зберегти"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edite el archivo directamente en el área del editor principal."
+            "value": "Edita el fitxer directament a l'àrea principal de l'editor."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj plik bezpośrednio w głównym obszarze edytora."
+            "value": "Upravte soubor přímo v hlavní oblasti editoru."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "Rediger filen direkte i editorområdet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "Επεξεργαστείτε το αρχείο απευθείας στην κύρια περιοχή του επεξεργαστή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edite el archivo directamente en el área del editor principal."
+            "value": "Edita el archivo directamente en el área principal del editor."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "Muokkaa tiedostoa suoraan editorin pääalueella."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifiez le fichier directement dans la zone de l'éditeur principal."
+            "value": "Modifiez le fichier directement dans la zone principale de l'éditeur."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "ערכו את הקובץ ישירות באזור העורך הראשי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "मुख्य एडिटर क्षेत्र में सीधे फ़ाइल संपादित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "Uredite datoteku izravno u glavnom području uređivača."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "Szerkessze a fájlt közvetlenül a szerkesztő fő területén."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit file langsung di area editor utama."
+            "value": "Edit fail terus dalam kawasan editor utama."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "Rediger filen direkte i hovedredigeringsområdet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edite o arquivo diretamente na área principal do editor."
+            "value": "Edita o ficheiro diretamente na área principal do editor."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica il file direttamente nell'area dell'editor principale."
+            "value": "Editați fișierul direct în zona principală a editorului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj plik bezpośrednio w głównym obszarze edytora."
+            "value": "Upravte súbor priamo v hlavnej oblasti editora."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit the file directly in the main editor area."
+            "value": "Redigera filen direkt i redigerarens huvudområde."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отредактируйте файл непосредственно в основной области редактора."
+            "value": "Редагуйте файл безпосередньо в головній області редактора."
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edite el texto directamente en el editor y guarde los cambios con Cmd+S."
+            "value": "Edita el text directament a l'editor i desa els canvis amb Cmd+S."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj tekst bezpośrednio w edytorze i zapisuj zmiany za pomocą Cmd+S."
+            "value": "Upravujte text přímo v editoru a změny uložte pomocí Cmd+S."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "Rediger teksten direkte i editoren, og gem ændringer med Cmd+S."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "Επεξεργαστείτε το κείμενο απευθείας στον επεξεργαστή και αποθηκεύστε τις αλλαγές με Cmd+S."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edite el texto directamente en el editor y guarde los cambios con Cmd+S."
+            "value": "Edita el texto directamente en el editor y guarda los cambios con Cmd+S."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "Muokkaa tekstiä suoraan editorissa ja tallenna muutokset painamalla Cmd+S."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifiez le texte directement dans l'éditeur et enregistrez les modifications avec Cmd+S."
+            "value": "Modifiez le texte directement dans l'éditeur et enregistrez avec Cmd+S."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "ערכו את הטקסט ישירות בעורך ושמרו שינויים עם Cmd+S."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "एडिटर में सीधे टेक्स्ट संपादित करें और Cmd+S से परिवर्तन सहेजें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "Uređujte tekst izravno u uređivaču i spremite promjene pomoću Cmd+S."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "Szerkessze a szöveget közvetlenül a szerkesztőben, és mentse a módosításokat a Cmd+S billentyűvel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit teks langsung di editor dan simpan perubahan dengan Cmd+S."
+            "value": "Edit teks terus dalam editor dan simpan perubahan dengan Cmd+S."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "Rediger teksten direkte i editoren, og lagre endringer med Cmd+S."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edite o texto diretamente no editor e salve as alterações com Cmd+S."
+            "value": "Edita o texto diretamente no editor e guarda as alterações com Cmd+S."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica il testo direttamente nell'editor e salva le modifiche con Cmd+S."
+            "value": "Editați textul direct în editor și salvați modificările cu Cmd+S."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytuj tekst bezpośrednio w edytorze i zapisuj zmiany za pomocą Cmd+S."
+            "value": "Upravujte text priamo v editore a zmeny uložte pomocou Cmd+S."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edit text directly in the editor and save changes with Cmd+S."
+            "value": "Redigera texten direkt i redigeraren och spara ändringarna med Cmd+S."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактируйте текст прямо в редакторе и сохраняйте изменения с помощью Cmd+S."
+            "value": "Редагуйте текст безпосередньо в редакторі й зберігайте зміни через Cmd+S."
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edición"
+            "value": "S'està editant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytowanie"
+            "value": "Úpravy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "Redigerer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "Επεξεργασία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edición"
+            "value": "Editando"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "Muokataan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Édition"
+            "value": "Modification"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "עריכה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "संपादन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "Uređivanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "Szerkesztés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengedit"
+            "value": "Menyunting"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "Redigerer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edição"
+            "value": "A editar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modifica"
+            "value": "Se editează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytowanie"
+            "value": "Upravuje sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editing"
+            "value": "Redigerar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактирование"
+            "value": "Редагування"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilite el Editor de código desde la configuración del complemento si está deshabilitado."
+            "value": "Activa l'editor de codi des de la configuració del connector si està desactivat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz Edytor kodu w ustawieniach wtyczki, jeśli jest wyłączony."
+            "value": "Pokud je editor kódu zakázán, povolte jej v nastavení pluginu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "Aktivér kodeeditoren i pluginindstillingerne, hvis den er deaktiveret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "Ενεργοποιήστε τον επεξεργαστή κώδικα από τις ρυθμίσεις της προσθήκης αν είναι απενεργοποιημένος."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilite el Editor de código desde la configuración del complemento si está deshabilitado."
+            "value": "Activa el editor de código desde la configuración del complemento si está desactivado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "Ota koodieditori käyttöön laajennuksen asetuksista, jos se on poissa käytöstä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activez l'éditeur de code à partir des paramètres du plugin s'il est désactivé."
+            "value": "Activez l'éditeur de code dans les réglages de l'extension s'il est désactivé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "הפעילו את עורך הקוד בהגדרות התוסף אם הוא מושבת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "एडिटर निष्क्रिय होने पर प्लगइन सेटिंग्स से कोड एडिटर सक्षम करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "Omogućite uređivač koda u postavkama dodatka ako je onemogućen."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "Ha le van tiltva, engedélyezze a kódszerkesztőt a beépülő modul beállításaiban."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan Editor Kode dari pengaturan plugin jika dinonaktifkan."
+            "value": "Dayakan Editor Kod daripada tetapan pemalam jika ia dinyahdayakan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "Aktiver kodeeditoren fra programtilleggsinnstillingene hvis den er deaktivert."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilite o Editor de Código nas configurações do plugin, se estiver desabilitado."
+            "value": "Ativa o editor de código nas definições do plug-in se estiver desativado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abilita l'editor di codice dalle impostazioni del plugin se è disabilitato."
+            "value": "Activați editorul de cod din setările pluginului dacă este dezactivat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz Edytor kodu w ustawieniach wtyczki, jeśli jest wyłączony."
+            "value": "Ak je editor kódu zakázaný, povoľte ho v nastaveniach doplnku."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Code Editor from the plugin settings if it is disabled."
+            "value": "Aktivera kodredigeraren i tilläggsinställningarna om den är inaktiverad."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включите редактор кода в настройках плагина, если он отключен."
+            "value": "Увімкніть редактор коду в налаштуваннях плагіна, якщо його вимкнено."
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experiencia"
+            "value": "Experiència"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Doświadczenie"
+            "value": "Zážitek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "Oplevelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "Εμπειρία"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "Kokemus"
           }
         },
         "fr-CA": {
@@ -2952,25 +2952,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "חוויה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "अनुभव"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "Iskustvo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "Élmény"
           }
         },
         "ms": {
@@ -2982,7 +2982,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "Opplevelse"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esperienza"
+            "value": "Experiență"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Doświadczenie"
+            "value": "Zážitok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Experience"
+            "value": "Upplevelse"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Опыт"
+            "value": "Досвід"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si el elemento seleccionado no es un archivo de texto, el editor muestra un estado no editable."
+            "value": "Si l'element seleccionat no és un fitxer de text, l'editor mostra un estat no editable."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli wybrany element nie jest plikiem tekstowym, edytor pokaże stan nieedytowalny."
+            "value": "Pokud vybraná položka není textový soubor, editor zobrazí stav bez možnosti úprav."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "Hvis det valgte element ikke er en tekstfil, viser editoren en ikke-redigerbar tilstand."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "Εάν το επιλεγμένο στοιχείο δεν είναι αρχείο κειμένου, ο επεξεργαστής εμφανίζει μη επεξεργάσιμη κατάσταση."
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "Jos valittu kohde ei ole tekstitiedosto, editori näyttää ei-muokattavan tilan."
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "אם הפריט הנבחר אינו קובץ טקסט, העורך מציג מצב לא ניתן לעריכה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "यदि चयनित आइटम टेक्स्ट फ़ाइल नहीं है, तो संपादक असंपादन योग्य स्थिति दिखाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "Ako odabrana stavka nije tekstualna datoteka, editor prikazuje stanje bez mogućnosti uređivanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "Ha a kijelölt elem nem szövegfájl, a szerkesztő nem szerkeszthető állapotot mutat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jika item yang dipilih bukan file teks, editor menampilkan status yang tidak dapat diedit."
+            "value": "Jika item yang dipilih bukan fail teks, editor menunjukkan keadaan tidak boleh edit."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "Hvis det valgte elementet ikke er en tekstfil, viser editoren en ikke-redigerbar tilstand."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se o item selecionado não for um arquivo de texto, o editor mostrará um estado não editável."
+            "value": "Se o item selecionado não for um ficheiro de texto, o editor mostra um estado não editável."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se l'elemento selezionato non è un file di testo, l'editor mostra uno stato non modificabile."
+            "value": "Dacă elementul selectat nu este un fișier text, editorul afișează o stare needitabilă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli wybrany element nie jest plikiem tekstowym, edytor pokaże stan nieedytowalny."
+            "value": "Ak vybraná položka nie je textový súbor, editor zobrazí stav bez možnosti úprav."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "If the selected item is not a text file, the editor shows a non-editable state."
+            "value": "Om det valda objektet inte är en textfil visar redigeraren ett icke-redigerbart läge."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если выбранный элемент не является текстовым файлом, редактор отображает нередактируемое состояние."
+            "value": "Якщо вибраний елемент не є текстовим файлом, редактор показує стан без можливості редагування."
           }
         }
       }
@@ -3374,37 +3374,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "rango de línea"
+            "value": "Interval de línies"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasięg linii"
+            "value": "Rozsah řádků"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "Linjeinterval"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "Εύρος γραμμών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "rango de línea"
+            "value": "Rango de líneas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "Rivialue"
           }
         },
         "fr-CA": {
@@ -3416,67 +3416,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "טווח שורות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "पंक्ति सीमा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "Raspon redaka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "Sortartomány"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rentang garis"
+            "value": "Julat baris"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "Linjeområde"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faixa de linha"
+            "value": "Intervalo de linhas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gamma di linee"
+            "value": "Interval de linii"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zasięg linii"
+            "value": "Rozsah riadkov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Line range"
+            "value": "Radintervall"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Линейный диапазон"
+            "value": "Діапазон рядків"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir un archivo"
+            "value": "Obre un fitxer"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz plik"
+            "value": "Otevřít soubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "Åbn en fil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "Άνοιγμα αρχείου"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "Avaa tiedosto"
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "פתח קובץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "फ़ाइल खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "Otvori datoteku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "Fájl megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka File"
+            "value": "Buka Fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "Åpne en fil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra um arquivo"
+            "value": "Abrir um ficheiro"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri un file"
+            "value": "Deschide un fișier"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz plik"
+            "value": "Otvoriť súbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open a File"
+            "value": "Öppna en fil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть файл"
+            "value": "Відкрити файл"
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra el carril del Explorador y seleccione un archivo fuente."
+            "value": "Obre la barra de l'Explorador i selecciona un fitxer d'origen."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz szynę Eksploratora i wybierz plik źródłowy."
+            "value": "Otevřete postranní lištu Průzkumník a vyberte zdrojový soubor."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Åbn Stifinder-linjen, og vælg en kildefil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Ανοίξτε τη λωρίδα Εξερεύνησης και επιλέξτε ένα αρχείο προέλευσης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra el carril del Explorador y seleccione un archivo fuente."
+            "value": "Abre la barra del Explorador y selecciona un archivo de origen."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Avaa Resurssienhallinta-palkki ja valitse lähdetiedosto."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrez le rail Explorer et sélectionnez un fichier source."
+            "value": "Ouvrez la barre de l'Explorateur et sélectionnez un fichier source."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "פתחו את סרגל הסייר ובחרו קובץ מקור."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Explorer रेल खोलें और कोई स्रोत फ़ाइल चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Otvorite traku Preglednika i odaberite izvornu datoteku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Nyissa meg az Intéző sávot, és válasszon forrásfájlt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka rel Explorer dan pilih file sumber."
+            "value": "Buka rel Penjelajah dan pilih fail sumber."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Åpne Utforsker-linjen og velg en kildefil."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra o painel do Explorer e selecione um arquivo de origem."
+            "value": "Abre a barra do Explorador e seleciona um ficheiro de origem."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la guida Explorer e seleziona un file sorgente."
+            "value": "Deschideți bara Explorer și selectați un fișier sursă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz szynę Eksploratora i wybierz plik źródłowy."
+            "value": "Otvorte lištu Prieskumník a vyberte zdrojový súbor."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Explorer rail and select a source file."
+            "value": "Öppna Utforskarens rad och välj en källfil."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте панель Проводника и выберите исходный файл."
+            "value": "Відкрийте панель «Провідник» і виберіть вихідний файл."
           }
         }
       }
@@ -4070,37 +4070,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -4302,37 +4302,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presione Cmd+S para guardar el archivo actual."
+            "value": "Prem Cmd+S per desar el fitxer actual."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Naciśnij Cmd+S, aby zapisać bieżący plik."
+            "value": "Stisknutím Cmd+S uložíte aktuální soubor."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "Tryk på Cmd+S for at gemme den aktuelle fil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "Πατήστε Cmd+S για να αποθηκεύσετε το τρέχον αρχείο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Presione Cmd+S para guardar el archivo actual."
+            "value": "Pulsa Cmd+S para guardar el archivo actual."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "Tallenna nykyinen tiedosto painamalla Cmd+S."
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "לחצו על Cmd+S כדי לשמור את הקובץ הנוכחי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "वर्तमान फ़ाइल सहेजने के लिए Cmd+S दबाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "Pritisnite Cmd+S za spremanje trenutačne datoteke."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "Nyomja meg a Cmd+S billentyűkombinációt az aktuális fájl mentéséhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tekan Cmd+S untuk menyimpan file saat ini."
+            "value": "Tekan Cmd+S untuk menyimpan fail semasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "Trykk Cmd+S for å lagre gjeldende fil."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pressione Cmd+S para salvar o arquivo atual."
+            "value": "Prime Cmd+S para guardar o ficheiro atual."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Premi Cmd+S per salvare il file corrente."
+            "value": "Apăsați Cmd+S pentru a salva fișierul curent."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Naciśnij Cmd+S, aby zapisać bieżący plik."
+            "value": "Stlačením Cmd+S uložíte aktuálny súbor."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Press Cmd+S to save the current file."
+            "value": "Tryck på Cmd+S för att spara den aktuella filen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите Cmd+S, чтобы сохранить текущий файл."
+            "value": "Натисніть Cmd+S, щоб зберегти поточний файл."
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar"
+            "value": "Desa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Arkivér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Αποθήκευση"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Tallenna"
           }
         },
         "fr-CA": {
@@ -4576,25 +4576,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spremi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Mentés"
           }
         },
         "ms": {
@@ -4606,37 +4606,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar"
+            "value": "Guardar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva"
+            "value": "Salvează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить"
+            "value": "Зберегти"
           }
         }
       }
@@ -4766,37 +4766,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione Editor de código en la barra de actividades."
+            "value": "Selecciona Editor de cod a la barra d'activitat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz opcję Edytor kodu na pasku aktywności."
+            "value": "Vyberte Editor kódu na panelu aktivit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "Vælg Kodeeditor i aktivitetslinjen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "Επιλέξτε Επεξεργαστή κώδικα στη γραμμή δραστηριοτήτων."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione Editor de código en la barra de actividades."
+            "value": "Selecciona Editor de código en la barra de actividades."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "Valitse Koodieditori aktiviteettipalkista."
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "בחרו עורך קוד בסרגל הפעילות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "गतिविधि बार में कोड संपादक चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "Odaberite Uređivač koda na traci aktivnosti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "Válassza a Kódszerkesztőt a tevékenységsávon."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih Editor Kode di Bilah Aktivitas."
+            "value": "Pilih Editor Kod dalam Bar Aktiviti."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "Velg Kodeeditor i aktivitetslinjen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione Editor de código na barra de atividades."
+            "value": "Seleciona o Editor de código na barra de atividades."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona Editor di codice nella barra delle attività."
+            "value": "Selectați Editor de cod din bara de activități."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz opcję Edytor kodu na pasku aktywności."
+            "value": "Vyberte Editor kódu na paneli aktivít."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select Code Editor in the Activity Bar."
+            "value": "Välj Kodredigerare i aktivitetsfältet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите «Редактор кода» на панели действий."
+            "value": "Виберіть Редактор коду на панелі дій."
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Código seleccionado"
+            "value": "Codi seleccionat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybrany kod"
+            "value": "Vybraný kód"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "Markeret kode"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "Επιλεγμένος κώδικας"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "Valittu koodi"
           }
         },
         "fr-CA": {
@@ -5040,37 +5040,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "קוד נבחר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "चयनित कोड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "Odabrani kod"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "Kijelölt kód"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kode yang dipilih"
+            "value": "Kod dipilih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "Merket kode"
           }
         },
         "pt-PT": {
@@ -5082,25 +5082,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Codice selezionato"
+            "value": "Cod selectat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybrany kod"
+            "value": "Vybraný kód"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selected code"
+            "value": "Markerad kod"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выбранный код"
+            "value": "Виділений код"
           }
         }
       }
@@ -5230,25 +5230,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar a la conversación"
+            "value": "Envia a la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij do rozmowy"
+            "value": "Odeslat do konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Send til samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Αποστολή στη συνομιλία"
           }
         },
         "es-419": {
@@ -5260,79 +5260,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Lähetä keskusteluun"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoyer à une conversation"
+            "value": "Envoyer à la conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "שלח לשיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "बातचीत में भेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Pošalji u razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Küldés a beszélgetésbe"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kirim ke Percakapan"
+            "value": "Hantar ke Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Send til samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar para conversa"
+            "value": "Enviar para a conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invia a conversazione"
+            "value": "Trimite în conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij do rozmowy"
+            "value": "Odoslať do konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send to Conversation"
+            "value": "Skicka till konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправить в беседу"
+            "value": "Надіслати в розмову"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resaltado de sintaxis"
+            "value": "Ressaltat de sintaxi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podświetlanie składni"
+            "value": "Zvýraznění syntaxe"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "Syntaksfremhævning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "Επισήμανση σύνταξης"
           }
         },
         "es-419": {
@@ -5492,79 +5492,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "Syntaksin korostus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mise en évidence de la syntaxe"
+            "value": "Coloration syntaxique"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "הדגשת תחביר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "सिंटैक्स हाइलाइटिंग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "Isticanje sintakse"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "Szintaxiskiemelés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyorotan Sintaks"
+            "value": "Penyerlahan Sintaksis"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "Syntaksutheving"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Destaque de sintaxe"
+            "value": "Realce de sintaxe"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Evidenziazione della sintassi"
+            "value": "Evidențiere sintaxă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podświetlanie składni"
+            "value": "Zvýraznenie syntaxe"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax Highlighting"
+            "value": "Syntaxmarkering"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подсветка синтаксиса"
+            "value": "Підсвічування синтаксису"
           }
         }
       }
@@ -5694,109 +5694,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El resaltado de sintaxis lo proporciona el editor host compartido."
+            "value": "El ressaltat de sintaxi l'ofereix l'Editor Host compartit."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podświetlanie składni jest zapewniane przez współdzielony host edytora."
+            "value": "Zvýraznění syntaxe zajišťuje sdílený Editor Host."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "Syntaksfremhævning leveres af den delte Editor Host."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "Η επισήμανση σύνταξης παρέχεται από τον κοινόχρηστο Editor Host."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El resaltado de sintaxis lo proporciona el editor host compartido."
+            "value": "El resaltado de sintaxis lo proporciona el Editor Host compartido."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "Syntaksin korostuksen tarjoaa jaettu Editor Host."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La mise en évidence de la syntaxe est fournie par l'hôte de l'éditeur partagé."
+            "value": "La coloration syntaxique est fournie par l'Editor Host partagé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "הדגשת התחביר מסופקת על ידי Editor Host המשותף."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "सिंटैक्स हाइलाइटिंग साझा Editor Host द्वारा प्रदान की जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "Isticanje sintakse omogućuje dijeljeni Editor Host."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "A szintaxiskiemelést a megosztott Editor Host biztosítja."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyorotan sintaksis disediakan oleh Host Editor bersama."
+            "value": "Penyerlahan sintaksis disediakan oleh Editor Host yang dikongsi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "Syntaksutheving leveres av den delte Editor Host."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O realce de sintaxe é fornecido pelo Editor Host compartilhado."
+            "value": "O realce de sintaxe é fornecido pelo Editor Host partilhado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'evidenziazione della sintassi è fornita dall'editor host condiviso."
+            "value": "Evidențierea sintaxei este oferită de Editor Host partajat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podświetlanie składni jest zapewniane przez współdzielony host edytora."
+            "value": "Zvýraznenie syntaxe poskytuje zdieľaný Editor Host."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Syntax highlighting is provided by the shared Editor Host."
+            "value": "Syntaxmarkering tillhandahålls av den delade Editor Host."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подсветка синтаксиса обеспечивается общим хостом редактора."
+            "value": "Підсвічування синтаксису забезпечує спільний Editor Host."
           }
         }
       }
@@ -5926,109 +5926,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El archivo actual proviene de ProjectProviding. Cuando otro complemento cambia el archivo actual, Code Editor recibe el cambio y actualiza su contenido automáticamente."
+            "value": "El fitxer actual prové de ProjectProviding. Quan un altre connector canvia el fitxer actual, l'Editor de codi rep el canvi i actualitza el contingut automàticament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżący plik pochodzi z ProjectProviding. Kiedy inna wtyczka zmienia bieżący plik, Code Editor otrzymuje zmianę i automatycznie odświeża jego zawartość."
+            "value": "Aktuální soubor pochází z ProjectProviding. Když jiný plugin změní aktuální soubor, Editor kódu obdrží změnu a automaticky obnoví svůj obsah."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "Den aktuelle fil kommer fra ProjectProviding. Når et andet plugin ændrer den aktuelle fil, modtager Code Editor ændringen og opdaterer automatisk sit indhold."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "Το τρέχον αρχείο προέρχεται από το ProjectProviding. Όταν άλλο πρόσθετο αλλάζει το τρέχον αρχείο, το Code Editor λαμβάνει την αλλαγή και ανανεώνει αυτόματα το περιεχόμενό του."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El archivo actual proviene de ProjectProviding. Cuando otro complemento cambia el archivo actual, Code Editor recibe el cambio y actualiza su contenido automáticamente."
+            "value": "El archivo actual proviene de ProjectProviding. Cuando otro complemento cambia el archivo actual, el Editor de código recibe el cambio y actualiza su contenido automáticamente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "Nykyinen tiedosto tulee ProjectProviding-rajapinnasta. Kun toinen liitännäinen vaihtaa nykyisen tiedoston, Code Editor vastaanottaa muutoksen ja päivittää sisältönsä automaattisesti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le fichier actuel provient de ProjectProviding. Lorsqu'un autre plugin modifie le fichier actuel, Code Editor reçoit la modification et actualise automatiquement son contenu."
+            "value": "Le fichier actuel provient de ProjectProviding. Quand un autre plugin modifie le fichier actuel, l'Éditeur de code reçoit le changement et actualise automatiquement son contenu."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "הקובץ הנוכחי מגיע מ-ProjectProviding. כשהרחבה אחרת משנה את הקובץ הנוכחי, עורך הקוד מקבל את השינוי ומרענן את תוכנו באופן אוטומטי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "वर्तमान फ़ाइल ProjectProviding से आती है। जब कोई अन्य प्लगइन वर्तमान फ़ाइल बदलता है, Code Editor परिवर्तन प्राप्त करता है और अपनी सामग्री स्वतः रीफ़्रेश करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "Trenutačna datoteka dolazi iz ProjectProviding. Kad drugi dodatak promijeni trenutačnu datoteku, Code Editor prima promjenu i automatski osvježava svoj sadržaj."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "Az aktuális fájl a ProjectProviding forrásból származik. Amikor egy másik beépülő módosítja az aktuális fájlt, a Code Editor fogadja a változást, és automatikusan frissíti a tartalmát."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File saat ini berasal dari ProjectProviding. Ketika plugin lain mengubah file saat ini, Editor Kode menerima perubahan tersebut dan menyegarkan kontennya secara otomatis."
+            "value": "Fail semasa datang daripada ProjectProviding. Apabila pemalam lain menukar fail semasa, Code Editor menerima perubahan dan menyegarkan kandungannya secara automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "Den gjeldende filen kommer fra ProjectProviding. Når en annen utvidelse endrer den gjeldende filen, mottar Code Editor endringen og oppdaterer innholdet automatisk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O arquivo atual vem de ProjectProviding. Quando outro plugin altera o arquivo atual, o Code Editor recebe a alteração e atualiza seu conteúdo automaticamente."
+            "value": "O ficheiro atual provém de ProjectProviding. Quando outro plug-in altera o ficheiro atual, o Editor de código recebe a alteração e atualiza o conteúdo automaticamente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il file corrente proviene da ProjectProviding. Quando un altro plugin modifica il file corrente, Code Editor riceve la modifica e ne aggiorna automaticamente il contenuto."
+            "value": "Fișierul curent provine din ProjectProviding. Când alt plugin modifică fișierul curent, Editorul de cod primește modificarea și își reîmprospătează conținutul automat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżący plik pochodzi z ProjectProviding. Kiedy inna wtyczka zmienia bieżący plik, Code Editor otrzymuje zmianę i automatycznie odświeża jego zawartość."
+            "value": "Aktuálny súbor pochádza z ProjectProviding. Keď iný doplnok zmení aktuálny súbor, Editor kódu dostane zmenu a automaticky obnoví svoj obsah."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The current file comes from ProjectProviding. When another plugin changes the current file, Code Editor receives the change and refreshes its content automatically."
+            "value": "Den aktuella filen kommer från ProjectProviding. När en annan plugin ändrar den aktuella filen tar Kodredigeraren emot ändringen och uppdaterar sitt innehåll automatiskt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий файл взят из ProjectProviding. Когда другой плагин изменяет текущий файл, редактор кода получает изменение и автоматически обновляет его содержимое."
+            "value": "Поточний файл надходить із ProjectProviding. Коли інший плагін змінює поточний файл, Редактор коду отримує зміну й автоматично оновлює вміст."
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El editor carga y muestra automáticamente el archivo seleccionado."
+            "value": "L'editor carrega i mostra automàticament el fitxer seleccionat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor automatycznie ładuje i wyświetla wybrany plik."
+            "value": "Editor automaticky načte a zobrazí vybraný soubor."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "Editoren indlæser og viser automatisk den markerede fil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "Ο επεξεργαστής φορτώνει και εμφανίζει αυτόματα το επιλεγμένο αρχείο."
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "Editori lataa ja näyttää valitun tiedoston automaattisesti."
           }
         },
         "fr-CA": {
@@ -6200,67 +6200,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "העורך טוען ומציג אוטומטית את הקובץ הנבחר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "संपादक चयनित फ़ाइल को स्वतः लोड और प्रदर्शित करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "Uređivač automatski učitava i prikazuje odabranu datoteku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "A szerkesztő automatikusan betölti és megjeleníti a kijelölt fájlt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor secara otomatis memuat dan menampilkan file yang dipilih."
+            "value": "Editor memuatkan dan memaparkan fail yang dipilih secara automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "Editoren laster og viser den valgte filen automatisk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O editor carrega e exibe automaticamente o arquivo selecionado."
+            "value": "O editor carrega e apresenta automaticamente o ficheiro selecionado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'editor carica e visualizza automaticamente il file selezionato."
+            "value": "Editorul încarcă și afișează automat fișierul selectat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor automatycznie ładuje i wyświetla wybrany plik."
+            "value": "Editor automaticky načíta a zobrazí vybraný súbor."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor automatically loads and displays the selected file."
+            "value": "Redigeraren läser in och visar den valda filen automatiskt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактор автоматически загружает и отображает выбранный файл."
+            "value": "Редактор автоматично завантажує й показує вибраний файл."
           }
         }
       }
@@ -6390,25 +6390,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El editor sigue el archivo seleccionado en el Explorador del proyecto."
+            "value": "L'editor segueix el fitxer seleccionat a l'Explorador del projecte."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor podąża za plikiem wybranym w Eksploratorze projektu."
+            "value": "Editor sleduje soubor vybraný v Průzkumníku projektu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "Editoren følger den fil, der er markeret i projektets Stifinder."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "Ο επεξεργαστής ακολουθεί το αρχείο που επιλέγεται στον Εξερευνητή του έργου."
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "Editori seuraa projektin Explorerissa valittua tiedostoa."
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "העורך עוקב אחרי הקובץ שנבחר בסייר הפרויקט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "संपादक प्रोजेक्ट Explorer में चयनित फ़ाइल का अनुसरण करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "Uređivač prati datoteku odabranu u Pregledniku projekta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "A szerkesztő a projekt Explorerében kijelölt fájlt követi."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Editor mengikuti file yang dipilih di proyek Explorer."
+            "value": "Editor mengikut fail yang dipilih dalam Explorer projek."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "Editoren følger filen som er valgt i prosjektets Utforsker."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O editor segue o arquivo selecionado no Explorer do projeto."
+            "value": "O editor segue o ficheiro selecionado no Explorador do projeto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'editor segue il file selezionato nell'Explorer del progetto."
+            "value": "Editorul urmărește fișierul selectat în Explorerul proiectului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Edytor podąża za plikiem wybranym w Eksploratorze projektu."
+            "value": "Editor sleduje súbor vybraný v Prieskumníkovi projektu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The editor follows the file selected in the project Explorer."
+            "value": "Redigeraren följer filen som är vald i projektets Utforskare."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Редактор следует за файлом, выбранным в проводнике проекта."
+            "value": "Редактор стежить за файлом, вибраним у Провіднику проєкту."
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La superficie del editor compartido detecta el idioma del archivo y resalta el código fuente."
+            "value": "La superfície de l'editor compartit detecta el llenguatge del fitxer i ressalta el codi font."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Udostępniona powierzchnia edytora wykrywa język pliku i podświetla kod źródłowy."
+            "value": "Sdílená plocha editoru rozpoznává jazyk souboru a zvýrazňuje zdrojový kód."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "Den delte editoroverflade registrerer filens sprog og fremhæver kildekoden."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "Η κοινόχρηστη επιφάνεια επεξεργαστή ανιχνεύει τη γλώσσα του αρχείου και επισημαίνει τον πηγαίο κώδικα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La superficie del editor compartido detecta el idioma del archivo y resalta el código fuente."
+            "value": "La superficie compartida del editor detecta el lenguaje del archivo y resalta el código fuente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "Jaettu editoripinta tunnistaa tiedoston kielen ja korostaa lähdekoodia."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La surface de l'éditeur partagé détecte la langue du fichier et met en évidence le code source."
+            "value": "La surface d'édition partagée détecte le langage du fichier et met en évidence le code source."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "משטח העורך המשותף מזהה את שפת הקובץ ומדגיש קוד מקור."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "साझा संपादक सतह फ़ाइल की भाषा पहचानती है और स्रोत कोड हाइलाइट करती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "Dijeljeno sučelje uređivača prepoznaje jezik datoteke i ističe izvorni kod."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "A megosztott szerkesztőfelület felismeri a fájl nyelvét, és kiemeli a forráskódot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permukaan editor bersama mendeteksi bahasa file dan menyoroti kode sumber."
+            "value": "Permukaan editor dikongsi mengesan bahasa fail dan menyerlahkan kod sumber."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "Den delte editorflaten registrerer filens språk og uthever kildekoden."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A superfície do editor compartilhado detecta o idioma do arquivo e destaca o código-fonte."
+            "value": "A superfície partilhada do editor deteta a linguagem do ficheiro e realça o código-fonte."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La superficie dell'editor condiviso rileva la lingua del file ed evidenzia il codice sorgente."
+            "value": "Suprafața partajată a editorului detectează limbajul fișierului și evidențiază codul sursă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Udostępniona powierzchnia edytora wykrywa język pliku i podświetla kod źródłowy."
+            "value": "Zdieľaná plocha editora rozpoznáva jazyk súboru a zvýrazňuje zdrojový kód."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The shared editor surface detects the file language and highlights source code."
+            "value": "Den delade redigerytan identifierar filens språk och markerar källkoden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Общая поверхность редактора определяет язык файла и выделяет исходный код."
+            "value": "Спільна поверхня редактора визначає мову файлу й підсвічує вихідний код."
           }
         }
       }
@@ -6854,37 +6854,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -6896,67 +6896,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }

@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar"
+            "value": "Afegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Přidat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Tilføj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Προσθήκη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar"
+            "value": "Añadir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lisää"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "הוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Dodaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Hozzáadás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan"
+            "value": "Tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Legg til"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi"
+            "value": "Adaugă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Pridať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lägg till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить"
+            "value": "Додати"
           }
         }
       }
@@ -1054,37 +1054,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar entrada de host"
+            "value": "Afegeix entrada d'amfitrió"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj wpis hosta"
+            "value": "Přidat položku hostitele"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "Tilføj værtsindgang"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "Προσθήκη καταχώρισης κεντρικού υπολογιστή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar entrada de host"
+            "value": "Añadir entrada de host"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "Lisää isäntätietue"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "הוספת רשומת מארח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "होस्ट प्रविष्टि जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "Dodaj unos hosta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "Gazdagép-bejegyzés hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Entri Host"
+            "value": "Tambah Entri Hos"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "Legg til vertsoppføring"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionar entrada de host"
+            "value": "Adicionar entrada de anfitrião"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi voce host"
+            "value": "Adaugă intrare de gazdă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj wpis hosta"
+            "value": "Pridať položku hostiteľa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Host Entry"
+            "value": "Lägg till värdpost"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить запись хоста"
+            "value": "Додати запис хоста"
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos"
+            "value": "Tot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystko"
+            "value": "Vše"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Alle"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Όλα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos"
+            "value": "Todo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Kaikki"
           }
         },
         "fr-CA": {
@@ -1328,25 +1328,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "הכול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "सभी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Sve"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Mind"
           }
         },
         "ms": {
@@ -1358,37 +1358,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Alle"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos"
+            "value": "Tudo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutto"
+            "value": "Tot"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystko"
+            "value": "Všetko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "All"
+            "value": "Alla"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Все"
+            "value": "Усі"
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comentario"
+            "value": "Comentari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komentarz"
+            "value": "Komentář"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "Kommentar"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "Σχόλιο"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "Kommentti"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "תגובה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "टिप्पणी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "Komentar"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "Megjegyzés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komentar"
+            "value": "Komen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "Kommentar"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commento"
+            "value": "Comentariu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Komentarz"
+            "value": "Komentár"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comment"
+            "value": "Kommentar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Комментарий"
+            "value": "Коментар"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dominio"
+            "value": "Domini"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domena"
+            "value": "Doména"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "Domæne"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "Τομέας"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "Verkkotunnus"
           }
         },
         "fr-CA": {
@@ -2024,25 +2024,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "דומיין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "डोमेन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "Domena"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "Tartomány"
           }
         },
         "ms": {
@@ -2054,7 +2054,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "Domene"
           }
         },
         "pt-PT": {
@@ -2066,19 +2066,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dominio"
+            "value": "Domeniu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domena"
+            "value": "Doména"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domain"
+            "value": "Domän"
           }
         },
         "uk": {
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar copia de seguridad..."
+            "value": "Exporta la còpia de seguretat..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj kopię zapasową..."
+            "value": "Exportovat zálohu..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "Eksportér sikkerhedskopi..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "Εξαγωγή αντιγράφου ασφαλείας..."
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "Vie varmuuskopio..."
           }
         },
         "fr-CA": {
@@ -2256,67 +2256,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "ייצוא גיבוי..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "बैकअप निर्यात करें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "Izvezi sigurnosnu kopiju..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "Biztonsági mentés exportálása..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor Cadangan..."
+            "value": "Eksport Sandaran..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "Eksporter sikkerhetskopi..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar backup..."
+            "value": "Exportar cópia de segurança..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esporta backup..."
+            "value": "Exportă copia de siguranță..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj kopię zapasową..."
+            "value": "Exportovať zálohu..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export Backup..."
+            "value": "Exportera säkerhetskopia..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспортировать резервную копию..."
+            "value": "Експортувати резервну копію..."
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al exportar: %@"
+            "value": "L'exportació ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport nie powiódł się: %@"
+            "value": "Export se nezdařil: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "Eksport mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "Η εξαγωγή απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al exportar: %@"
+            "value": "La exportación ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "Vienti epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'exportation : %@"
+            "value": "L'export a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "הייצוא נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "निर्यात विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "Izvoz nije uspio: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "Az exportálás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor gagal: %@"
+            "value": "Eksport gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "Eksporten mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na exportação: %@"
+            "value": "A exportação falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esportazione non riuscita: %@"
+            "value": "Exportul a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksport nie powiódł się: %@"
+            "value": "Export zlyhal: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export failed: %@"
+            "value": "Exporten misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспорт не удался: %@"
+            "value": "Експорт не вдався: %@"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "grupo"
+            "value": "Grup"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grupa"
+            "value": "Skupina"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Gruppe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Ομάδα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "grupo"
+            "value": "Grupo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Ryhmä"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "קבוצה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "समूह"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Grupa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Csoport"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelompok"
+            "value": "Kumpulan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Gruppe"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gruppo"
+            "value": "Grup"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grupa"
+            "value": "Skupina"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Group"
+            "value": "Grupp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Группа"
+            "value": "Група"
           }
         }
       }
@@ -2910,37 +2910,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerente de anfitriones"
+            "value": "Gestor d'amfitrions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer gospodarzy"
+            "value": "Správce hostitelů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "Værtsadministrator"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "Διαχείριση κεντρικών υπολογιστών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerente de anfitriones"
+            "value": "Gestor de hosts"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "Isäntien hallinta"
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "מנהל מארחים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "होस्ट प्रबंधक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "Upravitelj hostitelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "Gazdagépkezelő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajer Tuan Rumah"
+            "value": "Pengurus Hos"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "Vertshåndtering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerente de anfitriões"
+            "value": "Gestor de anfitriões"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Responsabile degli host"
+            "value": "Manager gazde"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer gospodarzy"
+            "value": "Správca hostiteľov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hosts Manager"
+            "value": "Värdhanterare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Менеджер хостов"
+            "value": "Менеджер хостів"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importar copia de seguridad..."
+            "value": "Importa una còpia de seguretat..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importuj kopię zapasową..."
+            "value": "Importovat zálohu..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "Importér sikkerhedskopi..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "Εισαγωγή αντιγράφου ασφαλείας..."
           }
         },
         "es-419": {
@@ -3172,49 +3172,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "Tuo varmuuskopio..."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importer la sauvegarde..."
+            "value": "Importer une sauvegarde..."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "ייבא גיבוי..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "बैकअप इम्पोर्ट करें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "Uvezi sigurnosnu kopiju..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "Biztonsági mentés importálása..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impor Cadangan..."
+            "value": "Import Sandaran..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "Importer sikkerhetskopi..."
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importa backup..."
+            "value": "Importă copie de siguranță..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importuj kopię zapasową..."
+            "value": "Importovať zálohu..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import Backup..."
+            "value": "Importera säkerhetskopia..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Импортировать резервную копию..."
+            "value": "Імпортувати резервну копію..."
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error de importación: %@"
+            "value": "La importació ha fallat: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import nie powiódł się: %@"
+            "value": "Import se nezdařil: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "Import mislykkedes: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "Η εισαγωγή απέτυχε: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error de importación: %@"
+            "value": "La importación ha fallado: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "Tuonti epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'importation : %@"
+            "value": "L'importation a échoué : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "הייבוא נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "इम्पोर्ट विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "Uvoz nije uspio: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "Az importálás sikertelen: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impor gagal: %@"
+            "value": "Import gagal: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "Import mislyktes: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha na importação: %@"
+            "value": "A importação falhou: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Importazione non riuscita: %@"
+            "value": "Importul a eșuat: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import nie powiódł się: %@"
+            "value": "Import zlyhal: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Import failed: %@"
+            "value": "Importen misslyckades: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось импортировать: %@"
+            "value": "Не вдалося імпортувати: %@"
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato de dominio no válido"
+            "value": "Format de domini no vàlid"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprawidłowy format domeny"
+            "value": "Neplatný formát domény"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "Ugyldigt domæneformat"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "Μη έγκυρη μορφή τομέα"
           }
         },
         "es-419": {
@@ -3636,49 +3636,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "Virheellinen verkkotunnuksen muoto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format de domaine invalide"
+            "value": "Format de domaine non valide"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "פורמט דומיין לא חוקי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "अमान्य डोमेन फ़ॉर्मेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "Nevažeći format domene"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "Érvénytelen tartományformátum"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format domain tidak valid"
+            "value": "Format domain tidak sah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "Ugyldig domenformat"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato di dominio non valido"
+            "value": "Format de domeniu invalid"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprawidłowy format domeny"
+            "value": "Neplatný formát domény"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid domain format"
+            "value": "Ogiltigt domänformat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неверный формат домена"
+            "value": "Неприпустимий формат домену"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato de dirección IP no válido"
+            "value": "Format d'adreça IP no vàlid"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprawidłowy format adresu IP"
+            "value": "Neplatný formát IP adresy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "Ugyldigt IP-adresseformat"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "Μη έγκυρη μορφή διεύθυνσης IP"
           }
         },
         "es-419": {
@@ -3868,49 +3868,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "Virheellinen IP-osoitteen muoto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format d'adresse IP invalide"
+            "value": "Format d'adresse IP non valide"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "פורמט כתובת IP לא חוקי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "अमान्य IP पता फ़ॉर्मेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "Nevažeći format IP adrese"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "Érvénytelen IP-címformátum"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format alamat IP tidak valid"
+            "value": "Format alamat IP tidak sah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "Ugyldig IP-adresseformat"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato dell'indirizzo IP non valido"
+            "value": "Format de adresă IP invalid"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprawidłowy format adresu IP"
+            "value": "Neplatný formát IP adresy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invalid IP address format"
+            "value": "Ogiltigt IP-adressformat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неверный формат IP-адреса"
+            "value": "Неприпустимий формат IP-адреси"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dirección IP"
+            "value": "Adreça IP"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres IP"
+            "value": "IP adresa"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "IP-adresse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "Διεύθυνση IP"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "IP-osoite"
           }
         },
         "fr-CA": {
@@ -4112,25 +4112,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "כתובת IP"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "IP पता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "IP adresa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "IP-cím"
           }
         },
         "ms": {
@@ -4142,7 +4142,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "IP-adresse"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indirizzo IP"
+            "value": "Adresă IP"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adres IP"
+            "value": "IP adresa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP Address"
+            "value": "IP-adress"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "IP-адрес"
+            "value": "IP-адреса"
           }
         }
       }
@@ -4302,25 +4302,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando hosts"
+            "value": "S'estan carregant els hosts"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie hostów"
+            "value": "Načítání hostitelů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "Indlæser værter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "Φόρτωση hosts"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "Ladataan isäntiä"
           }
         },
         "fr-CA": {
@@ -4344,67 +4344,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "טוען מארחים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "होस्ट लोड हो रहे हैं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "Učitavanje hostova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "Hosztok betöltése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat Host"
+            "value": "Memuatkan hos"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "Laster inn verter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando hosts"
+            "value": "A carregar anfitriões"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento host"
+            "value": "Se încarcă gazdele"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie hostów"
+            "value": "Načítavajú sa hostitelia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Hosts"
+            "value": "Läser in värdar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка хостов"
+            "value": "Завантаження хостів"
           }
         }
       }
@@ -4534,109 +4534,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administre el archivo de hosts y las asignaciones de dominio."
+            "value": "Gestiona el fitxer d'hosts i les assignacions de domini."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj mapowaniem plików hostów i domen."
+            "value": "Spravujte soubor hosts a mapování domén."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "Administrer hosts-filen og domænetilknytninger."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "Διαχειριστείτε το αρχείο hosts και τις αντιστοιχίσεις τομέων."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administre el archivo de hosts y las asignaciones de dominio."
+            "value": "Gestiona el archivo de hosts y las asignaciones de dominio."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "Hallitse hosts-tiedostoa ja verkkotunnusmäärityksiä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gérez le fichier hosts et les mappages de domaine."
+            "value": "Gérez le fichier hosts et les mappages de domaines."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "ניהול קובץ ה-hosts ומיפויי דומיינים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "hosts फ़ाइल और डोमेन मैपिंग प्रबंधित करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "Upravljajte datotekom hosts i mapiranjima domena."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "A hosts-fájl és a tartomány-hozzárendelések kezelése."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kelola file host dan pemetaan domain."
+            "value": "Urus fail hos dan pemetaan domain."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "Administrer hosts-filen og domenetilordninger."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerencie o arquivo hosts e os mapeamentos de domínio."
+            "value": "Gere o ficheiro hosts e os mapeamentos de domínio."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestire i file host e le mappature dei domini."
+            "value": "Gestionați fișierul hosts și mapările de domenii."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zarządzaj mapowaniem plików hostów i domen."
+            "value": "Spravujte súbor hosts a mapovania domén."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manage the hosts file and domain mappings."
+            "value": "Hantera hosts-filen och domänmappningar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Управляйте файлом хостов и сопоставлениями доменов."
+            "value": "Керуйте файлом hosts і зіставленнями доменів."
           }
         }
       }
@@ -4766,25 +4766,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Más"
+            "value": "Més"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Więcej"
+            "value": "Více"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "Mere"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "Περισσότερα"
           }
         },
         "es-419": {
@@ -4796,7 +4796,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "Lisää"
           }
         },
         "fr-CA": {
@@ -4808,37 +4808,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "עוד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "अधिक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "Više"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "Több"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lebih lanjut"
+            "value": "Lagi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "Mer"
           }
         },
         "pt-PT": {
@@ -4850,25 +4850,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Di più"
+            "value": "Mai multe"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Więcej"
+            "value": "Viac"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "More"
+            "value": "Mer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подробнее"
+            "value": "Більше"
           }
         }
       }
@@ -5005,19 +5005,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcjonalne"
+            "value": "Volitelné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "Valgfrit"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "Προαιρετικό"
           }
         },
         "es-419": {
@@ -5029,7 +5029,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "Valinnainen"
           }
         },
         "fr-CA": {
@@ -5041,37 +5041,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "אופציונלי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "वैकल्पिक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "Neobavezno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "Opcionális"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opsional"
+            "value": "Pilihan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "Valgfritt"
           }
         },
         "pt-PT": {
@@ -5083,25 +5083,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Facoltativo"
+            "value": "Opțional"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Opcjonalne"
+            "value": "Voliteľné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Optional"
+            "value": "Valfritt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Необязательно"
+            "value": "Необов'язково"
           }
         }
       }
@@ -5231,25 +5231,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
@@ -5261,7 +5261,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -5273,37 +5273,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segarkan"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -5315,25 +5315,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -5463,25 +5463,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reintentar"
+            "value": "Torna-ho a provar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Zkusit znovu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Δοκιμή ξανά"
           }
         },
         "es-419": {
@@ -5493,7 +5493,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Yritä uudelleen"
           }
         },
         "fr-CA": {
@@ -5505,37 +5505,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "נסה שוב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "पुनः प्रयास करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Pokušaj ponovno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Újrapróbálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Coba lagi"
+            "value": "Cuba semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Prøv igjen"
           }
         },
         "pt-PT": {
@@ -5547,25 +5547,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riprova"
+            "value": "Reîncearcă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spróbuj ponownie"
+            "value": "Skúsiť znova"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retry"
+            "value": "Försök igen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повторить попытку"
+            "value": "Спробувати знову"
           }
         }
       }
@@ -5695,25 +5695,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardar"
+            "value": "Desa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Arkivér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Αποθήκευση"
           }
         },
         "es-419": {
@@ -5725,7 +5725,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Tallenna"
           }
         },
         "fr-CA": {
@@ -5737,25 +5737,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "שמור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "सहेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spremi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Mentés"
           }
         },
         "ms": {
@@ -5767,37 +5767,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Lagre"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvar"
+            "value": "Guardar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salva"
+            "value": "Salvează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz"
+            "value": "Uložiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Save"
+            "value": "Spara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранить"
+            "value": "Зберегти"
           }
         }
       }
@@ -5927,37 +5927,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar anfitrión"
+            "value": "Cerca amfitrió"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj hosta"
+            "value": "Hledat hostitele"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "Søg værtsmaskine"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "Αναζήτηση κεντρικού υπολογιστή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar anfitrión"
+            "value": "Buscar host"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "Hae isäntää"
           }
         },
         "fr-CA": {
@@ -5969,67 +5969,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "חפש מארח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "होस्ट खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "Pretraži host"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "Hoszt keresése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cari Tuan Rumah"
+            "value": "Cari Hos"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "Søk vert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anfitrião de pesquisa"
+            "value": "Pesquisar anfitrião"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca host"
+            "value": "Caută gazdă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj hosta"
+            "value": "Hľadať hostiteľa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search Host"
+            "value": "Sök värd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск хоста"
+            "value": "Пошук хоста"
           }
         }
       }

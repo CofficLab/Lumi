@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Almacenamiento temporal del agente"
+            "value": "Emmagatzematge temporal de l'agent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Magazyn tymczasowy agenta"
+            "value": "Dočasné úložiště agenta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "Agentens midlertidige lager"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "Προσωρινός χώρος αποθήκευσης πράκτορα"
           }
         },
         "es-419": {
@@ -156,49 +156,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "Agentin väliaikainen tallennus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stockage temporaire des agents"
+            "value": "Stockage temporaire de l'agent"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "אחסון זמני של הסוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "एजेंट अस्थायी संग्रहण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "Privremena pohrana agenta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "Ügynök ideiglenes tárhelye"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyimpanan Sementara Agen"
+            "value": "Storan Sementara Ejen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "Agentens midlertidige lagring"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archiviazione temporanea dell'agente"
+            "value": "Stocare temporară a agentului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Magazyn tymczasowy agenta"
+            "value": "Dočasné úložisko agenta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent Temp Storage"
+            "value": "Agentens tillfälliga lagring"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Временное хранилище агента"
+            "value": "Тимчасове сховище агента"
           }
         }
       }
@@ -358,109 +358,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumere los archivos en el directorio de almacenamiento temporal del agente con rutas y horas de modificación."
+            "value": "Llista els fitxers del directori d'emmagatzematge temporal de l'agent amb camins i dates de modificació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl listę plików w katalogu tymczasowego przechowywania agenta, podając ścieżki i czasy modyfikacji."
+            "value": "Vypíše soubory v dočasném úložišti agenta s cestami a časy úprav."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "Vis filer i agentens midlertidige lagermappe med stier og ændringstider."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "Εμφανίζει τα αρχεία στον προσωρινό χώρο αποθήκευσης του πράκτορα με διαδρομές και χρόνους τροποποίησης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enumere los archivos en el directorio de almacenamiento temporal del agente con rutas y horas de modificación."
+            "value": "Lista los archivos del directorio de almacenamiento temporal del agente con rutas y fechas de modificación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "Luettelee agentin väliaikaisen tallennuskansion tiedostot polkuineen ja muokkausaikoineen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Répertoriez les fichiers dans le répertoire de stockage temporaire de l'agent avec les chemins et les heures de modification."
+            "value": "Liste les fichiers du répertoire de stockage temporaire de l'agent avec les chemins et les dates de modification."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "מפרט קבצים בספריית האחסון הזמני של הסוכן עם נתיבים וזמני שינוי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "एजेंट के अस्थायी संग्रहण निर्देशिका में फ़ाइलें पथ और संशोधन समय के साथ सूचीबद्ध करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "Navodi datoteke u privremenoj mapi za pohranu agenta s putanjama i vremenima izmjene."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "Kilistázza az ügynök ideiglenes tárolókönyvtárában lévő fájlokat elérési utakkal és módosítási időkkel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cantumkan file di direktori penyimpanan sementara agen dengan jalur dan waktu modifikasi."
+            "value": "Senaraikan fail dalam direktori storan sementara ejen dengan laluan dan masa pengubahsuaian."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "Viser filer i agentens midlertidige lagringskatalog med baner og endringstider."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste os arquivos no diretório de armazenamento temporário do agente com caminhos e horários de modificação."
+            "value": "Lista os ficheiros no diretório de armazenamento temporário do agente com caminhos e datas de modificação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenca i file nella directory di archiviazione temporanea dell'agente con percorsi e orari di modifica."
+            "value": "Listează fișierele din directorul de stocare temporară a agentului cu căi și date de modificare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetl listę plików w katalogu tymczasowego przechowywania agenta, podając ścieżki i czasy modyfikacji."
+            "value": "Vypíše súbory v dočasnom úložisku agenta s cestami a časmi úprav."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "List files in the agent temp storage directory with paths and modification times."
+            "value": "Listar filer i agentens tillfälliga lagringskatalog med sökvägar och ändringstider."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список файлов в каталоге временного хранилища агента с указанием путей и времени изменения."
+            "value": "Перелічує файли в каталозі тимчасового сховища агента зі шляхами та часом змінення."
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lea texto UTF-8 de un archivo en el directorio de almacenamiento temporal del agente."
+            "value": "Llegeix text UTF-8 d'un fitxer del directori d'emmagatzematge temporal de l'agent."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odczytaj tekst w formacie UTF-8 z pliku w katalogu tymczasowego magazynu agenta."
+            "value": "Čte text UTF-8 ze souboru v dočasném úložišti agenta."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "Læs UTF-8-tekst fra en fil i agentens midlertidige lagerbibliotek."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "Ανάγνωση κειμένου UTF-8 από αρχείο στον κατάλογο προσωρινής αποθήκευσης του agent."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lea texto UTF-8 de un archivo en el directorio de almacenamiento temporal del agente."
+            "value": "Lee texto UTF-8 de un archivo en el directorio de almacenamiento temporal del agente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "Lukee UTF-8-tekstiä agentin väliaikaisen tallennuskansion tiedostosta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lisez le texte UTF-8 à partir d'un fichier dans le répertoire de stockage temporaire de l'agent."
+            "value": "Lit du texte UTF-8 à partir d'un fichier dans le répertoire de stockage temporaire de l'agent."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "קורא טקסט UTF-8 מקובץ בספריית האחסון הזמני של הסוכן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "एजेंट अस्थायी संग्रहण डायरेक्टरी में किसी फ़ाइल से UTF-8 टेक्स्ट पढ़ता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "Čita UTF-8 tekst iz datoteke u privremenom direktoriju za pohranu agenta."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "UTF-8 szöveget olvas az agent ideiglenes tárhelykönyvtárában lévő fájlból."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Membaca teks UTF-8 dari file di direktori penyimpanan sementara agen."
+            "value": "Membaca teks UTF-8 daripada fail dalam direktori storan sementara ejen."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "Leser UTF-8-tekst fra en fil i agentens midlertidige lagringskatalog."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leia o texto UTF-8 de um arquivo no diretório de armazenamento temporário do agente."
+            "value": "Lê texto UTF-8 de um ficheiro no diretório de armazenamento temporário do agente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leggere testo UTF-8 da un file nella directory di archiviazione temporanea dell'agente."
+            "value": "Citește text UTF-8 dintr-un fișier din directorul de stocare temporară al agentului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odczytaj tekst w formacie UTF-8 z pliku w katalogu tymczasowego magazynu agenta."
+            "value": "Číta text UTF-8 zo súboru v dočasnom úložisku agenta."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read UTF-8 text from a file in the agent temp storage directory."
+            "value": "Läser UTF-8-text från en fil i agentens tillfälliga lagringskatalog."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Считайте текст UTF-8 из файла в каталоге временного хранилища агента."
+            "value": "Читає текст UTF-8 з файлу в каталозі тимчасового сховища агента."
           }
         }
       }
@@ -822,109 +822,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escriba texto UTF-8 en el directorio de almacenamiento temporal del agente. Los archivos se eliminan automáticamente después del período de retención (7 días predeterminado)."
+            "value": "Escriu text UTF-8 al directori d'emmagatzematge temporal de l'agent. Els fitxers se suprimeixen automàticament després del període de retenció (7 dies per defecte)."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz tekst w formacie UTF-8 w katalogu tymczasowego magazynu agenta. Pliki są automatycznie usuwane po upływie okresu przechowywania (domyślnie 7 dni)."
+            "value": "Zapíše text UTF-8 do dočasného úložiště agenta. Soubory se po uplynutí doby uchování automaticky smažou (výchozí 7 dní)."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "Skriver UTF-8-tekst til agentens midlertidige lager. Filer slettes automatisk efter opbevaringsperioden (standard 7 dage)."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "Γράφει κείμενο UTF-8 στον προσωρινό χώρο αποθήκευσης του πράκτορα. Τα αρχεία διαγράφονται αυτόματα μετά την περίοδο διατήρησης (προεπιλογή 7 ημέρες)."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escriba texto UTF-8 en el directorio de almacenamiento temporal del agente. Los archivos se eliminan automáticamente después del período de retención (7 días predeterminado)."
+            "value": "Escribe texto UTF-8 en el directorio de almacenamiento temporal del agente. Los archivos se eliminan automáticamente tras el período de retención (7 días por defecto)."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "Kirjoittaa UTF-8-tekstiä agentin väliaikaiseen tallennuskansioon. Tiedostot poistetaan automaattisesti säilytysjakson jälkeen (oletus 7 päivää)."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écrivez le texte UTF-8 dans le répertoire de stockage temporaire de l'agent. Les fichiers sont automatiquement supprimés après la période de conservation (7 jours par défaut)."
+            "value": "Écrit du texte UTF-8 dans le répertoire de stockage temporaire de l'agent. Les fichiers sont supprimés automatiquement après la période de rétention (7 jours par défaut)."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "כותב טקסט UTF-8 לתיקיית האחסון הזמני של הסוכן. הקבצים נמחקים אוטומטית לאחר תקופת השמירה (7 ימים כברירת מחדל)."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "एजेंट के अस्थायी स्टोरेज निर्देशिका में UTF-8 टेक्स्ट लिखता है। फ़ाइलें प्रतिधारण अवधि के बाद स्वतः हटा दी जाती हैं (डिफ़ॉल्ट 7 दिन)।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "Zapisuje UTF-8 tekst u privremeni spremišni direktorij agenta. Datoteke se automatski brišu nakon razdoblja čuvanja (7 dana prema zadanoj vrijednosti)."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "UTF-8 szöveget ír az ügynök ideiglenes tárolókönyvtárába. A fájlok a megőrzési időszak után automatikusan törlődnek (alapértelmezés: 7 nap)."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tulis teks UTF-8 ke direktori penyimpanan sementara agen. File dihapus secara otomatis setelah periode penyimpanan (default 7 hari)."
+            "value": "Menulis teks UTF-8 ke direktori storan sementara ejen. Fail dipadam secara automatik selepas tempoh pengekalan (lalai 7 hari)."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "Skriver UTF-8-tekst til agentens midlertidige lagringskatalog. Filer slettes automatisk etter oppbevaringsperioden (standard 7 dager)."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Grave texto UTF-8 no diretório de armazenamento temporário do agente. Os arquivos são excluídos automaticamente após o período de retenção (padrão 7 dias)."
+            "value": "Escreve texto UTF-8 no diretório de armazenamento temporário do agente. Os ficheiros são eliminados automaticamente após o período de retenção (predefinição de 7 dias)."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scrivere testo UTF-8 nella directory di archiviazione temporanea dell'agente. I file vengono eliminati automaticamente dopo il periodo di conservazione (impostazione predefinita 7 giorni)."
+            "value": "Scrie text UTF-8 în directorul de stocare temporară al agentului. Fișierele sunt șterse automat după perioada de păstrare (implicit 7 zile)."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisz tekst w formacie UTF-8 w katalogu tymczasowego magazynu agenta. Pliki są automatycznie usuwane po upływie okresu przechowywania (domyślnie 7 dni)."
+            "value": "Zapíše text UTF-8 do dočasného úložiska agenta. Súbory sa po uplynutí doby uchovávania automaticky vymažú (predvolene 7 dní)."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write UTF-8 text to the agent temp storage directory. Files are auto-deleted after the retention period (default 7 days)."
+            "value": "Skriver UTF-8-text till agentens tillfälliga lagringskatalog. Filerna raderas automatiskt efter kvarhållningsperioden (standard 7 dagar)."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запишите текст UTF-8 в каталог временного хранилища агента. Файлы автоматически удаляются по истечении периода хранения (по умолчанию 7 дней)."
+            "value": "Записує текст UTF-8 у тимчасовий каталог сховища агента. Файли автоматично видаляються після періоду зберігання (типово 7 днів)."
           }
         }
       }

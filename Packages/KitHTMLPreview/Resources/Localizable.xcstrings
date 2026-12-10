@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversación no disponible"
+            "value": "Conversa no disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowa niedostępna"
+            "value": "Konverzace není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "Samtale utilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "Η συνομιλία δεν είναι διαθέσιμη"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "Keskustelu ei ole käytettävissä"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "השיחה אינה זמינה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "बातचीत अनुपलब्ध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "Razgovor nedostupan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "A beszélgetés nem érhető el"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan Tidak Tersedia"
+            "value": "Perbualan Tidak Tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "Samtalen er utilgjengelig"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazione non disponibile"
+            "value": "Conversație indisponibilă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowa niedostępna"
+            "value": "Konverzácia nie je k dispozícii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Unavailable"
+            "value": "Konversationen är otillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговор недоступен"
+            "value": "Розмова недоступна"
           }
         }
       }
@@ -359,13 +359,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elemento"
+            "value": "Element"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elementu"
+            "value": "Prvek"
           }
         },
         "da": {
@@ -377,7 +377,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Element"
+            "value": "Στοιχείο"
           }
         },
         "es-419": {
@@ -389,7 +389,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Element"
+            "value": "Elementti"
           }
         },
         "fr-CA": {
@@ -401,13 +401,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Element"
+            "value": "רכיב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Element"
+            "value": "एलिमेंट"
           }
         },
         "hr": {
@@ -419,7 +419,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Element"
+            "value": "Elem"
           }
         },
         "ms": {
@@ -443,13 +443,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elemento"
+            "value": "Element"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elementu"
+            "value": "Prvok"
           }
         },
         "sv": {
@@ -461,7 +461,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Элемент"
+            "value": "Елемент"
           }
         }
       }
@@ -592,37 +592,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay contenido HTML para obtener una vista previa."
+            "value": "No hi ha contingut HTML per previsualitzar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak treści HTML do podglądu."
+            "value": "Žádný obsah HTML k náhledu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "Intet HTML-indhold at forhåndsvise."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "Δεν υπάρχει περιεχόμενο HTML για προεπισκόπηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay contenido HTML para obtener una vista previa."
+            "value": "No hay contenido HTML para previsualizar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "Ei esikatseltavaa HTML-sisältöä."
           }
         },
         "fr-CA": {
@@ -634,67 +634,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "אין תוכן HTML לתצוגה מקדימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "पूर्वावलोकन के लिए कोई HTML सामग्री नहीं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "Nema HTML sadržaja za pregled."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "Nincs megtekinthető HTML-tartalom."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada konten HTML untuk dipratinjau."
+            "value": "Tiada kandungan HTML untuk pratonton."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "Ingen HTML-innhold å forhåndsvise."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum conteúdo HTML para visualizar."
+            "value": "Sem conteúdo HTML para pré-visualizar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun contenuto HTML da visualizzare in anteprima."
+            "value": "Niciun conținut HTML de previzualizat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak treści HTML do podglądu."
+            "value": "Žiadny obsah HTML na náhľad."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No HTML content to preview."
+            "value": "Inget HTML-innehåll att förhandsgranska."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет HTML-контента для предварительного просмотра."
+            "value": "Немає HTML-вмісту для перегляду."
           }
         }
       }
@@ -824,109 +824,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar “%@” a la conversación"
+            "value": "Envia «%@» a la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij „%@” do konwersacji"
+            "value": "Odeslat „%@“ do konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "Send \"%@\" til samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "Αποστολή \"%@\" στη συνομιλία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar “%@” a la conversación"
+            "value": "Enviar «%@» a la conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "Lähetä \"%@\" keskusteluun"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envoyer « %@ » à la conversation"
+            "value": "Envoyer « %@ » à la conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "שלח \"%@\" לשיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "\"%@\" को बातचीत में भेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "Pošalji „%@“ u razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "A(z) „%@“ küldése a beszélgetésbe"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kirim “%@” ke Percakapan"
+            "value": "Hantar \"%@\" ke Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "Send \"%@\" til samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Envie “%@” para conversa"
+            "value": "Enviar «%@» para a conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invia \"%@\" alla conversazione"
+            "value": "Trimite „%@” în conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij „%@” do konwersacji"
+            "value": "Odoslať „%@“ do konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send “%@” to Conversation"
+            "value": "Skicka ”%@” till konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправьте «%@» в беседу"
+            "value": "Надіслати «%@» у розмову"
           }
         }
       }
@@ -1056,37 +1056,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar padre “%@” a la conversación"
+            "value": "Envia el pare «%@» a la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij rodzica „%@” do rozmowy"
+            "value": "Odeslat rodiče „%@“ do konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "Send overordnet \"%@\" til samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "Αποστολή γονέα \"%@\" στη συνομιλία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar padre “%@” a la conversación"
+            "value": "Enviar el padre «%@» a la conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "Lähetä ylätaso \"%@\" keskusteluun"
           }
         },
         "fr-CA": {
@@ -1098,67 +1098,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "שלח אב \"%@\" לשיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "पैरेंट \"%@\" को बातचीत में भेजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "Pošalji roditelj „%@“ u razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "A(z) „%@“ szülő küldése a beszélgetésbe"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kirim Orang Tua “%@” ke Percakapan"
+            "value": "Hantar Induk \"%@\" ke Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "Send overordnet \"%@\" til samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enviar pai “%@” para conversa"
+            "value": "Enviar o principal «%@» para a conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Invia il genitore \"%@\" alla conversazione"
+            "value": "Trimite părintele „%@” în conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyślij rodzica „%@” do rozmowy"
+            "value": "Odoslať rodiča „%@“ do konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send Parent “%@” to Conversation"
+            "value": "Skicka överordnad ”%@” till konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправить родительскому «%@» в беседу"
+            "value": "Надіслати батьківський елемент «%@» у розмову"
           }
         }
       }
@@ -1289,25 +1289,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Botón sin nombre"
+            "value": "Botó sense nom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przycisk bez nazwy"
+            "value": "Tlačítko bez názvu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "Unavngivet knap"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "Κουμπί χωρίς όνομα"
           }
         },
         "es-419": {
@@ -1319,7 +1319,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "Nimetön painike"
           }
         },
         "fr-CA": {
@@ -1331,37 +1331,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "לחצן ללא שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "अनाम बटन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "Neimenovani gumb"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "Névtelen gomb"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tombol Tanpa Nama"
+            "value": "Butang Tanpa Nama"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "Knapp uten navn"
           }
         },
         "pt-PT": {
@@ -1373,25 +1373,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pulsante senza nome"
+            "value": "Buton fără nume"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przycisk bez nazwy"
+            "value": "Tlačidlo bez názvu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Button"
+            "value": "Namnlös knapp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Безымянная кнопка"
+            "value": "Кнопка без назви"
           }
         }
       }
@@ -1522,25 +1522,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sección sin nombre"
+            "value": "Secció sense nom"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sekcja bez nazwy"
+            "value": "Sekce bez názvu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "Unavngivet afsnit"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "Ενότητα χωρίς όνομα"
           }
         },
         "es-419": {
@@ -1552,7 +1552,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "Nimetön osio"
           }
         },
         "fr-CA": {
@@ -1564,67 +1564,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "קטע ללא שם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "अनाम अनुभाग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "Neimenovani odjeljak"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "Névtelen szakasz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bagian Tanpa Nama"
+            "value": "Bahagian Tanpa Nama"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "Seksjon uten navn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seção Sem Nome"
+            "value": "Secção sem nome"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sezione senza nome"
+            "value": "Secțiune fără nume"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sekcja bez nazwy"
+            "value": "Sekcia bez názvu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unnamed Section"
+            "value": "Namnlös sektion"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Безымянный раздел"
+            "value": "Секція без назви"
           }
         }
       }

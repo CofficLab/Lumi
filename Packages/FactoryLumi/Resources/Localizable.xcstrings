@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar actualizaciones..."
+            "value": "Comprova si hi ha actualitzacions..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź aktualizacje..."
+            "value": "Zkontrolovat aktualizace..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "Søg efter opdateringer..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "Έλεγχος για ενημερώσεις..."
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "Tarkista päivitykset..."
           }
         },
         "fr-CA": {
@@ -168,67 +168,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "בדיקת עדכונים..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "अपडेट जाँचें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "Provjeri ažuriranja..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "Frissítések keresése..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa Pembaruan..."
+            "value": "Semak Kemas Kini..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "Se etter oppdateringer..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique se há atualizações..."
+            "value": "Procurar atualizações..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla gli aggiornamenti..."
+            "value": "Caută actualizări..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź aktualizacje..."
+            "value": "Skontrolovať aktualizácie..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates..."
+            "value": "Sök efter uppdateringar..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте наличие обновлений..."
+            "value": "Перевірити оновлення..."
           }
         }
       }
@@ -358,37 +358,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding no registrado"
+            "value": "RootViewProviding no registrat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding nie jest zarejestrowany"
+            "value": "RootViewProviding není registrováno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "RootViewProviding er ikke registreret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "Το RootViewProviding δεν είναι καταχωρισμένο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding no registrado"
+            "value": "RootViewProviding no está registrado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "RootViewProviding ei ole rekisteröity"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "RootViewProviding אינו רשום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "RootViewProviding पंजीकृत नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "RootViewProviding nije registriran"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "A RootViewProviding nincs regisztrálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding tidak terdaftar"
+            "value": "RootViewProviding tidak didaftarkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "RootViewProviding er ikke registrert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding não registrado"
+            "value": "RootViewProviding não está registado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding non registrato"
+            "value": "RootViewProviding nu este înregistrat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding nie jest zarejestrowany"
+            "value": "RootViewProviding nie je zaregistrované"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding not registered"
+            "value": "RootViewProviding är inte registrerat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "RootViewProviding не зарегистрирован"
+            "value": "RootViewProviding не зареєстровано"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "ConfiguraciónViewProviding no registrado"
+            "value": "SettingViewProviding no registrat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding nie jest zarejestrowany"
+            "value": "SettingViewProviding není zaregistrováno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "SettingViewProviding er ikke registreret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "Το SettingViewProviding δεν είναι καταχωρισμένο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "ConfiguraciónViewProviding no registrado"
+            "value": "SettingViewProviding no está registrado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "SettingViewProviding ei ole rekisteröity"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding non enregistré"
+            "value": "SettingViewProviding n'est pas enregistré"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "SettingViewProviding אינו רשום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "SettingViewProviding पंजीकृत नहीं है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "SettingViewProviding nije registriran"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "A SettingViewProviding nincs regisztrálva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding tidak terdaftar"
+            "value": "SettingViewProviding tidak didaftarkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "SettingViewProviding er ikke registrert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding não registrado"
+            "value": "SettingViewProviding não está registado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ImpostazioneViewProviding non registrato"
+            "value": "SettingViewProviding nu este înregistrat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding nie jest zarejestrowany"
+            "value": "SettingViewProviding nie je zaregistrované"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "SettingViewProviding not registered"
+            "value": "SettingViewProviding är inte registrerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "НастройкаПросмотрПровидинг не зарегистрирован"
+            "value": "SettingViewProviding не зареєстровано"
           }
         }
       }

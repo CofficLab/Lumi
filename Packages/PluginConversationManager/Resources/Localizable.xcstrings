@@ -126,25 +126,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "(vacío)"
+            "value": "(buit)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "(pusty)"
+            "value": "(prázdné)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(tom)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(κενό)"
           }
         },
         "es-419": {
@@ -156,7 +156,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(tyhjä)"
           }
         },
         "fr-CA": {
@@ -168,25 +168,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(ריק)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(खाली)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(prazno)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(üres)"
           }
         },
         "ms": {
@@ -198,7 +198,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(tom)"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "(vuoto)"
+            "value": "(gol)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "(pusty)"
+            "value": "(prázdne)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "(empty)"
+            "value": "(tom)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "(пусто)"
+            "value": "(порожньо)"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld mensajes"
+            "value": "%lld missatges"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld wiadomości"
+            "value": "%lld zpráv"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld beskeder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld μηνύματα"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld viestiä"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld הודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld संदेश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld üzenet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld pesan"
+            "value": "%lld mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld meldinger"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messaggi"
+            "value": "%lld mesaje"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld wiadomości"
+            "value": "%lld správ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld messages"
+            "value": "%lld meddelanden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld сообщений"
+            "value": "%lld повідомлень"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 mensaje"
+            "value": "1 missatge"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 wiadomość"
+            "value": "1 zpráva"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 besked"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 μήνυμα"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 viesti"
           }
         },
         "fr-CA": {
@@ -632,37 +632,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "הודעה אחת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 संदेश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 üzenet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 pesan"
+            "value": "1 mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 melding"
           }
         },
         "pt-PT": {
@@ -674,25 +674,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 messaggio"
+            "value": "1 mesaj"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 wiadomość"
+            "value": "1 správa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 message"
+            "value": "1 meddelande"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "1 сообщение"
+            "value": "1 повідомлення"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nivel de automatización"
+            "value": "Nivell d'automatització"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poziom automatyzacji"
+            "value": "Úroveň automatizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatiseringsniveau"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Επίπεδο αυτοματισμού"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automaatiotaso"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "רמת אוטומציה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "ऑटोमेशन स्तर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Razina automatizacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatizálási szint"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tingkat Otomatisasi"
+            "value": "Tahap Automasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatiseringsnivå"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nível de automação"
+            "value": "Nível de automatização"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Livello di automazione"
+            "value": "Nivel de automatizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poziom automatyzacji"
+            "value": "Úroveň automatizácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automation Level"
+            "value": "Automatiseringsnivå"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уровень автоматизации"
+            "value": "Рівень автоматизації"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información básica"
+            "value": "Informació bàsica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe informacje"
+            "value": "Základní informace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "Grundlæggende oplysninger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "Βασικές πληροφορίες"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "Perustiedot"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "מידע בסיסי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "मूल जानकारी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "Osnovne informacije"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "Alapinformációk"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Info Dasar"
+            "value": "Maklumat Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "Grunnleggende info"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni di base"
+            "value": "Informații de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe informacje"
+            "value": "Základné informácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Info"
+            "value": "Grundläggande info"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основная информация"
+            "value": "Основна інформація"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Breve"
+            "value": "Breu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Krótkie"
+            "value": "Stručný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Kort"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Σύντομο"
           }
         },
         "es-419": {
@@ -1316,7 +1316,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Lyhyt"
           }
         },
         "fr-CA": {
@@ -1328,37 +1328,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "תמציתי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "संक्षिप्त"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Sažeto"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Tömör"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Singkat"
+            "value": "Ringkas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Kort"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Breve"
+            "value": "Scurt"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Krótkie"
+            "value": "Stručný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brief"
+            "value": "Kort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Краткое описание"
+            "value": "Коротко"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorar e inspeccionar conversaciones almacenadas"
+            "value": "Navega i inspecciona les converses desades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj i sprawdzaj zapisane rozmowy"
+            "value": "Procházet a prohlížet uložené konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "Gennemse og undersøg gemte samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "Περιήγηση και επιθεώρηση αποθηκευμένων συνομιλιών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Explorar e inspeccionar conversaciones almacenadas"
+            "value": "Explora e inspecciona las conversaciones guardadas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "Selaa ja tutki tallennettuja keskusteluja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parcourez et inspectez les conversations stockées"
+            "value": "Parcourir et inspecter les conversations enregistrées"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "עיון ובדיקה של שיחות שמורות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "संग्रहीत वार्तालाप ब्राउज़ और निरीक्षण करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "Pregledajte i pregledavajte spremljene razgovore"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "Böngéssze és vizsgálja a mentett beszélgetéseket"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelajahi dan periksa percakapan yang disimpan"
+            "value": "Layari dan periksa perbualan yang disimpan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "Bla gjennom og undersøk lagrede samtaler"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue e inspecione conversas armazenadas"
+            "value": "Explora e inspeciona as conversas guardadas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sfoglia e controlla le conversazioni archiviate"
+            "value": "Răsfoiți și inspectați conversațiile salvate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeglądaj i sprawdzaj zapisane rozmowy"
+            "value": "Prehľadávať a prezerať uložené konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Browse and inspect stored conversations"
+            "value": "Bläddra bland och granska sparade konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Просматривайте и проверяйте сохраненные разговоры"
+            "value": "Переглядайте й досліджуйте збережені розмови"
           }
         }
       }
@@ -1750,79 +1750,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID de conversación"
+            "value": "ID de la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator rozmowy"
+            "value": "ID konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "Samtale-id"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "Αναγνωριστικό συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID de conversación"
+            "value": "ID de la conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "Keskustelun tunnus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identifiant de la conversation"
+            "value": "ID de conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "מזהה שיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "बातचीत ID"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "ID razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "Beszélgetés-azonosító"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID Percakapan"
+            "value": "ID Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "Samtale-ID"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID conversazione"
+            "value": "ID conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator rozmowy"
+            "value": "ID konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation ID"
+            "value": "Konversations-ID"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Идентификатор беседы"
+            "value": "ID розмови"
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de conversaciones"
+            "value": "Gestor de converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer rozmów"
+            "value": "Správce konverzací"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "Samtalehåndtering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "Διαχείριση συνομιλιών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de conversaciones"
+            "value": "Gestor de conversaciones"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "Keskustelujen hallinta"
           }
         },
         "fr-CA": {
@@ -2024,67 +2024,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "מנהל שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "बातचीत प्रबंधक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "Upravitelj razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "Beszélgetéskezelő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajer Percakapan"
+            "value": "Pengurus Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "Samtalebehandling"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciador de conversas"
+            "value": "Gestor de conversas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestore della conversazione"
+            "value": "Manager de conversații"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer rozmów"
+            "value": "Správca konverzácií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversation Manager"
+            "value": "Konversationshanterare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Менеджер по переговорам"
+            "value": "Менеджер розмов"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversaciones"
+            "value": "Converses"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy"
+            "value": "Konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Συνομιλίες"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Keskustelut"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "बातचीत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Razgovori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Beszélgetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan"
+            "value": "Perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Samtaler"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazioni"
+            "value": "Conversații"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmowy"
+            "value": "Konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversations"
+            "value": "Konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разговоры"
+            "value": "Розмови"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar"
+            "value": "Copia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj"
+            "value": "Kopírovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Αντιγραφή"
           }
         },
         "es-419": {
@@ -2476,37 +2476,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopioi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copie"
+            "value": "Copier"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "העתק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Másolás"
           }
         },
         "ms": {
@@ -2518,7 +2518,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopier"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia"
+            "value": "Copiază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj"
+            "value": "Kopírovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Копировать"
+            "value": "Копіювати"
           }
         }
       }
@@ -2678,79 +2678,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Creado en"
+            "value": "Creat el"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utworzono o godz"
+            "value": "Vytvořeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "Oprettet den"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "Δημιουργήθηκε στις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Creado en"
+            "value": "Creado el"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "Luotu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Créé à"
+            "value": "Créé le"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "נוצר ב-"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "बनाया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "Stvoreno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "Létrehozva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dibuat Pada"
+            "value": "Dicipta pada"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "Opprettet"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Creato a"
+            "value": "Creat la"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utworzono o godz"
+            "value": "Vytvorené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Created At"
+            "value": "Skapad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Создано в"
+            "value": "Створено"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversaciones diarias"
+            "value": "Converses diàries"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Codzienne rozmowy"
+            "value": "Denní konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "Daglige samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "Ημερήσιες συνομιλίες"
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "Päivittäiset keskustelut"
           }
         },
         "fr-CA": {
@@ -2952,37 +2952,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "שיחות יומיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "दैनिक बातचीत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "Dnevni razgovori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "Napi beszélgetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percakapan sehari-hari"
+            "value": "Perbualan harian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "Daglige samtaler"
           }
         },
         "pt-PT": {
@@ -2994,25 +2994,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazioni quotidiane"
+            "value": "Conversații zilnice"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Codzienne rozmowy"
+            "value": "Denné konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daily conversations"
+            "value": "Dagliga konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ежедневные разговоры"
+            "value": "Щоденні розмови"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Predeterminado"
+            "value": "Per defecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślne"
+            "value": "Výchozí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "Standard"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "Προεπιλογή"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "Oletus"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "ברירת מחדל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "डिफ़ॉल्ट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "Zadano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "Alapértelmezett"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bawaan"
+            "value": "Lalai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "Standard"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Padrão"
+            "value": "Predefinido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Predefinito"
+            "value": "Implicit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślne"
+            "value": "Predvolené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default"
+            "value": "Standard"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "По умолчанию"
+            "value": "За замовчуванням"
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detallado"
+            "value": "Detallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegółowe"
+            "value": "Podrobný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljeret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Λεπτομερές"
           }
         },
         "es-419": {
@@ -3404,7 +3404,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Yksityiskohtainen"
           }
         },
         "fr-CA": {
@@ -3416,25 +3416,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "מפורט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "विस्तृत"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Részletes"
           }
         },
         "ms": {
@@ -3446,7 +3446,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljert"
           }
         },
         "pt-PT": {
@@ -3458,25 +3458,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dettagliato"
+            "value": "Detaliat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegółowe"
+            "value": "Podrobný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detailed"
+            "value": "Detaljerad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Подробный"
+            "value": "Детально"
           }
         }
       }
@@ -3612,19 +3612,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Język"
+            "value": "Jazyk"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "Sprog"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "Γλώσσα"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "Kieli"
           }
         },
         "fr-CA": {
@@ -3648,25 +3648,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "שפה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "भाषा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "Jezik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "Nyelv"
           }
         },
         "ms": {
@@ -3678,7 +3678,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "Språk"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lingua"
+            "value": "Limbă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Język"
+            "value": "Jazyk"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Language"
+            "value": "Språk"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Язык"
+            "value": "Мова"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando…"
+            "value": "S'està carregant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie…"
+            "value": "Načítání…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Indlæser…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Φόρτωση…"
           }
         },
         "es-419": {
@@ -3868,7 +3868,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Ladataan…"
           }
         },
         "fr-CA": {
@@ -3880,67 +3880,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "טוען…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "लोड हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Učitavanje…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Betöltés…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat…"
+            "value": "Memuatkan…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Laster inn…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando…"
+            "value": "A carregar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento…"
+            "value": "Se încarcă…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie…"
+            "value": "Načítava sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Läser in…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка…"
+            "value": "Завантаження…"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensajes"
+            "value": "Missatges"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiadomości"
+            "value": "Zprávy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "Beskeder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "Μηνύματα"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "Viestit"
           }
         },
         "fr-CA": {
@@ -4112,37 +4112,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "הודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "संदेश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "Poruke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "Üzenetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesan"
+            "value": "Mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "Meldinger"
           }
         },
         "pt-PT": {
@@ -4154,25 +4154,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messaggi"
+            "value": "Mesaje"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wiadomości"
+            "value": "Správy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messages"
+            "value": "Meddelanden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сообщения"
+            "value": "Повідомлення"
           }
         }
       }
@@ -4302,13 +4302,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "modelo"
+            "value": "Model"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelka"
+            "value": "Model"
           }
         },
         "da": {
@@ -4320,19 +4320,19 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Μοντέλο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "modelo"
+            "value": "Modelo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Malli"
           }
         },
         "fr-CA": {
@@ -4344,13 +4344,13 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "מודל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "मॉडल"
           }
         },
         "hr": {
@@ -4362,7 +4362,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Modell"
           }
         },
         "ms": {
@@ -4374,7 +4374,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Modell"
           }
         },
         "pt-PT": {
@@ -4386,19 +4386,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modello"
+            "value": "Model"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelka"
+            "value": "Model"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model"
+            "value": "Modell"
           }
         },
         "uk": {
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin conversaciones"
+            "value": "Cap conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych rozmów"
+            "value": "Žádné konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "Ingen samtaler"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "Καμία συζήτηση"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "Ei keskusteluja"
           }
         },
         "fr-CA": {
@@ -4576,37 +4576,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "אין שיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "कोई बातचीत नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "Nema razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "Nincsenek beszélgetések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada percakapan"
+            "value": "Tiada perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "Ingen samtaler"
           }
         },
         "pt-PT": {
@@ -4618,25 +4618,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna conversazione"
+            "value": "Nicio conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Żadnych rozmów"
+            "value": "Žiadne konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No conversations"
+            "value": "Inga konversationer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Никаких разговоров"
+            "value": "Немає розмов"
           }
         }
       }
@@ -4766,37 +4766,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay mensajes en esta conversación."
+            "value": "No hi ha missatges en aquesta conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak wiadomości w tej rozmowie"
+            "value": "V této konverzaci nejsou žádné zprávy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "Ingen beskeder i denne samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "Δεν υπάρχουν μηνύματα σε αυτή τη συζήτηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay mensajes en esta conversación."
+            "value": "No hay mensajes en esta conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "Ei viestejä tässä keskustelussa"
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "אין הודעות בשיחה הזו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "इस बातचीत में कोई संदेश नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "Nema poruka u ovom razgovoru"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "Nincsenek üzenetek ebben a beszélgetésben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada pesan dalam percakapan ini"
+            "value": "Tiada mesej dalam perbualan ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "Ingen meldinger i denne samtalen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma mensagem nesta conversa"
+            "value": "Sem mensagens nesta conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun messaggio in questa conversazione"
+            "value": "Niciun mesaj în această conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak wiadomości w tej rozmowie"
+            "value": "Žiadne správy v tejto konverzácii"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No messages in this conversation"
+            "value": "Inga meddelanden i den här konversationen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом разговоре нет сообщений"
+            "value": "У цій розмові немає повідомлень"
           }
         }
       }
@@ -4998,25 +4998,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay vista previa disponible"
+            "value": "No hi ha previsualització disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak podglądu"
+            "value": "Náhled není k dispozici"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "Ingen forhåndsvisning tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "Δεν υπάρχει διαθέσιμη προεπισκόπηση"
           }
         },
         "es-419": {
@@ -5028,7 +5028,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "Ei esikatselua saatavilla"
           }
         },
         "fr-CA": {
@@ -5040,67 +5040,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "אין תצוגה מקדימה זמינה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "कोई पूर्वावलोकन उपलब्ध नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "Nema dostupnog pregleda"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "Nem érhető el előnézet"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada pratinjau yang tersedia"
+            "value": "Tiada pratonton tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "Ingen forhåndsvisning tilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma visualização disponível"
+            "value": "Sem pré-visualização disponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna anteprima disponibile"
+            "value": "Nicio previzualizare disponibilă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak podglądu"
+            "value": "Náhľad nie je dostupný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No preview available"
+            "value": "Ingen förhandsgranskning tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Предварительный просмотр недоступен"
+            "value": "Немає доступного попереднього перегляду"
           }
         }
       }
@@ -5230,37 +5230,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -5272,37 +5272,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -5314,25 +5314,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pico (%lld)"
+            "value": "Pic (%lld)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczyt (%lld)"
+            "value": "Špička (%lld)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "Top (%lld)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "Αιχμή (%lld)"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "Huippu (%lld)"
           }
         },
         "fr-CA": {
@@ -5504,25 +5504,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "שיא (%lld)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "शिखर (%lld)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "Vrhunac (%lld)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "Csúcs (%lld)"
           }
         },
         "ms": {
@@ -5534,7 +5534,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "Topp (%lld)"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Picco (%lld)"
+            "value": "Vârf (%lld)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczyt (%lld)"
+            "value": "Špička (%lld)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Peak (%lld)"
+            "value": "Topp (%lld)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пик (%lld)"
+            "value": "Пік (%lld)"
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruta del proyecto"
+            "value": "Camí del projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka projektu"
+            "value": "Cesta projektu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "Projektsti"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "Διαδρομή έργου"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "Projektin polku"
           }
         },
         "fr-CA": {
@@ -5736,67 +5736,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "נתיב הפרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "प्रोजेक्ट पथ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "Putanja projekta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "Projekt elérési útja"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jalur Proyek"
+            "value": "Laluan Projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "Prosjektsti"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caminho do Projeto"
+            "value": "Caminho do projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Percorso del progetto"
+            "value": "Calea proiectului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ścieżka projektu"
+            "value": "Cesta projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project Path"
+            "value": "Projektsökväg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Путь проекта"
+            "value": "Шлях проєкту"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proveedor"
+            "value": "Proveïdor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca"
+            "value": "Poskytovatel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Udbyder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Πάροχος"
           }
         },
         "es-419": {
@@ -5956,7 +5956,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Palveluntarjoaja"
           }
         },
         "fr-CA": {
@@ -5968,25 +5968,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "ספק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "प्रदाता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Pružatelj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Szolgáltató"
           }
         },
         "ms": {
@@ -5998,37 +5998,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Leverandør"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provedor"
+            "value": "Fornecedor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fornitore"
+            "value": "Furnizor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca"
+            "value": "Poskytovateľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider"
+            "value": "Leverantör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поставщик"
+            "value": "Постачальник"
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resumen de solo lectura de la conversación seleccionada"
+            "value": "Resum de només lectura de la conversa seleccionada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podsumowanie wybranej rozmowy tylko do odczytu"
+            "value": "Souhrn vybrané konverzace jen pro čtení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "Skrivebeskyttet resumé af den valgte samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "Σύνοψη μόνο για ανάγνωση της επιλεγμένης συνομιλίας"
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "Valitun keskustelun vain luku -yhteenveto"
           }
         },
         "fr-CA": {
@@ -6200,67 +6200,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "סיכום לקריאה בלבד של השיחה הנבחרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "चयनित बातचीत का केवल-पढ़ने वाला सारांश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "Sažetak odabranog razgovora samo za čitanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "A kijelölt beszélgetés csak olvasható összefoglalója"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ringkasan percakapan yang dipilih hanya dapat dibaca"
+            "value": "Ringkasan baca sahaja perbualan yang dipilih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "Skrivebeskyttet sammendrag av den valgte samtalen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Resumo somente leitura da conversa selecionada"
+            "value": "Resumo só de leitura da conversa selecionada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riepilogo di sola lettura della conversazione selezionata"
+            "value": "Rezumat doar pentru citire al conversației selectate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podsumowanie wybranej rozmowy tylko do odczytu"
+            "value": "Súhrn vybranej konverzácie iba na čítanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only summary of the selected conversation"
+            "value": "Skrivskyddad sammanfattning av den valda konversationen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Краткое описание выбранной беседы, доступное только для чтения."
+            "value": "Короткий огляд вибраної розмови лише для читання"
           }
         }
       }
@@ -6390,13 +6390,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enrutamiento"
+            "value": "Encaminament"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trasowanie"
+            "value": "Směrování"
           }
         },
         "da": {
@@ -6408,7 +6408,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Routing"
+            "value": "Δρομολόγηση"
           }
         },
         "es-419": {
@@ -6420,7 +6420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Routing"
+            "value": "Reititys"
           }
         },
         "fr-CA": {
@@ -6432,55 +6432,55 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Routing"
+            "value": "ניתוב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Routing"
+            "value": "रूटिंग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Routing"
+            "value": "Usmjeravanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Routing"
+            "value": "Útválasztás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perutean"
+            "value": "Penghalaan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Routing"
+            "value": "Ruting"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Roteamento"
+            "value": "Encaminhamento"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instradamento"
+            "value": "Rutare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trasowanie"
+            "value": "Smerovanie"
           }
         },
         "sv": {
@@ -6492,7 +6492,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Маршрутизация"
+            "value": "Маршрутизація"
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione una conversación"
+            "value": "Selecciona una conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz rozmowę"
+            "value": "Vybrat konverzaci"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "Vælg en samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "Επιλογή συνομιλίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione una conversación"
+            "value": "Seleccionar una conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "Valitse keskustelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sélectionnez une conversation"
+            "value": "Sélectionner une conversation"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "בחר שיחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "बातचीत चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "Odaberi razgovor"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "Válasszon beszélgetést"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih percakapan"
+            "value": "Pilih perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "Velg en samtale"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione uma conversa"
+            "value": "Selecionar uma conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona una conversazione"
+            "value": "Selectează o conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz rozmowę"
+            "value": "Vybrať konverzáciu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select a conversation"
+            "value": "Välj en konversation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите разговор"
+            "value": "Вибрати розмову"
           }
         }
       }
@@ -6854,25 +6854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrar detalles totales de la conversación"
+            "value": "Mostra els detalls totals de la conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż wszystkie szczegóły rozmowy"
+            "value": "Zobrazit celkové podrobnosti konverzace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "Vis samlede samtaledetaljer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "Εμφάνιση λεπτομερειών συνολικής συνομιλίας"
           }
         },
         "es-419": {
@@ -6884,7 +6884,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "Näytä keskustelun kokonaistiedot"
           }
         },
         "fr-CA": {
@@ -6896,37 +6896,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "הצג פרטי שיחה כוללים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "कुल बातचीत विवरण दिखाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "Prikaži pojedinosti ukupnog razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "A teljes beszélgetés részleteinek megjelenítése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tampilkan total detail percakapan"
+            "value": "Tunjukkan butiran perbualan keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "Vis detaljer for hele samtalen"
           }
         },
         "pt-PT": {
@@ -6938,25 +6938,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostra i dettagli totali della conversazione"
+            "value": "Afișează detaliile totale ale conversației"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż wszystkie szczegóły rozmowy"
+            "value": "Zobraziť celkové podrobnosti konverzácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show total conversation details"
+            "value": "Visa information om hela konversationen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показать всю информацию о разговоре"
+            "value": "Показати повні подробиці розмови"
           }
         }
       }
@@ -7086,25 +7086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrando %lld de los mensajes más recientes (solo lectura)"
+            "value": "Es mostren %lld dels missatges més recents (només lectura)"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetlanie %lld najnowszych wiadomości (tylko do odczytu)"
+            "value": "Zobrazeno %lld nejnovějších zpráv (jen pro čtení)"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "Viser %lld af de nyeste beskeder (skrivebeskyttet)"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "Εμφάνιση %lld από τα πιο πρόσφατα μηνύματα (μόνο για ανάγνωση)"
           }
         },
         "es-419": {
@@ -7116,7 +7116,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "Näytetään %lld viimeisintä viestiä (vain luku)"
           }
         },
         "fr-CA": {
@@ -7128,67 +7128,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "מציג %lld מההודעות האחרונות (לקריאה בלבד)"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "सबसे हाल के %lld संदेश दिखाए जा रहे हैं (केवल-पढ़ने के लिए)"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "Prikazuje se %lld najnovijih poruka (samo za čitanje)"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "%lld legutóbbi üzenet megjelenítése (csak olvasható)"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menampilkan %lld pesan terbaru (hanya baca)"
+            "value": "Menunjukkan %lld mesej terkini (baca sahaja)"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "Viser %lld av de nyeste meldingene (skrivebeskyttet)"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mostrando %lld das mensagens mais recentes (somente leitura)"
+            "value": "A mostrar %lld das mensagens mais recentes (só de leitura)"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Visualizzazione di %lld dei messaggi più recenti (sola lettura)"
+            "value": "Se afișează %lld dintre cele mai recente mesaje (doar citire)"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyświetlanie %lld najnowszych wiadomości (tylko do odczytu)"
+            "value": "Zobrazuje sa %lld najnovších správ (iba na čítanie)"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Showing %lld of the most recent messages (read-only)"
+            "value": "Visar %lld av de senaste meddelandena (skrivskyddat)"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отображение %lld последних сообщений (только для чтения)"
+            "value": "Показано %lld з найновіших повідомлень (лише читання)"
           }
         }
       }
@@ -7318,13 +7318,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estándar"
+            "value": "Estàndard"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standardowe"
+            "value": "Standardní"
           }
         },
         "da": {
@@ -7336,7 +7336,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Τυπικό"
           }
         },
         "es-419": {
@@ -7348,43 +7348,43 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Vakio"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Norme"
+            "value": "Standard"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "סטנדרטי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "मानक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Standardno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standard"
+            "value": "Normál"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standar"
+            "value": "Standard"
           }
         },
         "nb": {
@@ -7402,13 +7402,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Norma"
+            "value": "Standard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Standardowe"
+            "value": "Štandardné"
           }
         },
         "sv": {
@@ -7420,7 +7420,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стандартный"
+            "value": "Стандартний"
           }
         }
       }
@@ -7550,109 +7550,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La cantidad de conversaciones actualmente almacenadas localmente, incluidas las conversaciones infantiles."
+            "value": "El nombre de converses emmagatzemades localment, incloses les converses filles."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczba rozmów aktualnie przechowywanych lokalnie, łącznie z rozmowami podrzędnymi."
+            "value": "Počet konverzací aktuálně uložených lokálně, včetně podřízených konverzací."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "Antallet samtaler, der aktuelt er gemt lokalt, inklusive underordnede samtaler."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "Ο αριθμός των συνομιλιών που είναι αποθηκευμένες τοπικά, συμπεριλαμβανομένων των θυγατρικών συνομιλιών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La cantidad de conversaciones actualmente almacenadas localmente, incluidas las conversaciones infantiles."
+            "value": "La cantidad de conversaciones almacenadas localmente, incluidas las conversaciones secundarias."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "Paikallisesti tallennettujen keskustelujen määrä, alakeskustelut mukaan lukien."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre de conversations actuellement stockées localement, y compris les conversations enfants."
+            "value": "Le nombre de conversations stockées localement, y compris les conversations enfants."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "מספר השיחות המאוחסנות כעת באופן מקומי, כולל שיחות בנות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "स्थानीय रूप से संग्रहीत बातचीत की संख्या, चाइल्ड बातचीत सहित।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "Broj razgovora trenutačno pohranjenih lokalno, uključujući podređene razgovore."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "A helyben tárolt beszélgetések száma, az alárendelt beszélgetésekkel együtt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jumlah percakapan yang saat ini disimpan secara lokal, termasuk percakapan anak-anak."
+            "value": "Bilangan perbualan yang disimpan secara setempat, termasuk perbualan anak."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "Antall samtaler som for tiden er lagret lokalt, inkludert underordnede samtaler."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O número de conversas atualmente armazenadas localmente, incluindo conversas secundárias."
+            "value": "O número de conversas armazenadas localmente, incluindo conversas filhas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il numero di conversazioni attualmente archiviate localmente, incluse le conversazioni secondarie."
+            "value": "Numărul de conversații stocate local, inclusiv conversațiile copil."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liczba rozmów aktualnie przechowywanych lokalnie, łącznie z rozmowami podrzędnymi."
+            "value": "Počet konverzácií aktuálne uložených lokálne vrátane podradených konverzácií."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The number of conversations currently stored locally, including child conversations."
+            "value": "Antalet konversationer som för närvarande lagras lokalt, inklusive underordnade konversationer."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Количество разговоров, хранящихся в настоящее время локально, включая дочерние разговоры."
+            "value": "Кількість розмов, збережених локально, включно з дочірніми розмовами."
           }
         }
       }
@@ -7782,25 +7782,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Título"
+            "value": "Títol"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł"
+            "value": "Název"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Titel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Τίτλος"
           }
         },
         "es-419": {
@@ -7812,7 +7812,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Otsikko"
           }
         },
         "fr-CA": {
@@ -7824,37 +7824,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "כותרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "शीर्षक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Naslov"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Cím"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Judul"
+            "value": "Tajuk"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Tittel"
           }
         },
         "pt-PT": {
@@ -7866,25 +7866,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titolo"
+            "value": "Titlu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tytuł"
+            "value": "Názov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Title"
+            "value": "Titel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Название"
+            "value": "Заголовок"
           }
         }
       }
@@ -8014,25 +8014,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversaciones totales"
+            "value": "Converses totals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Totalne rozmowy"
+            "value": "Celkem konverzací"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "Samtaler i alt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "Σύνολο συνομιλιών"
           }
         },
         "es-419": {
@@ -8044,7 +8044,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "Keskusteluja yhteensä"
           }
         },
         "fr-CA": {
@@ -8056,67 +8056,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "סך השיחות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "कुल वार्तालाप"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "Ukupno razgovora"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "Összes beszélgetés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jumlah percakapan"
+            "value": "Jumlah perbualan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "Samtaler totalt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total de conversas"
+            "value": "Conversas totais"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversazioni totali"
+            "value": "Conversații totale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Totalne rozmowy"
+            "value": "Celkom konverzácií"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Total conversations"
+            "value": "Samtal totalt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Всего разговоров"
+            "value": "Усього розмов"
           }
         }
       }
@@ -8246,37 +8246,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No asignado"
+            "value": "Sense assignar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprzypisany"
+            "value": "Nepřiřazeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "Ikke tildelt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "Μη εκχωρημένο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No asignado"
+            "value": "Sin asignar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "Määrittämätön"
           }
         },
         "fr-CA": {
@@ -8288,37 +8288,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "לא מוקצה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "अनअसाइन किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "Nedodijeljeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "Nincs hozzárendelve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ditetapkan"
+            "value": "Tidak ditetapkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "Ikke tildelt"
           }
         },
         "pt-PT": {
@@ -8330,25 +8330,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non assegnato"
+            "value": "Neatribuit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieprzypisany"
+            "value": "Nepriradené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unassigned"
+            "value": "Ej tilldelad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неназначенный"
+            "value": "Не призначено"
           }
         }
       }
@@ -8478,79 +8478,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizado en"
+            "value": "Actualitzat el"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizowano o godz"
+            "value": "Aktualizováno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "Opdateret den"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "Ενημερώθηκε στις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizado en"
+            "value": "Actualizado el"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "Päivitetty"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mis à jour à"
+            "value": "Mis à jour le"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "עודכן ב-"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "अपडेट किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "Ažurirano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "Frissítve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diperbarui Pada"
+            "value": "Dikemas kini pada"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "Oppdatert"
           }
         },
         "pt-PT": {
@@ -8562,25 +8562,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiornato a"
+            "value": "Actualizat la"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaktualizowano o godz"
+            "value": "Aktualizované"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Updated At"
+            "value": "Uppdaterad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновлено в"
+            "value": "Оновлено"
           }
         }
       }
@@ -8710,109 +8710,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de lista de mensajes"
+            "value": "Estil de la llista de missatges"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl listy wiadomości"
+            "value": "Styl seznamu zpráv"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil for beskedliste"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Στυλ λίστας μηνυμάτων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de lista de mensajes"
+            "value": "Estilo de la lista de mensajes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Viestiluettelon tyyli"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Style de liste de messages"
+            "value": "Style de la liste des messages"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "סגנון רשימת הודעות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "संदेश सूची शैली"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil popisa poruka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Üzenetlista stílusa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gaya Daftar Pesan"
+            "value": "Gaya Senarai Mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil for meldingsliste"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estilo de lista de mensagens"
+            "value": "Estilo da lista de mensagens"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stile elenco messaggi"
+            "value": "Stilul listei de mesaje"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Styl listy wiadomości"
+            "value": "Štýl zoznamu správ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Message List Style"
+            "value": "Stil för meddelandelista"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Стиль списка сообщений"
+            "value": "Стиль списку повідомлень"
           }
         }
       }
@@ -8948,7 +8948,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "CzatGPT"
+            "value": "ChatGPT"
           }
         },
         "da": {
@@ -9008,7 +9008,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "ObrolanGPT"
+            "value": "ChatGPT"
           }
         },
         "nb": {
@@ -9020,7 +9020,7 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bate-papoGPT"
+            "value": "ChatGPT"
           }
         },
         "ro": {
@@ -9032,7 +9032,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "CzatGPT"
+            "value": "ChatGPT"
           }
         },
         "sv": {
@@ -9044,7 +9044,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ЧатGPT"
+            "value": "ChatGPT"
           }
         }
       }
@@ -9174,13 +9174,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Código Z"
+            "value": "ZCode"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kod Z"
+            "value": "ZCode"
           }
         },
         "da": {
@@ -9198,7 +9198,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Código Z"
+            "value": "ZCode"
           }
         },
         "fi": {
@@ -9210,7 +9210,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "CodeZ"
+            "value": "ZCode"
           }
         },
         "he": {
@@ -9252,19 +9252,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Código Z"
+            "value": "ZCode"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ZCodice"
+            "value": "ZCode"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kod Z"
+            "value": "ZCode"
           }
         },
         "sv": {
@@ -9276,7 +9276,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Z-код"
+            "value": "ZCode"
           }
         }
       }
@@ -9406,25 +9406,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin encabezado"
+            "value": "Sense capçalera"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak nagłówka"
+            "value": "Bez záhlaví"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Ingen header"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Χωρίς κεφαλίδα"
           }
         },
         "es-419": {
@@ -9436,49 +9436,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Ei otsikkoa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas d'en-tête"
+            "value": "Sans en-tête"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "ללא כותרת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "कोई हेडर नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Bez zaglavlja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Fejléc nélkül"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanpa Tajuk"
+            "value": "Tanpa Pengepala"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Uten topptekst"
           }
         },
         "pt-PT": {
@@ -9490,25 +9490,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna intestazione"
+            "value": "Fără antet"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak nagłówka"
+            "value": "Bez hlavičky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Header"
+            "value": "Ingen rubrik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет заголовка"
+            "value": "Без заголовка"
           }
         }
       }

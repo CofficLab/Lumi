@@ -162,7 +162,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld%%"
+            "value": "%lld%%"
           }
         },
         "he": {
@@ -358,13 +358,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "da": {
@@ -382,7 +382,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "fi": {
@@ -394,7 +394,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "he": {
@@ -424,7 +424,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "nb": {
@@ -436,19 +436,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         },
         "sv": {
@@ -460,7 +460,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "AVI/MKV"
+            "value": "AVI / MKV"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -864,37 +864,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -906,25 +906,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1054,109 +1054,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consulte el registro de conversión para conocer el resultado."
+            "value": "Consulta el registre de conversió per veure'n el resultat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź wynik w dzienniku konwersji."
+            "value": "Výsledek najdete v protokolu konverze."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "Se resultatet i konverteringsloggen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "Ελέγξτε το αρχείο καταγραφής μετατροπής για το αποτέλεσμα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consulte el registro de conversión para conocer el resultado."
+            "value": "Consulta el registro de conversión para ver el resultado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "Tarkista tulos muunnoslokista."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consultez le journal de conversion pour connaître le résultat."
+            "value": "Consultez le journal de conversion pour le résultat."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "בדקו את יומן ההמרה לתוצאה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "परिणाम के लिए रूपांतरण लॉग जाँचें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "Provjerite zapisnik pretvorbe za rezultat."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "Az eredményt a konverziós naplóban ellenőrizheti."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa log konversi untuk hasilnya."
+            "value": "Semak log penukaran untuk hasilnya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "Sjekk konverteringsloggen for resultatet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique o log de conversão para ver o resultado."
+            "value": "Consulta o registo de conversão para o resultado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla il registro di conversione per il risultato."
+            "value": "Verificați jurnalul de conversie pentru rezultat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź wynik w dzienniku konwersji."
+            "value": "Výsledok nájdete v protokole konverzie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check the conversion log for the result."
+            "value": "Kontrollera konverteringsloggen för resultatet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте журнал преобразований для получения результата."
+            "value": "Перевірте журнал конвертації, щоб побачити результат."
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija el formato de salida."
+            "value": "Tria el format de sortida."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz format wyjściowy."
+            "value": "Zvolte výstupní formát."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "Vælg outputformat."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "Επιλέξτε τη μορφή εξόδου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija el formato de salida."
+            "value": "Elige el formato de salida."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "Valitse tulostemuoto."
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "בחרו את פורמט הפלט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "आउटपुट फ़ॉर्मैट चुनें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "Odaberite izlazni format."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "Válassza ki a kimeneti formátumot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih format keluaran."
+            "value": "Pilih format output."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "Velg utdataformat."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha o formato de saída."
+            "value": "Escolhe o formato de saída."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli il formato di output."
+            "value": "Alegeți formatul de ieșire."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz format wyjściowy."
+            "value": "Zvoľte výstupný formát."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose the output format."
+            "value": "Välj utdataformat."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите выходной формат."
+            "value": "Виберіть формат виводу."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar"
+            "value": "Esborra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Ryd"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Εκκαθάριση"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tyhjennä"
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "נקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Očisti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelas"
+            "value": "Kosongkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tøm"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiaro"
+            "value": "Golește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Rensa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить"
+            "value": "Очистити"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Convertir y espere a que finalice el progreso, o haga clic en Cancelar para cancelar."
+            "value": "Fes clic a Converteix i espera que acabi el progrés, o fes clic a Cancel·la per avortar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij Konwertuj i poczekaj na zakończenie procesu lub kliknij Anuluj, aby przerwać."
+            "value": "Klikněte na Převést a počkejte na dokončení průběhu, nebo klikněte na Zrušit pro přerušení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "Klik på Konverter, og vent på, at processen er færdig, eller klik på Annuller for at afbryde."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "Κάντε κλικ στο Μετατροπή και περιμένετε να ολοκληρωθεί η πρόοδος ή κάντε κλικ στο Άκυρο για ματαίωση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Convertir y espere a que finalice el progreso, o haga clic en Cancelar para cancelar."
+            "value": "Haz clic en Convertir y espera a que termine el progreso, o haz clic en Cancelar para abortar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "Napsauta Muunna ja odota edistymisen valmistumista tai keskeytä napsauttamalla Peruuta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur Convertir et attendez la fin de la progression, ou cliquez sur Annuler pour abandonner."
+            "value": "Cliquez sur Convertir et attendez la fin de la progression, ou cliquez sur Annuler pour interrompre."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "לחצו על המרה והמתינו לסיום ההתקדמות, או לחצו על ביטול כדי לבטל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "रूपांतरित करें पर क्लिक करें और प्रगति पूरी होने की प्रतीक्षा करें, या निरस्त करने के लिए रद्द करें पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "Kliknite Pretvori i pričekajte završetak napretka ili kliknite Odustani za prekid."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "Kattintson az Átalakítás gombra, és várja meg a folyamat végét, vagy kattintson a Mégse gombra a megszakításhoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik Konversi dan tunggu hingga progres selesai, atau klik Batal untuk membatalkan."
+            "value": "Klik Tukar dan tunggu kemajuan selesai, atau klik Batal untuk membatalkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "Klikk Konverter og vent til fremdriften er ferdig, eller klikk Avbryt for å avbryte."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique em Converter e aguarde a conclusão do progresso ou clique em Cancelar para cancelar."
+            "value": "Clica em Converter e espera que o progresso termine, ou clica em Cancelar para abortar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fai clic su Converti e attendi il completamento dell'avanzamento oppure fai clic su Annulla per interrompere."
+            "value": "Faceți clic pe Conversie și așteptați finalizarea progresului, sau faceți clic pe Anulează pentru a întrerupe."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij Konwertuj i poczekaj na zakończenie procesu lub kliknij Anuluj, aby przerwać."
+            "value": "Kliknite na Previesť a počkajte na dokončenie priebehu, alebo kliknite na Zrušiť na prerušenie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Convert and wait for the progress to finish, or click Cancel to abort."
+            "value": "Klicka på Konvertera och vänta tills förloppet är klart, eller klicka på Avbryt för att avbryta."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите «Преобразовать» и дождитесь завершения процесса или нажмите «Отмена», чтобы прервать процесс."
+            "value": "Натисніть «Перетворити» й дочекайтеся завершення прогресу або натисніть «Скасувати», щоб перервати."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversión cancelada."
+            "value": "Conversió cancel·lada."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwersja anulowana."
+            "value": "Převod zrušen."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "Konvertering annulleret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "Η μετατροπή ακυρώθηκε."
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "Muunnos peruutettu."
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "ההמרה בוטלה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "रूपांतरण रद्द किया गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "Pretvorba otkazana."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "Az átalakítás megszakítva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konversi dibatalkan."
+            "value": "Penukaran dibatalkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "Konvertering avbrutt."
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversione annullata."
+            "value": "Conversie anulată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwersja anulowana."
+            "value": "Konverzia zrušená."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion cancelled."
+            "value": "Konverteringen avbröts."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Преобразование отменено."
+            "value": "Перетворення скасовано."
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "¡Conversión completada!"
+            "value": "Conversió completada!"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwersja zakończona!"
+            "value": "Převod dokončen!"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "Konvertering fuldført!"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "Η μετατροπή ολοκληρώθηκε!"
           }
         },
         "es-419": {
@@ -2244,49 +2244,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "Muunnos valmis!"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion terminée !"
+            "value": "Conversion terminée !"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "ההמרה הושלמה!"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "रूपांतरण पूर्ण!"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "Pretvorba dovršena!"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "Az átalakítás befejeződött!"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konversi selesai!"
+            "value": "Penukaran selesai!"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "Konvertering fullført!"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversione completata!"
+            "value": "Conversie finalizată!"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwersja zakończona!"
+            "value": "Konverzia dokončená!"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion completed!"
+            "value": "Konverteringen är klar!"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Преобразование завершено!"
+            "value": "Перетворення завершено!"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El tiempo de conversión depende de la duración y el tamaño del vídeo."
+            "value": "El temps de conversió depèn de la durada i la mida del vídeo."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas konwersji zależy od długości i rozmiaru wideo."
+            "value": "Doba převodu závisí na délce a velikosti videa."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "Konverteringstiden afhænger af videoens længde og størrelse."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "Ο χρόνος μετατροπής εξαρτάται από τη διάρκεια και το μέγεθος του βίντεο."
           }
         },
         "es-419": {
@@ -2476,49 +2476,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "Muunnosaika riippuu videon pituudesta ja koosta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le temps de conversion dépend de la longueur et de la taille de la vidéo."
+            "value": "Le temps de conversion dépend de la durée et de la taille de la vidéo."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "זמן ההמרה תלוי באורך ובגודל של הסרטון."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "रूपांतरण समय वीडियो की लंबाई और आकार पर निर्भर करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "Vrijeme pretvorbe ovisi o duljini i veličini videozapisa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "Az átalakítás ideje a videó hosszától és méretétől függ."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waktu konversi tergantung pada panjang dan ukuran video."
+            "value": "Masa penukaran bergantung pada panjang dan saiz video."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "Konverteringstiden avhenger av videoens lengde og størrelse."
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il tempo di conversione dipende dalla lunghezza e dalle dimensioni del video."
+            "value": "Timpul de conversie depinde de lungimea și dimensiunea videoclipului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas konwersji zależy od długości i rozmiaru wideo."
+            "value": "Čas konverzie závisí od dĺžky a veľkosti videa."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversion time depends on the length and size of the video."
+            "value": "Konverteringstiden beror på videons längd och storlek."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Время конвертации зависит от длины и размера видео."
+            "value": "Час перетворення залежить від тривалості й розміру відео."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convertir"
+            "value": "Converteix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwertuj"
+            "value": "Převést"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Konverter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Μετατροπή"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Muunna"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "המר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "रूपांतरित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Pretvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Átalakítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengkonversi"
+            "value": "Tukar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Konverter"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convertire"
+            "value": "Convertește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwertuj"
+            "value": "Konvertovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Konvertera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конвертировать"
+            "value": "Перетворити"
           }
         }
       }
@@ -2910,25 +2910,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convirtiendo %1$@ → %2$@..."
+            "value": "S'està convertint %1$@ → %2$@..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwersja %1$@ → %2$@..."
+            "value": "Převádí se %1$@ → %2$@..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "Konverterer %1$@ → %2$@..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "Μετατροπή %1$@ → %2$@..."
           }
         },
         "es-419": {
@@ -2940,7 +2940,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "Muunnetaan %1$@ → %2$@..."
           }
         },
         "fr-CA": {
@@ -2952,67 +2952,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "ממיר %1$@ → %2$@..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "%1$@ → %2$@ रूपांतरित हो रहा है..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "Pretvaranje %1$@ → %2$@..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "%1$@ → %2$@ átalakítása..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengonversi %1$@ → %2$@..."
+            "value": "Menukar %1$@ → %2$@..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "Konverterer %1$@ → %2$@..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convertendo %1$@ → %2$@..."
+            "value": "A converter %1$@ → %2$@..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conversione %1$@ → %2$@..."
+            "value": "Se convertește %1$@ → %2$@..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwersja %1$@ → %2$@..."
+            "value": "Konvertuje sa %1$@ → %2$@..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Converting %1$@ → %2$@..."
+            "value": "Konverterar %1$@ → %2$@..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Преобразование %1$@ → %2$@..."
+            "value": "Перетворення %1$@ → %2$@..."
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastra y suelta un archivo de vídeo aquí"
+            "value": "Arrossega i deixa anar un fitxer de vídeo aquí"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij i upuść tutaj plik wideo"
+            "value": "Přetáhněte sem videosoubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "Træk og slip en videofil her"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "Σύρετε και αποθέστε ένα αρχείο βίντεο εδώ"
           }
         },
         "es-419": {
@@ -3172,79 +3172,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "Vedä ja pudota videotiedosto tähän"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Glissez et déposez un fichier vidéo ici"
+            "value": "Glissez-déposez un fichier vidéo ici"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "גררו ושחררו קובץ וידאו כאן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "यहाँ वीडियो फ़ाइल खींचकर छोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "Ovdje povucite i ispustite video datoteku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "Húzzon ide egy videófájlt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seret & letakkan file video di sini"
+            "value": "Seret dan lepas fail video di sini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "Dra og slipp en videofil her"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arraste e solte um arquivo de vídeo aqui"
+            "value": "Arrasta e larga um ficheiro de vídeo aqui"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trascina e rilascia un file video qui"
+            "value": "Trageți și plasați un fișier video aici"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij i upuść tutaj plik wideo"
+            "value": "Sem pretiahnite videosúbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop a video file here"
+            "value": "Dra och släpp en videofil här"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перетащите сюда видеофайл"
+            "value": "Перетягніть сюди відеофайл"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre un archivo de video a la zona de colocación o haga clic para explorar y seleccionar uno."
+            "value": "Arrossega un fitxer de vídeo a la zona de col·locació o fes clic per buscar-ne i seleccionar-ne un."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij plik wideo do strefy upuszczania lub kliknij, aby przeglądać i wybierać jeden."
+            "value": "Přetáhněte videosoubor do zóny pro vložení nebo klikněte a jeden vyberte."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "Træk en videofil ind i slipzonen, eller klik for at gennemse og vælge en."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "Σύρετε ένα αρχείο βίντεο στη ζώνη απόθεσης ή κάντε κλικ για να περιηγηθείτε και να επιλέξετε ένα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre un archivo de video a la zona de colocación o haga clic para explorar y seleccionar uno."
+            "value": "Arrastra un archivo de vídeo a la zona de colocación o haz clic para buscar y seleccionar uno."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "Vedä videotiedosto pudotusvyöhykkeelle tai etsi ja valitse sellainen napsauttamalla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faites glisser un fichier vidéo dans la zone de dépôt ou cliquez pour parcourir et sélectionner un fichier."
+            "value": "Glissez un fichier vidéo dans la zone de dépôt, ou cliquez pour parcourir et en sélectionner un."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "גררו קובץ וידאו לאזור השחרור, או לחצו כדי לעיין ולבחור אחד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "ड्रॉप ज़ोन में वीडियो फ़ाइल खींचें, या ब्राउज़ करके चुनने के लिए क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "Povucite video datoteku u zonu za ispuštanje ili kliknite da biste pronašli i odabrali jednu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "Húzzon egy videófájlt a húzási területre, vagy kattintson a tallózáshoz és a kiválasztáshoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seret file video ke zona pelepasan, atau klik untuk menelusuri dan memilih salah satu."
+            "value": "Seret fail video ke dalam zon lepas, atau klik untuk melayari dan memilihnya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "Dra en videofil inn i slippsonen, eller klikk for å bla gjennom og velge en."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arraste um arquivo de vídeo para a zona para soltar ou clique para navegar e selecionar um."
+            "value": "Arrasta um ficheiro de vídeo para a zona de largar ou clica para procurar e selecionar um."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trascina un file video nella zona di rilascio oppure fai clic per sfogliarlo e selezionarne uno."
+            "value": "Trageți un fișier video în zona de plasare sau faceți clic pentru a răsfoi și a selecta unul."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij plik wideo do strefy upuszczania lub kliknij, aby przeglądać i wybierać jeden."
+            "value": "Pretiahnite videosúbor do zóny na vloženie alebo kliknutím vyhľadajte a vyberte jeden."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag a video file into the drop zone, or click to browse and select one."
+            "value": "Dra en videofil till släppzonen, eller klicka för att bläddra och välja en."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перетащите видеофайл в зону перетаскивания или щелкните, чтобы просмотреть и выбрать его."
+            "value": "Перетягніть відеофайл у зону скидання або клацніть, щоб знайти й вибрати його."
           }
         }
       }
@@ -3606,109 +3606,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona de descenso"
+            "value": "Zona de col·locació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strefa zrzutu"
+            "value": "Zóna pro vložení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "Slipzone"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "Ζώνη απόθεσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona de descenso"
+            "value": "Zona de colocación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "Pudotusvyöhyke"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zone de largage"
+            "value": "Zone de dépôt"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "אזור שחרור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "ड्रॉप ज़ोन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "Zona za ispuštanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "Húzási terület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona jatuh"
+            "value": "Zon Lepas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "Slippsone"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona de lançamento"
+            "value": "Zona de largar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona di rilascio"
+            "value": "Zonă de plasare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strefa zrzutu"
+            "value": "Zóna na vloženie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone"
+            "value": "Släppzon"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зона сброса"
+            "value": "Зона скидання"
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona de colocación: arrastre un archivo de vídeo hasta él o haga clic para explorar; el archivo seleccionado muestra su nombre, tamaño y un botón Borrar."
+            "value": "Zona de col·locació: arrossega-hi un fitxer de vídeo o fes clic per buscar-ne; el fitxer seleccionat mostra el nom, la mida i un botó Esborra."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strefa upuszczenia: przeciągnij na nią plik wideo lub kliknij, aby przeglądać; wybrany plik wyświetla jego nazwę, rozmiar i przycisk Wyczyść."
+            "value": "Zóna pro vložení: přetáhněte na ni videosoubor nebo klikněte pro procházení; vybraný soubor zobrazí název, velikost a tlačítko Vymazat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "Slipzone: træk en videofil ind på den, eller klik for at gennemse; den valgte fil viser navn, størrelse og en knap Ryd."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "Ζώνη απόθεσης: σύρετε ένα αρχείο βίντεο πάνω της ή κάντε κλικ για περιήγηση· το επιλεγμένο αρχείο εμφανίζει όνομα, μέγεθος και κουμπί Καθαρισμός."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona de colocación: arrastre un archivo de vídeo hasta él o haga clic para explorar; el archivo seleccionado muestra su nombre, tamaño y un botón Borrar."
+            "value": "Zona de colocación: arrastra un archivo de vídeo o haz clic para buscar; el archivo seleccionado muestra el nombre, el tamaño y un botón Borrar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "Pudotusvyöhyke: vedä videotiedosto siihen tai selaa napsauttamalla; valittu tiedosto näyttää nimen, koon ja Tyhjennä-painikkeen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zone de dépôt : faites glisser un fichier vidéo dessus ou cliquez pour parcourir ; le fichier sélectionné affiche son nom, sa taille et un bouton Effacer."
+            "value": "Zone de dépôt : glissez-y un fichier vidéo ou cliquez pour parcourir ; le fichier sélectionné affiche son nom, sa taille et un bouton Effacer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "אזור שחרור: גררו אליו קובץ וידאו או לחצו לעיון; הקובץ הנבחר מציג שם, גודל וכפתור ניקוי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "ड्रॉप ज़ोन: इस पर वीडियो फ़ाइल खींचें, या ब्राउज़ करने के लिए क्लिक करें; चयनित फ़ाइल अपना नाम, आकार और साफ़ करें बटन दिखाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "Zona za ispuštanje: povucite video datoteku na nju ili kliknite za pregled; odabrana datoteka prikazuje naziv, veličinu i gumb Očisti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "Húzási terület: húzzon rá egy videófájlt, vagy kattintson a tallózáshoz; a kiválasztott fájl mutatja a nevét, méretét és egy Törlés gombot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: seret file video ke dalamnya, atau klik untuk menelusuri; file yang dipilih menunjukkan nama, ukurannya, dan tombol Hapus."
+            "value": "Zon lepas: seret fail video ke atasnya, atau klik untuk melayari; fail yang dipilih menunjukkan nama, saiz dan butang Kosongkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "Slippsone: dra en videofil inn på den, eller klikk for å bla gjennom; den valgte filen viser navn, størrelse og en knapp Tøm."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona para soltar: arraste um arquivo de vídeo para ela ou clique para navegar; o arquivo selecionado mostra seu nome, tamanho e um botão Limpar."
+            "value": "Zona de largar: arrasta um ficheiro de vídeo para lá ou clica para procurar; o ficheiro selecionado mostra o nome, o tamanho e um botão Limpar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zona di rilascio: trascina un file video su di essa o fai clic per sfogliare; il file selezionato mostra il nome, la dimensione e un pulsante Cancella."
+            "value": "Zonă de plasare: trageți un fișier video pe ea sau faceți clic pentru a răsfoi; fișierul selectat afișează numele, dimensiunea și un buton Golește."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strefa upuszczenia: przeciągnij na nią plik wideo lub kliknij, aby przeglądać; wybrany plik wyświetla jego nazwę, rozmiar i przycisk Wyczyść."
+            "value": "Zóna na vloženie: pretiahnite na ňu videosúbor alebo kliknutím prehľadávajte; vybraný súbor zobrazí názov, veľkosť a tlačidlo Vymazať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop zone: drag a video file onto it, or click to browse; the selected file shows its name, size, and a Clear button."
+            "value": "Släppzon: dra en videofil till den, eller klicka för att bläddra; den valda filen visar namn, storlek och en knapp Rensa."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Зона перетаскивания: перетащите на нее видеофайл или щелкните, чтобы просмотреть; выбранный файл показывает свое имя, размер и кнопку «Очистить»."
+            "value": "Зона скидання: перетягніть на неї відеофайл або клацніть, щоб знайти його; вибраний файл показує назву, розмір і кнопку «Очистити»."
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durante la conversión, se muestra una barra de progreso con el porcentaje y un botón Cancelar."
+            "value": "Durant la conversió, es mostra una barra de progrés amb el percentatge i un botó Cancel·la."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podczas konwersji wyświetlany jest pasek postępu z wartością procentową i przycisk Anuluj."
+            "value": "Během převodu se zobrazuje ukazatel průběhu s procenty a tlačítkem Zrušit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "Under konverteringen vises en statuslinje med procentdelen og en knap Annuller."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "Κατά τη μετατροπή εμφανίζεται μια γραμμή προόδου με το ποσοστό και ένα κουμπί Ακύρωση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durante la conversión, se muestra una barra de progreso con el porcentaje y un botón Cancelar."
+            "value": "Durante la conversión se muestra una barra de progreso con el porcentaje y un botón Cancelar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "Muunnoksen aikana näytetään edistymispalkki prosentteineen ja Peruuta-painike."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pendant la conversion, une barre de progression avec le pourcentage et un bouton Annuler s'affichent."
+            "value": "Pendant la conversion, une barre de progression avec le pourcentage et un bouton Annuler est affichée."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "במהלך ההמרה מוצג פס התקדמות עם האחוז וכפתור ביטול."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "रूपांतरण के दौरान प्रतिशत और रद्द करें बटन वाली प्रगति पट्टी दिखाई जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "Tijekom pretvorbe prikazuje se traka napretka s postotkom i gumbom Odustani."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "Az átalakítás során folyamatjelző sáv látható a százalékkal és egy Mégse gombbal."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selama konversi, bilah kemajuan dengan persentase dan tombol Batal ditampilkan."
+            "value": "Semasa penukaran, bar kemajuan dengan peratusan dan butang Batal dipaparkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "Under konverteringen vises en fremdriftslinje med prosentandelen og en Avbryt-knapp."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durante a conversão, uma barra de progresso com a porcentagem e um botão Cancelar são mostrados."
+            "value": "Durante a conversão, é mostrada uma barra de progresso com a percentagem e um botão Cancelar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durante la conversione viene visualizzata una barra di avanzamento con la percentuale e un pulsante Annulla."
+            "value": "În timpul conversiei, este afișată o bară de progres cu procentajul și un buton Anulează."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podczas konwersji wyświetlany jest pasek postępu z wartością procentową i przycisk Anuluj."
+            "value": "Počas konverzie sa zobrazuje ukazovateľ priebehu s percentami a tlačidlom Zrušiť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "During conversion, a progress bar with the percentage and a Cancel button is shown."
+            "value": "Under konverteringen visas en förloppsindikator med procentandelen och en knapp Avbryt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Во время преобразования отображается индикатор выполнения с процентами и кнопка «Отмена»."
+            "value": "Під час перетворення показується індикатор поступу з відсотками та кнопкою «Скасувати»."
           }
         }
       }
@@ -4308,19 +4308,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Błąd: %@"
+            "value": "Chyba: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "Fejl: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "Σφάλμα: %@"
           }
         },
         "es-419": {
@@ -4332,49 +4332,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "Virhe: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Erreur : %@"
+            "value": "Erreur : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "שגיאה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "त्रुटि: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "Pogreška: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "Hiba: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kesalahan: %@"
+            "value": "Ralat: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "Feil: %@"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Errore: %@"
+            "value": "Eroare: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Błąd: %@"
+            "value": "Chyba: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error: %@"
+            "value": "Fel: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ошибка: %@"
+            "value": "Помилка: %@"
           }
         }
       }
@@ -4534,37 +4534,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg salió con el código de error %lld."
+            "value": "FFmpeg ha sortit amb el codi d'error %lld."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg zakończył działanie z kodem błędu %lld."
+            "value": "FFmpeg skončil s kódem chyby %lld."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "FFmpeg afsluttedes med fejlkoden %lld."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "Το FFmpeg τερματίστηκε με κωδικό σφάλματος %lld."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg salió con el código de error %lld."
+            "value": "FFmpeg ha finalizado con el código de error %lld."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "FFmpeg päättyi virhekoodilla %lld."
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "FFmpeg הסתיים עם קוד שגיאה %lld."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "FFmpeg त्रुटि कोड %lld के साथ बाहर निकला।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "FFmpeg je završio s kodom pogreške %lld."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "Az FFmpeg a(z) %lld hibakóddal lépett ki."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg keluar dengan kode kesalahan %lld."
+            "value": "FFmpeg keluar dengan kod ralat %lld."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "FFmpeg avsluttet med feilkoden %lld."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "O FFmpeg terminou com o código de erro %lld."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg è uscito con il codice di errore %lld."
+            "value": "FFmpeg s-a încheiat cu codul de eroare %lld."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg zakończył działanie z kodem błędu %lld."
+            "value": "FFmpeg skončil s kódom chyby %lld."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg exited with error code %lld."
+            "value": "FFmpeg avslutades med felkoden %lld."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg завершил работу с кодом ошибки %lld."
+            "value": "FFmpeg завершився з кодом помилки %lld."
           }
         }
       }
@@ -4766,109 +4766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg no encontrado. Instálelo mediante `brew install ffmpeg`."
+            "value": "No s'ha trobat FFmpeg. Instal·la'l amb `brew install ffmpeg`."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono FFmpeg. Zainstaluj go poprzez `brew install ffmpeg`."
+            "value": "FFmpeg nebyl nalezen. Nainstalujte jej pomocí `brew install ffmpeg`."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "FFmpeg blev ikke fundet. Installer det via `brew install ffmpeg`."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "Το FFmpeg δεν βρέθηκε. Εγκαταστήστε το με `brew install ffmpeg`."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg no encontrado. Instálelo mediante `brew install ffmpeg`."
+            "value": "No se ha encontrado FFmpeg. Instálalo con `brew install ffmpeg`."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "FFmpegiä ei löytynyt. Asenna se komennolla `brew install ffmpeg`."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg introuvable. Veuillez l'installer via `brew install ffmpeg`."
+            "value": "FFmpeg introuvable. Installez-le via `brew install ffmpeg`."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "FFmpeg לא נמצא. התקינו אותו באמצעות `brew install ffmpeg`."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "FFmpeg नहीं मिला। कृपया इसे `brew install ffmpeg` से इंस्टॉल करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "FFmpeg nije pronađen. Instalirajte ga putem `brew install ffmpeg`."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "Az FFmpeg nem található. Telepítse a `brew install ffmpeg` paranccsal."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg tidak ditemukan. Silakan instal melalui `brew install ffmpeg`."
+            "value": "FFmpeg tidak ditemui. Sila pasang melalui `brew install ffmpeg`."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "FFmpeg ble ikke funnet. Installer det med `brew install ffmpeg`."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg não encontrado. Por favor instale-o via `brew install ffmpeg`."
+            "value": "FFmpeg não encontrado. Instala-o via `brew install ffmpeg`."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg non trovato. Installalo tramite `brew install ffmpeg`."
+            "value": "FFmpeg nu a fost găsit. Instalați-l prin `brew install ffmpeg`."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono FFmpeg. Zainstaluj go poprzez `brew install ffmpeg`."
+            "value": "FFmpeg sa nenašiel. Nainštalujte ho pomocou `brew install ffmpeg`."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg not found. Please install it via `brew install ffmpeg`."
+            "value": "FFmpeg hittades inte. Installera det med `brew install ffmpeg`."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "FFmpeg не найден. Пожалуйста, установите его через `brew install ffmpeg`."
+            "value": "FFmpeg не знайдено. Установіть його через `brew install ffmpeg`."
           }
         }
       }
@@ -4998,109 +4998,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposició de la interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázek 1: rozvržení rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: Grænsefladelayout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Εικόνα 1: διάταξη διεπαφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposición de la interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Kuva 1: käyttöliittymän asettelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1 : Disposition de l'interface"
+            "value": "Figure 1 : disposition de l'interface"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "איור 1: פריסת הממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "चित्र 1: इंटरफ़ेस लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Slika 1: raspored sučelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "1. ábra: felületelrendezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar 1: Tata letak antarmuka"
+            "value": "Rajah 1: susun atur antara muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: grensesnittoppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Layout da interface"
+            "value": "Figura 1: disposição da interface"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: layout dell'interfaccia"
+            "value": "Figura 1: aspectul interfeței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázok 1: rozloženie rozhrania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: gränssnittslayout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рисунок 1: Схема интерфейса"
+            "value": "Рисунок 1: компонування інтерфейсу"
           }
         }
       }
@@ -5230,13 +5230,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato"
+            "value": "Format"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sformatuj"
+            "value": "Formát"
           }
         },
         "da": {
@@ -5248,7 +5248,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format"
+            "value": "Μορφή"
           }
         },
         "es-419": {
@@ -5260,25 +5260,25 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format"
+            "value": "Muoto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formater"
+            "value": "Format"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format"
+            "value": "פורמט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format"
+            "value": "फ़ॉर्मेट"
           }
         },
         "hr": {
@@ -5290,7 +5290,7 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format"
+            "value": "Formátum"
           }
         },
         "ms": {
@@ -5314,13 +5314,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato"
+            "value": "Format"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sformatuj"
+            "value": "Formát"
           }
         },
         "sv": {
@@ -5462,25 +5462,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selector de formato y botón Convertir"
+            "value": "Selector de format i botó Converteix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selektor formatu i przycisk Konwertuj"
+            "value": "Výběr formátu a tlačítko Převést"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "Formatvælger og knappen Konverter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "Επιλογέας μορφής και κουμπί Μετατροπή"
           }
         },
         "es-419": {
@@ -5492,7 +5492,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "Muotovalitsin ja Muunna-painike"
           }
         },
         "fr-CA": {
@@ -5504,37 +5504,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "בורר פורמט וכפתור המר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "फ़ॉर्मेट चयनकर्ता और कन्वर्ट बटन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "Odabir formata i gumb Pretvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "Formátumválasztó és Konvertálás gomb"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pemilih format dan tombol Konversi"
+            "value": "Pemilih format dan butang Tukar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "Formatvelger og Konverter-knappen"
           }
         },
         "pt-PT": {
@@ -5546,25 +5546,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selettore formato e pulsante Converti"
+            "value": "Selectorul de format și butonul Convertește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selektor formatu i przycisk Konwertuj"
+            "value": "Výber formátu a tlačidlo Previesť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format picker and Convert button"
+            "value": "Formatväljare och knappen Konvertera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выбор формата и кнопка «Преобразовать»"
+            "value": "Вибір формату й кнопка Перетворити"
           }
         }
       }
@@ -5700,7 +5700,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF-y"
+            "value": "GIF"
           }
         },
         "da": {
@@ -5772,7 +5772,7 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIFs"
+            "value": "GIF"
           }
         },
         "ro": {
@@ -5784,7 +5784,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF-y"
+            "value": "GIF"
           }
         },
         "sv": {
@@ -5796,7 +5796,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "гифка"
+            "value": "GIF"
           }
         }
       }
@@ -5926,25 +5926,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La salida GIF es más adecuada para clips cortos."
+            "value": "La sortida GIF és més adequada per a clips curts."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik wyjściowy w formacie GIF najlepiej nadaje się do krótkich klipów."
+            "value": "Výstup GIF je nejvhodnější pro krátké klipy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "GIF-output er bedst egnet til korte klip."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "Η έξοδος GIF είναι καταλληλότερη για σύντομα κλιπ."
           }
         },
         "es-419": {
@@ -5956,49 +5956,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "GIF-tuloste sopii parhaiten lyhyille leikkeille."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La sortie GIF est particulièrement adaptée aux clips courts."
+            "value": "La sortie GIF convient mieux aux clips courts."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "פלט GIF מתאים ביותר לקליפים קצרים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "GIF आउटपुट छोटे क्लिप के लिए सबसे उपयुक्त है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "GIF izlaz najprikladniji je za kratke isječke."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "A GIF-kimenet a rövid klipekhez a legalkalmasabb."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output GIF paling cocok untuk klip pendek."
+            "value": "Output GIF paling sesuai untuk klip pendek."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "GIF-utdata passer best for korte klipp."
           }
         },
         "pt-PT": {
@@ -6010,25 +6010,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'output GIF è più adatto per clip brevi."
+            "value": "Ieșirea GIF este cea mai potrivită pentru clipuri scurte."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plik wyjściowy w formacie GIF najlepiej nadaje się do krótkich klipów."
+            "value": "Výstup GIF je najvhodnejší pre krátke klipy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "GIF output is best suited for short clips."
+            "value": "GIF-utdata passar bäst för korta klipp."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вывод GIF лучше всего подходит для коротких клипов."
+            "value": "Вивід GIF найкраще підходить для коротких кліпів."
           }
         }
       }
@@ -6158,25 +6158,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -6188,7 +6188,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -6200,37 +6200,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -6242,25 +6242,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -6390,13 +6390,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar sesión"
+            "value": "Registre"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaloguj"
+            "value": "Záznam"
           }
         },
         "da": {
@@ -6408,19 +6408,19 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "Αρχείο καταγραφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Iniciar sesión"
+            "value": "Registro"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "Loki"
           }
         },
         "fr-CA": {
@@ -6432,61 +6432,61 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "יומן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "लॉग"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "Zapisnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "Napló"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Log"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "Logg"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro"
+            "value": "Registo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Registro"
+            "value": "Jurnal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zaloguj"
+            "value": "Záznam"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log"
+            "value": "Logg"
           }
         },
         "uk": {
@@ -6622,7 +6622,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "MP4/MOV"
+            "value": "MP4 / MOV"
           }
         },
         "cs": {
@@ -6646,7 +6646,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "MP4/MOV"
+            "value": "MP4 / MOV"
           }
         },
         "fi": {
@@ -6688,7 +6688,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "MP4/MOV"
+            "value": "MP4 / MOV"
           }
         },
         "nb": {
@@ -6700,13 +6700,13 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "MP4/MOV"
+            "value": "MP4 / MOV"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "MP4/MOV"
+            "value": "MP4 / MOV"
           }
         },
         "sk": {
@@ -6724,7 +6724,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "MP4/МОВ"
+            "value": "MP4 / MOV"
           }
         }
       }
@@ -6854,25 +6854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -6884,49 +6884,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -6944,19 +6944,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -7086,37 +7086,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Video Converter en la barra lateral."
+            "value": "Obre la pestanya Convertidor de vídeo a la barra lateral."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz kartę Konwerter wideo na pasku bocznym."
+            "value": "Otevřete kartu Převodník videa na postranním panelu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "Åbn fanen Videokonverter i sidepanelet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "Ανοίξτε την καρτέλα Μετατροπέας βίντεο στην πλαϊνή στήλη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Video Converter en la barra lateral."
+            "value": "Abre la pestaña Convertidor de vídeo en la barra lateral."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "Avaa Videonmuunnin-välilehti sivupalkissa."
           }
         },
         "fr-CA": {
@@ -7128,67 +7128,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "פתחו את לשונית ממיר הווידאו בסרגל הצד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "साइडबार में वीडियो कन्वर्टर टैब खोलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "Otvorite karticu Pretvarač videa na bočnoj traci."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "Nyissa meg a Videókonvertáló lapot az oldalsávon."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka tab Video Converter di sidebar."
+            "value": "Buka tab Penukar Video dalam bar sisi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "Åpne fanen Videokonverterer i sidepanelet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra a guia Conversor de Vídeo na barra lateral."
+            "value": "Abre o separador Conversor de vídeo na barra lateral."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la scheda Convertitore video nella barra laterale."
+            "value": "Deschideți fila Convertor video în bara laterală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz kartę Konwerter wideo na pasku bocznym."
+            "value": "Otvorte kartu Prevodník videa na bočnom paneli."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Video Converter tab in the sidebar."
+            "value": "Öppna fliken Videokonverterare i sidofältet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте вкладку Видеоконвертер на боковой панели."
+            "value": "Відкрийте вкладку «Конвертер відео» на бічній панелі."
           }
         }
       }
@@ -7318,37 +7318,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "o haga clic para navegar"
+            "value": "o fes clic per explorar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "lub kliknij, aby przeglądać"
+            "value": "nebo klikněte pro procházení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "eller klik for at gennemse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "ή κάντε κλικ για περιήγηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "o haga clic para navegar"
+            "value": "o haz clic para explorar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "tai napsauta selataksesi"
           }
         },
         "fr-CA": {
@@ -7360,67 +7360,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "או לחצו לעיון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "या ब्राउज़ करने के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "ili kliknite za pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "vagy kattintson a böngészéshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "atau klik untuk menelusuri"
+            "value": "atau klik untuk melayari"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "eller klikk for å bla gjennom"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "ou clique para navegar"
+            "value": "ou clica para navegar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "oppure clicca per sfogliare"
+            "value": "sau faceți clic pentru a răsfoi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "lub kliknij, aby przeglądać"
+            "value": "alebo kliknite na prehliadanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "eller klicka för att bläddra"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "или нажмите, чтобы просмотреть"
+            "value": "або клацніть, щоб оглянути"
           }
         }
       }
@@ -7550,25 +7550,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato de salida"
+            "value": "Format de sortida"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format wyjściowy"
+            "value": "Výstupní formát"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "Outputformat"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "Μορφή εξόδου"
           }
         },
         "es-419": {
@@ -7580,7 +7580,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "Tulostemuoto"
           }
         },
         "fr-CA": {
@@ -7592,37 +7592,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "פורמט פלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "आउटपुट फ़ॉर्मेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "Izlazni format"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "Kimeneti formátum"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format Keluaran"
+            "value": "Format Output"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "Utdataformat"
           }
         },
         "pt-PT": {
@@ -7634,25 +7634,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato di uscita"
+            "value": "Format de ieșire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format wyjściowy"
+            "value": "Výstupný formát"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Output Format"
+            "value": "Utdataformat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выходной формат"
+            "value": "Формат виводу"
           }
         }
       }
@@ -7782,37 +7782,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -7824,37 +7824,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -7866,25 +7866,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -8014,109 +8014,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de configuración: el selector de formato de salida (MP4, MOV, MKV, AVI, WebM, GIF) y el botón Convertir."
+            "value": "Targeta Ajustos: el selector de format de sortida (MP4, MOV, MKV, AVI, WebM, GIF) i el botó Converteix."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta ustawień: selektor formatu wyjściowego (MP4, MOV, MKV, AVI, WebM, GIF) i przycisk Konwertuj."
+            "value": "Karta Nastavení: přepínač výstupního formátu (MP4, MOV, MKV, AVI, WebM, GIF) a tlačítko Převést."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "Indstillingskort: vælgeren for outputformat (MP4, MOV, MKV, AVI, WebM, GIF) og knappen Konverter."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "Κάρτα Ρυθμίσεων: ο επιλογέας μορφής εξόδου (MP4, MOV, MKV, AVI, WebM, GIF) και το κουμπί Μετατροπή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarjeta de configuración: el selector de formato de salida (MP4, MOV, MKV, AVI, WebM, GIF) y el botón Convertir."
+            "value": "Tarjeta Ajustes: el selector de formato de salida (MP4, MOV, MKV, AVI, WebM, GIF) y el botón Convertir."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "Asetukset-kortti: tulostemuodon valitsin (MP4, MOV, MKV, AVI, WebM, GIF) ja Muunna-painike."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carte Paramètres : le sélecteur de format de sortie (MP4, MOV, MKV, AVI, WebM, GIF) et le bouton Convertir."
+            "value": "Carte Réglages : le sélecteur de format de sortie (MP4, MOV, MKV, AVI, WebM, GIF) et le bouton Convertir."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "כרטיס הגדרות: בורר פורמט הפלט (MP4, MOV, MKV, AVI, WebM, GIF) וכפתור המר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "सेटिंग्स कार्ड: आउटपुट फ़ॉर्मैट चयनकर्ता (MP4, MOV, MKV, AVI, WebM, GIF) और कन्वर्ट बटन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "Kartica Postavke: birač izlaznog formata (MP4, MOV, MKV, AVI, WebM, GIF) i gumb Pretvori."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "Beállítások kártya: a kimeneti formátum választója (MP4, MOV, MKV, AVI, WebM, GIF) és a Konvertálás gomb."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kartu pengaturan: pemilih Format Output (MP4, MOV, MKV, AVI, WebM, GIF) dan tombol Konversi."
+            "value": "Kad Tetapan: pemilih format output (MP4, MOV, MKV, AVI, WebM, GIF) dan butang Tukar."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "Innstillingskort: velgeren for utdataformat (MP4, MOV, MKV, AVI, WebM, GIF) og knappen Konverter."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cartão de configurações: o seletor de formato de saída (MP4, MOV, MKV, AVI, WebM, GIF) e o botão Converter."
+            "value": "Cartão Definições: o seletor de formato de saída (MP4, MOV, MKV, AVI, WebM, GIF) e o botão Converter."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scheda Impostazioni: il selettore del formato di output (MP4, MOV, MKV, AVI, WebM, GIF) e il pulsante Converti."
+            "value": "Card Setări: selectorul formatului de ieșire (MP4, MOV, MKV, AVI, WebM, GIF) și butonul Conversie."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Karta ustawień: selektor formatu wyjściowego (MP4, MOV, MKV, AVI, WebM, GIF) i przycisk Konwertuj."
+            "value": "Karta Nastavenia: prepínač výstupného formátu (MP4, MOV, MKV, AVI, WebM, GIF) a tlačidlo Previesť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings card: the Output Format picker (MP4, MOV, MKV, AVI, WebM, GIF) and the Convert button."
+            "value": "Inställningskort: väljaren för utdataformat (MP4, MOV, MKV, AVI, WebM, GIF) och knappen Konvertera."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Карточка настроек: выбор формата вывода (MP4, MOV, MKV, AVI, WebM, GIF) и кнопка «Преобразовать»."
+            "value": "Картка Налаштування: вибір формату виводу (MP4, MOV, MKV, AVI, WebM, GIF) і кнопка Конвертувати."
           }
         }
       }
@@ -8246,109 +8246,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El registro de conversión a continuación registra cada operación."
+            "value": "El registre de conversió de sota enregistra cada operació."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poniższy dziennik konwersji rejestruje każdą operację."
+            "value": "Protokol převodu níže zaznamenává každou operaci."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "Konverteringsloggen nedenfor registrerer hver handling."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "Το αρχείο καταγραφής μετατροπής παρακάτω καταγράφει κάθε λειτουργία."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El registro de conversión a continuación registra cada operación."
+            "value": "El registro de conversión de abajo registra cada operación."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "Alla oleva muunnosloki tallentaa jokaisen toiminnon."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le journal de conversion ci-dessous enregistre chaque opération."
+            "value": "Le journal de conversion ci-dessous consigne chaque opération."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "יומן ההמרה שלמטה מתעד כל פעולה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "नीचे दिया गया कन्वर्ज़न लॉग प्रत्येक ऑपरेशन दर्ज करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "Dnevnik pretvorbe u nastavku bilježi svaku operaciju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "Az alábbi konverziós napló rögzíti az egyes műveleteket."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Log konversi di bawah mencatat setiap operasi."
+            "value": "Log penukaran di bawah merekodkan setiap operasi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "Konverteringsloggen nedenfor registrerer hver operasjon."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O log de conversão abaixo registra cada operação."
+            "value": "O registo de conversão abaixo regista cada operação."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il registro di conversione riportato di seguito registra ogni operazione."
+            "value": "Jurnalul de conversie de mai jos înregistrează fiecare operațiune."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poniższy dziennik konwersji rejestruje każdą operację."
+            "value": "Protokol konverzie nižšie zaznamenáva každú operáciu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The conversion log below records each operation."
+            "value": "Konverteringsloggen nedan registrerar varje åtgärd."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В приведенном ниже журнале преобразований записывается каждая операция."
+            "value": "Журнал перетворення нижче фіксує кожну операцію."
           }
         }
       }
@@ -8478,109 +8478,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de Video Converter: seleccionar archivos de video, elegir un formato de salida y convertirlos."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques del Video Converter: seleccionar fitxers de vídeo, triar un format de sortida i convertir-los."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje programu Video Converter: wybieranie plików wideo, wybór formatu wyjściowego i ich konwersję."
+            "value": "Tento manuál popisuje rozhraní a základní operace Video Converteru: výběr videosouborů, volbu výstupního formátu a jejich převod."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i Video Converter: valg af videofiler, valg af outputformat og konvertering af dem."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του Video Converter: επιλογή αρχείων βίντεο, επιλογή μορφής εξόδου και μετατροπή τους."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de Video Converter: seleccionar archivos de video, elegir un formato de salida y convertirlos."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de Video Converter: seleccionar archivos de video, elegir un formato de salida y convertirlos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "Tämä käsikirja kattaa Video Converterin käyttöliittymän ja perustoiminnot: videotiedostojen valitseminen, tulostusmuodon valinta ja niiden muuntaminen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base de Video Converter : sélectionner les fichiers vidéo, choisir un format de sortie et les convertir."
+            "value": "Ce manuel couvre l'interface et les opérations de base de Video Converter : sélectionner des fichiers vidéo, choisir un format de sortie et les convertir."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של Video Converter: בחירת קובצי וידאו, בחירת פורמט פלט והמרתם."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "यह मैन्युअल Video Converter के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: वीडियो फ़ाइलें चुनना, आउटपुट फ़ॉर्मेट चुनना और उन्हें कन्वर्ट करना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u Video Converteru: odabir videodatoteka, odabir izlaznog formata i njihovu pretvorbu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "Ez a kézikönyv a Video Converter felületét és alapvető műveleteit ismerteti: videofájlok kiválasztása, kimeneti formátum választása és átalakításuk."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan pengoperasian dasar Video Converter: memilih file video, memilih format output, dan mengonversinya."
+            "value": "Manual ini merangkumi antara muka dan operasi asas Video Converter: memilih fail video, memilih format output dan menukarnya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i Video Converter: velge videofiler, velge utdataformat og konvertere dem."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual aborda a interface e as operações básicas do Video Converter: seleção de arquivos de vídeo, escolha de um formato de saída e conversão deles."
+            "value": "Este manual abrange a interface e as operações básicas do Video Converter: selecionar ficheiros de vídeo, escolher um formato de saída e convertê-los."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base di Video Converter: selezione di file video, scelta di un formato di output e conversione."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale Video Converter: selectarea fișierelor video, alegerea unui format de ieșire și conversia acestora."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje programu Video Converter: wybieranie plików wideo, wybór formatu wyjściowego i ich konwersję."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie Video Convertera: výber videosúborov, voľbu výstupného formátu a ich konverziu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of Video Converter: selecting video files, choosing an output format, and converting them."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i Video Converter: välja videofiler, välja utdataformat och konvertera dem."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом руководстве описаны интерфейс и основные операции Video Converter: выбор видеофайлов, выбор выходного формата и их конвертация."
+            "value": "Цей посібник охоплює інтерфейс і базові операції Video Converter: вибір відеофайлів, вибір вихідного формату та їх перетворення."
           }
         }
       }
@@ -8710,37 +8710,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -8752,67 +8752,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -8948,31 +8948,31 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwerter wideo"
+            "value": "Převodník videa"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "Videokonverter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "Μετατροπέας βίντεο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convertidor de vídeo"
+            "value": "Convertidor de video"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "Videomuunnin"
           }
         },
         "fr-CA": {
@@ -8984,37 +8984,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "ממיר וידאו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "वीडियो कन्वर्टर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "Pretvarač videa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "Videóátalakító"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konverter Video"
+            "value": "Penukar Video"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "Videokonverterer"
           }
         },
         "pt-PT": {
@@ -9026,25 +9026,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convertitore video"
+            "value": "Convertor video"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwerter wideo"
+            "value": "Prevodník videa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Video Converter"
+            "value": "Videokonverterare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Видео конвертер"
+            "value": "Перетворювач відео"
           }
         }
       }

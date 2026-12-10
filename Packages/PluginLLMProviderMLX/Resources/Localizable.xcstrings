@@ -127,25 +127,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando modelo…"
+            "value": "S'està carregant el model…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie modelu…"
+            "value": "Načítání modelu…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "Indlæser model…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "Φόρτωση μοντέλου…"
           }
         },
         "es-419": {
@@ -157,7 +157,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "Ladataan mallia…"
           }
         },
         "fr-CA": {
@@ -169,67 +169,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "טוען מודל…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "मॉडल लोड हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "Učitavanje modela…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "Modell betöltése…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat model…"
+            "value": "Memuatkan model…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "Laster inn modell…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando modelo…"
+            "value": "A carregar o modelo…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento del modello…"
+            "value": "Se încarcă modelul…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie modelu…"
+            "value": "Načítava sa model…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading model…"
+            "value": "Läser in modell…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка модели…"
+            "value": "Завантаження моделі…"
           }
         }
       }
@@ -360,109 +360,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Procesando la entrada…"
+            "value": "S'està processant l'indicació…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przetwarzanie polecenia…"
+            "value": "Zpracování výzvy…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "Behandler prompt…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "Επεξεργασία προτροπής…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Procesando la entrada…"
+            "value": "Procesando el mensaje…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "Käsitellään kehotetta…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Traitement de l’invite…"
+            "value": "Traitement de l'invite…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "מעבד את ההנחיה…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "प्रॉम्प्ट प्रोसेस हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "Obrada upita…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "Kérés feldolgozása…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memproses prompt…"
+            "value": "Memproses gesaan…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "Behandler ledetekst…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processando o prompt…"
+            "value": "A processar o pedido…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elaborazione del prompt…"
+            "value": "Se procesează promptul…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przetwarzanie polecenia…"
+            "value": "Spracúva sa výzva…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing prompt…"
+            "value": "Bearbetar prompten…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обработка запроса…"
+            "value": "Обробка запиту…"
           }
         }
       }

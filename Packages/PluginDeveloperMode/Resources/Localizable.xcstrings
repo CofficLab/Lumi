@@ -127,37 +127,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modo desarrollador"
+            "value": "Mode de desenvolupament"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tryb programisty"
+            "value": "Vývojářský režim"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "Udviklertilstand"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "Λειτουργία προγραμματιστή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modo desarrollador"
+            "value": "Modo de desarrollo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "Kehittäjätila"
           }
         },
         "fr-CA": {
@@ -169,67 +169,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "מצב מפתח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "डेवलपर मोड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "Način za razvojne programere"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "Fejlesztői mód"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mode pengembang"
+            "value": "Mod Pembangun"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "Utviklermodus"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modo de desenvolvedor"
+            "value": "Modo de programador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modalità sviluppatore"
+            "value": "Mod pentru dezvoltatori"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tryb programisty"
+            "value": "Vývojársky režim"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode"
+            "value": "Utvecklarläge"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Режим разработчика"
+            "value": "Режим розробника"
           }
         }
       }
@@ -360,13 +360,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "DESARROLLO"
+            "value": "DEV"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "ROZW"
+            "value": "DEV"
           }
         },
         "da": {
@@ -384,7 +384,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "DESARROLLO"
+            "value": "DEV"
           }
         },
         "fi": {
@@ -396,7 +396,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "DÉVELOPPEUR"
+            "value": "DEV"
           }
         },
         "he": {
@@ -426,7 +426,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "PERANGKAT"
+            "value": "DEV"
           }
         },
         "nb": {
@@ -450,7 +450,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ROZW"
+            "value": "DEV"
           }
         },
         "sv": {
@@ -462,7 +462,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "РАЗРАБОТЧИК"
+            "value": "DEV"
           }
         }
       }
@@ -593,37 +593,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El modo desarrollador está habilitado"
+            "value": "El mode de desenvolupament està activat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tryb programisty jest włączony"
+            "value": "Vývojářský režim je povolen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "Udviklertilstand er aktiveret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "Η λειτουργία προγραμματιστή είναι ενεργοποιημένη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El modo desarrollador está habilitado"
+            "value": "El modo de desarrollo está activado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "Kehittäjätila on käytössä"
           }
         },
         "fr-CA": {
@@ -635,67 +635,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "מצב מפתח מופעל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "डेवलपर मोड सक्षम है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "Način za razvojne programere je omogućen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "A fejlesztői mód engedélyezve van"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mode pengembang diaktifkan"
+            "value": "Mod Pembangun didayakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "Utviklermodus er aktivert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O modo de desenvolvedor está ativado"
+            "value": "O modo de programador está ativado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La modalità sviluppatore è abilitata"
+            "value": "Modul pentru dezvoltatori este activat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tryb programisty jest włączony"
+            "value": "Vývojársky režim je povolený"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is enabled"
+            "value": "Utvecklarläget är aktiverat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Режим разработчика включен"
+            "value": "Режим розробника увімкнено"
           }
         }
       }
@@ -826,37 +826,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El modo desarrollador está deshabilitado"
+            "value": "El mode de desenvolupament està desactivat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tryb programisty jest wyłączony"
+            "value": "Vývojářský režim je zakázán"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "Udviklertilstand er deaktiveret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "Η λειτουργία προγραμματιστή είναι απενεργοποιημένη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El modo desarrollador está deshabilitado"
+            "value": "El modo de desarrollo está desactivado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "Kehittäjätila on poissa käytöstä"
           }
         },
         "fr-CA": {
@@ -868,67 +868,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "מצב מפתח מושבת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "डेवलपर मोड अक्षम है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "Način za razvojne programere je onemogućen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "A fejlesztői mód le van tiltva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mode pengembang dinonaktifkan"
+            "value": "Mod Pembangun dinyahdayakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "Utviklermodus er deaktivert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O modo de desenvolvedor está desativado"
+            "value": "O modo de programador está desativado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La modalità sviluppatore è disabilitata"
+            "value": "Modul pentru dezvoltatori este dezactivat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tryb programisty jest wyłączony"
+            "value": "Vývojársky režim je zakázaný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Developer mode is disabled"
+            "value": "Utvecklarläget är inaktiverat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Режим разработчика отключен"
+            "value": "Режим розробника вимкнено"
           }
         }
       }

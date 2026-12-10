@@ -162,7 +162,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "+%ld"
+            "value": "+%lld"
           }
         },
         "he": {
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerrar búsqueda"
+            "value": "Tanca la cerca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij wyszukiwanie"
+            "value": "Zavřít hledání"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "Luk søgning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "Κλείσιμο αναζήτησης"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "Sulje haku"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "סגירת החיפוש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "खोज बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "Zatvori pretraživanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "Keresés bezárása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutup pencarian"
+            "value": "Tutup carian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "Lukk søk"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi la ricerca"
+            "value": "Închide căutarea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij wyszukiwanie"
+            "value": "Zavrieť hľadanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close search"
+            "value": "Stäng sökning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закрыть поиск"
+            "value": "Закрити пошук"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estado actual"
+            "value": "Estat actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny stan"
+            "value": "Aktuální stav"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "Aktuel status"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "Τρέχουσα κατάσταση"
           }
         },
         "es-419": {
@@ -620,79 +620,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "Nykyinen tila"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Statut actuel"
+            "value": "État actuel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "מצב נוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "वर्तमान स्थिति"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "Trenutačni status"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "Jelenlegi állapot"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status Saat Ini"
+            "value": "Status Semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "Gjeldende status"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Status atual"
+            "value": "Estado atual"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stato attuale"
+            "value": "Stare curentă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualny stan"
+            "value": "Aktuálny stav"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current Status"
+            "value": "Aktuell status"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий статус"
+            "value": "Поточний стан"
           }
         }
       }
@@ -822,13 +822,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "ESC"
+            "value": "Esc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyjście"
+            "value": "Esc"
           }
         },
         "da": {
@@ -846,7 +846,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "ESC"
+            "value": "Esc"
           }
         },
         "fi": {
@@ -912,7 +912,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyjście"
+            "value": "Esc"
           }
         },
         "sv": {
@@ -1055,25 +1055,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Búsqueda rápida de archivos con Cmd+P"
+            "value": "Cerca ràpida de fitxers amb Cmd+P"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie wyszukiwanie plików za pomocą Cmd+P"
+            "value": "Rychlé hledání souborů pomocí Cmd+P"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Hurtig filsøgning med Cmd+P"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Γρήγορη αναζήτηση αρχείων με Cmd+P"
           }
         },
         "es-419": {
@@ -1085,7 +1085,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Nopea tiedostohaku Cmd+P:llä"
           }
         },
         "fr-CA": {
@@ -1097,67 +1097,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "חיפוש קבצים מהיר עם Cmd+P"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Cmd+P से तेज़ फ़ाइल खोज"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Brzo pretraživanje datoteka pomoću Cmd+P"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Gyors fájlkeresés a Cmd+P billentyűvel"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pencarian file cepat dengan Cmd+P"
+            "value": "Carian fail pantas dengan Cmd+P"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Rask filsøk med Cmd+P"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesquisa rápida de arquivos com Cmd+P"
+            "value": "Pesquisa rápida de ficheiros com Cmd+P"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ricerca rapida dei file con Cmd+P"
+            "value": "Căutare rapidă de fișiere cu Cmd+P"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie wyszukiwanie plików za pomocą Cmd+P"
+            "value": "Rýchle vyhľadávanie súborov pomocou Cmd+P"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fast file search with Cmd+P"
+            "value": "Snabb filsökning med Cmd+P"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Быстрый поиск файлов с помощью Cmd+P"
+            "value": "Швидкий пошук файлів через Cmd+P"
           }
         }
       }
@@ -1287,37 +1287,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La indexación de archivos es automática al cambiar de proyecto."
+            "value": "La indexació de fitxers és automàtica en canviar de projecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowanie plików odbywa się automatycznie przy przełączaniu projektów"
+            "value": "Indexace souborů je při přepnutí projektu automatická"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "Filindeksering er automatisk, når du skifter projekt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "Η ευρετηρίαση αρχείων γίνεται αυτόματα κατά την εναλλαγή έργων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La indexación de archivos es automática al cambiar de proyecto."
+            "value": "La indexación de archivos es automática al cambiar de proyecto"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "Tiedostojen indeksointi on automaattista projektia vaihdettaessa"
           }
         },
         "fr-CA": {
@@ -1329,67 +1329,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "אינדוקס הקבצים אוטומטי בעת החלפת פרויקטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "प्रोजेक्ट स्विच करते समय फ़ाइल इंडेक्सिंग स्वचालित है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "Indeksiranje datoteka automatsko je pri prebacivanju projekata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "A fájlindexelés automatikus projektek váltásakor"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengindeksan file dilakukan secara otomatis saat berpindah proyek"
+            "value": "Pengindeksan fail adalah automatik semasa menukar projek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "Filindeksering er automatisk når du bytter prosjekt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A indexação de arquivos é automática ao alternar projetos"
+            "value": "A indexação de ficheiros é automática ao mudar de projeto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'indicizzazione dei file è automatica quando si cambia progetto"
+            "value": "Indexarea fișierelor este automată la schimbarea proiectelor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowanie plików odbywa się automatycznie przy przełączaniu projektów"
+            "value": "Indexovanie súborov je automatické pri prepnutí projektu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "File indexing is automatic when switching projects"
+            "value": "Filindexering sker automatiskt när du byter projekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Индексация файлов происходит автоматически при переключении проектов."
+            "value": "Індексація файлів відбувається автоматично під час перемикання проєктів"
           }
         }
       }
@@ -1519,37 +1519,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo utilizar"
+            "value": "Com utilitzar-ho"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak używać"
+            "value": "Jak používat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Sådan bruges det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Πώς να το χρησιμοποιήσετε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo utilizar"
+            "value": "Cómo usar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Näin käytät"
           }
         },
         "fr-CA": {
@@ -1561,67 +1561,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "איך להשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "इसका उपयोग कैसे करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Kako koristiti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Használat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Menggunakan"
+            "value": "Cara Guna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Slik bruker du"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Como usar"
+            "value": "Como utilizar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come usare"
+            "value": "Cum se utilizează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak używać"
+            "value": "Ako používať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How to Use"
+            "value": "Så använder du"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как использовать"
+            "value": "Як користуватися"
           }
         }
       }
@@ -1751,37 +1751,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegar por los resultados"
+            "value": "Navega pels resultats"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nawiguj po wynikach"
+            "value": "Procházet výsledky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Naviger i resultater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Πλοήγηση στα αποτελέσματα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegar por los resultados"
+            "value": "Navega por los resultados"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Selaa tuloksia"
           }
         },
         "fr-CA": {
@@ -1793,25 +1793,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "ניווט בתוצאות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "परिणामों में नेविगेट करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Navigiraj rezultatima"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Találatok közti navigálás"
           }
         },
         "ms": {
@@ -1823,37 +1823,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Naviger i resultater"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navegue pelos resultados"
+            "value": "Navegar pelos resultados"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esplora i risultati"
+            "value": "Navigați printre rezultate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nawiguj po wynikach"
+            "value": "Prechádzať výsledky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Navigate results"
+            "value": "Navigera i resultat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Навигация по результатам"
+            "value": "Переміщатися результатами"
           }
         }
       }
@@ -1983,25 +1983,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ningún proyecto seleccionado"
+            "value": "Cap projecte seleccionat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano projektu"
+            "value": "Není vybrán žádný projekt"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Intet projekt valgt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Δεν έχει επιλεγεί έργο"
           }
         },
         "es-419": {
@@ -2013,7 +2013,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Ei valittua projektia"
           }
         },
         "fr-CA": {
@@ -2025,37 +2025,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "לא נבחר פרויקט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "कोई प्रोजेक्ट चयनित नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Nije odabran projekt"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Nincs kiválasztott projekt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada proyek yang dipilih"
+            "value": "Tiada projek dipilih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Ingen prosjekt valgt"
           }
         },
         "pt-PT": {
@@ -2067,25 +2067,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun progetto selezionato"
+            "value": "Niciun proiect selectat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie wybrano projektu"
+            "value": "Nie je vybratý žiadny projekt"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No project selected"
+            "value": "Inget projekt valt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проект не выбран"
+            "value": "Проєкт не вибрано"
           }
         }
       }
@@ -2215,37 +2215,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir búsqueda de archivos"
+            "value": "Obre la cerca de fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz wyszukiwanie plików"
+            "value": "Otevřít hledání souborů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "Åbn filsøgning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "Άνοιγμα αναζήτησης αρχείων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir búsqueda de archivos"
+            "value": "Abrir la búsqueda de archivos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "Avaa tiedostohaku"
           }
         },
         "fr-CA": {
@@ -2257,67 +2257,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "פתח חיפוש קבצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "फ़ाइल खोज खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "Otvori pretraživanje datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "Fájlkeresés megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka pencarian file"
+            "value": "Buka carian fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "Åpne filsøk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra a pesquisa de arquivos"
+            "value": "Abrir a pesquisa de ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la ricerca file"
+            "value": "Deschide căutarea de fișiere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz wyszukiwanie plików"
+            "value": "Otvoriť hľadanie súborov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open file search"
+            "value": "Öppna filsökning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть поиск файла"
+            "value": "Відкрити пошук файлів"
           }
         }
       }
@@ -2447,109 +2447,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un proyecto para habilitar la búsqueda de archivos"
+            "value": "Selecciona un projecte per habilitar la cerca de fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt, aby umożliwić wyszukiwanie plików"
+            "value": "Vyberte projekt pro povolení hledání souborů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "Vælg et projekt for at aktivere filsøgning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "Επιλέξτε έργο για να ενεργοποιήσετε την αναζήτηση αρχείων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccione un proyecto para habilitar la búsqueda de archivos"
+            "value": "Selecciona un proyecto para habilitar la búsqueda de archivos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "Valitse projekti ottaaksesi tiedostohaun käyttöön"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Veuillez sélectionner un projet pour activer la recherche de fichiers"
+            "value": "Sélectionnez un projet pour activer la recherche de fichiers"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "בחרו פרויקט כדי לאפשר חיפוש קבצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "फ़ाइल खोज सक्षम करने के लिए कोई प्रोजेक्ट चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "Odaberite projekt za omogućivanje pretraživanja datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "Válasszon projektet a fájlkeresés engedélyezéséhez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Silakan pilih proyek untuk mengaktifkan pencarian file"
+            "value": "Pilih projek untuk mendayakan carian fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "Velg et prosjekt for å aktivere filsøk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione um projeto para ativar a pesquisa de arquivos"
+            "value": "Seleciona um projeto para ativar a pesquisa de ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona un progetto per abilitare la ricerca dei file"
+            "value": "Selectați un proiect pentru a activa căutarea de fișiere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz projekt, aby umożliwić wyszukiwanie plików"
+            "value": "Vyberte projekt na povolenie hľadania súborov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Please select a project to enable file search"
+            "value": "Välj ett projekt för att aktivera filsökning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пожалуйста, выберите проект, чтобы включить поиск файлов"
+            "value": "Виберіть проєкт, щоб увімкнути пошук файлів"
           }
         }
       }
@@ -2679,25 +2679,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyecto indexado"
+            "value": "Projecte indexat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projekt zaindeksowany"
+            "value": "Projekt indexován"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "Projekt indekseret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "Το έργο ευρετηριάστηκε"
           }
         },
         "es-419": {
@@ -2709,7 +2709,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "Projekti indeksoitu"
           }
         },
         "fr-CA": {
@@ -2721,37 +2721,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "הפרויקט אינדוקס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "प्रोजेक्ट इंडेक्स किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "Projekt indeksiran"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "Projekt indexelve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proyek diindeks"
+            "value": "Projek diindeks"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "Prosjekt indeksert"
           }
         },
         "pt-PT": {
@@ -2763,25 +2763,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Progetto indicizzato"
+            "value": "Proiect indexat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Projekt zaindeksowany"
+            "value": "Projekt indexovaný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Project indexed"
+            "value": "Projekt indexerat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проект проиндексирован"
+            "value": "Проєкт проіндексовано"
           }
         }
       }
@@ -2911,25 +2911,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Búsqueda rápida de archivos"
+            "value": "Cerca ràpida de fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie wyszukiwanie plików"
+            "value": "Rychlé hledání souborů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "Hurtig filsøgning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "Γρήγορη αναζήτηση αρχείων"
           }
         },
         "es-419": {
@@ -2941,7 +2941,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "Pikatiedostohaku"
           }
         },
         "fr-CA": {
@@ -2953,67 +2953,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "חיפוש קבצים מהיר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "त्वरित फ़ाइल खोज"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "Brzo pretraživanje datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "Gyors fájlkeresés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pencarian File Cepat"
+            "value": "Carian Fail Pantas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "Hurtig filsøk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesquisa rápida de arquivos"
+            "value": "Pesquisa rápida de ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ricerca rapida dei file"
+            "value": "Căutare rapidă de fișiere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szybkie wyszukiwanie plików"
+            "value": "Rýchle hľadanie súborov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quick File Search"
+            "value": "Snabb filsökning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Быстрый поиск файлов"
+            "value": "Швидкий пошук файлів"
           }
         }
       }
@@ -3143,25 +3143,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleccionar archivo"
+            "value": "Selecciona un fitxer"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz plik"
+            "value": "Vybrat soubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "Vælg fil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "Επιλογή αρχείου"
           }
         },
         "es-419": {
@@ -3173,7 +3173,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "Valitse tiedosto"
           }
         },
         "fr-CA": {
@@ -3185,67 +3185,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "בחר קובץ"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "फ़ाइल चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "Odaberi datoteku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "Fájl kijelölése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih berkas"
+            "value": "Pilih fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "Velg fil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Selecione o arquivo"
+            "value": "Selecionar ficheiro"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seleziona file"
+            "value": "Selectează fișierul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz plik"
+            "value": "Vybrať súbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Select file"
+            "value": "Välj fil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите файл"
+            "value": "Вибрати файл"
           }
         }
       }
@@ -3375,25 +3375,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar archivos..."
+            "value": "Cerca fitxers..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj pliki..."
+            "value": "Hledat soubory..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "Søg efter filer..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "Αναζήτηση αρχείων..."
           }
         },
         "es-419": {
@@ -3405,7 +3405,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "Hae tiedostoja..."
           }
         },
         "fr-CA": {
@@ -3417,67 +3417,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "חפש קבצים..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "फ़ाइलें खोजें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "Pretraži datoteke..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "Fájlok keresése..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cari file..."
+            "value": "Cari fail..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "Søk etter filer..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesquisar arquivos..."
+            "value": "Pesquisar ficheiros..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca file..."
+            "value": "Caută fișiere..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj pliki..."
+            "value": "Hľadať súbory..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search files..."
+            "value": "Sök filer..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск файлов..."
+            "value": "Пошук файлів..."
           }
         }
       }
@@ -3607,25 +3607,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se puede abrir el archivo seleccionado"
+            "value": "No es pot obrir el fitxer seleccionat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć wybranego pliku"
+            "value": "Vybraný soubor nelze otevřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "Kan ikke åbne den valgte fil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "Δεν είναι δυνατό το άνοιγμα του επιλεγμένου αρχείου"
           }
         },
         "es-419": {
@@ -3637,7 +3637,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "Valittua tiedostoa ei voi avata"
           }
         },
         "fr-CA": {
@@ -3649,67 +3649,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "לא ניתן לפתוח את הקובץ הנבחר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "चयनित फ़ाइल नहीं खोली जा सकती"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "Nije moguće otvoriti odabranu datoteku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "A kijelölt fájl nem nyitható meg"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat membuka file yang dipilih"
+            "value": "Fail yang dipilih tidak dapat dibuka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "Kan ikke åpne den valgte filen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não é possível abrir o arquivo selecionado"
+            "value": "Não é possível abrir o ficheiro selecionado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile aprire il file selezionato"
+            "value": "Fișierul selectat nu poate fi deschis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można otworzyć wybranego pliku"
+            "value": "Vybraný súbor nie je možné otvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Can't open the selected file"
+            "value": "Det går inte att öppna den valda filen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не могу открыть выбранный файл"
+            "value": "Не вдається відкрити вибраний файл"
           }
         }
       }
@@ -3839,37 +3839,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay archivos coincidentes"
+            "value": "Cap fitxer coincident"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak pasujących plików"
+            "value": "Žádné odpovídající soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "Ingen matchende filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "Κανένα αντίστοιχο αρχείο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay archivos coincidentes"
+            "value": "Sin archivos coincidentes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "Ei vastaavia tiedostoja"
           }
         },
         "fr-CA": {
@@ -3881,67 +3881,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "אין קבצים מתאימים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "कोई मेल खाती फ़ाइल नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "Nema odgovarajućih datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "Nincsenek egyező fájlok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada file yang cocok"
+            "value": "Tiada fail sepadan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "Ingen samsvarende filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum arquivo correspondente"
+            "value": "Sem ficheiros correspondentes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun file corrispondente"
+            "value": "Niciun fișier potrivit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak pasujących plików"
+            "value": "Žiadne zodpovedajúce súbory"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No matching files"
+            "value": "Inga matchande filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет подходящих файлов"
+            "value": "Немає відповідних файлів"
           }
         }
       }
@@ -4071,25 +4071,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexando archivos..."
+            "value": "S'estan indexant els fitxers..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowanie plików..."
+            "value": "Indexování souborů..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "Indekserer filer..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "Ευρετηρίαση αρχείων..."
           }
         },
         "es-419": {
@@ -4101,7 +4101,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "Indeksoidaan tiedostoja..."
           }
         },
         "fr-CA": {
@@ -4113,67 +4113,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "מאנדקס קבצים..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "फ़ाइलें इंडेक्स हो रही हैं..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "Indeksiranje datoteka..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "Fájlok indexelése..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengindeks file..."
+            "value": "Mengindeks fail..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "Indekserer filer..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexando arquivos..."
+            "value": "A indexar ficheiros..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indicizzazione dei file..."
+            "value": "Se indexează fișierele..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indeksowanie plików..."
+            "value": "Indexujú sa súbory..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Indexing files..."
+            "value": "Indexerar filer..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Индексирование файлов..."
+            "value": "Індексування файлів..."
           }
         }
       }

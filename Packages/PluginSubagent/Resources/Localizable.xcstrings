@@ -591,25 +591,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelado"
+            "value": "Cancel·lat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anulowano"
+            "value": "Zrušeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "Annulleret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "Ακυρώθηκε"
           }
         },
         "es-419": {
@@ -621,7 +621,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "Peruttu"
           }
         },
         "fr-CA": {
@@ -633,25 +633,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "בוטל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "रद्द किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "Otkazano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "Megszakítva"
           }
         },
         "ms": {
@@ -663,7 +663,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "Avbrutt"
           }
         },
         "pt-PT": {
@@ -675,25 +675,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annullato"
+            "value": "Anulat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anulowano"
+            "value": "Zrušené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelled"
+            "value": "Avbruten"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отменено"
+            "value": "Скасовано"
           }
         }
       }
@@ -824,25 +824,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completado"
+            "value": "Completat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukończono"
+            "value": "Dokončeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Fuldført"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Ολοκληρώθηκε"
           }
         },
         "es-419": {
@@ -854,7 +854,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Valmis"
           }
         },
         "fr-CA": {
@@ -866,25 +866,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "הושלם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "पूर्ण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Dovršeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Befejezve"
           }
         },
         "ms": {
@@ -896,7 +896,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Fullført"
           }
         },
         "pt-PT": {
@@ -908,19 +908,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completato"
+            "value": "Finalizat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukończono"
+            "value": "Dokončené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Completed"
+            "value": "Slutförd"
           }
         },
         "uk": {
@@ -1057,25 +1057,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duración"
+            "value": "Durada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas trwania"
+            "value": "Trvání"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "Varighed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "Διάρκεια"
           }
         },
         "es-419": {
@@ -1087,7 +1087,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "Kesto"
           }
         },
         "fr-CA": {
@@ -1099,37 +1099,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "משך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "अवधि"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "Trajanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "Időtartam"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durasi"
+            "value": "Tempoh"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "Varighet"
           }
         },
         "pt-PT": {
@@ -1141,25 +1141,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Durata"
+            "value": "Durată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czas trwania"
+            "value": "Trvanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Duration"
+            "value": "Längd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Продолжительность"
+            "value": "Тривалість"
           }
         }
       }
@@ -1290,37 +1290,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fallido"
+            "value": "Ha fallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się"
+            "value": "Selhalo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Mislykkedes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Απέτυχε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fallido"
+            "value": "Falló"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Epäonnistui"
           }
         },
         "fr-CA": {
@@ -1332,25 +1332,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "נכשל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Nije uspjelo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Sikertelen"
           }
         },
         "ms": {
@@ -1362,37 +1362,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Mislyktes"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha"
+            "value": "Falhou"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fallito"
+            "value": "Eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się"
+            "value": "Zlyhalo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Misslyckades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось"
+            "value": "Не вдалося"
           }
         }
       }
@@ -1523,37 +1523,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminado"
+            "value": "Acabat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skończone"
+            "value": "Dokončeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "Afsluttet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "Ολοκληρώθηκε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminado"
+            "value": "Finalizado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "Valmis"
           }
         },
         "fr-CA": {
@@ -1565,25 +1565,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "הסתיים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "समाप्त"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "Završeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "Befejezve"
           }
         },
         "ms": {
@@ -1595,7 +1595,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "Ferdig"
           }
         },
         "pt-PT": {
@@ -1607,25 +1607,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finito"
+            "value": "Finalizat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skończone"
+            "value": "Dokončené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Finished"
+            "value": "Klar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закончено"
+            "value": "Завершено"
           }
         }
       }
@@ -1756,37 +1756,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay subagentes en esta conversación."
+            "value": "No hi ha subagents en aquesta conversa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak subagentów w tej rozmowie"
+            "value": "V této konverzaci nejsou žádní subagenti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "Ingen subagenter i denne samtale"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "Δεν υπάρχουν υποπράκτορες σε αυτή τη συζήτηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No hay subagentes en esta conversación."
+            "value": "No hay subagentes en esta conversación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "Ei aliedustajia tässä keskustelussa"
           }
         },
         "fr-CA": {
@@ -1798,67 +1798,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "אין תתי-סוכנים בשיחה הזו"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "इस बातचीत में कोई सबएजेंट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "Nema podagenata u ovom razgovoru"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "Nincsenek alügynökök ebben a beszélgetésben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada subagen dalam percakapan ini"
+            "value": "Tiada subagen dalam perbualan ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "Ingen underagenter i denne samtalen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não há subagentes nesta conversa"
+            "value": "Sem subagentes nesta conversa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun subagente in questa conversazione"
+            "value": "Niciun subagent în această conversație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak subagentów w tej rozmowie"
+            "value": "V tejto konverzácii nie sú žiadni subagenti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No subagents in this conversation"
+            "value": "Inga underagenter i den här konversationen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом разговоре нет субагентов"
+            "value": "У цій розмові немає субагентів"
           }
         }
       }
@@ -1989,25 +1989,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "En cola"
+            "value": "En cua"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "W kolejce"
+            "value": "Ve frontě"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "I kø"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "Σε ουρά"
           }
         },
         "es-419": {
@@ -2019,7 +2019,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "Jonossa"
           }
         },
         "fr-CA": {
@@ -2031,67 +2031,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "בתור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "कतार में"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "U redu čekanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "Várólistán"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengantri"
+            "value": "Dalam baris gilir"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "I kø"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na fila"
+            "value": "Em fila"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In coda"
+            "value": "În coadă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "W kolejce"
+            "value": "Vo fronte"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Queued"
+            "value": "I kö"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В очереди"
+            "value": "У черзі"
           }
         }
       }
@@ -2222,109 +2222,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "corriendo"
+            "value": "S'està executant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieganie"
+            "value": "Spouští se"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Kører"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Εκτελείται"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "corriendo"
+            "value": "En ejecución"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Suoritetaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Courir"
+            "value": "En cours d'exécution"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "פועל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "चल रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Pokreće se"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Fut…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berlari"
+            "value": "Sedang berjalan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Kjører"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correndo"
+            "value": "A executar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Correre"
+            "value": "Se execută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieganie"
+            "value": "Spúšťa sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Körs"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Бег"
+            "value": "Виконується"
           }
         }
       }
@@ -2455,109 +2455,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parando"
+            "value": "S'està aturant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatrzymywanie"
+            "value": "Zastavování"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "Stopper"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "Διακοπή σε εξέλιξη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parando"
+            "value": "Deteniendo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "Pysäytetään"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrêt"
+            "value": "Arrêt en cours"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "עוצר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "रोका जा रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "Zaustavljanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "Leállítás folyamatban"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berhenti"
+            "value": "Menghentikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "Stopper"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parando"
+            "value": "A parar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fermarsi"
+            "value": "Se oprește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zatrzymywanie"
+            "value": "Zastavuje sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stopping"
+            "value": "Stoppar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Остановка"
+            "value": "Зупинення"
           }
         }
       }
@@ -2688,25 +2688,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagente"
+            "value": "Subagent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Podsagent"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Underagent"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Υποπράκτορας"
           }
         },
         "es-419": {
@@ -2718,7 +2718,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Ala-agentti"
           }
         },
         "fr-CA": {
@@ -2730,25 +2730,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "תת-סוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "सबएजेंट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Podagent"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Alügynök"
           }
         },
         "ms": {
@@ -2760,7 +2760,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Underagent"
           }
         },
         "pt-PT": {
@@ -2772,19 +2772,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagente"
+            "value": "Subagent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Podagent"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent"
+            "value": "Underagent"
           }
         },
         "uk": {
@@ -2921,67 +2921,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarea de subagente"
+            "value": "Tasca del subagent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zadanie subagenta"
+            "value": "Úloha podsagenta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "Underagentopgave"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "Εργασία υποπράκτορα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarea de subagente"
+            "value": "Tarea del subagente"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "Ala-agentin tehtävä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tâche de sous-agent"
+            "value": "Tâche du sous-agent"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "משימת תת-סוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "सबएजेंट कार्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "Zadatak podagenta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "Alügynök-feladat"
           }
         },
         "ms": {
@@ -2993,37 +2993,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "Underagentoppgave"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarefa de subagente"
+            "value": "Tarefa do subagente"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attività del subagente"
+            "value": "Sarcină de subagent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zadanie subagenta"
+            "value": "Úloha podagenta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagent task"
+            "value": "Underagentuppgift"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Задача субагента"
+            "value": "Завдання субагента"
           }
         }
       }
@@ -3154,25 +3154,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagentes"
+            "value": "Subagents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagenci"
+            "value": "Podsagentti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "Underagenter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "Υποπράκτορες"
           }
         },
         "es-419": {
@@ -3184,7 +3184,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "Ala-agentit"
           }
         },
         "fr-CA": {
@@ -3196,25 +3196,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "תת-סוכנים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "सबएजेंट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "Podagenti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "Alügynökök"
           }
         },
         "ms": {
@@ -3226,7 +3226,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "Underagenter"
           }
         },
         "pt-PT": {
@@ -3238,25 +3238,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagenti"
+            "value": "Subagenți"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagenci"
+            "value": "Podagenti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Subagents"
+            "value": "Underagenter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Субагенты"
+            "value": "Субагенти"
           }
         }
       }
@@ -3387,37 +3387,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo agotado"
+            "value": "S'ha esgotat el temps"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upłynął limit czasu"
+            "value": "Vypršel časový limit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "Tidsudløb"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "Έληξε ο χρόνος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiempo agotado"
+            "value": "Se agotó el tiempo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "Aikakatkaisu"
           }
         },
         "fr-CA": {
@@ -3429,67 +3429,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "פסק הזמן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "समय समाप्त"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "Isteklo vrijeme"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "Időtúllépés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waktu habis"
+            "value": "Tamat masa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "Tidsavbrudd"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempo limite esgotado"
+            "value": "Tempo esgotado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timeout"
+            "value": "Timp expirat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upłynął limit czasu"
+            "value": "Vypršal časový limit"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Timed out"
+            "value": "Tidsgräns överskriden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Время ожидания истекло"
+            "value": "Час вичерпано"
           }
         }
       }
@@ -3620,37 +3620,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Llamadas a herramientas"
+            "value": "Crides d'eines"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wywołania narzędzi"
+            "value": "Volání nástrojů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "Værktøjskald"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "Κλήσεις εργαλείων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Llamadas a herramientas"
+            "value": "Llamadas de herramientas"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "Työkalukutsut"
           }
         },
         "fr-CA": {
@@ -3662,25 +3662,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "קריאות כלים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "टूल कॉल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "Pozivi alata"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "Eszközhívások"
           }
         },
         "ms": {
@@ -3692,7 +3692,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "Verktøykall"
           }
         },
         "pt-PT": {
@@ -3704,25 +3704,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiamate degli strumenti"
+            "value": "Apeluri de instrumente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wywołania narzędzi"
+            "value": "Volania nástrojov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tool calls"
+            "value": "Verktygsanrop"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вызовы инструментов"
+            "value": "Виклики інструментів"
           }
         }
       }
@@ -3853,109 +3853,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "esperando por ti"
+            "value": "Esperant-te a tu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czekam na ciebie"
+            "value": "Čeká na vás"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "Afventer dig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "Σε αναμονή για εσάς"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "esperando por ti"
+            "value": "Esperándote"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "Odottaa sinua"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Je t'attends"
+            "value": "En attente de votre part"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "ממתין לך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "आपकी प्रतीक्षा में"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "Čeka vas"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "Önre vár"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menunggumu"
+            "value": "Menunggu anda"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "Venter på deg"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esperando por você"
+            "value": "À sua espera"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ti aspetto"
+            "value": "Vă așteaptă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czekam na ciebie"
+            "value": "Čaká na vás"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Waiting for you"
+            "value": "Väntar på dig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Жду тебя"
+            "value": "Очікує на вас"
           }
         }
       }
@@ -4086,25 +4086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Requiere atención"
+            "value": "Requereix atenció"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymaga uwagi"
+            "value": "Vyžaduje pozornost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "Kræver opmærksomhed"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "Χρειάζεται προσοχή"
           }
         },
         "es-419": {
@@ -4116,37 +4116,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "Vaatii huomiota"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attention requise"
+            "value": "Nécessite une attention"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "דורש טיפול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "ध्यान आवश्यक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "Zahtijeva pažnju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "Figyelmet igényel"
           }
         },
         "ms": {
@@ -4158,7 +4158,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "Trenger oppmerksomhet"
           }
         },
         "pt-PT": {
@@ -4170,25 +4170,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Richiede attenzione"
+            "value": "Necesită atenție"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymaga uwagi"
+            "value": "Vyžaduje pozornosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Needs attention"
+            "value": "Kräver uppmärksamhet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Требуется внимание"
+            "value": "Потребує уваги"
           }
         }
       }
@@ -4319,25 +4319,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Herramienta actual"
+            "value": "Eina actual"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżące narzędzie"
+            "value": "Aktuální nástroj"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "Aktuelt værktøj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "Τρέχον εργαλείο"
           }
         },
         "es-419": {
@@ -4349,7 +4349,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "Nykyinen työkalu"
           }
         },
         "fr-CA": {
@@ -4361,37 +4361,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "הכלי הנוכחי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "वर्तमान टूल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "Trenutačni alat"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "Jelenlegi eszköz"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alat saat ini"
+            "value": "Alat semasa"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "Gjeldende verktøy"
           }
         },
         "pt-PT": {
@@ -4403,25 +4403,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Strumento attuale"
+            "value": "Instrument curent"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bieżące narzędzie"
+            "value": "Aktuálny nástroj"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Current tool"
+            "value": "Aktuellt verktyg"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Текущий инструмент"
+            "value": "Поточний інструмент"
           }
         }
       }
@@ -4552,25 +4552,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensajes pendientes"
+            "value": "Missatges pendents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oczekujące wiadomości"
+            "value": "Čekající zprávy"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "Afventende beskeder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "Εκκρεμή μηνύματα"
           }
         },
         "es-419": {
@@ -4582,7 +4582,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "Odottavat viestit"
           }
         },
         "fr-CA": {
@@ -4594,37 +4594,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "הודעות ממתינות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "लंबित संदेश"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "Poruke na čekanju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "Függő üzenetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesan tertunda"
+            "value": "Mesej Menunggu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "Ventende meldinger"
           }
         },
         "pt-PT": {
@@ -4636,25 +4636,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Messaggi in attesa"
+            "value": "Mesaje în așteptare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oczekujące wiadomości"
+            "value": "Čakajúce správy"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending messages"
+            "value": "Väntande meddelanden"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ожидающие сообщения"
+            "value": "Очікувані повідомлення"
           }
         }
       }

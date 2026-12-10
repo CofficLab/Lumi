@@ -127,109 +127,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Complemento habilitado"
+            "value": "Connector activat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka włączona"
+            "value": "Zásuvný modul povolen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "Plugin aktiveret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "Πρόσθετο ενεργοποιημένο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Complemento habilitado"
+            "value": "Complemento activado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "Liitännäinen käytössä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin activé"
+            "value": "Extension activée"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "התוסף מופעל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "प्लगइन सक्षम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "Dodatak omogućen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "Bővítmény engedélyezve"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Diaktifkan"
+            "value": "Pemalam Didayakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "Programtillegg aktivert"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plug-in ativado"
+            "value": "Extensão ativada"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plug-in abilitato"
+            "value": "Modul activat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka włączona"
+            "value": "Zásuvný modul povolený"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Enabled"
+            "value": "Insticksmodul aktiverad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Плагин включен"
+            "value": "Плагін увімкнено"
           }
         }
       }
@@ -359,37 +359,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "ahora está habilitado."
+            "value": "ara està activat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "jest teraz włączony."
+            "value": "je nyní zapnuto."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "er nu slået til."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "είναι πλέον ενεργοποιημένο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "ahora está habilitado."
+            "value": "ahora está activado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "on nyt käytössä."
           }
         },
         "fr-CA": {
@@ -401,67 +401,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "מופעל כעת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "अब सक्षम है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "sada je omogućeno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "most már engedélyezve van."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "sekarang diaktifkan."
+            "value": "kini didayakan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "er nå aktivert."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "agora está habilitado."
+            "value": "está agora ativado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "è ora abilitato."
+            "value": "este acum activat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "jest teraz włączony."
+            "value": "je teraz zapnuté."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "is now enabled."
+            "value": "är nu aktiverat."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "теперь включен."
+            "value": "тепер увімкнено."
           }
         }
       }
@@ -591,109 +591,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo enviar el mensaje"
+            "value": "No s'ha pogut enviar el missatge"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się wysłać wiadomości"
+            "value": "Zprávu se nepodařilo odeslat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "Beskeden kunne ikke sendes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "Δεν ήταν δυνατή η αποστολή του μηνύματος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo enviar el mensaje"
+            "value": "No se ha podido enviar el mensaje"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "Viestin lähettäminen epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'envoi du message"
+            "value": "Impossible d'envoyer le message"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "לא ניתן לשלוח את ההודעה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "संदेश भेजने में विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "Poruku nije moguće poslati"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "Az üzenet küldése sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal Mengirim Pesan"
+            "value": "Gagal menghantar Mesej"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "Kunne ikke sende meldingen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao enviar mensagem"
+            "value": "Não foi possível enviar a mensagem"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile inviare il messaggio"
+            "value": "Mesajul nu a putut fi trimis"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się wysłać wiadomości"
+            "value": "Správu sa nepodarilo odoslať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to Send Message"
+            "value": "Det gick inte att skicka meddelandet"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось отправить сообщение"
+            "value": "Не вдалося надіслати повідомлення"
           }
         }
       }

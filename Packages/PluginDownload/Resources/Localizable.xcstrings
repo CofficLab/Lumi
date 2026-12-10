@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descargar Agente"
+            "value": "Baixa l'agent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobierz agenta"
+            "value": "Stáhnout agenta"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "Download agent"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "Λήψη πράκτορα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descargar Agente"
+            "value": "Descargar el agente"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "Lataa agentti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agent de téléchargement"
+            "value": "Télécharger l'agent"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "הורד סוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "एजेंट डाउनलोड करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "Preuzmi agenta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "Ügynök letöltése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unduh Agen"
+            "value": "Muat Turun Ejen"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "Last ned agent"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agente de download"
+            "value": "Transferir o agente"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scarica Agente"
+            "value": "Descarcă agentul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobierz agenta"
+            "value": "Stiahnuť agenta"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download Agent"
+            "value": "Ladda ner agent"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скачать агент"
+            "value": "Завантажити агента"
           }
         }
       }

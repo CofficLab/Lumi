@@ -127,25 +127,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "un complemento"
+            "value": "un connector"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "wtyczka"
+            "value": "zásuvný modul"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "et plugin"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "ένα πρόσθετο"
           }
         },
         "es-419": {
@@ -157,79 +157,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "liitännäinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "un plugin"
+            "value": "une extension"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "תוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "एक प्लगइन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "dodatak"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "egy bővítmény"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "sebuah plugin"
+            "value": "pemalam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "et programtillegg"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "um plug-in"
+            "value": "uma extensão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "un plugin"
+            "value": "un modul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "wtyczka"
+            "value": "zásuvný modul"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "a plugin"
+            "value": "ett insticksmodul"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "плагин"
+            "value": "плагін"
           }
         }
       }
@@ -360,109 +360,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se produjo un error inesperado durante el inicio. El error original se encuentra en los detalles técnicos a continuación; copiarlo para investigar."
+            "value": "S'ha produït un error inesperat durant l'inici. L'error original és als detalls tècnics de sota; copia'l per investigar-lo."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podczas uruchamiania wystąpił nieoczekiwany błąd. Pierwotny błąd znajduje się w szczegółach technicznych poniżej; skopiuj go, aby to sprawdzić."
+            "value": "Během spouštění došlo k neočekávané chybě. Původní chyba je v technických podrobnostech níže; zkopírujte ji k prošetření."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "Der opstod en uventet fejl under opstarten. Den oprindelige fejl findes i de tekniske detaljer nedenfor; kopiér den for at undersøge."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "Παρουσιάστηκε μη αναμενόμενο σφάλμα κατά την εκκίνηση. Το αρχικό σφάλμα βρίσκεται στις τεχνικές λεπτομέρειες παρακάτω· αντιγράψτε το για διερεύνηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se produjo un error inesperado durante el inicio. El error original se encuentra en los detalles técnicos a continuación; copiarlo para investigar."
+            "value": "Se produjo un error inesperado durante el inicio. El error original está en los detalles técnicos de abajo; cópialo para investigarlo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "Käynnistyksen aikana tapahtui odottamaton virhe. Alkuperäinen virhe on alla olevissa teknisissä tiedoissa; kopioi se tutkiaksesi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Une erreur inattendue s'est produite lors du démarrage. L'erreur d'origine se trouve dans les détails techniques ci-dessous ; copiez-le pour enquêter."
+            "value": "Une erreur inattendue s'est produite au démarrage. L'erreur d'origine figure dans les détails techniques ci-dessous ; copiez-la pour enquêter."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "התרחשה שגיאה בלתי צפויה במהלך האתחול. השגיאה המקורית נמצאת בפרטים הטכניים למטה; העתיקו אותה לבדיקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "स्टार्टअप के दौरान अप्रत्याशित त्रुटि हुई। मूल त्रुटि नीचे तकनीकी विवरण में है; जाँच के लिए उसे कॉपी करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "Tijekom pokretanja dogodila se neočekivana pogreška. Izvorna je pogreška u tehničkim pojedinostima u nastavku; kopirajte ju za istragu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "Váratlan hiba történt az indítás során. Az eredeti hiba az alábbi technikai részletekben található; másolja ki a vizsgálathoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terjadi kesalahan tak terduga saat startup. Kesalahan aslinya ada pada detail teknis di bawah ini; salin untuk menyelidiki."
+            "value": "Ralat tidak dijangka berlaku semasa permulaan. Ralat asal terdapat dalam butiran teknikal di bawah; salin untuk menyiasat."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "Det oppstod en uventet feil under oppstarten. Den opprinnelige feilen finnes i de tekniske detaljene nedenfor; kopier den for å undersøke."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ocorreu um erro inesperado durante a inicialização. O erro original está nos detalhes técnicos abaixo; copie-o para investigar."
+            "value": "Ocorreu um erro inesperado durante o arranque. O erro original está nos detalhes técnicos abaixo; copia-o para investigar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si è verificato un errore imprevisto durante l'avvio. L'errore originale è nei dettagli tecnici di seguito; copialo per indagare."
+            "value": "A apărut o eroare neașteptată la pornire. Eroarea originală se află în detaliile tehnice de mai jos; copiați-o pentru investigații."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podczas uruchamiania wystąpił nieoczekiwany błąd. Pierwotny błąd znajduje się w szczegółach technicznych poniżej; skopiuj go, aby to sprawdzić."
+            "value": "Počas spúšťania došlo k neočakávanej chybe. Pôvodná chyba je v technických podrobnostiach nižšie; skopírujte ju na vyšetrenie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "An unexpected error occurred during startup. The original error is in the technical details below; copy it to investigate."
+            "value": "Ett oväntat fel uppstod vid starten. Det ursprungliga felet finns i de tekniska detaljerna nedan; kopiera det för att undersöka."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Во время запуска произошла непредвиденная ошибка. Исходная ошибка находится в технических деталях ниже; скопируйте его для расследования."
+            "value": "Під час запуску сталася неочікувана помилка. Оригінальна помилка міститься в технічних деталях нижче; скопіюйте її для дослідження."
           }
         }
       }
@@ -593,25 +593,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar actualizaciones"
+            "value": "Comprova si hi ha actualitzacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź aktualizacje"
+            "value": "Zkontrolovat aktualizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Søg efter opdateringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Έλεγχος για ενημερώσεις"
           }
         },
         "es-419": {
@@ -623,79 +623,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Tarkista päivitykset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vérifier les mises à jour"
+            "value": "Rechercher les mises à jour"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "בדיקת עדכונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "अपडेट जाँचें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Provjeri ažuriranja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Frissítések keresése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa Pembaruan"
+            "value": "Semak Kemas Kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Se etter oppdateringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique se há atualizações"
+            "value": "Procurar atualizações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controlla gli aggiornamenti"
+            "value": "Caută actualizări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź aktualizacje"
+            "value": "Skontrolovať aktualizácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for Updates"
+            "value": "Sök efter uppdateringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте наличие обновлений"
+            "value": "Перевірити оновлення"
           }
         }
       }
@@ -826,37 +826,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar detalles técnicos"
+            "value": "Copia els detalls tècnics"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj szczegóły techniczne"
+            "value": "Kopírovat technické podrobnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "Kopiér tekniske detaljer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "Αντιγραφή τεχνικών λεπτομερειών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar detalles técnicos"
+            "value": "Copiar los detalles técnicos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "Kopioi tekniset tiedot"
           }
         },
         "fr-CA": {
@@ -868,67 +868,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "העתקת פרטים טכניים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "तकनीकी विवरण कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "Kopiraj tehničke pojedinosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "Technikai részletek másolása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salin Detail Teknis"
+            "value": "Salin Butiran Teknikal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "Kopier tekniske detaljer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar detalhes técnicos"
+            "value": "Copiar os detalhes técnicos"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia i dettagli tecnici"
+            "value": "Copiază detaliile tehnice"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj szczegóły techniczne"
+            "value": "Kopírovať technické podrobnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy Technical Details"
+            "value": "Kopiera tekniska detaljer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Копировать технические детали"
+            "value": "Копіювати технічні подробиці"
           }
         }
       }
@@ -1059,25 +1059,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Espacio en disco insuficiente"
+            "value": "Espai de disc insuficient"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Za mało miejsca na dysku"
+            "value": "Nedostatek místa na disku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "Utilstrækkelig diskplads"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "Ανεπαρκής χώρος δίσκου"
           }
         },
         "es-419": {
@@ -1089,7 +1089,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "Levytila ei riitä"
           }
         },
         "fr-CA": {
@@ -1101,37 +1101,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "אין מספיק מקום בדיסק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "अपर्याप्त डिस्क स्थान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "Nedovoljno prostora na disku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "Nem elegendő lemezterület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruang Disk Tidak Cukup"
+            "value": "Ruang Cakera Tidak Mencukupi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "Utilstrekkelig diskplass"
           }
         },
         "pt-PT": {
@@ -1143,25 +1143,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spazio su disco insufficiente"
+            "value": "Spațiu pe disc insuficient"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Za mało miejsca na dysku"
+            "value": "Nedostatok miesta na disku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Insufficient Disk Space"
+            "value": "Otillräckligt diskutrymme"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Недостаточно места на диске"
+            "value": "Недостатньо місця на диску"
           }
         }
       }
@@ -1292,109 +1292,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi necesita al menos %@ de espacio libre en el disco para funcionar. Sólo queda %@. El poco espacio en disco puede provocar fallos en el inicio del complemento o en la escritura de datos; Libere espacio pronto."
+            "value": "Lumi necessita almenys %@ d'espai lliure al disc per funcionar. Només queden %@. L'espai de disc baix pot causar errors d'inici dels connectors o d'escriptura de dades; allibera espai aviat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi potrzebuje co najmniej %@ wolnego miejsca na dysku, aby działać. Pozostaje tylko %@. Mało miejsca na dysku może powodować błędy podczas uruchamiania wtyczki lub zapisu danych; wkrótce zwolnij miejsce."
+            "value": "Lumi potřebuje ke spuštění alespoň %@ volného místa na disku. Zbývá pouze %@. Málo místa na disku může způsobit selhání spuštění pluginů nebo zápisu dat; brzy uvolněte místo."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Lumi kræver mindst %@ ledig diskplads for at køre. Der er kun %@ tilbage. Lidt diskplads kan forårsage fejl ved plugin-opstart eller data-skrivning; frigør plads snart."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Το Lumi χρειάζεται τουλάχιστον %@ ελεύθερο χώρο δίσκου για να εκτελεστεί. Απομένουν μόνο %@. Ο λίγος χώρος δίσκου μπορεί να προκαλέσει αποτυχίες εκκίνησης προσθέτων ή εγγραφής δεδομένων· ελευθερώστε χώρο σύντομα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi necesita al menos %@ de espacio libre en el disco para funcionar. Sólo queda %@. El poco espacio en disco puede provocar fallos en el inicio del complemento o en la escritura de datos; Libere espacio pronto."
+            "value": "Lumi necesita al menos %@ de espacio libre en disco para ejecutarse. Solo quedan %@. El poco espacio en disco puede causar fallos al iniciar complementos o al escribir datos; libera espacio pronto."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Lumi tarvitsee vähintään %@ vapaata levytilaa toimiakseen. Jäljellä on vain %@. Vähäinen levytila voi aiheuttaa lisäosien käynnistys- tai tietojen kirjoitusvirheitä; vapauta tilaa pian."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi a besoin d'au moins %@ d'espace disque libre pour fonctionner. Il ne reste que %@. Un espace disque faible peut entraîner des échecs de démarrage du plugin ou d'écriture de données ; Libérez bientôt de l'espace."
+            "value": "Lumi a besoin d'au moins %@ d'espace disque libre pour fonctionner. Il ne reste que %@. Un espace disque faible peut causer des échecs de démarrage des plugins ou d'écriture de données ; libérez de l'espace bientôt."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Lumi זקוק לפחות %@ מקום פנוי בדיסק כדי לפעול. נותרו רק %@. מקום דיסק נמוך עלול לגרום לכשלי הפעלת תוספים או כתיבת נתונים; פנו מקום בקרוב."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Lumi को चलने के लिए कम से कम %@ खाली डिस्क स्थान चाहिए। केवल %@ बचा है। कम डिस्क स्थान प्लगइन स्टार्टअप या डेटा लेखन विफलता का कारण बन सकता है; जल्द स्थान खाली करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Lumi treba najmanje %@ slobodnog prostora na disku za rad. Preostalo je samo %@. Malo prostora na disku može uzrokovati neuspjehe pokretanja dodataka ili zapisivanja podataka; uskoro oslobodite prostor."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "A Luminek legalább %@ szabad lemezterületre van szüksége a futtatáshoz. Már csak %@ maradt. A kevés lemezterület beépülőmodul-indítási vagy adatírási hibákat okozhat; szabadítson fel helyet hamarosan."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi memerlukan setidaknya %@ ruang disk kosong untuk dijalankan. Hanya %@ yang tersisa. Ruang disk yang rendah dapat menyebabkan startup plugin atau kegagalan penulisan data; segera kosongkan ruang."
+            "value": "Lumi memerlukan sekurang-kurangnya %@ ruang cakera bebas untuk berjalan. Hanya %@ berbaki. Ruang cakera rendah boleh menyebabkan kegagalan permulaan pemalam atau penulisan data; kosongkan ruang segera."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Lumi trenger minst %@ ledig diskplass for å kjøre. Det er bare %@ igjen. Liten diskplass kan føre til feil ved pluginstart eller dataskriving; frigjør plass snart."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Lumi precisa de pelo menos %@ de espaço livre em disco para funcionar. Apenas %@ permanece. Pouco espaço em disco pode causar falhas na inicialização do plugin ou na gravação de dados; libere espaço em breve."
+            "value": "O Lumi precisa de pelo menos %@ de espaço livre em disco para funcionar. Restam apenas %@. O pouco espaço em disco pode causar falhas no arranque de plugins ou na escrita de dados; liberta espaço em breve."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi necessita di almeno %@ di spazio libero su disco per funzionare. Rimane solo %@. Lo spazio su disco insufficiente può causare errori di avvio del plug-in o di scrittura dei dati; libera spazio presto."
+            "value": "Lumi necesită cel puțin %@ spațiu liber pe disc pentru a rula. Au rămas doar %@. Spațiul redus pe disc poate cauza eșecuri la pornirea pluginurilor sau la scrierea datelor; eliberați spațiu curând."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi potrzebuje co najmniej %@ wolnego miejsca na dysku, aby działać. Pozostaje tylko %@. Mało miejsca na dysku może powodować błędy podczas uruchamiania wtyczki lub zapisu danych; wkrótce zwolnij miejsce."
+            "value": "Lumi potrebuje na spustenie aspoň %@ voľného miesta na disku. Zostáva len %@. Málo miesta na disku môže spôsobiť zlyhanie spustenia doplnkov alebo zápisu údajov; čoskoro uvoľnite miesto."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to run. Only %@ remains. Low disk space can cause plugin startup or data write failures; free up space soon."
+            "value": "Lumi behöver minst %@ ledigt diskutrymme för att köras. Det finns bara %@ kvar. Lågt diskutrymme kan orsaka fel vid plugin-start eller dataskrivning; frigör utrymme snart."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для работы Lumi требуется как минимум %@ свободного дискового пространства. Остается только %@. Недостаток места на диске может привести к сбою запуска плагина или записи данных; освободите место скорее."
+            "value": "Lumi потребує щонайменше %@ вільного місця на диску для роботи. Залишилося лише %@. Мало місця на диску може спричинити збої запуску плагінів або запису даних; звільніть місце найближчим часом."
           }
         }
       }
@@ -1525,109 +1525,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi necesita al menos %@ de espacio libre en el disco para iniciarse. Sólo queda %@. Libere espacio en el disco y reinicie: el directorio de datos a menudo contiene archivos grandes que puede limpiar."
+            "value": "Lumi necessita almenys %@ d'espai lliure al disc per iniciar-se. Només queden %@. Allibera espai al disc i reinicia — el directori de dades sovint conté fitxers grans que pots netejar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby uruchomić Lumi, potrzeba co najmniej %@ wolnego miejsca na dysku. Pozostaje tylko %@. Zwolnij miejsce na dysku i uruchom ponownie — katalog danych często zawiera duże pliki, które można wyczyścić."
+            "value": "Lumi potřebuje ke spuštění alespoň %@ volného místa na disku. Zbývá pouze %@. Uvolněte místo na disku a restartujte — datový adresář často obsahuje velké soubory, které můžete vyčistit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Lumi kræver mindst %@ ledig diskplads for at starte. Der er kun %@ tilbage. Frigør diskplads, og genstart — datamappen indeholder ofte store filer, du kan rydde op i."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Το Lumi χρειάζεται τουλάχιστον %@ ελεύθερο χώρο δίσκου για να ξεκινήσει. Απομένουν μόνο %@. Ελευθερώστε χώρο δίσκου και επανεκκινήστε — ο κατάλογος δεδομένων συχνά περιέχει μεγάλα αρχεία που μπορείτε να καθαρίσετε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi necesita al menos %@ de espacio libre en el disco para iniciarse. Sólo queda %@. Libere espacio en el disco y reinicie: el directorio de datos a menudo contiene archivos grandes que puede limpiar."
+            "value": "Lumi necesita al menos %@ de espacio libre en disco para iniciarse. Solo quedan %@. Libera espacio en disco y reinicia: el directorio de datos a menudo contiene archivos grandes que puedes limpiar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Lumi tarvitsee vähintään %@ vapaata levytilaa käynnistyäkseen. Jäljellä on vain %@. Vapauta levytilaa ja käynnistä uudelleen — datakansiossa on usein suuria tiedostoja, jotka voit siivota."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi a besoin d'au moins %@ d'espace disque libre pour démarrer. Il ne reste que %@. Libérez de l'espace disque et redémarrez : le répertoire de données contient souvent des fichiers volumineux que vous pouvez nettoyer."
+            "value": "Lumi a besoin d'au moins %@ d'espace disque libre pour démarrer. Il ne reste que %@. Libérez de l'espace disque et redémarrez — le répertoire de données contient souvent de gros fichiers que vous pouvez nettoyer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Lumi זקוק לפחות %@ מקום פנוי בדיסק כדי להתחיל. נותרו רק %@. פנו מקום בדיסק והפעילו מחדש — ספריית הנתונים מכילה לעיתים קרובות קבצים גדולים שניתן לנקות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Lumi को शुरू होने के लिए कम से कम %@ खाली डिस्क स्थान चाहिए। केवल %@ बचा है। डिस्क स्थान खाली करें और पुनः आरंभ करें — डेटा निर्देशिका में अक्सर बड़ी फ़ाइलें होती हैं जिन्हें आप साफ़ कर सकते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Lumi treba najmanje %@ slobodnog prostora na disku za pokretanje. Preostalo je samo %@. Oslobodite prostor na disku i ponovno pokrenite — mapa s podacima često sadrži velike datoteke koje možete očistiti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "A Luminek legalább %@ szabad lemezterületre van szüksége az indításhoz. Már csak %@ maradt. Szabadítson fel lemezterületet, és indítsa újra — az adatkönyvtár gyakran tartalmaz nagy fájlokat, amelyeket kitakaríthat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi memerlukan setidaknya %@ ruang disk kosong untuk memulai. Hanya %@ yang tersisa. Kosongkan ruang disk dan mulai ulang — direktori data sering kali berisi file besar yang dapat Anda bersihkan."
+            "value": "Lumi memerlukan sekurang-kurangnya %@ ruang cakera bebas untuk dimulakan. Hanya %@ berbaki. Kosongkan ruang cakera dan mulakan semula — direktori data selalunya mengandungi fail besar yang boleh anda bersihkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Lumi trenger minst %@ ledig diskplass for å starte. Det er bare %@ igjen. Frigjør diskplass og start på nytt — datamappen inneholder ofte store filer du kan rydde opp i."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi precisa de pelo menos %@ de espaço livre em disco para iniciar. Apenas %@ permanece. Libere espaço em disco e reinicie — o diretório de dados geralmente contém arquivos grandes que você pode limpar."
+            "value": "O Lumi precisa de pelo menos %@ de espaço livre em disco para arrancar. Restam apenas %@. Liberta espaço em disco e reinicia — o diretório de dados contém frequentemente ficheiros grandes que podes limpar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi necessita di almeno %@ di spazio libero su disco per avviarsi. Rimane solo %@. Libera spazio su disco e riavvia: la directory dei dati spesso contiene file di grandi dimensioni che puoi pulire."
+            "value": "Lumi necesită cel puțin %@ spațiu liber pe disc pentru a porni. Au rămas doar %@. Eliberați spațiu pe disc și reporniți — directorul de date conține adesea fișiere mari pe care le puteți curăța."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby uruchomić Lumi, potrzeba co najmniej %@ wolnego miejsca na dysku. Pozostaje tylko %@. Zwolnij miejsce na dysku i uruchom ponownie — katalog danych często zawiera duże pliki, które można wyczyścić."
+            "value": "Lumi potrebuje na spustenie aspoň %@ voľného miesta na disku. Zostáva len %@. Uvoľnite miesto na disku a reštartujte — dátový adresár často obsahuje veľké súbory, ktoré môžete vyčistiť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lumi needs at least %@ of free disk space to start. Only %@ remains. Free up disk space and restart — the data directory often contains large files you can clean up."
+            "value": "Lumi behöver minst %@ ledigt diskutrymme för att starta. Det finns bara %@ kvar. Frigör diskutrymme och starta om — datakatalogen innehåller ofta stora filer du kan rensa."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Для запуска Lumi требуется как минимум %@ свободного места на диске. Остается только %@. Освободите место на диске и перезагрузите компьютер — каталог данных часто содержит большие файлы, которые можно очистить."
+            "value": "Lumi потребує щонайменше %@ вільного місця на диску для запуску. Залишилося лише %@. Звільніть місце на диску й перезапустіть — каталог даних часто містить великі файли, які можна очистити."
           }
         }
       }
@@ -1758,37 +1758,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal no pudo iniciar"
+            "value": "LumiMinimal no s'ha pogut iniciar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się uruchomić LumiMinimal"
+            "value": "LumiMinimal se nepodařilo spustit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "LumiMinimal kunne ikke starte"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "Το LumiMinimal απέτυχε να ξεκινήσει"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal no pudo iniciar"
+            "value": "LumiMinimal no pudo iniciarse"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "LumiMinimalin käynnistys epäonnistui"
           }
         },
         "fr-CA": {
@@ -1800,67 +1800,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "LumiMinimal לא הצליח לפעול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "LumiMinimal शुरू नहीं हो सका"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "LumiMinimal se nije mogao pokrenuti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "A LumiMinimal nem indult el"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Gagal Memulai"
+            "value": "LumiMinimal gagal dimulakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "LumiMinimal kunne ikke starte"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal falhou ao iniciar"
+            "value": "O LumiMinimal não arrancou"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile avviare LumiMinimal"
+            "value": "LumiMinimal nu a pornit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się uruchomić LumiMinimal"
+            "value": "LumiMinimal sa nepodarilo spustiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal Failed to Start"
+            "value": "LumiMinimal kunde inte starta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "LumiMinimal не удалось запустить"
+            "value": "LumiMinimal не вдалося запустити"
           }
         }
       }
@@ -1991,37 +1991,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir directorio de datos en Finder"
+            "value": "Obre el directori de dades al Finder"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz katalog danych w Finderze"
+            "value": "Otevřít adresář dat ve Finderu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "Åbn datamappen i Finder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "Άνοιγμα του καταλόγου δεδομένων στο Finder"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir directorio de datos en Finder"
+            "value": "Abrir el directorio de datos en Finder"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "Avaa datakansio Finderissa"
           }
         },
         "fr-CA": {
@@ -2033,67 +2033,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "פתח את תיקיית הנתונים ב-Finder"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "डेटा डायरेक्टरी Finder में खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "Otvori direktorij podataka u Finderu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "Adatkönyvtár megnyitása a Finderben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka Direktori Data di Finder"
+            "value": "Buka Direktori Data dalam Finder"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "Åpne datakatalogen i Finder"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra o diretório de dados no Finder"
+            "value": "Abrir o diretório de dados no Finder"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la directory dei dati nel Finder"
+            "value": "Deschide directorul de date în Finder"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz katalog danych w Finderze"
+            "value": "Otvoriť adresár údajov vo Finderi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Data Directory in Finder"
+            "value": "Öppna datakatalogen i Finder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть каталог данных в Finder"
+            "value": "Відкрити каталог даних у Finder"
           }
         }
       }
@@ -2224,25 +2224,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir Lumi"
+            "value": "Obre el Lumi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz Lumiego"
+            "value": "Otevřít Lumi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Åbn Lumi"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Άνοιγμα Lumi"
           }
         },
         "es-419": {
@@ -2254,7 +2254,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Avaa Lumi"
           }
         },
         "fr-CA": {
@@ -2266,25 +2266,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "פתח את Lumi"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Lumi खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Otvori Lumi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Lumi megnyitása"
           }
         },
         "ms": {
@@ -2296,37 +2296,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Åpne Lumi"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir Lumi"
+            "value": "Abrir o Lumi"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri Lumi"
+            "value": "Deschide Lumi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz Lumiego"
+            "value": "Otvoriť Lumi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open Lumi"
+            "value": "Öppna Lumi"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть Люми"
+            "value": "Відкрити Lumi"
           }
         }
       }
@@ -2463,19 +2463,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faza: %@"
+            "value": "Fáze: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "Fase: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "Φάση: %@"
           }
         },
         "es-419": {
@@ -2487,49 +2487,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "Vaihe: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase : %@"
+            "value": "Phase : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "שלב: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "चरण: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "Faza: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "Fázis: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fase: %@"
+            "value": "Fasa: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "Fase: %@"
           }
         },
         "pt-PT": {
@@ -2541,25 +2541,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fase: %@"
+            "value": "Fază: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faza: %@"
+            "value": "Fáza: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phase: %@"
+            "value": "Fas: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фаза: %@"
+            "value": "Етап: %@"
           }
         }
       }
@@ -2690,109 +2690,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El complemento %@ falló durante la fase %@. El error original se encuentra en los detalles técnicos a continuación; copiarlo para investigar."
+            "value": "El connector %@ ha fallat durant la fase %@. L'error original és als detalls tècnics de sota; copia'l per investigar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka %@ nie powiodła się w fazie %@. Pierwotny błąd znajduje się w szczegółach technicznych poniżej; skopiuj go, aby to sprawdzić."
+            "value": "Zásuvný modul %@ selhal ve fázi %@. Původní chyba je v technických podrobnostech níže; zkopírujte ji pro vyšetření."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "Pluginnet %@ mislykkedes i fasen %@. Den oprindelige fejl findes i de tekniske detaljer nedenfor; kopiér den for at undersøge."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "Το πρόσθετο %@ απέτυχε στη φάση %@. Το αρχικό σφάλμα βρίσκεται στις τεχνικές λεπτομέρειες παρακάτω· αντιγράψτε το για διερεύνηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El complemento %@ falló durante la fase %@. El error original se encuentra en los detalles técnicos a continuación; copiarlo para investigar."
+            "value": "El complemento %@ falló durante la fase %@. El error original está en los detalles técnicos de abajo; cópialo para investigar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "Liitännäinen %@ epäonnistui vaiheessa %@. Alkuperäinen virhe on alla olevissa teknisissä tiedoissa; kopioi se tutkittavaksi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le plugin %@ a échoué pendant la phase %@. L'erreur d'origine se trouve dans les détails techniques ci-dessous ; copiez-le pour enquêter."
+            "value": "L'extension %@ a échoué pendant la phase %@. L'erreur d'origine se trouve dans les détails techniques ci-dessous ; copiez-la pour enquêter."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "התוסף %@ נכשל בשלב %@. השגיאה המקורית נמצאת בפרטים הטכניים למטה; העתיקו אותה לבדיקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "प्लगइन %@ %@ चरण के दौरान विफल रहा। मूल त्रुटि नीचे तकनीकी विवरण में है; जाँच के लिए इसे कॉपी करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "Dodatak %@ nije uspio u fazi %@. Izvorna pogreška nalazi se u tehničkim pojedinostima u nastavku; kopirajte je za istragu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "A(z) %@ bővítmény sikertelen volt a(z) %@ fázisban. Az eredeti hiba az alábbi technikai részletekben található; másolja ki a vizsgálathoz."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ gagal selama fase %@. Kesalahan aslinya ada pada detail teknis di bawah ini; salin untuk menyelidiki."
+            "value": "Pemalam %@ gagal semasa fasa %@. Ralat asal ada dalam butiran teknikal di bawah; salin untuk menyiasat."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "Programtillegget %@ mislyktes i fasen %@. Den opprinnelige feilen finnes i de tekniske detaljene nedenfor; kopier den for å undersøke."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O plug-in %@ falhou durante a fase %@. O erro original está nos detalhes técnicos abaixo; copie-o para investigar."
+            "value": "A extensão %@ falhou na fase %@. O erro original está nos detalhes técnicos abaixo; copia-o para investigar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il plugin %@ non è riuscito durante la fase %@. L'errore originale è nei dettagli tecnici di seguito; copialo per indagare."
+            "value": "Modulul %@ a eșuat în faza %@. Eroarea originală se află în detaliile tehnice de mai jos; copiați-o pentru investigare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka %@ nie powiodła się w fazie %@. Pierwotny błąd znajduje się w szczegółach technicznych poniżej; skopiuj go, aby to sprawdzić."
+            "value": "Zásuvný modul %@ zlyhal vo fáze %@. Pôvodná chyba je v technických podrobnostiach nižšie; skopírujte ju na vyšetrenie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin %@ failed during the %@ phase. The original error is in the technical details below; copy it to investigate."
+            "value": "Insticksmodulen %@ misslyckades i fasen %@. Det ursprungliga felet finns i de tekniska detaljerna nedan; kopiera det för att undersöka."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сбой плагина %@ на этапе %@. Исходная ошибка находится в технических деталях ниже; скопируйте его для расследования."
+            "value": "Плагін %@ зазнав збою на етапі %@. Оригінальна помилка міститься в технічних деталях нижче; скопіюйте її для дослідження."
           }
         }
       }
@@ -2923,109 +2923,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El complemento no pudo iniciarse"
+            "value": "El connector no s'ha pogut iniciar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się uruchomić wtyczki"
+            "value": "Zásuvný modul se nepodařilo spustit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "Pluginnet kunne ikke startes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "Το πρόσθετο απέτυχε να ξεκινήσει"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El complemento no pudo iniciarse"
+            "value": "No se pudo iniciar el complemento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "Liitännäisen käynnistys epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le plugin n'a pas pu démarrer"
+            "value": "L'extension n'a pas pu démarrer"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "התוסף לא הצליח להתחיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "प्लगइन शुरू होने में विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "Dodatak se nije uspio pokrenuti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "A bővítmény nem indult el"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Gagal Memulai"
+            "value": "Pemalam Gagal Dimulakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "Programtillegget kunne ikke startes"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao iniciar o plug-in"
+            "value": "Não foi possível iniciar a extensão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile avviare il plug-in"
+            "value": "Modulul nu a pornit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się uruchomić wtyczki"
+            "value": "Zásuvný modul sa nepodarilo spustiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin Failed to Start"
+            "value": "Insticksmodulen kunde inte startas"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Плагин не запустился"
+            "value": "Не вдалося запустити плагін"
           }
         }
       }
@@ -3156,13 +3156,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Complemento: %@"
+            "value": "Connector: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka: %@"
+            "value": "Zásuvný modul: %@"
           }
         },
         "da": {
@@ -3174,7 +3174,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "Πρόσθετο: %@"
           }
         },
         "es-419": {
@@ -3186,79 +3186,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "Liitännäinen: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin : %@"
+            "value": "Extension : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "תוסף: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "प्लगइन: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "Dodatak: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "Bővítmény: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaya: %@"
+            "value": "Pemalam: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "Programtillegg: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plug-in: %@"
+            "value": "Extensão: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plug-in: %@"
+            "value": "Modul: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wtyczka: %@"
+            "value": "Zásuvný modul: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plugin: %@"
+            "value": "Insticksmodul: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Плагин: %@"
+            "value": "Плагін: %@"
           }
         }
       }
@@ -3389,37 +3389,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "dejar de fumar"
+            "value": "Surt"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przestań"
+            "value": "Ukončit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "Afslut"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "Τερματισμός"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "dejar de fumar"
+            "value": "Salir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "Lopeta"
           }
         },
         "fr-CA": {
@@ -3431,37 +3431,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "צא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "बाहर निकलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "Završi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "Kilépés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berhenti"
+            "value": "Keluar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "Avslutt"
           }
         },
         "pt-PT": {
@@ -3473,25 +3473,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esci"
+            "value": "Ieși"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przestań"
+            "value": "Ukončiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit"
+            "value": "Avsluta"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выйти"
+            "value": "Вийти"
           }
         }
       }
@@ -3622,25 +3622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salir de Lumi"
+            "value": "Surt del Lumi"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odpuść Lumiego"
+            "value": "Ukončit Lumi"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Afslut Lumi"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Τερματισμός Lumi"
           }
         },
         "es-419": {
@@ -3652,7 +3652,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Lopeta Lumi"
           }
         },
         "fr-CA": {
@@ -3664,37 +3664,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "צא מ-Lumi"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Lumi से बाहर निकलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Završi Lumi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Kilépés a Lumiból"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keluar dari Lumi"
+            "value": "Keluar Lumi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Avslutt Lumi"
           }
         },
         "pt-PT": {
@@ -3706,25 +3706,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esci da Lumi"
+            "value": "Ieși din Lumi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odpuść Lumiego"
+            "value": "Ukončiť Lumi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quit Lumi"
+            "value": "Avsluta Lumi"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выйти из Люми"
+            "value": "Вийти з Lumi"
           }
         }
       }
@@ -3855,25 +3855,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reiniciar"
+            "value": "Reinicia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchom ponownie"
+            "value": "Restartovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "Genstart"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "Επανεκκίνηση"
           }
         },
         "es-419": {
@@ -3885,7 +3885,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "Käynnistä uudelleen"
           }
         },
         "fr-CA": {
@@ -3897,37 +3897,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "הפעל מחדש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "पुनः आरंभ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "Ponovno pokreni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "Újraindítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mulai ulang"
+            "value": "Mula semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "Start på nytt"
           }
         },
         "pt-PT": {
@@ -3939,25 +3939,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ricominciare"
+            "value": "Repornește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uruchom ponownie"
+            "value": "Reštartovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restart"
+            "value": "Starta om"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перезапустить"
+            "value": "Перезапустити"
           }
         }
       }
@@ -4088,109 +4088,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración"
+            "value": "Ajustos"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Ρυθμίσεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración"
+            "value": "Ajustes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Asetukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paramètres"
+            "value": "Réglages"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "सेटिंग्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Beállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan"
+            "value": "Tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações"
+            "value": "Definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni"
+            "value": "Setări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки"
+            "value": "Налаштування"
           }
         }
       }
@@ -4321,25 +4321,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detalles técnicos"
+            "value": "Detalls tècnics"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegóły techniczne"
+            "value": "Technické podrobnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "Tekniske detaljer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "Τεχνικές λεπτομέρειες"
           }
         },
         "es-419": {
@@ -4351,7 +4351,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "Tekniset tiedot"
           }
         },
         "fr-CA": {
@@ -4363,37 +4363,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "פרטים טכניים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "तकनीकी विवरण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "Tehnički detalji"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "Technikai részletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detail Teknis"
+            "value": "Butiran Teknikal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "Tekniske detaljer"
           }
         },
         "pt-PT": {
@@ -4405,25 +4405,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dettagli tecnici"
+            "value": "Detalii tehnice"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Szczegóły techniczne"
+            "value": "Technické podrobnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Technical Details"
+            "value": "Tekniska detaljer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Технические детали"
+            "value": "Технічні подробиці"
           }
         }
       }

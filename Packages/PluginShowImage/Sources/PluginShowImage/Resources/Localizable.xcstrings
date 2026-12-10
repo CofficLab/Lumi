@@ -127,37 +127,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic para ampliar la vista previa"
+            "value": "Fes clic per ampliar la previsualització"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij, aby powiększyć podgląd"
+            "value": "Kliknutím zvětšíte náhled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "Klik for at forstørre forhåndsvisningen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "Κάντε κλικ για μεγέθυνση της προεπισκόπησης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic para ampliar la vista previa"
+            "value": "Haz clic para ampliar la vista previa"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "Suurenna esikatselu napsauttamalla"
           }
         },
         "fr-CA": {
@@ -169,67 +169,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "לחצו להגדלת התצוגה המקדימה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "पूर्वावलोकन बड़ा करने के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "Kliknite za povećanje pregleda"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "Kattintson az előnézet nagyításához"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik untuk memperbesar pratinjau"
+            "value": "Klik untuk membesarkan pratonton"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "Klikk for å forstørre forhåndsvisningen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique para ampliar a visualização"
+            "value": "Clica para ampliar a pré-visualização"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic per ingrandire l'anteprima"
+            "value": "Faceți clic pentru a mări previzualizarea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij, aby powiększyć podgląd"
+            "value": "Kliknutím zväčšíte náhľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click to enlarge preview"
+            "value": "Klicka för att förstora förhandsvisningen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите, чтобы увеличить предварительный просмотр"
+            "value": "Клацніть, щоб збільшити попередній перегляд"
           }
         }
       }
@@ -360,25 +360,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerrar"
+            "value": "Tanca"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Luk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Κλείσιμο"
           }
         },
         "es-419": {
@@ -390,7 +390,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Sulje"
           }
         },
         "fr-CA": {
@@ -402,25 +402,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "סגירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "बंद करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Zatvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Bezárás"
           }
         },
         "ms": {
@@ -432,7 +432,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Lukk"
           }
         },
         "pt-PT": {
@@ -444,25 +444,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiudi"
+            "value": "Închide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zamknij"
+            "value": "Zavrieť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Close"
+            "value": "Stäng"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Закрыть"
+            "value": "Закрити"
           }
         }
       }
@@ -593,25 +593,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cargando…"
+            "value": "S'està carregant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie…"
+            "value": "Načítání…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Indlæser…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Φόρτωση…"
           }
         },
         "es-419": {
@@ -623,7 +623,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Ladataan…"
           }
         },
         "fr-CA": {
@@ -635,67 +635,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "טוען…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "लोड हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Učitavanje…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Betöltés…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat…"
+            "value": "Memuatkan…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Laster inn…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando…"
+            "value": "A carregar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Caricamento…"
+            "value": "Se încarcă…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie…"
+            "value": "Načítava sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading…"
+            "value": "Läser in…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка…"
+            "value": "Завантаження…"
           }
         }
       }

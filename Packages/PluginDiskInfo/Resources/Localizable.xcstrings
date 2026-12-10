@@ -243,109 +243,109 @@
         },
         "ca": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "cs": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "da": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "es-419": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "fr-CA": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "he": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "ms": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "pt-PT": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "ro": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "sk": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
         "uk": {
           "stringUnit": {
-            "state": "new",
+            "state": "translated",
             "value": "%1$@ / %2$@"
           }
         },
@@ -732,109 +732,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Actiu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktivní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktiv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Ενεργό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Activo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktiivinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Actif"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "פעיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "सक्रिय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktivno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktív"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktif"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktiv"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Ativo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Activ"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktívne"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Aktiv"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Active"
+            "value": "Активний"
           }
         },
         "ar": {
@@ -964,109 +964,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Disponible"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Dostupné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Tilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Διαθέσιμο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Disponible"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Saatavilla"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Disponible"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "उपलब्ध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Dostupno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Elérhető"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Tersedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Tilgjengelig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Disponível"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Disponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Dostupné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Tillgänglig"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Available"
+            "value": "Доступно"
           }
         },
         "ar": {
@@ -1428,109 +1428,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "No s'ha pogut crear el fitxer de prova en aquest disc."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Testovací soubor se na tomto disku nepodařilo vytvořit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Testfilen kunne ikke oprettes på denne disk."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Δεν ήταν δυνατή η δημιουργία του δοκιμαστικού αρχείου σε αυτόν τον δίσκο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "No se ha podido crear el archivo de prueba en este disco."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Testitiedoston luominen tälle levylle ei onnistunut."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Impossible de créer le fichier de test sur ce disque."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "לא ניתן ליצור את קובץ הבדיקה בדיסק הזה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "इस डिस्क पर परीक्षण फ़ाइल नहीं बनाई जा सकी।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Testnu datoteku nije moguće stvoriti na ovom disku."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "A tesztfájl nem hozható létre ezen a lemezen."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Fail ujian tidak dapat dicipta pada cakera ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Testfilen kunne ikke opprettes på denne disken."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Não foi possível criar o ficheiro de teste neste disco."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Fișierul de test nu a putut fi creat pe acest disc."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Testovací súbor sa na tomto disku nepodarilo vytvoriť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Det gick inte att skapa testfilen på den här disken."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t create the test file on this disk."
+            "value": "Не вдалося створити тестовий файл на цьому диску."
           }
         },
         "ar": {
@@ -1660,109 +1660,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "No s'ha pogut llegir el fitxer de prova."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Testovací soubor se nepodařilo přečíst."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Testfilen kunne ikke læses."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Δεν ήταν δυνατή η ανάγνωση του δοκιμαστικού αρχείου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "No se ha podido leer el archivo de prueba."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Testitiedoston lukeminen ei onnistunut."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Impossible de lire le fichier de test."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "לא ניתן לקרוא את קובץ הבדיקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "परीक्षण फ़ाइल नहीं पढ़ी जा सकी।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Testnu datoteku nije moguće pročitati."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "A tesztfájl nem olvasható be."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Fail ujian tidak dapat dibaca."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Testfilen kunne ikke leses."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Não foi possível ler o ficheiro de teste."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Fișierul de test nu a putut fi citit."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Testovací súbor sa nepodarilo prečítať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Det gick inte att läsa testfilen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t read the test file."
+            "value": "Не вдалося прочитати тестовий файл."
           }
         },
         "ar": {
@@ -1892,109 +1892,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "No s'ha pogut escriure el fitxer de prova."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Testovací soubor se nepodařilo zapsat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Testfilen kunne ikke skrives."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Δεν ήταν δυνατή η εγγραφή του δοκιμαστικού αρχείου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "No se ha podido escribir el archivo de prueba."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Testitiedoston kirjoittaminen ei onnistunut."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Impossible d'écrire le fichier de test."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "לא ניתן לכתוב את קובץ הבדיקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "परीक्षण फ़ाइल नहीं लिखी जा सकी।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Testnu datoteku nije moguće zapisati."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "A tesztfájl nem írható be."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Fail ujian tidak dapat ditulis."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Testfilen kunne ikke skrives."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Não foi possível escrever o ficheiro de teste."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Fișierul de test nu a putut fi scris."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Testovací súbor sa nepodarilo zapísať."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Det gick inte att skriva testfilen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Couldn’t write the test file."
+            "value": "Не вдалося записати тестовий файл."
           }
         },
         "ar": {
@@ -2124,7 +2124,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Disc"
           }
         },
         "cs": {
@@ -2142,37 +2142,37 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Δίσκος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Disco"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Levy"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Disque"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "דיסק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "डिस्क"
           }
         },
         "hr": {
@@ -2184,13 +2184,13 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Lemez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Cakera"
           }
         },
         "nb": {
@@ -2202,13 +2202,13 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Disco"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Disc"
           }
         },
         "sk": {
@@ -2226,7 +2226,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk"
+            "value": "Диск"
           }
         },
         "ar": {
@@ -2356,109 +2356,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Informació del disc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Informace o disku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Diskinfo"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Πληροφορίες δίσκου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Información del disco"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Levytiedot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Infos du disque"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "מידע על הדיסק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "डिस्क जानकारी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Informacije o disku"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Lemezinformációk"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Maklumat Cakera"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Diskinfo"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Informações do disco"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Informații despre disc"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Informácie o disku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Diskinfo"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Info"
+            "value": "Інформація про диск"
           }
         },
         "ar": {
@@ -2588,109 +2588,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Fet"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Hotovo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Fuldført"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Τέλος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Hecho"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Valmis"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Terminé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "בוצע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "हो गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Gotovo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Kész"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Selesai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Ferdig"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Concluído"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Gata"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Hotovo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Klart"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Готово"
           }
         },
         "ar": {
@@ -2820,109 +2820,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Estimat a partir de la velocitat d'escriptura mesurada i les taxes de dades habituals de ProRes."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Odhadnuto z naměřené rychlosti zápisu a běžných datových rychlostí ProRes."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Skønnet ud fra målt skrivehastighed og almindelige ProRes-datahastigheder."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Εκτίμηση από τη μετρημένη ταχύτητα εγγραφής και τις συνήθεις ρυθμίσεις δεδομένων ProRes."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Estimado a partir de la velocidad de escritura medida y las tasas de datos habituales de ProRes."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Arvioitu mitatusta kirjoitusnopeudesta ja ProResin tavallisista datanopeuksista."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Estimé à partir de la vitesse d'écriture mesurée et des débits de données ProRes courants."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "מוערך לפי מהירות הכתיבה שנמדדה וקצבי הנתונים הנפוצים של ProRes."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "मापी गई लेखन गति और सामान्य ProRes डेटा दरों से अनुमानित।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Procijenjeno iz izmjerene brzine pisanja i uobičajenih ProRes brzina prijenosa podataka."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "A mért írási sebesség és a szokásos ProRes adatsebességek alapján becsülve."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Dianggarkan daripada kelajuan tulis yang diukur dan kadar data ProRes biasa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Estimert ut fra målt skrivehastighet og vanlige ProRes-datarater."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Estimado a partir da velocidade de escrita medida e das taxas de dados ProRes comuns."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Estimat din viteza de scriere măsurată și ratele obișnuite de date ProRes."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Odhadnuté z nameranej rýchlosti zápisu a bežných dátových rýchlostí ProRes."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Uppskattat från uppmätt skrivhastighet och vanliga ProRes-datahastigheter."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estimated from measured write speed and common ProRes data rates."
+            "value": "Оцінено за виміряною швидкістю запису та типовими швидкостями даних ProRes."
           }
         },
         "ar": {
@@ -3052,109 +3052,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Extern"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Externí"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Ekstern"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Εξωτερικό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Externo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Ulkoinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Externe"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "חיצוני"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "बाहरी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Vanjski"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Külső"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Luaran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Ekstern"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Externo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Extern"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Externý"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Extern"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "External"
+            "value": "Зовнішній"
           }
         },
         "ar": {
@@ -3302,7 +3302,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "Υλικολογισμικό"
           }
         },
         "es-419": {
@@ -3314,25 +3314,25 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "Laiteohjelmisto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "Micrologiciel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "קושחה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "फ़र्मवेयर"
           }
         },
         "hr": {
@@ -3356,7 +3356,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "Fastvare"
           }
         },
         "pt-PT": {
@@ -3374,7 +3374,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "Firmvér"
           }
         },
         "sv": {
@@ -3386,7 +3386,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Firmware"
+            "value": "Прошивка"
           }
         },
         "ar": {
@@ -3516,7 +3516,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Maquinari"
           }
         },
         "cs": {
@@ -3534,7 +3534,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Υλικό"
           }
         },
         "es-419": {
@@ -3546,49 +3546,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Laitteisto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Matériel"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "חומרה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "हार्डवेयर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Hardver"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Hardver"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Perkakasan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Maskinvare"
           }
         },
         "pt-PT": {
@@ -3606,19 +3606,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Hardvér"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Hårdvara"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hardware"
+            "value": "Обладнання"
           }
         },
         "ar": {
@@ -3748,109 +3748,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inactiu"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Nečinný"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inaktiv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Σε αδράνεια"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inactivo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Toimeton"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inactif"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "לא פעיל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "निष्क्रिय"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Neaktivan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Tétlen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Melahu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inaktiv"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inativo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inactiv"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Nečinný"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Inaktiv"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Idle"
+            "value": "Бездіяльність"
           }
         },
         "ar": {
@@ -3980,37 +3980,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -4022,37 +4022,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -4064,25 +4064,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Інтерфейс"
           }
         },
         "ar": {
@@ -4212,109 +4212,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Intern"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Interní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Intern"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Εσωτερικό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Interno"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Sisäinen"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Interne"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "פנימי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "आंतरिक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Interno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Belső"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Dalaman"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Intern"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Interno"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Intern"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Interné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Internt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Internal"
+            "value": "Внутрішній"
           }
         },
         "ar": {
@@ -4444,109 +4444,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "E/S de disc en directe"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Živé diskové I/O"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Live disk-I/O"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Ζωντανή I/O δίσκου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "E/S de disco en directo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Reaaliaikainen levyn I/O"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "E/S disque en direct"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "קלט/פלט דיסק חי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "लाइव डिस्क I/O"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "I/O diska uživo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Élő lemez-I/O"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "I/O Cakera Langsung"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Sanntids disk-I/O"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "E/S de disco em direto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "I/O disc în timp real"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Živé diskové I/O"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Live-disk-I/O"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Live Disk I/O"
+            "value": "Дисковий ввід/вивід у реальному часі"
           }
         },
         "ar": {
@@ -4676,109 +4676,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Ubicació"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Umístění"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Placering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Τοποθεσία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Ubicación"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Sijainti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Emplacement"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "מיקום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "स्थान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Lokacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Hely"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Lokasi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Plassering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Localização"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Locație"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Umiestnenie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Plats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Location"
+            "value": "Розташування"
           }
         },
         "ar": {
@@ -4908,109 +4908,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Mitjà"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Střední"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Mellem"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Μεσαίο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Medio"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Keskitaso"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Moyen"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "בינוני"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "मध्यम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Srednje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Közepes"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Sederhana"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Middels"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Médio"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Mediu"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Stredné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Medel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Medium"
+            "value": "Середній"
           }
         },
         "ar": {
@@ -5140,109 +5140,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Els volums muntats apareixeran aquí."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Připojené svazky se zobrazí zde."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Monterede diskenheder vises her."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Οι προσαρτημένοι τόμοι θα εμφανιστούν εδώ."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Los volúmenes montados aparecerán aquí."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Liitetyt taltiot näkyvät tässä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Les volumes montés apparaîtront ici."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "כרכים מחוברים יופיעו כאן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "माउंट किए गए वॉल्यूम यहाँ दिखाई देंगे।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Montirani svesci pojavit će se ovdje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "A csatolt kötetek itt jelennek meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Volum yang dipasang akan muncul di sini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Monterte volumer vises her."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Os volumes montados aparecerão aqui."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Volumele montate vor apărea aici."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Pripojené zväzky sa zobrazia tu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Monterade volymer visas här."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mounted volumes will appear here."
+            "value": "Змонтовані томи з'являться тут."
           }
         },
         "ar": {
@@ -5372,109 +5372,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "No s'ha trobat maquinari de disc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Nebyl nalezen žádný hardware disku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Ingen diskhardware fundet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Δεν βρέθηκε υλικό δίσκου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "No se encontró hardware de disco"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Ei levyhardwarea löytynyt"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Aucun matériel de disque trouvé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "לא נמצא חומרת דיסק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "कोई डिस्क हार्डवेयर नहीं मिला"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Nema pronađenog diskovnog hardvera"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Nem található lemezhardver"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Tiada perkakasan cakera dijumpai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Fant ingen diskmaskinvare"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Não foi encontrado hardware de disco"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Nu s-a găsit hardware de disc"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Nenašiel sa žiadny hardvér disku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Ingen diskhårdvara hittades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "No disk hardware found"
+            "value": "Апаратуру диска не знайдено"
           }
         },
         "ar": {
@@ -5604,109 +5604,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "No s'ha trobat cap volum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Nebyly nalezeny žádné svazky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Ingen diskenheder fundet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Δεν βρέθηκαν τόμοι"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "No se encontraron volúmenes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Ei taltioita löytynyt"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Aucun volume trouvé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "לא נמצאו כרכים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "कोई वॉल्यूम नहीं मिला"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Nema pronađenih svezaka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Nem találhatók kötetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Tiada volum dijumpai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Fant ingen volumer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Não foram encontrados volumes"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Nu s-au găsit volume"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Nenašli sa žiadne zväzky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Inga volymer hittades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "No volumes found"
+            "value": "Томів не знайдено"
           }
         },
         "ar": {
@@ -5836,109 +5836,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "No hi ha prou espai lliure per executar la prova."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Nedostatek volného místa pro spuštění testu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Ikke nok ledig plads til at køre testen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Δεν υπάρχει αρκετός ελεύθερος χώρος για την εκτέλεση της δοκιμής."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "No hay suficiente espacio libre para ejecutar la prueba."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Ei tarpeeksi vapaata tilaa testin suorittamiseen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Espace libre insuffisant pour exécuter le test."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "אין מספיק מקום פנוי להרצת הבדיקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "परीक्षण चलाने के लिए पर्याप्त खाली स्थान नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Nema dovoljno slobodnog prostora za pokretanje testa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Nincs elég szabad hely a teszt futtatásához."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Tiada ruang kosong yang mencukupi untuk menjalankan ujian."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Ikke nok ledig plass til å kjøre testen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Não há espaço livre suficiente para executar o teste."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Spațiu liber insuficient pentru a rula testul."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Nedostatok voľného miesta na spustenie testu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Inte tillräckligt med ledigt utrymme för att köra testet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Not enough free space to run the test."
+            "value": "Недостатньо вільного місця для запуску тесту."
           }
         },
         "ar": {
@@ -6068,109 +6068,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Passada %lld"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Průchod %lld"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Gennemløb %lld"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Πέρασμα %lld"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Pasada %lld"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Kierros %lld"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Passe %lld"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "מעבר %lld"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "पास %lld"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Prolaz %lld"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Kör %lld"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Laluan %lld"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Gjennomgang %lld"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Passagem %lld"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Pas %lld"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Prechod %lld"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Omgång %lld"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pass %lld"
+            "value": "Прохід %lld"
           }
         },
         "ar": {
@@ -6300,109 +6300,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Els discs físics apareixeran aquí."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Fyzické disky se zobrazí zde."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Fysiske diske vises her."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Οι φυσικοί δίσκοι θα εμφανιστούν εδώ."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Los discos físicos aparecerán aquí."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Fyysiset levyt näkyvät täällä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Les disques physiques apparaîtront ici."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "דיסקים פיזיים יופיעו כאן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "भौतिक डिस्क यहाँ दिखाई देंगी।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Fizički diskovi pojavit će se ovdje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "A fizikai lemezek itt jelennek meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Cakera fizikal akan muncul di sini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Fysiske disker vises her."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Os discos físicos aparecem aqui."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Discurile fizice vor apărea aici."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Fyzické disky sa zobrazia tu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Fysiska diskar visas här."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Physical disks will appear here."
+            "value": "Фізичні диски з'являться тут."
           }
         },
         "ar": {
@@ -6532,109 +6532,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "S'està preparant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Připravuje se"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Forbereder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Προετοιμασία…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Preparando"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Valmistellaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Préparation…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "מכין…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "तैयार किया जा रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Priprema se"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Előkészítés…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Menyediakan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Forbereder"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "A preparar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Se pregătește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Pripravuje sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Förbereder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preparing"
+            "value": "Підготовка…"
           }
         },
         "ar": {
@@ -6764,109 +6764,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Purgable"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Uvolnitelné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Kan ryddes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Διαγράψιμο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Depurable"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Tyhjennettävä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Purgable"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "ניתן לטיוב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "पर्ज करने योग्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Očistivo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Tisztítható"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Boleh dibersihkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Kan renses"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Depurável"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Curățabil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Uvoľniteľné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Rensbart"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Purgeable"
+            "value": "Очищуване"
           }
         },
         "ar": {
@@ -6996,109 +6996,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Llegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Číst"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Læs"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Ανάγνωση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Leer"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Lue"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Lire"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "קרא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "पढ़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Čitaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Olvasás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Baca"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Les"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Ler"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Citește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Čítať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Läs"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Читати"
           }
         },
         "ar": {
@@ -7228,109 +7228,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Només lectura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Jen pro čtení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Skrivebeskyttet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Μόνο για ανάγνωση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Solo lectura"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Vain luku"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Lecture seule"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "לקריאה בלבד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "केवल पढ़ने के लिए"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Samo za čitanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Csak olvasható"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Baca sahaja"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Skrivebeskyttet"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Só de leitura"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Doar citire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Iba na čítanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Skrivskyddad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read-only"
+            "value": "Лише для читання"
           }
         },
         "ar": {
@@ -7460,109 +7460,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "S'està llegint"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Čtení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Læser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Ανάγνωση…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Leyendo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Luetaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Lecture…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "קורא…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "पढ़ा जा रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Čitanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Olvasás…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Membaca"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Leser"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "A ler"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Se citește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Číta sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Läser"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reading"
+            "value": "Читання…"
           }
         },
         "ar": {
@@ -7692,109 +7692,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "A punt"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Připraveno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Klar"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Έτοιμο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Listo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Valmis"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Prêt"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "מוכן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "तैयार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Spremno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Kész"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Sedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Klar"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Pronto"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Pregătit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Pripravené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Klar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ready"
+            "value": "Готово"
           }
         },
         "ar": {
@@ -7924,109 +7924,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Actualizar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Actualiser"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Atualizar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Оновити"
           }
         },
         "ar": {
@@ -8156,109 +8156,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Executa la prova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Spustit test"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Kør test"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Εκτέλεση δοκιμής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Ejecutar prueba"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Suorita testi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Exécuter le test"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "הרץ בדיקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "परीक्षण चलाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Pokreni test"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Teszt futtatása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Jalankan Ujian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Kjør test"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Executar teste"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Rulează testul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Spustiť test"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Kör test"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Run Test"
+            "value": "Запустити тест"
           }
         },
         "ar": {
@@ -8388,109 +8388,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "S'està executant"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Spouští se"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Kører"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Εκτελείται"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "En ejecución"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Suoritetaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "En cours d'exécution"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "פועל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "चल रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Pokreće se"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Fut…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Sedang berjalan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Kjører"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "A executar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Se execută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Spúšťa sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Körs"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Running"
+            "value": "Виконується"
           }
         },
         "ar": {
@@ -8620,109 +8620,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Lectura i escriptura seqüencials"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Sekvenční čtení a zápis"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Sekventiel læsning og skrivning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Διαδοχική ανάγνωση και εγγραφή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Lectura y escritura secuenciales"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Peräkkäinen luku ja kirjoitus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Lecture et écriture séquentielles"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "קריאה וכתיבה סדרתיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "अनुक्रमिक पढ़ना और लिखना"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Sekvencijalno čitanje i pisanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Szekvenciális olvasás és írás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Baca & tulis berjujukan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Sekvensiell lesing og skriving"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Leitura e escrita sequenciais"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Citire și scriere secvențială"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Sekvenčné čítanie a zápis"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Sekventiell läsning och skrivning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sequential read & write"
+            "value": "Послідовне читання й запис"
           }
         },
         "ar": {
@@ -8852,85 +8852,85 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Sèrie"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Sériový"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Seriel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Σειριακό"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Serie"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Sarja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Série"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "טורי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "सीरियल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Serijski"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Soros"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Bersiri"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Seriell"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Série"
           }
         },
         "ro": {
@@ -8942,19 +8942,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Sériový"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Seriell"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Serial"
+            "value": "Послідовний"
           }
         },
         "ar": {
@@ -9084,109 +9084,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Mostra els volums, el maquinari del disc i l'E/S en directe d'aquest Mac."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Zobrazit svazky, hardware disku a živé I/O tohoto Macu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Vis diskenheder, diskhardware og live I/O for denne Mac."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Εμφάνιση τόμων, υλικού δίσκου και ζωντανών I/O για αυτό το Mac."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Mostrar volúmenes, hardware del disco y E/S en vivo para este Mac."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Näytä tämän Macin taltiot, levylaitteisto ja reaaliaikainen I/O."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Afficher les volumes, le matériel de disque et l'E/S en direct de ce Mac."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "הצג כרכים, חומרת דיסק ו-I/O בזמן אמת עבור Mac זה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "इस Mac के लिए वॉल्यूम, डिस्क हार्डवेयर और लाइव I/O दिखाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Prikaži sveske, hardver diska i I/O u stvarnom vremenu za ovaj Mac."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Kötetek, lemezhardver és élő I/O megjelenítése ehhez a Machez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Tunjukkan volum, perkakasan cakera dan I/O langsung untuk Mac ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Vis volumer, diskmaskinvare og sanntids-I/O for denne Macen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Mostrar volumes, hardware do disco e E/S em direto deste Mac."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Afișează volumele, hardware-ul discului și I/O în timp real pentru acest Mac."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Zobraziť zväzky, hardvér disku a živé I/O tohto Macu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Visa volymer, diskmaskinvara och live-I/O för den här Macen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show volumes, disk hardware and live I/O for this Mac."
+            "value": "Показати томи, обладнання диска та I/O у реальному часі для цього Mac."
           }
         },
         "ar": {
@@ -9316,109 +9316,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Prova de velocitat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Test rychlosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Hastighedstest"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Δοκιμή ταχύτητας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Prueba de velocidad"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Nopeustesti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Test de vitesse"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "בדיקת מהירות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "गति परीक्षण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Test brzine"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Sebességteszt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Ujian Kelajuan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Hastighetstest"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Teste de velocidade"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Test de viteză"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Test rýchlosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Hastighetstest"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed Test"
+            "value": "Тест швидкості"
           }
         },
         "ar": {
@@ -9548,109 +9548,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Prova de velocitat cancel·lada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Test rychlosti zrušen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Hastighedstest annulleret"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Η δοκιμή ταχύτητας ακυρώθηκε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Prueba de velocidad cancelada"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Nopeustesti peruttu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Test de vitesse annulé"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "בדיקת המהירות בוטלה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "गति परीक्षण रद्द किया गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Test brzine otkazan"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "A sebességteszt megszakítva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Ujian kelajuan dibatalkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Hastighetstesten er avbrutt"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Teste de velocidade cancelado"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Test de viteză anulat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Test rýchlosti zrušený"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Hastighetstestet avbröts"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test cancelled"
+            "value": "Тест швидкості скасовано"
           }
         },
         "ar": {
@@ -9780,109 +9780,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "La prova de velocitat ha fallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Test rychlosti selhal"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Hastighedstest mislykkedes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Η δοκιμή ταχύτητας απέτυχε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "La prueba de velocidad falló"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Nopeustesti epäonnistui"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Le test de vitesse a échoué"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "בדיקת המהירות נכשלה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "गति परीक्षण विफल रहा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Test brzine nije uspio"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "A sebességteszt sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Ujian kelajuan gagal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Hastighetstesten mislyktes"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "O teste de velocidade falhou"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Testul de viteză a eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Test rýchlosti zlyhal"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Hastighetstestet misslyckades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Speed test failed"
+            "value": "Тест швидкості не вдався"
           }
         },
         "ar": {
@@ -10012,13 +10012,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Atura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Zastavit"
           }
         },
         "da": {
@@ -10030,91 +10030,91 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Διακοπή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Detener"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Lopeta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Arrêter"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "עצור"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "रोकें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Zaustavi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Leállítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Hentikan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Stopp"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Parar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Oprește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Zastaviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Stoppa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stop"
+            "value": "Зупинити"
           }
         },
         "ar": {
@@ -10244,109 +10244,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Rendiment sostingut mesurat amb un fitxer temporal, que se suprimeix després."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Trvalá propustnost měřená pomocí dočasného souboru, který se poté smaže."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Vedvarende gennemstrømning målt med en midlertidig fil, som slettes bagefter."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Σταθερή απόδοση που μετράται με ένα προσωρινό αρχείο, το οποίο διαγράφεται στη συνέχεια."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Rendimiento sostenido medido con un archivo temporal que se elimina después."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Jatkuva läpäisy mitattuna väliaikaisella tiedostolla, joka poistetaan mittauksen jälkeen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Débit soutenu mesuré avec un fichier temporaire, supprimé par la suite."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "תפוקה מתמשכת נמדדת עם קובץ זמני שנמחק לאחר מכן."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "अस्थायी फ़ाइल से मापी गई निरंतर थ्रूपुट, जो बाद में हटा दी जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Održivi protok mjeren privremenom datotekom koja se zatim briše."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Fenntartott átbocsátás ideiglenes fájllal mérve, amelyet a mérés után töröl."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Kadar pemprosesan berterusan diukur dengan fail sementara, yang dipadamkan selepas itu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Vedvarende gjennomstrømning målt med en midlertidig fil som slettes etterpå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Débito sustentado medido com um ficheiro temporário, que é eliminado depois."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Debit susținut măsurat cu un fișier temporar, care este șters ulterior."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Trvalá priepustnosť meraná pomocou dočasného súboru, ktorý sa potom vymaže."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Varaktigt dataflöde mätt med en temporär fil som raderas efteråt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sustained throughput measured with a temporary file, which is deleted afterwards."
+            "value": "Стійка пропускна здатність, виміряна тимчасовим файлом, який потім видаляється."
           }
         },
         "ar": {
@@ -10476,109 +10476,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Carpeta temporal"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Dočasná složka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Midlertidig mappe"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Προσωρινός φάκελος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Carpeta temporal"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Väliaikainen kansio"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Dossier temporaire"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "תיקייה זמנית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "अस्थायी फ़ोल्डर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Privremena mapa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Ideiglenes mappa"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Folder sementara"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Midlertidig mappe"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Pasta temporária"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Folder temporar"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Dočasný priečinok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Tillfällig mapp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporary folder"
+            "value": "Тимчасова папка"
           }
         },
         "ar": {
@@ -10708,109 +10708,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Fitxer de prova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Testovací soubor"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Testfil"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Αρχείο δοκιμής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Archivo de prueba"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Testitiedosto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Fichier de test"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "קובץ בדיקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "परीक्षण फ़ाइल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Testna datoteka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Tesztfájl"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Fail ujian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Testfil"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Ficheiro de teste"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Fișier de test"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Testovací súbor"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Testfil"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test file"
+            "value": "Тестовий файл"
           }
         },
         "ar": {
@@ -10940,109 +10940,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Ubicació de la prova"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Umístění testu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Testplacering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Τοποθεσία δοκιμής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Ubicación de la prueba"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Testin sijainti"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Emplacement du test"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "מיקום הבדיקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "परीक्षण स्थान"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Lokacija testa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Teszt helye"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Lokasi ujian"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Testplassering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Local do teste"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Locația testului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Umiestnenie testu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Testplats"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test location"
+            "value": "Місце тесту"
           }
         },
         "ar": {
@@ -11172,109 +11172,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "S'ha cancel·lat la prova de velocitat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Test rychlosti byl zrušen."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Hastighedstesten blev annulleret."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Η δοκιμή ταχύτητας ακυρώθηκε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Se canceló la prueba de velocidad."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Nopeustesti peruutettiin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Le test de vitesse a été annulé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "מבחן המהירות בוטל."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "स्पीड टेस्ट रद्द कर दिया गया।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Test brzine otkazan je."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "A sebességteszt megszakítva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Ujian kelajuan telah dibatalkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Hastighetstesten ble avbrutt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "O teste de velocidade foi cancelado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Testul de viteză a fost anulat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Test rýchlosti bol zrušený."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Hastighetstestet avbröts."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "The speed test was cancelled."
+            "value": "Тест швидкості скасовано."
           }
         },
         "ar": {
@@ -11404,109 +11404,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Disc desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Neznámý disk"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Ukendt disk"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Άγνωστος δίσκος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Disco desconocido"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Tuntematon levy"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Disque inconnu"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "דיסק לא ידוע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "अज्ञात डिस्क"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Nepoznat disk"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Ismeretlen lemez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Cakera Tidak Diketahui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Ukjent disk"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Disco desconhecido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Disc necunoscut"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Neznámy disk"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Okänd disk"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown Disk"
+            "value": "Невідомий диск"
           }
         },
         "ar": {
@@ -11636,67 +11636,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Proveïdor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Dodavatel"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Leverandør"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Προμηθευτής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Proveedor"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Toimittaja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Fournisseur"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "ספק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "विक्रेता"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Dobavljač"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Szállító"
           }
         },
         "ms": {
@@ -11708,37 +11708,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Leverandør"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Fornecedor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Furnizor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Dodávateľ"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Leverantör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vendor"
+            "value": "Постачальник"
           }
         },
         "ar": {
@@ -11868,37 +11868,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Volums"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Svazky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Volumener"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Τόμοι"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Volúmenes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Taltiot"
           }
         },
         "fr-CA": {
@@ -11910,37 +11910,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "כרכים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "वॉल्यूम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Svesci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Kötetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Volum"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Volumer"
           }
         },
         "pt-PT": {
@@ -11952,25 +11952,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Volume"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Zväzky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Volymer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes"
+            "value": "Томи"
           }
         },
         "ar": {
@@ -12100,109 +12100,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volums, maquinari i E/S en directe d'aquest Mac."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Svazky, hardware a živé I/O tohoto Macu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volumener, hardware og live I/O for denne Mac."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Τόμοι, υλικό και ζωντανές λειτουργίες I/O για αυτό το Mac."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volúmenes, hardware y E/S en vivo de este Mac."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Taltiot, laitteisto ja reaaliaikainen I/O tälle Macille."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volumes, matériel et E/S en direct pour ce Mac."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "כרכים, חומרה וקלט/פלט חי עבור ה-Mac הזה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "इस Mac के लिए वॉल्यूम, हार्डवेयर और लाइव I/O।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Svesci, hardver i I/O u stvarnom vremenu za ovaj Mac."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Kötetek, hardver és élő I/O ehhez a Machez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volum, perkakasan dan I/O langsung untuk Mac ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volumer, maskinvare og sanntids-I/O for denne Macen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volumes, hardware e E/S ao vivo deste Mac."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volume, hardware și I/O în timp real pentru acest Mac."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Zväzky, hardvér a živé I/O tohto Macu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Volym, hårdvara och direkt-I/O för den här Macen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumes, hardware and live I/O for this Mac."
+            "value": "Томи, обладнання та введення-виведення в реальному часі для цього Mac."
           }
         },
         "ar": {
@@ -12332,109 +12332,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Funcionarà?"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Bude to fungovat?"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Virker det?"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Θα λειτουργήσει;"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "¿Funcionará?"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Toimiiko se?"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Est-ce que ça fonctionnera ?"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "האם זה יעבוד?"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "क्या यह काम करेगा?"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Hoće li raditi?"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Fog működni?"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Adakah ia berkesan?"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Vil det fungere?"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Irá funcionar?"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Va funcționa?"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Bude to fungovať?"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Kommer det att fungera?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Will it work?"
+            "value": "Чи працюватиме це?"
           }
         },
         "ar": {
@@ -12564,109 +12564,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Escriptura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Zápis"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Skriv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Εγγραφή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Escritura"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Kirjoitus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Écriture"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "כתיבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "लेखन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Pisanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Írás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Tulis"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Skriv"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Escrita"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Scriere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Zápis"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Skriv"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Запис"
           }
         },
         "ar": {
@@ -12796,109 +12796,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "S'està escrivint"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Zápis"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Skriver"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Εγγραφή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Escribiendo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Kirjoitetaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Écriture"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "כותב"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "लिख रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Zapisuje se"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Írás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Menulis"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Skriver"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "A escrever"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Se scrie"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Zápis"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Skriver"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing"
+            "value": "Запис"
           }
         },
         "ar": {

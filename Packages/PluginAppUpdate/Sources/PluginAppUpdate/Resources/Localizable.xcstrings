@@ -126,37 +126,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "verificación automática"
+            "value": "Comprovació automàtica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczne sprawdzenie"
+            "value": "Automatická kontrola"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "Auto-tjek"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "Αυτόματος έλεγχος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "verificación automática"
+            "value": "Comprobación automática"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "Automaattinen tarkistus"
           }
         },
         "fr-CA": {
@@ -168,37 +168,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "בדיקה אוטומטית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "स्वतः जाँच"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "Automatska provjera"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "Automatikus ellenőrzés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa otomatis"
+            "value": "Semakan Automatik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "Automatisk sjekk"
           }
         },
         "pt-PT": {
@@ -210,25 +210,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Controllo automatico"
+            "value": "Verificare automată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczne sprawdzenie"
+            "value": "Automatická kontrola"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-check"
+            "value": "Automatisk kontroll"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автопроверка"
+            "value": "Автоперевірка"
           }
         }
       }
@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instalación automática"
+            "value": "Instal·lació automàtica"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczna instalacja"
+            "value": "Automatická instalace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "Auto-installation"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "Αυτόματη εγκατάσταση"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "Automaattinen asennus"
           }
         },
         "fr-CA": {
@@ -400,37 +400,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "התקנה אוטומטית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "स्वतः इंस्टॉल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "Automatska instalacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "Automatikus telepítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instal otomatis"
+            "value": "Pasang Automatik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "Automatisk installasjon"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installazione automatica"
+            "value": "Instalare automată"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczna instalacja"
+            "value": "Automatická inštalácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-install"
+            "value": "Automatisk installation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автоматическая установка"
+            "value": "Автовстановлення"
           }
         }
       }
@@ -590,25 +590,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizaciones automáticas"
+            "value": "Actualitzacions automàtiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczne aktualizacje"
+            "value": "Automatické aktualizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "Automatiske opdateringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "Αυτόματες ενημερώσεις"
           }
         },
         "es-419": {
@@ -620,7 +620,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "Automaattiset päivitykset"
           }
         },
         "fr-CA": {
@@ -632,67 +632,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "עדכונים אוטומטיים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "स्वचालित अपडेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "Automatska ažuriranja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "Automatikus frissítések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembaruan Otomatis"
+            "value": "Kemas Kini Automatik"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "Automatiske oppdateringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atualizações Automáticas"
+            "value": "Atualizações automáticas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiornamenti automatici"
+            "value": "Actualizări automate"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczne aktualizacje"
+            "value": "Automatické aktualizácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatic Updates"
+            "value": "Automatiska uppdateringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автоматические обновления"
+            "value": "Автоматичні оновлення"
           }
         }
       }
@@ -822,109 +822,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Busque nuevas versiones en segundo plano."
+            "value": "Comprova si hi ha versions noves en segon pla."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź dostępność nowych wersji w tle."
+            "value": "Kontrolovat nové verze na pozadí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "Søg efter nye versioner i baggrunden."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "Έλεγχος για νέες εκδόσεις στο παρασκήνιο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Busque nuevas versiones en segundo plano."
+            "value": "Buscar versiones nuevas en segundo plano."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "Tarkista uudet versiot taustalla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recherchez les nouvelles versions en arrière-plan."
+            "value": "Rechercher les nouvelles versions en arrière-plan."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "בדיקת גרסאות חדשות ברקע."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "पृष्ठभूमि में नए संस्करण जाँचें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "Provjeri nove verzije u pozadini."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "Új verziók keresése a háttérben."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periksa versi baru di latar belakang."
+            "value": "Semak versi baharu di latar belakang."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "Se etter nye versjoner i bakgrunnen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique se há novas versões em segundo plano."
+            "value": "Procurar versões novas em segundo plano."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifica la presenza di nuove versioni in background."
+            "value": "Caută versiuni noi în fundal."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sprawdź dostępność nowych wersji w tle."
+            "value": "Kontrolovať nové verzie na pozadí."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Check for new versions in the background."
+            "value": "Sök efter nya versioner i bakgrunden."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверьте наличие новых версий в фоновом режиме."
+            "value": "Перевіряти нові версії у фоновому режимі."
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacidades principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernefunktioner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
@@ -1084,49 +1084,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacités de base"
+            "value": "Capacités principales"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjernefunksjoner"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descargue y aplique actualizaciones con Sparkle."
+            "value": "Baixa i aplica actualitzacions amb Sparkle."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobierz i zastosuj aktualizacje za pomocą Sparkle."
+            "value": "Stahujte a instalujte aktualizace pomocí Sparkle."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Download og anvend opdateringer med Sparkle."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Κατεβάστε και εφαρμόστε ενημερώσεις με το Sparkle."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descargue y aplique actualizaciones con Sparkle."
+            "value": "Descarga y aplica actualizaciones con Sparkle."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Lataa ja asenna päivitykset Sparklen avulla."
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "הורידו והחילו עדכונים עם Sparkle."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Sparkle के साथ अपडेट डाउनलोड और लागू करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Preuzmite i primijenite ažuriranja pomoću Sparklea."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Töltse le és alkalmazza a frissítéseket a Sparkle-lel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unduh dan terapkan pembaruan dengan Sparkle."
+            "value": "Muat turun dan gunakan kemas kini dengan Sparkle."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Last ned og bruk oppdateringer med Sparkle."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baixe e aplique atualizações com Sparkle."
+            "value": "Transfere e aplica atualizações com o Sparkle."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scarica e applica gli aggiornamenti con Sparkle."
+            "value": "Descărcați și aplicați actualizările cu Sparkle."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pobierz i zastosuj aktualizacje za pomocą Sparkle."
+            "value": "Stiahnite a aplikujte aktualizácie pomocou Sparkle."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Download and apply updates with Sparkle."
+            "value": "Ladda ner och tillämpa uppdateringar med Sparkle."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузите и примените обновления с помощью Sparkle."
+            "value": "Завантажуйте й застосовуйте оновлення за допомогою Sparkle."
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integra Sparkle para buscar e instalar actualizaciones de aplicaciones automáticamente."
+            "value": "Integra Sparkle per comprovar i instal·lar actualitzacions de l'app automàticament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integruje Sparkle w celu automatycznego sprawdzania i instalowania aktualizacji aplikacji."
+            "value": "Integruje Sparkle pro automatickou kontrolu a instalaci aktualizací aplikace."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "Integrerer Sparkle for automatisk at søge efter og installere appopdateringer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "Ενσωματώνει το Sparkle για αυτόματο έλεγχο και εγκατάσταση ενημερώσεων εφαρμογών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integra Sparkle para buscar e instalar actualizaciones de aplicaciones automáticamente."
+            "value": "Integra Sparkle para buscar e instalar actualizaciones de la app automáticamente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "Integroi Sparklen tarkistamaan ja asentamaan sovelluspäivitykset automaattisesti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Intègre Sparkle pour rechercher et installer automatiquement les mises à jour des applications."
+            "value": "Intègre Sparkle pour vérifier et installer automatiquement les mises à jour de l'app."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "משלב את Sparkle לבדיקה והתקנה אוטומטית של עדכוני אפליקציה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "ऐप अपडेट की स्वचालित जाँच और इंस्टॉलेशन के लिए Sparkle को एकीकृत करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "Integrira Sparkle za automatsku provjeru i instalaciju ažuriranja aplikacije."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "Integrálja a Sparkle-t az alkalmazásfrissítések automatikus ellenőrzéséhez és telepítéséhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengintegrasikan Sparkle untuk memeriksa dan menginstal pembaruan aplikasi secara otomatis."
+            "value": "Menyerapkan Sparkle untuk menyemak dan memasang kemas kini aplikasi secara automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "Integrerer Sparkle for å se etter og installere appoppdateringer automatisk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integra o Sparkle para verificar e instalar atualizações de aplicativos automaticamente."
+            "value": "Integra o Sparkle para verificar e instalar atualizações da app automaticamente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integra Sparkle per verificare e installare automaticamente gli aggiornamenti delle app."
+            "value": "Integrează Sparkle pentru a verifica și instala automat actualizările aplicației."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integruje Sparkle w celu automatycznego sprawdzania i instalowania aktualizacji aplikacji."
+            "value": "Integruje Sparkle na automatickú kontrolu a inštaláciu aktualizácií aplikácie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Integrates Sparkle to check for and install app updates automatically."
+            "value": "Integrerar Sparkle för att automatiskt söka efter och installera appuppdateringar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интегрирует Sparkle для автоматической проверки и установки обновлений приложений."
+            "value": "Інтегрує Sparkle для автоматичної перевірки та встановлення оновлень застосунку."
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instalación perfecta"
+            "value": "Instal·lació perfecta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bezproblemowa instalacja"
+            "value": "Plynulá instalace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "Problemfri installation"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "Απρόσκοπτη εγκατάσταση"
           }
         },
         "es-419": {
@@ -1780,49 +1780,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "Saumaton asennus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installation transparente"
+            "value": "Installation parfaite"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "התקנה חלקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "निर्बाध इंस्टॉल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "Besprijekorna instalacija"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "Zökkenőmentes telepítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pemasangan yang Mulus"
+            "value": "Pemasangan Lancar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "Problemfri installasjon"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Installazione senza interruzioni"
+            "value": "Instalare impecabilă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bezproblemowa instalacja"
+            "value": "Plynulá inštalácia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seamless Install"
+            "value": "Sömlös installation"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Бесшовная установка"
+            "value": "Бездоганне встановлення"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración → General → Actualizaciones"
+            "value": "Configuració → General → Actualitzacions"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia → Ogólne → Aktualizacje"
+            "value": "Nastavení → Obecné → Aktualizace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "Indstillinger → Generelt → Opdateringer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "Ρυθμίσεις → Γενικά → Ενημερώσεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración → General → Actualizaciones"
+            "value": "Ajustes → General → Actualizaciones"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "Asetukset → Yleiset → Päivitykset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paramètres → Général → Mises à jour"
+            "value": "Réglages → Général → Mises à jour"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "הגדרות → כללי → עדכונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "सेटिंग्स → सामान्य → अपडेट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "Postavke → Općenito → Ažuriranja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "Beállítások → Általános → Frissítések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan → Umum → Pembaruan"
+            "value": "Tetapan → Umum → Kemas Kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "Innstillinger → Generelt → Oppdateringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações → Geral → Atualizações"
+            "value": "Definições → Geral → Atualizações"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni → Generali → Aggiornamenti"
+            "value": "Setări → General → Actualizări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia → Ogólne → Aktualizacje"
+            "value": "Nastavenia → Všeobecné → Aktualizácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings → General → Updates"
+            "value": "Inställningar → Allmänt → Uppdateringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки → Общие → Обновления."
+            "value": "Налаштування → Загальні → Оновлення"
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponibilidad de actualización de Surface cuando se encuentre."
+            "value": "Mostra la disponibilitat d'actualitzacions quan es trobin."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępność aktualizacji Surface po znalezieniu."
+            "value": "Zobrazit dostupnost aktualizací, jakmile budou nalezeny."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "Vis tilgængelige opdateringer, når de findes."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "Εμφάνιση διαθέσιμων ενημερώσεων όταν βρεθούν."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponibilidad de actualización de Surface cuando se encuentre."
+            "value": "Mostrar la disponibilidad de actualizaciones cuando se encuentren."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "Näytä päivitysten saatavuus, kun ne löytyvät."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponibilité des mises à jour Surface une fois trouvées."
+            "value": "Signaler la disponibilité des mises à jour lorsqu'elles sont trouvées."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "הצג זמינות עדכונים כשנמצאים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "अपडेट उपलब्ध होने पर उन्हें दिखाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "Prikaži dostupnost ažuriranja kad se pronađu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "Frissítések elérhetőségének jelzése, ha találhatók."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketersediaan pembaruan permukaan saat ditemukan."
+            "value": "Tunjukkan ketersediaan kemas kini apabila ditemui."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "Vis tilgjengelige oppdateringer når de blir funnet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponibilidade de atualização do Surface quando encontrada."
+            "value": "Mostrar a disponibilidade de atualizações quando forem encontradas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disponibilità dell'aggiornamento di Surface quando trovato."
+            "value": "Semnalează disponibilitatea actualizărilor când sunt găsite."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostępność aktualizacji Surface po znalezieniu."
+            "value": "Zobraziť dostupnosť aktualizácií, keď sa nájdu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surface update availability when found."
+            "value": "Visa tillgängliga uppdateringar när de hittas."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Доступность обновления Surface при его обнаружении."
+            "value": "Показувати доступні оновлення, коли їх знайдено."
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avisos de actualización"
+            "value": "Avisos d'actualització"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizuj powiadomienia"
+            "value": "Oznámení o aktualizacích"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "Opdateringsmeddelelser"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "Ειδοποιήσεις ενημερώσεων"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "Päivitysilmoitukset"
           }
         },
         "fr-CA": {
@@ -2488,37 +2488,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "הודעות עדכון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "अपडेट सूचनाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "Obavijesti o ažuriranju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "Frissítési értesítések"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perbarui Pemberitahuan"
+            "value": "Notis Kemas Kini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "Oppdateringsvarsler"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avvisi di aggiornamento"
+            "value": "Notificări de actualizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktualizuj powiadomienia"
+            "value": "Oznámenia o aktualizáciách"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Update Notices"
+            "value": "Uppdateringsaviseringar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Уведомления об обновлении"
+            "value": "Повідомлення про оновлення"
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dónde encontrarlo"
+            "value": "On trobar-ho"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdzie to znaleźć"
+            "value": "Kde to najít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Hvor du finder det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Πού θα το βρείτε"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Mistä löydät sen"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "איפה למצוא את זה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "इसे कहाँ खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Gdje to pronaći"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Hol találja"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimana Menemukannya"
+            "value": "Di Mana Menemukannya"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Hvor du finner det"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Onde encontrar"
+            "value": "Onde encontrá-lo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dove trovarlo"
+            "value": "Unde îl găsiți"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gdzie to znaleźć"
+            "value": "Kde to nájsť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Where to Find It"
+            "value": "Var du hittar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Где это найти"
+            "value": "Де це знайти"
           }
         }
       }

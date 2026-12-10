@@ -127,13 +127,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Charla"
+            "value": "Xat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czat"
+            "value": "Chat"
           }
         },
         "da": {
@@ -145,13 +145,13 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Συνομιλία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Charla"
+            "value": "Chat"
           }
         },
         "fi": {
@@ -163,19 +163,19 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Discuter"
+            "value": "Chat"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "צ׳אט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "चैट"
           }
         },
         "hr": {
@@ -187,13 +187,13 @@
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Csevegés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obrolan"
+            "value": "Sembang"
           }
         },
         "nb": {
@@ -205,25 +205,25 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bate-papo"
+            "value": "Chat"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chatta"
+            "value": "Chat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czat"
+            "value": "Chat"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chat"
+            "value": "Chatt"
           }
         },
         "uk": {

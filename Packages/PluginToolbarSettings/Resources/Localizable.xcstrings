@@ -127,109 +127,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración"
+            "value": "Ajustos"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Ρυθμίσεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración"
+            "value": "Ajustes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Asetukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paramètres"
+            "value": "Réglages"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "सेटिंग्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Beállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan"
+            "value": "Tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações"
+            "value": "Definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni"
+            "value": "Setări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки"
+            "value": "Налаштування"
           }
         }
       }

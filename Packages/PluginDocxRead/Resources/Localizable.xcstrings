@@ -126,109 +126,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leer Docx"
+            "value": "Lectura de Docx"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj dokument"
+            "value": "Čtení Docx"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Docx-læsning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Ανάγνωση Docx"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leer Docx"
+            "value": "Lectura de Docx"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Docx-luku"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lire Docx"
+            "value": "Lecture Docx"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "קריאת Docx"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Docx पढ़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Čitanje Docx"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Docx olvasása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baca Dokumen"
+            "value": "Baca Docx"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Docx-lesing"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leitura do documento"
+            "value": "Leitura de Docx"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Leggi"
+            "value": "Citire Docx"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj dokument"
+            "value": "Čítanie Docx"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Docx Read"
+            "value": "Docx-läsning"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Документ читать"
+            "value": "Читання Docx"
           }
         }
       }
@@ -358,37 +358,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extraiga texto de un archivo DOCX y devuelva su contenido."
+            "value": "Extreu el text d'un fitxer DOCX i en retorna el contingut."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyodrębnij tekst z pliku DOCX i zwróć jego zawartość."
+            "value": "Extrahujte text ze souboru DOCX a vraťte jeho obsah."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "Udtræk tekst fra en DOCX-fil, og returnér dens indhold."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "Εξαγάγετε κείμενο από αρχείο DOCX και επιστρέψτε το περιεχόμενό του."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extraiga texto de un archivo DOCX y devuelva su contenido."
+            "value": "Extrae el texto de un archivo DOCX y devuelve su contenido."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "Pura tekstiä DOCX-tiedostosta ja palauta sen sisältö."
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "חלצו טקסט מקובץ DOCX והחזירו את תוכנו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "DOCX फ़ाइल से टेक्स्ट निकालें और उसकी सामग्री लौटाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "Izdvojite tekst iz DOCX datoteke i vratite njezin sadržaj."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "Szöveg kinyerése DOCX-fájlból és tartalmának visszaadása."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekstrak teks dari file DOCX dan kembalikan isinya."
+            "value": "Ekstrak teks daripada fail DOCX dan kembalikan kandungannya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "Trekk ut tekst fra en DOCX-fil og returner innholdet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extraia texto de um arquivo DOCX e retorne seu conteúdo."
+            "value": "Extrai o texto de um ficheiro DOCX e devolve o seu conteúdo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Estrai il testo da un file DOCX e restituisci il suo contenuto."
+            "value": "Extrageți textul dintr-un fișier DOCX și returnați conținutul acestuia."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyodrębnij tekst z pliku DOCX i zwróć jego zawartość."
+            "value": "Extrahujte text zo súboru DOCX a vráťte jeho obsah."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Extract text from a DOCX file and return its content."
+            "value": "Extrahera text från en DOCX-fil och returnera dess innehåll."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Извлеките текст из файла DOCX и верните его содержимое."
+            "value": "Витягніть текст із файлу DOCX і поверніть його вміст."
           }
         }
       }

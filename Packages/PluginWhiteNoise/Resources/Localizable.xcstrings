@@ -394,7 +394,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%ld%%"
+            "value": "%lld%%"
           }
         },
         "he": {
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parada automática después de 15/30/60 minutos con cuenta atrás."
+            "value": "Aturada automàtica al cap de 15 / 30 / 60 minuts amb compte enrere."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczne zatrzymanie po 15/30/60 minutach z odliczaniem."
+            "value": "Automatické zastavení po 15 / 30 / 60 minutách s odpočtem."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "Auto-stop efter 15 / 30 / 60 minutter med nedtælling."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "Αυτόματη διακοπή μετά από 15 / 30 / 60 λεπτά με αντίστροφη μέτρηση."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parada automática después de 15/30/60 minutos con cuenta atrás."
+            "value": "Parada automática tras 15 / 30 / 60 minutos con cuenta atrás."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "Automaattinen pysäytys 15 / 30 / 60 minuutin kuluttua lähtölaskennalla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrêt automatique après 15/30/60 minutes avec compte à rebours."
+            "value": "Arrêt automatique après 15 / 30 / 60 minutes avec compte à rebours."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "עצירה אוטומטית לאחר 15 / 30 / 60 דקות עם ספירה לאחור."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "15 / 30 / 60 मिनट बाद उलटी गिनती के साथ स्वतः रुकें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "Automatsko zaustavljanje nakon 15 / 30 / 60 minuta s odbrojavanjem."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "Automatikus leállás 15 / 30 / 60 perc után visszaszámlálással."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berhenti otomatis setelah 15/30/60 menit dengan hitungan mundur."
+            "value": "Henti automatik selepas 15 / 30 / 60 minit dengan kira detik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "Automatisk stopp etter 15 / 30 / 60 minutter med nedtelling."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Parada automática após 15/30/60 minutos com contagem regressiva."
+            "value": "Paragem automática após 15 / 30 / 60 minutos com contagem decrescente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arresto automatico dopo 15/30/60 minuti con conto alla rovescia."
+            "value": "Oprire automată după 15 / 30 / 60 de minute cu numărătoare inversă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Automatyczne zatrzymanie po 15/30/60 minutach z odliczaniem."
+            "value": "Automatické zastavenie po 15 / 30 / 60 minútach s odpočítavaním."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auto-stop after 15 / 30 / 60 minutes with a countdown."
+            "value": "Automatisk stopp efter 15 / 30 / 60 minuter med nedräkning."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Автостоп через 15/30/60 минут с обратным отсчетом."
+            "value": "Автозупинка через 15 / 30 / 60 хвилин зі зворотним відліком."
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -1054,37 +1054,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido Marrón"
+            "value": "Soroll marró"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brązowy hałas"
+            "value": "Hnědý šum"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "Brun støj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "Καφέ θόρυβος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido Marrón"
+            "value": "Ruido marrón"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "Ruskea kohina"
           }
         },
         "fr-CA": {
@@ -1096,67 +1096,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "רעש חום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "ब्राउन नॉइज़"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "Smeđi šum"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "Barna zaj"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kebisingan Coklat"
+            "value": "Bunyi Perang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "Brun støy"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruído Marrom"
+            "value": "Ruído castanho"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rumore marrone"
+            "value": "Zgomot brun"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brązowy hałas"
+            "value": "Hnedý šum"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brown Noise"
+            "value": "Brunt brus"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Коричневый шум"
+            "value": "Коричневий шум"
           }
         }
       }
@@ -1286,25 +1286,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacidades principales"
+            "value": "Capacitats principals"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základní možnosti"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kernefunktioner"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Βασικές δυνατότητες"
           }
         },
         "es-419": {
@@ -1316,49 +1316,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Ydinominaisuudet"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacités de base"
+            "value": "Capacités principales"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "יכולות ליבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "मुख्य क्षमताएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Osnovne mogućnosti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Alapvető képességek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kemampuan Inti"
+            "value": "Keupayaan Teras"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kjernefunksjoner"
           }
         },
         "pt-PT": {
@@ -1370,25 +1370,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Capacità fondamentali"
+            "value": "Capabilități de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe możliwości"
+            "value": "Základné možnosti"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Core Capabilities"
+            "value": "Kärnfunktioner"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные возможности"
+            "value": "Основні можливості"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar el complemento"
+            "value": "Activa el connector"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz wtyczkę"
+            "value": "Povolit plugin"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "Aktivér pluginnet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "Ενεργοποίηση της προσθήκης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar el complemento"
+            "value": "Activar el complemento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "Ota laajennus käyttöön"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activer le plug-in"
+            "value": "Activer l'extension"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "הפעל את התוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "प्लगइन सक्षम करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "Omogući dodatak"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "A beépülő modul engedélyezése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan pluginnya"
+            "value": "Dayakan pemalam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "Aktiver programtillegget"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilite o plug-in"
+            "value": "Ativar o plug-in"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abilita il plugin"
+            "value": "Activează pluginul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz wtyczkę"
+            "value": "Povoliť doplnok"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable the plugin"
+            "value": "Aktivera tillägget"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включить плагин"
+            "value": "Увімкнути плагін"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generación cuadro por cuadro a través de AVAudioEngine, sin archivos de audio, realmente fluido."
+            "value": "Generació fotograma a fotograma mitjançant AVAudioEngine, sense fitxers d'àudio, realment perfecta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generowanie klatka po klatce za pomocą AVAudioEngine, bez plików audio, naprawdę płynnie."
+            "value": "Generování snímek po snímku přes AVAudioEngine, bez zvukových souborů, skutečně plynulé."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "Generering billede for billede via AVAudioEngine, ingen lydfiler, virkelig problemfri."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "Δημιουργία καρέ-καρέ μέσω AVAudioEngine, χωρίς αρχεία ήχου, πραγματικά αδιάλειπτη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generación cuadro por cuadro a través de AVAudioEngine, sin archivos de audio, realmente fluido."
+            "value": "Generación fotograma a fotograma mediante AVAudioEngine, sin archivos de audio, realmente fluida."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "Kehys kerrallaan -generointi AVAudioEnginen kautta, ilman äänitiedostoja, aidosti saumaton."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Génération image par image via AVAudioEngine, sans fichiers audio, vraiment transparente."
+            "value": "Génération image par image via AVAudioEngine, sans fichiers audio, réellement fluide."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "יצירה פריים-אחר-פריים דרך AVAudioEngine, ללא קובצי שמע, חלקה לחלוטין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "AVAudioEngine के माध्यम से फ़्रेम-दर-फ़्रेम निर्माण, कोई ऑडियो फ़ाइल नहीं, वास्तव में निर्बाध।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "Generiranje kadar po kadar putem AVAudioEngine, bez audio datoteka, uistinu besprijekorno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "Képkockánkénti generálás AVAudioEngine-en keresztül, hangfájlok nélkül, igazán gördülékenyen."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pembuatan bingkai demi bingkai melalui AVAudioEngine, tanpa file audio, benar-benar mulus."
+            "value": "Penjanaan bingkai demi bingkai melalui AVAudioEngine, tanpa fail audio, benar-benar lancar."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "Generering bilde for bilde via AVAudioEngine, ingen lydfiler, virkelig sømløs."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Geração quadro a quadro via AVAudioEngine, sem arquivos de áudio, verdadeiramente perfeita."
+            "value": "Geração fotograma a fotograma via AVAudioEngine, sem ficheiros de áudio, verdadeiramente fluida."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generazione fotogramma per fotogramma tramite AVAudioEngine, senza file audio, davvero senza soluzione di continuità."
+            "value": "Generare cadru cu cadru prin AVAudioEngine, fără fișiere audio, cu adevărat fără întreruperi."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generowanie klatka po klatce za pomocą AVAudioEngine, bez plików audio, naprawdę płynnie."
+            "value": "Generovanie snímka po snímke cez AVAudioEngine, bez zvukových súborov, skutočne plynulé."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Frame-by-frame generation via AVAudioEngine, no audio files, truly seamless."
+            "value": "Generering bild för bild via AVAudioEngine, inga ljudfiler, verkligen sömlös."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Покадровая генерация с помощью AVAudioEngine, без аудиофайлов, по-настоящему бесшовно."
+            "value": "Покадрова генерація через AVAudioEngine, без аудіофайлів, справді безшовна."
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cómo funciona"
+            "value": "Com funciona"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Jak to funguje"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Sådan fungerer det"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Πώς λειτουργεί"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Näin se toimii"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "איך זה עובד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "यह कैसे काम करता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Kako funkcionira"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Hogyan működik"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cara Kerjanya"
+            "value": "Cara Ia Berfungsi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Slik fungerer det"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Come funziona"
+            "value": "Cum funcționează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jak to działa"
+            "value": "Ako to funguje"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How It Works"
+            "value": "Så fungerar det"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Как это работает"
+            "value": "Як це працює"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "volúmenes independientes"
+            "value": "volums independents"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "niezależne tomy"
+            "value": "samostatné svazky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "uafhængige volumener"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "ανεξάρτητοι τόμοι"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "itsenäiset taltiot"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "כרכים עצמאיים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "स्वतंत्र वॉल्यूम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "neovisni svesci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "független kötetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "volume independen"
+            "value": "volum bebas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "uavhengige volumer"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "volumi indipendenti"
+            "value": "volume independente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "niezależne tomy"
+            "value": "samostatné zväzky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "independent volumes"
+            "value": "oberoende volymer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "независимые тома"
+            "value": "незалежні томи"
           }
         }
       }
@@ -2446,25 +2446,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -2488,37 +2488,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -2530,25 +2530,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -2678,37 +2678,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumen maestro"
+            "value": "Volum general"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Głośność główna"
+            "value": "Celková hlasitost"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "Hovedlydstyrke"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "Γενική ένταση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volumen maestro"
+            "value": "Volumen general"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "Päävoimakkuus"
           }
         },
         "fr-CA": {
@@ -2720,67 +2720,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "עוצמה ראשית"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "मुख्य वॉल्यूम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "Glavna glasnoća"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "Fő hangerő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jilid Utama"
+            "value": "Kelantangan Utama"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "Hovedvolum"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume mestre"
+            "value": "Volume principal"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Volume principale"
+            "value": "Volum principal"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Głośność główna"
+            "value": "Celková hlasitosť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Master Volume"
+            "value": "Huvudvolym"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основной объем"
+            "value": "Загальна гучність"
           }
         }
       }
@@ -2910,13 +2910,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mezclar"
+            "value": "Barreja"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymieszaj"
+            "value": "Mix"
           }
         },
         "da": {
@@ -2928,79 +2928,79 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix"
+            "value": "Μίξη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mezclar"
+            "value": "Mezcla"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix"
+            "value": "Miksaus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mélanger"
+            "value": "Mixage"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix"
+            "value": "מיקס"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix"
+            "value": "मिक्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix"
+            "value": "Miks"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix"
+            "value": "Keverés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Campur"
+            "value": "Campuran"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix"
+            "value": "Miks"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Misturar"
+            "value": "Mistura"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mescolare"
+            "value": "Mix"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wymieszaj"
+            "value": "Mix"
           }
         },
         "sv": {
@@ -3012,7 +3012,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Микс"
+            "value": "Мікс"
           }
         }
       }
@@ -3142,25 +3142,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mezcla tu ruido"
+            "value": "Barreja el teu soroll"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miksuj swój hałas"
+            "value": "Mixujte svůj šum"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "Mix din støj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "Μίξτε τον θόρυβό σας"
           }
         },
         "es-419": {
@@ -3172,7 +3172,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "Miksaa kohinasi"
           }
         },
         "fr-CA": {
@@ -3184,67 +3184,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "ערבבו את הרעש שלכם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "अपना शोर मिक्स करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "Miksajte svoj šum"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "Keverje a zaját"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Campur kebisingan Anda"
+            "value": "Campurkan bunyi anda"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "Miks støyen din"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Misture seu barulho"
+            "value": "Mistura o teu ruído"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mescola il tuo rumore"
+            "value": "Amestecați zgomotul dvs."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miksuj swój hałas"
+            "value": "Mixujte svoj šum"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mix your noise"
+            "value": "Mixa ditt brus"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Смешайте свой шум"
+            "value": "Змішуйте свій шум"
           }
         }
       }
@@ -3374,109 +3374,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se mezcla con el audio de otras aplicaciones sin interrumpir tu música."
+            "value": "Es barreja amb l'àudio d'altres apps sense interrompre la teva música."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miksuje się z dźwiękiem innych aplikacji, nie zakłócając odtwarzania muzyki."
+            "value": "Mixuje se se zvukem ostatních aplikací, aniž by přerušil vaši hudbu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "Mixes med andre apps' lyd uden at afbryde din musik."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "Αναμειγνύεται με τον ήχο άλλων εφαρμογών χωρίς να διακόπτει τη μουσική σας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se mezcla con el audio de otras aplicaciones sin interrumpir tu música."
+            "value": "Se mezcla con el audio de otras apps sin interrumpir tu música."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "Miksautuu muiden sovellusten ääneen keskeyttämättä musiikkiasi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se mélange avec l'audio d'autres applications sans interrompre votre musique."
+            "value": "Se mixe avec l'audio d'autres apps sans interrompre votre musique."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "מתמזג עם השמע של אפליקציות אחרות בלי לקטוע את המוזיקה שלכם."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "आपका संगीत बाधित किए बिना अन्य ऐप्स के ऑडियो के साथ मिक्स होता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "Miksa se sa zvukom drugih aplikacija bez prekidanja vaše glazbe."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "Más alkalmazások hangjával keveredik a zene megszakítása nélkül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bercampur dengan audio aplikasi lain tanpa mengganggu musik Anda."
+            "value": "Beradun dengan audio aplikasi lain tanpa mengganggu muzik anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "Mikses med andre appers lyd uten å avbryte musikken din."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mistura com áudio de outros aplicativos sem interromper sua música."
+            "value": "Mistura-se com o áudio de outras apps sem interromper a tua música."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Si mescola con l'audio di altre app senza interrompere la musica."
+            "value": "Se mixează cu audio-ul altor aplicații fără a întrerupe muzica."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Miksuje się z dźwiękiem innych aplikacji, nie zakłócając odtwarzania muzyki."
+            "value": "Mixuje sa so zvukom iných aplikácií bez prerušenia vašej hudby."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixes with other apps' audio without interrupting your music."
+            "value": "Mixas med andra appars ljud utan att avbryta din musik."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Микшируется со звуком других приложений, не прерывая музыку."
+            "value": "Змішується зі звуком інших застосунків, не перериваючи вашу музику."
           }
         }
       }
@@ -3606,25 +3606,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "pistas de ruido"
+            "value": "pistes de soroll"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "ślady hałasu"
+            "value": "stopy šumu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "støjspor"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "κομμάτια θορύβου"
           }
         },
         "es-419": {
@@ -3636,7 +3636,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "kohinaraidat"
           }
         },
         "fr-CA": {
@@ -3648,37 +3648,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "רצועות רעש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "शोर ट्रैक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "zvučne staze šuma"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "zajsávok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "trek kebisingan"
+            "value": "trek bunyi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "støyspor"
           }
         },
         "pt-PT": {
@@ -3690,25 +3690,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "tracce di rumore"
+            "value": "piste de zgomot"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ślady hałasu"
+            "value": "stopy šumu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "noise tracks"
+            "value": "brusspår"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "шумовые треки"
+            "value": "доріжки шуму"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -3868,49 +3868,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -3928,19 +3928,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -4070,25 +4070,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir la vista de la barra lateral"
+            "value": "Obre la vista de la barra lateral"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz widok paska bocznego"
+            "value": "Otevřít zobrazení postranního panelu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "Åbn sidepanelvisningen"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "Άνοιγμα προβολής πλαϊνής στήλης"
           }
         },
         "es-419": {
@@ -4100,7 +4100,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "Avaa sivupalkkinäkymä"
           }
         },
         "fr-CA": {
@@ -4112,67 +4112,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "פתח תצוגת סרגל הצד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "साइडबार दृश्य खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "Otvori prikaz bočne trake"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "Oldalsáv nézet megnyitása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka tampilan bilah sisi"
+            "value": "Buka paparan bar sisi"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "Åpne sidepanelvisningen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra a visualização da barra lateral"
+            "value": "Abrir a vista da barra lateral"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la vista della barra laterale"
+            "value": "Deschide vizualizarea barei laterale"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz widok paska bocznego"
+            "value": "Otvoriť zobrazenie bočného panela"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the sidebar view"
+            "value": "Öppna sidofältsvyn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть вид боковой панели"
+            "value": "Відкрити подання бічної панелі"
           }
         }
       }
@@ -4302,37 +4302,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -4540,19 +4540,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wstrzymano"
+            "value": "Pozastaveno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "Sat på pause"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "Σε παύση"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "Keskeytetty"
           }
         },
         "fr-CA": {
@@ -4576,25 +4576,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "מושהה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "रोका गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "Pauzirano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "Szüneteltetve"
           }
         },
         "ms": {
@@ -4606,37 +4606,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "Satt på pause"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pausado"
+            "value": "Em pausa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In pausa"
+            "value": "Suspendat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wstrzymano"
+            "value": "Pozastavené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paused"
+            "value": "Pausad"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Приостановлено"
+            "value": "Призупинено"
           }
         }
       }
@@ -4766,37 +4766,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido Rosa"
+            "value": "Soroll rosa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Różowy szum"
+            "value": "Růžový šum"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "Lyserød støj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "Ροζ θόρυβος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido Rosa"
+            "value": "Ruido rosa"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "Vaaleanpunainen kohina"
           }
         },
         "fr-CA": {
@@ -4808,67 +4808,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "רעש ורוד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "गुलाबी शोर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "Ružičasti šum"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "Rózsaszín zaj"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kebisingan Merah Muda"
+            "value": "Bunyi Bising Merah Jambu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "Rosa støy"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruído Rosa"
+            "value": "Ruído rosa"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rumore rosa"
+            "value": "Zgomot roz"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Różowy szum"
+            "value": "Ružový šum"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink Noise"
+            "value": "Rosa brus"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Розовый шум"
+            "value": "Рожевий шум"
           }
         }
       }
@@ -4998,109 +4998,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "jugando"
+            "value": "S'està reproduint"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gra"
+            "value": "Přehrává se"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "Afspiller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "Αναπαράγεται"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "jugando"
+            "value": "Reproduciendo"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "Toistetaan"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jouer"
+            "value": "Lecture en cours"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "מנגן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "चल रहा है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "Reproducira se"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "Lejátszás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bermain"
+            "value": "Sedang dimainkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "Spiller av"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jogando"
+            "value": "A reproduzir"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Giocare"
+            "value": "Se redă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gra"
+            "value": "Prehráva sa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Playing"
+            "value": "Spelar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Играя"
+            "value": "Відтворюється"
           }
         }
       }
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reproduce tu música"
+            "value": "Es reprodueix amb la teva música"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odtwarza Twoją muzykę"
+            "value": "Hraje společně s vaší hudbou"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "Spiller sammen med din musik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "Παίζει μαζί με τη μουσική σας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reproduce tu música"
+            "value": "Se reproduce junto con tu música"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "Toistuu musiikkisi mukana"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Joue avec votre musique"
+            "value": "Joue en même temps que votre musique"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "מתנגן יחד עם המוזיקה שלכם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "आपके संगीत के साथ चलता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "Svira uz vašu glazbu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "A zenéjével együtt szól"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimainkan Seiring Musik Anda"
+            "value": "Bermain bersama muzik anda"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "Spiller sammen med musikken din"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toca junto com sua música"
+            "value": "Reproduz com a tua música"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suona insieme alla tua musica"
+            "value": "Se redă împreună cu muzica ta"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odtwarza Twoją muzykę"
+            "value": "Hrá spolu s vašou hudbou"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Plays Along Your Music"
+            "value": "Spelar tillsammans med din musik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Играет под вашу музыку"
+            "value": "Відтворюється разом із вашою музикою"
           }
         }
       }
@@ -5462,109 +5462,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido blanco, rosa y marrón generado en tiempo real para concentrarse y dormir: sin archivos de audio, bucles continuos ni pistas mezclables."
+            "value": "Soroll blanc, rosa i marró generat en temps real per a la concentració i el son: sense fitxers d'àudio, bucles perfectes i pistes combinables."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generowany w czasie rzeczywistym biały, różowy i brązowy szum dla skupienia i snu — bez plików audio, płynnych pętli i miksowanych ścieżek."
+            "value": "Bílý, růžový a hnědý šum generovaný v reálném čase pro soustředění a spánek – žádné zvukové soubory, plynulé smyčky, kombinovatelné stopy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "Realtidsgenereret hvid, lyserød og brun støj til fokus og søvn – ingen lydfiler, problemfri loops, mixbare spor."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "Λευκός, ροζ και καφέ θόρυβος σε πραγματικό χρόνο για συγκέντρωση και ύπνο — χωρίς αρχεία ήχου, απρόσκοπτοι βρόχοι, αναμίξιμα κανάλια."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido blanco, rosa y marrón generado en tiempo real para concentrarse y dormir: sin archivos de audio, bucles continuos ni pistas mezclables."
+            "value": "Ruido blanco, rosa y marrón generado en tiempo real para concentrarte y dormir: sin archivos de audio, bucles continuos y pistas combinables."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "Reaaliaikaisesti luotu valkoinen, vaaleanpunainen ja ruskea kohina keskittymiseen ja uneen – ei äänitiedostoja, saumattomat silmukat, sekoitettavat raidat."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bruit blanc, rose et marron généré en temps réel pour la concentration et le sommeil : pas de fichiers audio, de boucles harmonieuses, de pistes mixables."
+            "value": "Bruit blanc, rose et brun généré en temps réel pour la concentration et le sommeil — aucun fichier audio, boucles sans coupure, pistes superposables."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "רעש לבן, ורוד וחום שנוצר בזמן אמת לריכוז ולשינה — ללא קבצי שמע, לולאות רציפות, רצועות ניתנות למיקס."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "फ़ोकस और नींद के लिए रीयल-टाइम में उत्पन्न सफ़ेद, गुलाबी और ब्राउन शोर — कोई ऑडियो फ़ाइल नहीं, निर्बाध लूप, मिक्स करने योग्य ट्रैक।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "Bijeli, ružičasti i smeđi šum generiran u stvarnom vremenu za koncentraciju i san — bez audio datoteka, besprijekorne petlje, pjesme koje se mogu miješati."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "Valós időben generált fehér, rózsaszín és barna zaj a fókuszhoz és az alváshoz — nincs hangfájl, zökkenőmentes hurkok, keverhető sávok."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kebisingan putih, merah muda, dan coklat yang dihasilkan secara real-time untuk fokus dan tidur — tanpa file audio, loop mulus, trek yang dapat dicampur."
+            "value": "Bunyi putih, merah jambu dan perang dijana masa nyata untuk tumpuan dan tidur — tiada fail audio, gelung berterusan, trek boleh dicampur."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "Sanntidsgenerert hvit, rosa og brun støy for fokus og søvn – ingen lydfiler, sømløse løkker, mikbare spor."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruído branco, rosa e marrom gerado em tempo real para foco e sono - sem arquivos de áudio, loops contínuos, faixas misturáveis."
+            "value": "Ruído branco, rosa e castanho gerado em tempo real para concentração e sono — sem ficheiros de áudio, ciclos contínuos e faixas combináveis."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rumore bianco, rosa e marrone generato in tempo reale per la concentrazione e il sonno: nessun file audio, loop continui, tracce mixabili."
+            "value": "Zgomot alb, roz și maro generat în timp real pentru concentrare și somn — fără fișiere audio, bucle fără întrerupere, piste mixabile."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generowany w czasie rzeczywistym biały, różowy i brązowy szum dla skupienia i snu — bez plików audio, płynnych pętli i miksowanych ścieżek."
+            "value": "Biely, ružový a hnedý šum generovaný v reálnom čase na sústredenie a spánok – žiadne zvukové súbory, plynulé slučky, mixovateľné stopy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time generated white, pink and brown noise for focus and sleep — no audio files, seamless loops, mixable tracks."
+            "value": "Realtidsgenererat vitt, rosa och brunt brus för fokus och sömn – inga ljudfiler, sömlösa loopar, mixbara spår."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В режиме реального времени генерируется белый, розовый и коричневый шум для концентрации внимания и сна — никаких аудиофайлов, плавных циклов, смешиваемых треков."
+            "value": "Білий, рожевий і коричневий шум, згенерований у реальному часі, для зосередження та сну — без аудіофайлів, безшовні цикли, змішувані доріжки."
           }
         }
       }
@@ -5694,25 +5694,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Síntesis en tiempo real"
+            "value": "Síntesi en temps real"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synteza w czasie rzeczywistym"
+            "value": "Syntéza v reálném čase"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "Syntese i realtid"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "Σύνθεση σε πραγματικό χρόνο"
           }
         },
         "es-419": {
@@ -5724,7 +5724,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "Reaaliaikainen synteesi"
           }
         },
         "fr-CA": {
@@ -5736,67 +5736,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "סינתזה בזמן אמת"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "रीयल-टाइम सिंथेसिस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "Sinteza u stvarnom vremenu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "Valós idejű szintézis"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sintesis Waktu Nyata"
+            "value": "Sintesis Masa Nyata"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "Sanntidssyntese"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Síntese em Tempo Real"
+            "value": "Síntese em tempo real"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sintesi in tempo reale"
+            "value": "Sinteză în timp real"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synteza w czasie rzeczywistym"
+            "value": "Syntéza v reálnom čase"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Real-time Synthesis"
+            "value": "Realtidssyntes"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Синтез в реальном времени"
+            "value": "Синтез у реальному часі"
           }
         }
       }
@@ -5926,109 +5926,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "temporizador de apagado"
+            "value": "temporitzador d'inactivitat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "wyłącznik czasowy"
+            "value": "časovač spánku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "dvale-timer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "χρονοδιακόπτης αναστολής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "temporizador de apagado"
+            "value": "temporizador de suspensión"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "lepoajastin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "minuterie de sommeil"
+            "value": "minuterie de veille"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "טיימר שינה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "स्लीप टाइमर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "mjerač vremena mirovanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "alvásidőzítő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "pengatur waktu tidur"
+            "value": "pemasa tidur"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "dvale-timer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "temporizador"
+            "value": "temporizador de suspensão"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "timer di spegnimento"
+            "value": "temporizator de repaus"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "wyłącznik czasowy"
+            "value": "časovač spánku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "sleep timer"
+            "value": "vilotimer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "таймер сна"
+            "value": "таймер сну"
           }
         }
       }
@@ -6158,109 +6158,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporizador de apagado"
+            "value": "Temporitzador de repòs"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zegar uśpienia"
+            "value": "Časovač spánku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "Slumretimer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "Χρονόμετρο ύπνου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporizador de apagado"
+            "value": "Temporizador de sueño"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "Uniajastin"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minuterie de mise en veille"
+            "value": "Minuteur de sommeil"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "טיימר שינה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "स्लीप टाइमर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "Tajmer spavanja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "Alvásidőzítő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengatur Waktu Tidur"
+            "value": "Pemasa Tidur"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "Søvntimer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporizador"
+            "value": "Temporizador de sono"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temporizzatore di spegnimento"
+            "value": "Temporizator de somn"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zegar uśpienia"
+            "value": "Časovač spánku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep Timer"
+            "value": "Insomningstimer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Таймер сна"
+            "value": "Таймер сну"
           }
         }
       }
@@ -6390,37 +6390,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El contenedor White Noise aparece en la barra de actividades."
+            "value": "El contenidor White Noise apareix a l'ActivityBar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontener Białego szumu pojawi się na pasku aktywności."
+            "value": "Kontejner White Noise se zobrazuje v ActivityBar."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "White Noise-beholderen vises i ActivityBar."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "Το κοντέινερ White Noise εμφανίζεται στη γραμμή ActivityBar."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El contenedor White Noise aparece en la barra de actividades."
+            "value": "El contenedor White Noise aparece en la ActivityBar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "White Noise -säiliö näkyy ActivityBarissa."
           }
         },
         "fr-CA": {
@@ -6432,67 +6432,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "מכל White Noise מופיע ב-ActivityBar."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "White Noise कंटेनर ActivityBar में दिखाई देता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "Kontejner White Noise pojavljuje se u ActivityBaru."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "A White Noise konténer az ActivityBar sávban jelenik meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wadah White Noise muncul di ActivityBar."
+            "value": "Bekas White Noise muncul dalam ActivityBar."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "White Noise-beholderen vises i ActivityBar."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O contêiner White Noise aparece na ActivityBar."
+            "value": "O contentor White Noise aparece na ActivityBar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il contenitore Rumore bianco viene visualizzato nella ActivityBar."
+            "value": "Containerul White Noise apare în ActivityBar."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kontener Białego szumu pojawi się na pasku aktywności."
+            "value": "Kontajner White Noise sa zobrazuje v ActivityBar."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The White Noise container appears in the ActivityBar."
+            "value": "White Noise-behållaren visas i ActivityBar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Контейнер белого шума появится в ActivityBar."
+            "value": "Контейнер White Noise з'являється в ActivityBar."
           }
         }
       }
@@ -6622,109 +6622,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de White Noise: reproducir pistas de ruido, ajustar volúmenes y configurar el temporizador de apagado."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques del White Noise: reproduir pistes de soroll, ajustar volums i configurar el temporitzador d'apagada automàtica."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje White Noise: odtwarzanie ścieżek dźwiękowych, regulację głośności i ustawianie wyłącznika czasowego."
+            "value": "Tento manuál popisuje rozhraní a základní operace White Noise: přehrávání zvukových stop, nastavení hlasitosti a časovače spánku."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i White Noise: afspilning af støjspor, justering af lydstyrker og indstilling af sleep-timeren."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του White Noise: αναπαραγωγή κομματιών θορύβου, ρύθμιση εντάσεων και ρύθμιση του χρονοδιακόπτη ύπνου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de White Noise: reproducir pistas de ruido, ajustar volúmenes y configurar el temporizador de apagado."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de White Noise: reproducir pistas de ruido, ajustar volúmenes y configurar el temporizador de apagado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "Tämä käsikirja kattaa White Noisen käyttöliittymän ja perustoiminnot: kohinaraitojen toisto, äänenvoimakkuuksien säätö ja uniajastimen asetus."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base de White Noise : lecture de pistes de bruit, réglage des volumes et réglage de la minuterie de mise en veille."
+            "value": "Ce manuel couvre l'interface et les opérations de base de White Noise : lire des pistes de bruit, ajuster les volumes et régler la minuterie de sommeil."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של White Noise: הפעלת רצועות רעש, כוונון עוצמות קול והגדרת טיימר השינה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "यह मैन्युअल White Noise के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: शोर ट्रैक चलाना, वॉल्यूम समायोजित करना और स्लीप टाइमर सेट करना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u White Noiseu: reprodukciju zvučnih zapisa šuma, prilagodbu glasnoća i postavljanje timera za spavanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "Ez a kézikönyv a White Noise felületét és alapvető műveleteit ismerteti: zajsávok lejátszása, hangerők beállítása és az elalvási időzítő beállítása."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan pengoperasian dasar White Noise: memutar trek noise, menyesuaikan volume, dan mengatur pengatur waktu tidur."
+            "value": "Manual ini merangkumi antara muka dan operasi asas White Noise: memainkan trek bunyi bising, melaraskan volum dan menetapkan pemasa tidur."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i White Noise: spille støyspor, justere volum og stille inn innsovingstimeren."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cobre a interface e as operações básicas do White Noise: reproduzir faixas de ruído, ajustar volumes e configurar o temporizador."
+            "value": "Este manual abrange a interface e as operações básicas do White Noise: reproduzir faixas de ruído, ajustar volumes e configurar o temporizador de sono."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base di White Noise: riproduzione di tracce di rumore, regolazione dei volumi e impostazione del timer di spegnimento."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale White Noise: redarea pistelor de zgomot, ajustarea volumelor și setarea temporizatorului de somn."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje White Noise: odtwarzanie ścieżek dźwiękowych, regulację głośności i ustawianie wyłącznika czasowego."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie White Noise: prehrávanie zvukových stôp, nastavenie hlasitosti a časovača spánku."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of White Noise: playing noise tracks, adjusting volumes, and setting the sleep timer."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i White Noise: spela brusspår, justera volymer och ställa in insomningstimern."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В данном руководстве описаны интерфейс и основные операции White Noise: воспроизведение шумовых треков, регулировка громкости и установка таймера сна."
+            "value": "Цей посібник охоплює інтерфейс і базові операції White Noise: відтворення шумових доріжок, регулювання гучності та налаштування таймера сну."
           }
         }
       }
@@ -6854,25 +6854,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mezclador de tres pistas"
+            "value": "Mesclador de tres pistes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mikser trzyścieżkowy"
+            "value": "Mixér se třemi stopami"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "Mixer med tre spor"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "Μίκτης τριών καναλιών"
           }
         },
         "es-419": {
@@ -6884,79 +6884,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "Kolmiraitainen mikseri"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Table de mixage trois pistes"
+            "value": "Mixeur à trois pistes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "מיקסר תלת-ערוצי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "तीन-ट्रैक मिक्सर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "Mikser s tri staze"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "Háromsávos keverő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixer tiga jalur"
+            "value": "Pengadun tiga trek"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "Mikser med tre spor"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixer de três pistas"
+            "value": "Misturador de três pistas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mixer a tre tracce"
+            "value": "Mixer cu trei piste"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mikser trzyścieżkowy"
+            "value": "Mixér s tromi stopami"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Three-track Mixer"
+            "value": "Mixer med tre spår"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Трехдорожечный микшер"
+            "value": "Мікшер із трьома доріжками"
           }
         }
       }
@@ -7086,109 +7086,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterna pistas, modifica volúmenes y configura un temporizador de apagado."
+            "value": "Activa i desactiva pistes, ajusta els volums i defineix un temporitzador d'apagada."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełączaj utwory, dostosowuj głośność i ustawiaj wyłącznik czasowy."
+            "value": "Přepínejte stopy, upravujte hlasitost a nastavte časovač spánku."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "Skift spor til og fra, juster lydstyrken og indstil en sleep-timer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "Ενεργοποιήστε και απενεργοποιήστε κανάλια, ρυθμίστε εντάσεις και ορίστε χρονοδιακόπτη ύπνου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterna pistas, modifica volúmenes y configura un temporizador de apagado."
+            "value": "Activa y desactiva pistas, ajusta los volúmenes y define un temporizador de apagado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "Vaihda raitoja päälle ja pois, säädä äänenvoimakkuuksia ja aseta uniajastin."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Changez de piste, ajustez les volumes et réglez une minuterie de mise en veille."
+            "value": "Activez et désactivez des pistes, ajustez les volumes et réglez une minuterie de sommeil."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "הפעל וכבה ערוצים, כוונן עוצמות וקבע טיימר שינה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "ट्रैक चालू/बंद करें, वॉल्यूम समायोजित करें और स्लीप टाइमर सेट करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "Uključujte i isključujte staze, prilagodite glasnoće i postavite mjerač za spavanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "Kapcsolja be és ki a sávokat, állítsa be a hangerőket, és állítson be alvásidőzítőt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alihkan trek, sesuaikan volume, dan atur pengatur waktu tidur."
+            "value": "Togol trek hidup dan mati, laraskan kelantangan dan tetapkan pemasa tidur."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "Slå spor av og på, juster volumene og angi en innsovingstimer."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterne faixas, ajuste volumes e defina um temporizador."
+            "value": "Ative e desative pistas, ajuste os volumes e defina um temporizador de suspensão."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cambia traccia, regola il volume e imposta il timer di spegnimento."
+            "value": "Activați și dezactivați piste, reglați volumele și setați un cronometru de adormire."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przełączaj utwory, dostosowuj głośność i ustawiaj wyłącznik czasowy."
+            "value": "Prepínajte stopy, upravujte hlasitosť a nastavte časovač spánku."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle tracks, tweak volumes and set a sleep timer."
+            "value": "Slå på och av spår, justera volymerna och ställ in en insomningstimer."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключайте треки, настраивайте громкость и устанавливайте таймер сна."
+            "value": "Вмикайте та вимикайте доріжки, регулюйте гучність і задайте таймер сну."
           }
         }
       }
@@ -7318,109 +7318,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterna el ruido blanco, rosa y marrón de forma independiente y combínalo con el volumen por pista."
+            "value": "Activa i desactiva el soroll blanc, rosa i marró de manera independent i combina'ls amb el volum de cada pista."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niezależnie przełączaj szum biały, różowy i brązowy i mieszaj go z głośnością poszczególnych ścieżek."
+            "value": "Nezávisle přepínejte bílý, růžový a hnědý šum a míchejte je s hlasitostí jednotlivých stop."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "Skift hvid, lyserød og brun støj uafhængigt og bland dem med lydstyrke pr. spor."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "Ενεργοποιήστε ανεξάρτητα λευκό, ροζ και καφέ θόρυβο και συνδυάστε τους με ένταση ανά κανάλι."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterna el ruido blanco, rosa y marrón de forma independiente y combínalo con el volumen por pista."
+            "value": "Activa y desactiva el ruido blanco, rosa y marrón de forma independiente y combínalos con el volumen de cada pista."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "Vaihda valkoinen, vaaleanpunainen ja ruskea kohina erikseen ja sekoita ne raitakohtaisella äänenvoimakkuudella."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basculez indépendamment le bruit blanc, rose et marron et mélangez-le avec le volume par piste."
+            "value": "Activez et désactivez indépendamment les bruits blanc, rose et brun, et mixez-les avec le volume par piste."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "הפעל וכבה רעש לבן, ורוד וחום באופן עצמאי ומזג אותם עם עוצמה לכל ערוץ."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "सफ़ेद, गुलाबी और भूरे शोर को स्वतंत्र रूप से चालू/बंद करें और प्रति-ट्रैक वॉल्यूम के साथ मिलाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "Neovisno uključujte i isključujte bijeli, ružičasti i smeđi šum te ih miješajte s glasnoćom po stazi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "A fehér, rózsaszín és barna zajt külön-külön kapcsolja be és ki, és keverje őket sávonkénti hangerővel."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alihkan noise putih, merah muda, dan coklat secara terpisah dan padukan dengan volume per track."
+            "value": "Togol bunyi putih, merah jambu dan perang secara berasingan dan campurkan dengan kelantangan setiap trek."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "Slå hvit, rosa og brun støy av og på uavhengig, og bland dem med volum per spor."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alterne o ruído branco, rosa e marrom de forma independente e misture com o volume por faixa."
+            "value": "Ative e desative o ruído branco, rosa e castanho de forma independente e misture-os com o volume de cada pista."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attiva/disattiva il rumore bianco, rosa e marrone in modo indipendente e sfumalo con il volume della traccia."
+            "value": "Activați și dezactivați independent zgomotul alb, roz și maro și combinați-le cu volumul pe pistă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niezależnie przełączaj szum biały, różowy i brązowy i mieszaj go z głośnością poszczególnych ścieżek."
+            "value": "Nezávisle prepínajte biely, ružový a hnedý šum a miešajte ich s hlasitosťou jednotlivých stôp."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toggle white, pink and brown noise independently and blend with per-track volume."
+            "value": "Slå på och av vitt, rosa och brunt brus oberoende av varandra och blanda dem med volym per spår."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Переключайте белый, розовый и коричневый шум независимо и смешивайте их с громкостью каждой дорожки."
+            "value": "Незалежно вмикайте та вимикайте білий, рожевий і коричневий шум та змішуйте їх із гучністю кожної доріжки."
           }
         }
       }
@@ -7550,109 +7550,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actívelo en el Administrador de complementos (desactivado de forma predeterminada)."
+            "value": "Activa'l al Gestor de connectors (desactivat per defecte)."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz tę opcję w Menedżerze wtyczek (domyślnie wyłączona)."
+            "value": "Zapněte jej ve Správci pluginů (ve výchozím nastavení vypnuto)."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "Slå det til i Plugin Manager (slået fra som standard)."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "Ενεργοποιήστε το στο Plugin Manager (απενεργοποιημένο από προεπιλογή)."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actívelo en el Administrador de complementos (desactivado de forma predeterminada)."
+            "value": "Actívalo en el Administrador de complementos (desactivado de forma predeterminada)."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "Ota se käyttöön Plugin Managerissa (oletuksena pois käytöstä)."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activez-le dans Plugin Manager (désactivé par défaut)."
+            "value": "Activez-le dans le gestionnaire de plugins (désactivé par défaut)."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "הפעל אותו ב-Plugin Manager (כבוי כברירת מחדל)."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "इसे Plugin Manager में चालू करें (डिफ़ॉल्ट रूप से बंद)।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "Uključite ga u Upravitelju dodataka (prema zadanim postavkama isključeno)."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "Kapcsolja be a Plugin Managerben (alapértelmezés szerint kikapcsolva)."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan di Plugin Manager (dinonaktifkan secara default)."
+            "value": "Hidupkannya dalam Pengurus Pemalam (dimatikan secara lalai)."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "Slå det på i Plugin Manager (av som standard)."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ative-o no Plugin Manager (desativado por padrão)."
+            "value": "Ative-o no Gestor de plug-ins (desativado por predefinição)."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Attivalo in Plugin Manager (disattivato per impostazione predefinita)."
+            "value": "Activați-l în Plugin Manager (dezactivat implicit)."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz tę opcję w Menedżerze wtyczek (domyślnie wyłączona)."
+            "value": "Zapnite ho v Správcovi pluginov (predvolene vypnuté)."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Turn it on in Plugin Manager (off by default)."
+            "value": "Slå på det i Plugin Manager (av som standard)."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включите его в диспетчере плагинов (по умолчанию отключено)."
+            "value": "Увімкніть його в Plugin Manager (вимкнено за замовчуванням)."
           }
         }
       }
@@ -7783,37 +7783,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -7825,67 +7825,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -8015,37 +8015,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido Blanco"
+            "value": "Soroll blanc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Biały szum"
+            "value": "Bílý šum"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "Hvid støj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "Λευκός θόρυβος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruido Blanco"
+            "value": "Ruido blanco"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "Valkoinen kohina"
           }
         },
         "fr-CA": {
@@ -8057,67 +8057,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "רעש לבן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "व्हाइट नॉइज़"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "Bijeli šum"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "Fehér zaj"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kebisingan Putih"
+            "value": "Bunyi Putih"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "Hvit støy"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ruído Branco"
+            "value": "Ruído branco"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rumore bianco"
+            "value": "Zgomot alb"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Biały szum"
+            "value": "Biely šum"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "White Noise"
+            "value": "Vitt brus"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Белый шум"
+            "value": "Білий шум"
           }
         }
       }

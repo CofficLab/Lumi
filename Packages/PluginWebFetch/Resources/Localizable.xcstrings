@@ -192,7 +192,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ambil Web"
+            "value": "WebFetch"
           }
         },
         "nb": {
@@ -210,7 +210,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "WebRecupera"
+            "value": "WebFetch"
           }
         },
         "sk": {

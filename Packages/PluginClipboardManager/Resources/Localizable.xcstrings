@@ -358,67 +358,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld artículos"
+            "value": "%lld elements"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld elementów"
+            "value": "%lld položek"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld elementer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld στοιχεία"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld artículos"
+            "value": "%lld elementos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld kohdetta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld articles"
+            "value": "%lld éléments"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld פריטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld आइटम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld stavki"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld elem"
           }
         },
         "ms": {
@@ -430,7 +430,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld elementer"
           }
         },
         "pt-PT": {
@@ -442,25 +442,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld elementi"
+            "value": "%lld elemente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld elementów"
+            "value": "%lld položiek"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld items"
+            "value": "%lld objekt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld предметов"
+            "value": "%lld елементів"
           }
         }
       }
@@ -1286,109 +1286,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos los datos se almacenan localmente en la base de datos SwiftData y no se cargarán en ningún servidor."
+            "value": "Totes les dades es desen localment a la base de dades SwiftData i no s'enviaran a cap servidor."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie dane przechowywane są lokalnie w bazie danych SwiftData i nie będą przesyłane na żaden serwer."
+            "value": "Všechna data jsou uložena lokálně v databázi SwiftData a nebudou nahrána na žádný server."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "Alle data gemmes lokalt i SwiftData-databasen og uploades ikke til nogen server."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "Όλα τα δεδομένα αποθηκεύονται τοπικά στη βάση δεδομένων SwiftData και δεν μεταφορτώνονται σε κανέναν διακομιστή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos los datos se almacenan localmente en la base de datos SwiftData y no se cargarán en ningún servidor."
+            "value": "Todos los datos se almacenan localmente en la base de datos SwiftData y no se subirán a ningún servidor."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "Kaikki tiedot tallennetaan paikallisesti SwiftData-tietokantaan, eikä niitä ladata millekään palvelimelle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toutes les données sont stockées localement dans la base de données SwiftData et ne seront téléchargées sur aucun serveur."
+            "value": "Toutes les données sont stockées localement dans la base SwiftData et ne seront envoyées à aucun serveur."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "כל הנתונים נשמרים מקומית במסד הנתונים SwiftData ולא יועלו לשרת כלשהו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "सभी डेटा स्थानीय रूप से SwiftData डेटाबेस में संग्रहीत होता है और किसी सर्वर पर अपलोड नहीं किया जाएगा।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "Svi se podaci pohranjuju lokalno u SwiftData bazi podataka i neće se učitavati na nikakav poslužitelj."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "Minden adat helyben, a SwiftData adatbázisban tárolódik, és nem kerül feltöltésre semmilyen szerverre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Semua data disimpan secara lokal di database SwiftData dan tidak akan diunggah ke server mana pun."
+            "value": "Semua data disimpan secara setempat dalam pangkalan data SwiftData dan tidak akan dimuat naik ke mana-mana pelayan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "Alle data lagres lokalt i SwiftData-databasen og lastes ikke opp til noen server."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Todos os dados são armazenados localmente no banco de dados SwiftData e não serão carregados em nenhum servidor."
+            "value": "Todos os dados são guardados localmente na base de dados SwiftData e não serão enviados para nenhum servidor."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutti i dati vengono archiviati localmente nel database SwiftData e non verranno caricati su nessun server."
+            "value": "Toate datele sunt stocate local în baza de date SwiftData și nu vor fi încărcate pe niciun server."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wszystkie dane przechowywane są lokalnie w bazie danych SwiftData i nie będą przesyłane na żaden serwer."
+            "value": "Všetky údaje sú uložené lokálne v databáze SwiftData a nebudú nahraté na žiadny server."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "All data is stored locally in SwiftData database and will not be uploaded to any server."
+            "value": "All data lagras lokalt i SwiftData-databasen och laddas inte upp till någon server."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Все данные хранятся локально в базе данных SwiftData и не будут загружены на какой-либо сервер."
+            "value": "Усі дані зберігаються локально в базі SwiftData і не надсилаються на жодний сервер."
           }
         }
       }
@@ -1518,25 +1518,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -1548,7 +1548,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -1560,67 +1560,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -1750,25 +1750,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar"
+            "value": "Esborra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Ryd"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Εκκαθάριση"
           }
         },
         "es-419": {
@@ -1780,7 +1780,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tyhjennä"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "נקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Očisti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelas"
+            "value": "Kosongkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tøm"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiaro"
+            "value": "Golește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Rensa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить"
+            "value": "Очистити"
           }
         }
       }
@@ -1982,25 +1982,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar todo"
+            "value": "Esborra-ho tot"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść wszystko"
+            "value": "Vymazat vše"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "Ryd alle"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "Εκκαθάριση όλων"
           }
         },
         "es-419": {
@@ -2012,7 +2012,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "Tyhjennä kaikki"
           }
         },
         "fr-CA": {
@@ -2024,37 +2024,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "נקה הכול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "सभी साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "Očisti sve"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "Összes törlése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus Semua"
+            "value": "Kosongkan Semua"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "Tøm alt"
           }
         },
         "pt-PT": {
@@ -2066,25 +2066,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancella tutto"
+            "value": "Golește tot"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść wszystko"
+            "value": "Vymazať všetko"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All"
+            "value": "Rensa allt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить все"
+            "value": "Очистити все"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar todo el historial"
+            "value": "Esborra tot l'historial"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Vymazat celou historii"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Ryd hele historikken"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Εκκαθάριση όλου του ιστορικού"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Tyhjennä koko historia"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "ניקוי כל ההיסטוריה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "पूरा इतिहास साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Očisti cijelu povijest"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Teljes előzmények törlése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus Semua Riwayat"
+            "value": "Kosongkan Semua Sejarah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Tøm all historikk"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancella tutta la cronologia"
+            "value": "Golește tot istoricul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Vymazať celú históriu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History"
+            "value": "Rensa all historik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить всю историю"
+            "value": "Очистити всю історію"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar todo el historial: elimina todos los registros almacenados."
+            "value": "Esborra tot l'historial: elimina tots els registres desats."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść całą historię: usuwa wszystkie zapisane rekordy."
+            "value": "Vymazat celou historii: odstraní všechny uložené záznamy."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "Ryd hele historikken: fjerner alle gemte poster."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "Εκκαθάριση όλου του ιστορικού: αφαιρεί όλες τις αποθηκευμένες εγγραφές."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar todo el historial: elimina todos los registros almacenados."
+            "value": "Borrar todo el historial: elimina todos los registros guardados."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "Tyhjennä koko historia: poistaa kaikki tallennetut tiedot."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Effacer tout l'historique : supprime tous les enregistrements stockés."
+            "value": "Effacer tout l'historique : supprime tous les enregistrements stockés."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "ניקוי כל ההיסטוריה: מסיר את כל הרשומות השמורות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "पूरा इतिहास साफ़ करें: सभी संग्रहीत रिकॉर्ड हटा देता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "Očisti cijelu povijest: uklanja sve pohranjene zapise."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "Teljes előzmények törlése: eltávolít minden tárolt bejegyzést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus Semua Riwayat: menghapus semua catatan yang disimpan."
+            "value": "Kosongkan Semua Sejarah: membuang semua rekod yang disimpan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "Tøm all historikk: fjerner alle lagrede poster."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limpar todo o histórico: remove todos os registros armazenados."
+            "value": "Limpar todo o histórico: remove todos os registos guardados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancella tutta la cronologia: rimuove tutti i record memorizzati."
+            "value": "Golește tot istoricul: elimină toate înregistrările stocate."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść całą historię: usuwa wszystkie zapisane rekordy."
+            "value": "Vymazať celú históriu: odstráni všetky uložené záznamy."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear All History: removes all stored records."
+            "value": "Rensa all historik: tar bort alla sparade poster."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить всю историю: удаляет все сохраненные записи."
+            "value": "Очистити всю історію: видаляє всі збережені записи."
           }
         }
       }
@@ -2678,25 +2678,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar historial"
+            "value": "Esborra l'historial"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść historię"
+            "value": "Vymazat historii"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "Ryd historik"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "Εκκαθάριση ιστορικού"
           }
         },
         "es-419": {
@@ -2708,7 +2708,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "Tyhjennä historia"
           }
         },
         "fr-CA": {
@@ -2720,37 +2720,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "ניקוי היסטוריה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "इतिहास साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "Očisti povijest"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "Előzmények törlése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus Riwayat"
+            "value": "Kosongkan Sejarah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "Tøm historikk"
           }
         },
         "pt-PT": {
@@ -2762,25 +2762,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancella cronologia"
+            "value": "Golește istoricul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyczyść historię"
+            "value": "Vymazať históriu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear History"
+            "value": "Rensa historik"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить историю"
+            "value": "Очистити історію"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Eliminar para eliminar un solo registro o en Borrar historial en la barra de herramientas para borrar todo."
+            "value": "Fes clic a Suprimeix per eliminar un sol registre, o a Esborra l'historial a la barra d'eines per esborrar-ho tot."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij Usuń, aby usunąć pojedynczy rekord, lub Wyczyść historię na pasku narzędzi, aby wyczyścić wszystko."
+            "value": "Kliknutím na Smazat odstraníte jeden záznam, nebo klikněte na Vymazat historii na panelu nástrojů pro vymazání všeho."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "Klik på Slet for at fjerne én post, eller Ryd historik i værktøjslinjen for at rydde alt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "Κάντε κλικ στο Διαγραφή για να αφαιρέσετε μία εγγραφή ή στο Εκκαθάριση ιστορικού στη γραμμή εργαλείων για να τα εκκαθαρίσετε όλα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Eliminar para eliminar un solo registro o en Borrar historial en la barra de herramientas para borrar todo."
+            "value": "Haz clic en Eliminar para quitar un solo registro, o en Borrar historial en la barra de herramientas para borrarlo todo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "Poista yksittäinen tietue napsauttamalla Poista tai tyhjennä kaikki napsauttamalla työkalupalkin Tyhjennä historia."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cliquez sur Supprimer pour supprimer un seul enregistrement ou sur Effacer l'historique dans la barre d'outils pour tout effacer."
+            "value": "Cliquez sur Supprimer pour retirer un seul enregistrement, ou sur Effacer l'historique dans la barre d'outils pour tout effacer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "לחצו על מחיקה כדי להסיר רשומה אחת, או על ניקוי היסטוריה בסרגל הכלים כדי לנקות הכול."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "एक रिकॉर्ड हटाने के लिए हटाएँ पर क्लिक करें, या सब कुछ साफ़ करने के लिए टूलबार में इतिहास साफ़ करें पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "Kliknite Izbriši za uklanjanje jednog zapisa ili Očisti povijest na alatnoj traci za čišćenje svega."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "Kattintson a Törlés gombra egyetlen bejegyzés eltávolításához, vagy az eszköztár Előzmények törlése gombjára minden törléséhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik Hapus untuk menghapus satu catatan, atau Hapus Riwayat di toolbar untuk menghapus semuanya."
+            "value": "Klik Padam untuk membuang satu rekod, atau Kosongkan Sejarah dalam bar alat untuk mengosongkan semuanya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "Klikk Slett for å fjerne én post, eller Tøm historikk i verktøylinjen for å tømme alt."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique em Excluir para remover um único registro ou em Limpar histórico na barra de ferramentas para limpar tudo."
+            "value": "Clica em Eliminar para remover um único registo, ou em Limpar histórico na barra de ferramentas para limpar tudo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fai clic su Elimina per rimuovere un singolo record o su Cancella cronologia nella barra degli strumenti per cancellare tutto."
+            "value": "Faceți clic pe Șterge pentru a elimina o singură înregistrare sau pe Golește istoricul din bara de instrumente pentru a goli tot."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij Usuń, aby usunąć pojedynczy rekord, lub Wyczyść historię na pasku narzędzi, aby wyczyścić wszystko."
+            "value": "Kliknutím na Odstrániť odstránite jeden záznam alebo kliknite na Vymazať históriu na paneli nástrojov na vymazanie všetkého."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Delete to remove a single record, or Clear History in the toolbar to clear everything."
+            "value": "Klicka på Radera för att ta bort en post, eller Rensa historik i verktygsfältet för att rensa allt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите «Удалить», чтобы удалить одну запись, или «Очистить историю» на панели инструментов, чтобы очистить все."
+            "value": "Натисніть «Видалити», щоб видалити один запис, або «Очистити історію» на панелі інструментів, щоб очистити все."
           }
         }
       }
@@ -3142,37 +3142,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "portapapeles"
+            "value": "Porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schowek"
+            "value": "Schránka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "Udklipsholder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "Πρόχειρο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "portapapeles"
+            "value": "Portapapeles"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "Leikepöytä"
           }
         },
         "fr-CA": {
@@ -3184,37 +3184,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "לוח עריכה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "क्लिपबोर्ड"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "Međuspremnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "Vágólap"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "papan klip"
+            "value": "Papan keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "Utklippstavle"
           }
         },
         "pt-PT": {
@@ -3226,25 +3226,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Appunti"
+            "value": "Clipboard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schowek"
+            "value": "Schránka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard"
+            "value": "Urklipp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Буфер обмена"
+            "value": "Буфер обміну"
           }
         }
       }
@@ -3374,37 +3374,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de historial del portapapeles."
+            "value": "Gestor de l'historial del porta-retalls."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer historii schowka."
+            "value": "Správce historie schránky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "Historikhåndtering for udklipsholderen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "Διαχειριστής ιστορικού προχείρου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador de historial del portapapeles."
+            "value": "Gestor del historial del portapapeles."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "Leikepöydän historian hallinta."
           }
         },
         "fr-CA": {
@@ -3416,67 +3416,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "מנהל היסטוריית לוח העריכה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "क्लिपबोर्ड इतिहास प्रबंधक।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "Upravitelj povijesti međuspremnika."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "Vágólap-előzmény-kezelő."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajer riwayat papan klip."
+            "value": "Pengurus sejarah papan keratan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "Historikkbehandling for utklippstavlen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciador de histórico da área de transferência."
+            "value": "Gestor do histórico da área de transferência."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestore della cronologia degli appunti."
+            "value": "Manager de istoric clipboard."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer historii schowka."
+            "value": "Správca histórie schránky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard history manager."
+            "value": "Historikhanterare för urklipp."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Менеджер истории буфера обмена."
+            "value": "Менеджер історії буфера обміну."
           }
         }
       }
@@ -3606,37 +3606,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador del portapapeles"
+            "value": "Gestor del porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer schowka"
+            "value": "Správce schránky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "Udklipsholderhåndtering"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "Διαχειριστής προχείρου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Administrador del portapapeles"
+            "value": "Gestor del portapapeles"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "Leikepöydän hallinta"
           }
         },
         "fr-CA": {
@@ -3648,67 +3648,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "מנהל לוח העריכה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "क्लिपबोर्ड प्रबंधक"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "Upravitelj međuspremnika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "Vágólap-kezelő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajer Papan Klip"
+            "value": "Pengurus Papan Keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "Utklippstavle-behandling"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerenciador de área de transferência"
+            "value": "Gestor da área de transferência"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestore degli appunti"
+            "value": "Manager de clipboard"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menedżer schowka"
+            "value": "Správca schránky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clipboard Manager"
+            "value": "Urklippshanterare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Менеджер буфера обмена"
+            "value": "Менеджер буфера обміну"
           }
         }
       }
@@ -3838,25 +3838,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiar"
+            "value": "Copia"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj"
+            "value": "Kopírovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Αντιγραφή"
           }
         },
         "es-419": {
@@ -3868,37 +3868,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopioi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copie"
+            "value": "Copier"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "העתק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "कॉपी करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiraj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Másolás"
           }
         },
         "ms": {
@@ -3910,7 +3910,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopier"
           }
         },
         "pt-PT": {
@@ -3922,25 +3922,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia"
+            "value": "Copiază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kopiuj"
+            "value": "Kopírovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy"
+            "value": "Kopiera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Копировать"
+            "value": "Копіювати"
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copie cualquier cosa en su Mac; mientras el monitoreo está habilitado, se registra en la lista automáticamente."
+            "value": "Copia qualsevol cosa al teu Mac; mentre el monitoratge està activat, es registra automàticament a la llista."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj wszystko na komputerze Mac; gdy monitorowanie jest włączone, jest ono automatycznie rejestrowane na liście."
+            "value": "Zkopírujte cokoli na svém Macu; když je sledování zapnuté, automaticky se zaznamená do seznamu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "Kopiér hvad som helst på din Mac; når overvågning er aktiveret, registreres det automatisk på listen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "Αντιγράψτε οτιδήποτε στο Mac σας· όσο η παρακολούθηση είναι ενεργή, καταγράφεται αυτόματα στη λίστα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copie cualquier cosa en su Mac; mientras el monitoreo está habilitado, se registra en la lista automáticamente."
+            "value": "Copia cualquier cosa en tu Mac; mientras la monitorización está activada, se registra automáticamente en la lista."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "Kopioi mitä tahansa Macillasi; kun seuranta on käytössä, se tallennetaan automaattisesti luetteloon."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copiez n'importe quoi sur votre Mac ; lorsque la surveillance est activée, elle est automatiquement enregistrée dans la liste."
+            "value": "Copiez n'importe quoi sur votre Mac ; lorsque la surveillance est activée, cela est enregistré automatiquement dans la liste."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "העתיקו כל דבר ב-Mac שלכם; כשהניטור פעיל, זה נרשם אוטומטית ברשימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "अपने Mac पर कुछ भी कॉपी करें; निगरानी सक्षम होने पर यह सूची में स्वतः दर्ज हो जाता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "Kopirajte bilo što na svom Macu; dok je praćenje omogućeno, automatski se bilježi na popisu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "Másoljon bármit a Macjén; amíg a figyelés engedélyezett, automatikusan rögzítésre kerül a listán."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salin apa pun di Mac Anda; saat pemantauan diaktifkan, pemantauan dicatat dalam daftar secara otomatis."
+            "value": "Salin apa sahaja pada Mac anda; semasa pemantauan didayakan, ia direkodkan dalam senarai secara automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "Kopier hva som helst på Macen din; når overvåking er aktivert, registreres det automatisk i listen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copie qualquer coisa no seu Mac; enquanto o monitoramento estiver habilitado, ele será registrado na lista automaticamente."
+            "value": "Copia qualquer coisa no teu Mac; enquanto a monitorização está ativada, é registado automaticamente na lista."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copia qualsiasi cosa sul tuo Mac; mentre il monitoraggio è abilitato, viene registrato automaticamente nell'elenco."
+            "value": "Copiați orice pe Mac; cât timp monitorizarea este activată, este înregistrat automat în listă."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skopiuj wszystko na komputerze Mac; gdy monitorowanie jest włączone, jest ono automatycznie rejestrowane na liście."
+            "value": "Skopírujte čokoľvek na svojom Macu; keď je sledovanie zapnuté, automaticky sa zaznamená do zoznamu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Copy anything on your Mac; while monitoring is enabled, it is recorded in the list automatically."
+            "value": "Kopiera vad som helst på din Mac; när övervakning är aktiverad registreras det automatiskt i listan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Скопируйте что-нибудь на свой Mac; пока мониторинг включен, он записывается в список автоматически."
+            "value": "Копіюйте будь-що на своєму Mac; коли моніторинг увімкнено, це автоматично записується в список."
           }
         }
       }
@@ -4302,13 +4302,13 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Datos"
+            "value": "Dades"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dane"
+            "value": "Data"
           }
         },
         "da": {
@@ -4320,7 +4320,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data"
+            "value": "Δεδομένα"
           }
         },
         "es-419": {
@@ -4332,7 +4332,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data"
+            "value": "Tiedot"
           }
         },
         "fr-CA": {
@@ -4344,25 +4344,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data"
+            "value": "נתונים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data"
+            "value": "डेटा"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data"
+            "value": "Podaci"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Data"
+            "value": "Adatok"
           }
         },
         "ms": {
@@ -4386,13 +4386,13 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dati"
+            "value": "Date"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dane"
+            "value": "Dáta"
           }
         },
         "sv": {
@@ -4404,7 +4404,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Данные"
+            "value": "Дані"
           }
         }
       }
@@ -4534,25 +4534,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar"
+            "value": "Suprimeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Smazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Διαγραφή"
           }
         },
         "es-419": {
@@ -4564,7 +4564,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -4576,67 +4576,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "מחק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Izbriši"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Padam"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Slett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Excluir"
+            "value": "Eliminar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina"
+            "value": "Șterge"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Delete"
+            "value": "Radera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -4766,109 +4766,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar la supervisión del portapapeles"
+            "value": "Activa el monitoratge del porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz monitorowanie schowka"
+            "value": "Povolit sledování schránky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "Aktivér overvågning af udklipsholder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "Ενεργοποίηση παρακολούθησης προχείρου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar la supervisión del portapapeles"
+            "value": "Activar la monitorización del portapapeles"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "Ota leikepöydän seuranta käyttöön"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activer la surveillance du Presse-papiers"
+            "value": "Activer la surveillance du presse-papiers"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "הפעל ניטור לוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "क्लिपबोर्ड निगरानी सक्षम करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "Omogući praćenje međuspremnika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "Vágólapfigyelés engedélyezése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan Pemantauan Papan Klip"
+            "value": "Dayakan Pemantauan Papan Keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "Aktiver overvåking av utklippstavlen"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar monitoramento da área de transferência"
+            "value": "Ativar a monitorização da área de transferência"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abilita il monitoraggio degli appunti"
+            "value": "Activează monitorizarea clipboardului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz monitorowanie schowka"
+            "value": "Povoliť sledovanie schránky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring"
+            "value": "Aktivera övervakning av urklipp"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включить мониторинг буфера обмена"
+            "value": "Увімкнути моніторинг буфера обміну"
           }
         }
       }
@@ -4998,109 +4998,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar monitoreo del portapapeles: activa o desactiva la grabación automática."
+            "value": "Activa el monitoratge del porta-retalls: activa o desactiva l'enregistrament automàtic."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz monitorowanie schowka: włącza lub wyłącza automatyczne nagrywanie."
+            "value": "Povolit sledování schránky: zapíná nebo vypíná automatické zaznamenávání."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "Aktivér overvågning af udklipsholder: slår automatisk registrering til eller fra."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "Ενεργοποίηση παρακολούθησης προχείρου: ενεργοποιεί ή απενεργοποιεί την αυτόματη καταγραφή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Habilitar monitoreo del portapapeles: activa o desactiva la grabación automática."
+            "value": "Activar la monitorización del portapapeles: activa o desactiva el registro automático."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "Ota leikepöydän seuranta käyttöön: kytkee automaattisen tallennuksen päälle tai pois."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Activer la surveillance du presse-papiers : active ou désactive l'enregistrement automatique."
+            "value": "Activer la surveillance du presse-papiers : active ou désactive l'enregistrement automatique."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "הפעל ניטור לוח: מפעיל או מכבה רישום אוטומטי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "क्लिपबोर्ड निगरानी सक्षम करें: स्वतः रिकॉर्डिंग चालू या बंद करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "Omogući praćenje međuspremnika: uključuje ili isključuje automatsko bilježenje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "Vágólapfigyelés engedélyezése: be- vagy kikapcsolja az automatikus rögzítést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aktifkan Pemantauan Papan Klip: mengaktifkan atau menonaktifkan perekaman otomatis."
+            "value": "Dayakan Pemantauan Papan Keratan: menghidupkan atau mematikan rakaman automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "Aktiver overvåking av utklippstavlen: slår automatisk registrering på eller av."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ativar monitoramento da área de transferência: ativa ou desativa a gravação automática."
+            "value": "Ativar a monitorização da área de transferência: liga ou desliga o registo automático."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abilita monitoraggio degli appunti: attiva o disattiva la registrazione automatica."
+            "value": "Activează monitorizarea clipboardului: pornește sau oprește înregistrarea automată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Włącz monitorowanie schowka: włącza lub wyłącza automatyczne nagrywanie."
+            "value": "Povoliť sledovanie schránky: zapína alebo vypína automatické zaznamenávanie."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Enable Clipboard Monitoring: turns automatic recording on or off."
+            "value": "Aktivera övervakning av urklipp: slår på eller av automatisk registrering."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Включить мониторинг буфера обмена: включает или выключает автоматическую запись."
+            "value": "Увімкнути моніторинг буфера обміну: вмикає або вимикає автоматичний запис."
           }
         }
       }
@@ -5230,109 +5230,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposició de la interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázek 1: rozvržení rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: Grænsefladelayout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Εικόνα 1: διάταξη διεπαφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposición de la interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Kuva 1: käyttöliittymän asettelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1 : Disposition de l'interface"
+            "value": "Figure 1 : disposition de l'interface"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "איור 1: פריסת הממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "चित्र 1: इंटरफ़ेस लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Slika 1: raspored sučelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "1. ábra: felületelrendezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar 1: Tata letak antarmuka"
+            "value": "Rajah 1: susun atur antara muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: grensesnittoppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Layout da interface"
+            "value": "Figura 1: disposição da interface"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: layout dell'interfaccia"
+            "value": "Figura 1: aspectul interfeței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázok 1: rozloženie rozhrania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: gränssnittslayout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рисунок 1: Схема интерфейса"
+            "value": "Рисунок 1: компонування інтерфейсу"
           }
         }
       }
@@ -5462,109 +5462,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Busque el elemento que necesita y haga clic en Copiar para volver a colocarlo en el portapapeles y luego péguelo donde desee."
+            "value": "Troba l'element que necessites i fes clic a Copia per tornar-lo al porta-retalls; després enganxa'l on vulguis."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Znajdź potrzebny element i kliknij Kopiuj, aby umieścić go z powrotem w schowku, a następnie wklej go w dowolnym miejscu."
+            "value": "Najděte položku, kterou potřebujete, a kliknutím na Kopírovat ji vrátíte do schránky, poté ji vložte, kam chcete."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "Find det element, du har brug for, og klik på Kopiér for at lægge det tilbage på udklipsholderen, og indsæt det derefter, hvor du vil."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "Βρείτε το στοιχείο που χρειάζεστε και κάντε κλικ στο Αντιγραφή για να το επαναφέρετε στο πρόχειρο και επικολλήστε το όπου θέλετε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Busque el elemento que necesita y haga clic en Copiar para volver a colocarlo en el portapapeles y luego péguelo donde desee."
+            "value": "Encuentra el elemento que necesitas y haz clic en Copiar para volver a ponerlo en el portapapeles; después pégalo donde quieras."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "Etsi tarvitsemasi kohde ja palauta se leikepöydälle napsauttamalla Kopioi ja liitä se sitten haluamaasi paikkaan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Recherchez l'élément dont vous avez besoin et cliquez sur Copier pour le remettre dans le presse-papiers, puis collez-le où vous le souhaitez."
+            "value": "Trouvez l'élément dont vous avez besoin et cliquez sur Copier pour le remettre dans le presse-papiers, puis collez-le où vous voulez."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "מצאו את הפריט הדרוש ולחצו על העתק כדי להחזירו ללוח, ואז הדביקו אותו במקום הרצוי."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "अपनी आवश्यक आइटम खोजें और इसे क्लिपबोर्ड पर वापस रखने के लिए कॉपी पर क्लिक करें, फिर इसे जहाँ चाहें चिपकाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "Pronađite stavku koja vam je potrebna i kliknite Kopiraj da biste je vratili u međuspremnik, a zatim je zalijepite gdje želite."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "Keresse meg a szükséges elemet, és kattintson a Másolás elemre, hogy visszakerüljön a vágólapra, majd illessze be oda, ahová szeretné."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temukan item yang Anda butuhkan dan klik Salin untuk mengembalikannya ke clipboard, lalu tempelkan di tempat yang Anda inginkan."
+            "value": "Cari item yang anda perlukan dan klik Salin untuk meletakkannya semula pada papan keratan, kemudian tampalnya di tempat yang anda mahukan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "Finn elementet du trenger, og klikk Kopier for å legge det tilbake på utklippstavlen, og lim det deretter inn der du vil."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encontre o item que você precisa e clique em Copiar para colocá-lo de volta na área de transferência e cole-o onde desejar."
+            "value": "Encontra o item de que precisas e clica em Copiar para o colocar novamente na área de transferência, depois cola-o onde quiseres."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trova l'elemento che ti serve e fai clic su Copia per rimetterlo negli appunti, quindi incollalo dove desideri."
+            "value": "Găsiți elementul de care aveți nevoie și faceți clic pe Copiază pentru a-l readuce în clipboard, apoi lipiți-l unde doriți."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Znajdź potrzebny element i kliknij Kopiuj, aby umieścić go z powrotem w schowku, a następnie wklej go w dowolnym miejscu."
+            "value": "Nájdite položku, ktorú potrebujete, a kliknutím na Kopírovať ju vráťte do schránky, potom ju vložte tam, kam chcete."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Find the item you need and click Copy to put it back on the clipboard, then paste it where you want."
+            "value": "Hitta objektet du behöver och klicka på Kopiera för att lägga tillbaka det på urklipp, klistra sedan in det där du vill."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Найдите нужный элемент и нажмите «Копировать», чтобы вернуть его в буфер обмена, а затем вставьте его в нужное место."
+            "value": "Знайдіть потрібний елемент і натисніть «Копіювати», щоб повернути його до буфера обміну, потім вставте куди потрібно."
           }
         }
       }
@@ -5694,37 +5694,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "generales"
+            "value": "General"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generał"
+            "value": "Obecné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Generelt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Γενικά"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "generales"
+            "value": "General"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Yleiset"
           }
         },
         "fr-CA": {
@@ -5736,25 +5736,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "כללי"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "सामान्य"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Općenito"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Általános"
           }
         },
         "ms": {
@@ -5766,7 +5766,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Generelt"
           }
         },
         "pt-PT": {
@@ -5778,25 +5778,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generale"
+            "value": "General"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Generał"
+            "value": "Všeobecné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "General"
+            "value": "Allmänt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Общий"
+            "value": "Загальні"
           }
         }
       }
@@ -5926,79 +5926,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El historial se almacena únicamente en este dispositivo y nunca se carga."
+            "value": "L'historial només s'emmagatzema en aquest dispositiu i mai no es puja."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Historia jest przechowywana tylko na tym urządzeniu i nigdy nie jest przesyłana."
+            "value": "Historie je uložena pouze na tomto zařízení a nikdy se nenahrává."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "Historik gemmes kun på denne enhed og uploades aldrig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "Το ιστορικό αποθηκεύεται μόνο σε αυτήν τη συσκευή και δεν ανεβαίνει ποτέ."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El historial se almacena únicamente en este dispositivo y nunca se carga."
+            "value": "El historial solo se guarda en este dispositivo y nunca se sube."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "Historia säilytetään vain tällä laitteella, eikä sitä koskaan ladata palvelimelle."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'historique est stocké uniquement sur cet appareil et n'est jamais téléchargé."
+            "value": "L'historique est stocké uniquement sur cet appareil et n'est jamais téléversé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "ההיסטוריה נשמרת רק במכשיר זה ואינה מועלית לעולם."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "इतिहास केवल इस डिवाइस पर संग्रहीत होता है और कभी अपलोड नहीं होता।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "Povijest se pohranjuje samo na ovom uređaju i nikada se ne prenosi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "Az előzmények csak ezen az eszközön tárolódnak, és soha nem kerülnek feltöltésre."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Riwayat hanya disimpan di perangkat ini dan tidak pernah diunggah."
+            "value": "Sejarah disimpan hanya pada peranti ini dan tidak pernah dimuat naik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "Historikken lagres bare på denne enheten og lastes aldri opp."
           }
         },
         "pt-PT": {
@@ -6010,25 +6010,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La cronologia viene archiviata solo su questo dispositivo e non viene mai caricata."
+            "value": "Istoricul este stocat doar pe acest dispozitiv și nu este niciodată încărcat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Historia jest przechowywana tylko na tym urządzeniu i nigdy nie jest przesyłana."
+            "value": "História sa ukladá iba na tomto zariadení a nikdy sa nenahráva."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "History is stored only on this device and is never uploaded."
+            "value": "Historiken lagras bara på den här enheten och laddas aldrig upp."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "История хранится только на этом устройстве и никогда не загружается."
+            "value": "Історія зберігається лише на цьому пристрої й ніколи не завантажується."
           }
         }
       }
@@ -6158,109 +6158,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "lista de historia"
+            "value": "Llista de l'historial"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista historii"
+            "value": "Seznam historie"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "Historikliste"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "Λίστα ιστορικού"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "lista de historia"
+            "value": "Lista del historial"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "Historialuettelo"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste historique"
+            "value": "Liste de l'historique"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "רשימת היסטוריה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "इतिहास सूची"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "Popis povijesti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "Előzménylista"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar sejarah"
+            "value": "Senarai sejarah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "Historikkliste"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de histórico"
+            "value": "Lista do histórico"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco della cronologia"
+            "value": "Lista istoricului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista historii"
+            "value": "Zoznam histórie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list"
+            "value": "Historiklista"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список истории"
+            "value": "Список історії"
           }
         }
       }
@@ -6390,109 +6390,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de historial: muestra los elementos copiados, los más nuevos primero. Cuando no hay registros, muestra No hay registros del portapapeles."
+            "value": "Llista de l'historial: mostra els elements copiats, els més nous primer. Quan no hi ha cap registre, mostra No hi ha registres del porta-retalls."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista historii: pokazuje skopiowane elementy, najnowsze jako pierwsze. Jeśli nie ma żadnych rekordów, wyświetlana jest informacja Brak rekordów w schowku."
+            "value": "Seznam historie: zobrazuje zkopírované položky, nejnovější první. Když nejsou žádné záznamy, zobrazí Žádné záznamy schránky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "Historikliste: viser kopierede elementer, nyeste først. Når der ikke er poster, viser den Ingen udklipsholderposter."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "Λίστα ιστορικού: δείχνει τα αντιγραμμένα στοιχεία, τα νεότερα πρώτα. Όταν δεν υπάρχουν εγγραφές, εμφανίζει Δεν υπάρχουν εγγραφές προχείρου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de historial: muestra los elementos copiados, los más nuevos primero. Cuando no hay registros, muestra No hay registros del portapapeles."
+            "value": "Lista del historial: muestra los elementos copiados, los más recientes primero. Cuando no hay registros, muestra No hay registros del portapapeles."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "Historialuettelo: näyttää kopioidut kohteet uusin ensin. Kun tietueita ei ole, näytetään Ei leikepöydän tietueita."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste d'historique : affiche les éléments copiés, en commençant par les plus récents. Lorsqu'il n'y a aucun enregistrement, l'écran affiche Aucun enregistrement dans le presse-papiers."
+            "value": "Liste de l'historique : affiche les éléments copiés, les plus récents en premier. Lorsqu'il n'y a aucun enregistrement, elle affiche Aucun enregistrement du presse-papiers."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "רשימת היסטוריה: מציגה פריטים שהועתקו, החדשים ראשונים. כשאין רשומות, מוצג אין רשומות לוח."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "इतिहास सूची: कॉपी किए गए आइटम दिखाती है, नवीनतम पहले। जब कोई रिकॉर्ड न हो, तो क्लिपबोर्ड रिकॉर्ड नहीं दिखाती।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "Popis povijesti: prikazuje kopirane stavke, najnovije prve. Kada nema zapisa, prikazuje Nema zapisa međuspremnika."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "Előzménylista: a másolt elemeket mutatja, a legújabbakkal kezdve. Ha nincsenek bejegyzések, a Nincsenek vágólap-bejegyzések üzenet jelenik meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar riwayat: menampilkan item yang disalin, yang terbaru terlebih dahulu. Jika tidak ada catatan, ini menunjukkan Tidak ada catatan papan klip."
+            "value": "Senarai sejarah: menunjukkan item yang disalin, terbaharu dahulu. Apabila tiada rekod, ia menunjukkan Tiada rekod papan keratan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "Historikkliste: viser kopierte elementer, nyeste først. Når det ikke finnes poster, vises Ingen utklippstavleposter."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de histórico: mostra os itens copiados, os mais recentes primeiro. Quando não há registros, mostra Nenhum registro na área de transferência."
+            "value": "Lista do histórico: mostra os itens copiados, os mais recentes primeiro. Quando não há registos, mostra Sem registos da área de transferência."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco cronologia: mostra gli elementi copiati, iniziando dal più recente. Quando non sono presenti record, viene visualizzato Nessun record negli appunti."
+            "value": "Lista istoricului: afișează elementele copiate, cele mai noi primele. Când nu există înregistrări, afișează Nicio înregistrare în clipboard."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista historii: pokazuje skopiowane elementy, najnowsze jako pierwsze. Jeśli nie ma żadnych rekordów, wyświetlana jest informacja Brak rekordów w schowku."
+            "value": "Zoznam histórie: zobrazuje skopírované položky, najnovšie prvé. Keď neexistujú žiadne záznamy, zobrazí Žiadne záznamy schránky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "History list: shows copied items, newest first. When there are no records, it shows No clipboard records."
+            "value": "Historiklista: visar kopierade objekt, nyaste först. När det inte finns några poster visas Inga urklippsposter."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список истории: показывает скопированные элементы, сначала самые новые. Если записей нет, отображается сообщение «Нет записей в буфере обмена»."
+            "value": "Список історії: показує скопійовані елементи, найновіші першими. Коли записів немає, показує «Немає записів буфера обміну»."
           }
         }
       }
@@ -6622,25 +6622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tamaño del historial"
+            "value": "Mida de l'historial"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar historii"
+            "value": "Velikost historie"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "Historikstørrelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "Μέγεθος ιστορικού"
           }
         },
         "es-419": {
@@ -6652,7 +6652,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "Historian koko"
           }
         },
         "fr-CA": {
@@ -6664,37 +6664,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "גודל ההיסטוריה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "इतिहास आकार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "Veličina povijesti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "Előzmények mérete"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukuran Riwayat"
+            "value": "Saiz Sejarah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "Historikkstørrelse"
           }
         },
         "pt-PT": {
@@ -6706,25 +6706,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimensione della storia"
+            "value": "Dimensiunea istoricului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar historii"
+            "value": "Veľkosť histórie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size"
+            "value": "Historikstorlek"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Размер истории"
+            "value": "Розмір історії"
           }
         }
       }
@@ -6854,109 +6854,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tamaño del historial: limita la cantidad de elementos que se conservan: 100, 500, 1000 o ilimitado."
+            "value": "Mida de l'historial: limita quants elements es conserven: 100, 500, 1.000 o il·limitat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar historii: ogranicza liczbę przechowywanych elementów — 100, 500, 1000 lub bez ograniczeń."
+            "value": "Velikost historie: omezuje, kolik položek se uchová – 100, 500, 1000 nebo neomezeně."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "Historikstørrelse: begrænser, hvor mange elementer der gemmes – 100, 500, 1.000 eller ubegrænset."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "Μέγεθος ιστορικού: περιορίζει πόσα στοιχεία διατηρούνται — 100, 500, 1.000 ή απεριόριστα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tamaño del historial: limita la cantidad de elementos que se conservan: 100, 500, 1000 o ilimitado."
+            "value": "Tamaño del historial: limita cuántos elementos se conservan: 100, 500, 1000 o ilimitado."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "Historian koko: rajoittaa, kuinka monta kohdetta säilytetään – 100, 500, 1 000 tai rajoittamaton."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Taille de l'historique : limite le nombre d'éléments conservés : 100, 500, 1 000 ou illimité."
+            "value": "Taille de l'historique : limite le nombre d'éléments conservés — 100, 500, 1 000 ou illimité."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "גודל ההיסטוריה: מגביל כמה פריטים נשמרים — 100, 500, 1,000 או ללא הגבלה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "इतिहास आकार: सीमित करता है कि कितने आइटम रखे जाएँ — 100, 500, 1,000 या असीमित।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "Veličina povijesti: ograničava koliko se stavki čuva — 100, 500, 1.000 ili neograničeno."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "Előzmények mérete: korlátozza, hány elem marad meg — 100, 500, 1000 vagy korlátlan."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukuran Riwayat: membatasi jumlah item yang disimpan — 100, 500, 1000, atau Tidak Terbatas."
+            "value": "Saiz Sejarah: mengehadkan bilangan item yang disimpan — 100, 500, 1,000 atau Tanpa Had."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "Historikkstørrelse: begrenser hvor mange elementer som beholdes – 100, 500, 1000 eller ubegrenset."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tamanho do histórico: limita quantos itens são mantidos — 100, 500, 1000 ou Ilimitado."
+            "value": "Tamanho do histórico: limita quantos itens são mantidos — 100, 500, 1000 ou ilimitado."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimensione cronologia: limita il numero di elementi conservati: 100, 500, 1000 o Illimitato."
+            "value": "Dimensiunea istoricului: limitează câte elemente sunt păstrate — 100, 500, 1.000 sau nelimitat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar historii: ogranicza liczbę przechowywanych elementów — 100, 500, 1000 lub bez ograniczeń."
+            "value": "Veľkosť histórie: obmedzuje, koľko položiek sa uchová – 100, 500, 1 000 alebo neobmedzene."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "History Size: limits how many items are kept — 100, 500, 1000, or Unlimited."
+            "value": "Historikstorlek: begränsar hur många objekt som behålls – 100, 500, 1 000 eller obegränsat."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Размер истории: ограничивает количество сохраняемых элементов — 100, 500, 1000 или неограниченно."
+            "value": "Розмір історії: обмежує, скільки елементів зберігається — 100, 500, 1000 або без обмежень."
           }
         }
       }
@@ -7086,25 +7086,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -7116,7 +7116,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -7128,37 +7128,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -7170,25 +7170,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -7318,109 +7318,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acciones de elementos"
+            "value": "Accions de l'element"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działania elementu"
+            "value": "Akce položky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "Elementhandlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "Ενέργειες στοιχείου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acciones de elementos"
+            "value": "Acciones del elemento"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "Kohteen toiminnot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actions sur les éléments"
+            "value": "Actions de l'élément"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "פעולות פריט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "आइटम क्रियाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "Radnje stavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "Elemműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tindakan barang"
+            "value": "Tindakan item"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "Elementhandlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ações de itens"
+            "value": "Ações do item"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Azioni dell'oggetto"
+            "value": "Acțiuni element"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działania elementu"
+            "value": "Akcie položky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions"
+            "value": "Objektsåtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Действия с объектом"
+            "value": "Дії елемента"
           }
         }
       }
@@ -7550,109 +7550,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acciones de elementos: cada elemento proporciona botones Copiar y Eliminar."
+            "value": "Accions de l'element: cada element ofereix els botons Copia i Esborra."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działania na elementach: każdy element zawiera przyciski Kopiuj i Usuń."
+            "value": "Akce položky: každá položka nabízí tlačítka Kopírovat a Smazat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "Elementhandlinger: hvert element tilbyder knapperne Kopiér og Slet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "Ενέργειες στοιχείου: κάθε στοιχείο παρέχει κουμπιά Αντιγραφή και Διαγραφή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Acciones de elementos: cada elemento proporciona botones Copiar y Eliminar."
+            "value": "Acciones del elemento: cada elemento ofrece los botones Copiar y Eliminar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "Kohteen toiminnot: jokainen kohde tarjoaa Kopioi- ja Poista-painikkeet."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actions des éléments : chaque élément fournit des boutons Copier et Supprimer."
+            "value": "Actions de l'élément : chaque élément propose les boutons Copier et Supprimer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "פעולות פריט: כל פריט מספק כפתורי העתק ומחק."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "आइटम क्रियाएँ: प्रत्येक आइटम कॉपी और हटाएँ बटन प्रदान करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "Radnje stavke: svaka stavka nudi gumbe Kopiraj i Izbriši."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "Elemműveletek: minden elem Másolás és Törlés gombot kínál."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tindakan item: setiap item menyediakan tombol Salin dan Hapus."
+            "value": "Tindakan item: setiap item menyediakan butang Salin dan Padam."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "Elementhandlinger: hvert element tilbyr knappene Kopier og Slett."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ações de item: cada item fornece botões Copiar e Excluir."
+            "value": "Ações do item: cada item oferece os botões Copiar e Eliminar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Azioni elemento: ogni elemento fornisce i pulsanti Copia ed Elimina."
+            "value": "Acțiuni element: fiecare element oferă butoanele Copiază și Șterge."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Działania na elementach: każdy element zawiera przyciski Kopiuj i Usuń."
+            "value": "Akcie položky: každá položka ponúka tlačidlá Kopírovať a Odstrániť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Item actions: each item provides Copy and Delete buttons."
+            "value": "Objektsåtgärder: varje objekt erbjuder knapparna Kopiera och Radera."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Действия с элементами: для каждого элемента предусмотрены кнопки «Копировать» и «Удалить»."
+            "value": "Дії елемента: кожен елемент надає кнопки «Копіювати» й «Видалити»."
           }
         }
       }
@@ -7782,109 +7782,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervise el historial del portapapeles localmente en este dispositivo."
+            "value": "Supervisa l'historial del porta-retalls localment en aquest dispositiu."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruj historię schowka lokalnie na tym urządzeniu."
+            "value": "Sledujte historii schránky lokálně na tomto zařízení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "Overvåg udklipsholderhistorik lokalt på denne enhed."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "Παρακολουθήστε το ιστορικό προχείρου τοπικά σε αυτή τη συσκευή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supervise el historial del portapapeles localmente en este dispositivo."
+            "value": "Supervisa el historial del portapapeles localmente en este dispositivo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "Seuraa leikepöydän historiaa paikallisesti tällä laitteella."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Surveillez l’historique du presse-papiers localement sur cet appareil."
+            "value": "Surveillez l'historique du presse-papiers localement sur cet appareil."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "ניטור היסטוריית הלוח באופן מקומי במכשיר זה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "इस डिवाइस पर क्लिपबोर्ड इतिहास की स्थानीय रूप से निगरानी करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "Nadzirite povijest međuspremnika lokalno na ovom uređaju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "Figyelje a vágólap előzményeit helyben ezen az eszközön."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pantau riwayat papan klip secara lokal di perangkat ini."
+            "value": "Pantau sejarah papan keratan secara setempat pada peranti ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "Overvåk utklippstavlehistorikken lokalt på denne enheten."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitore o histórico da área de transferência localmente neste dispositivo."
+            "value": "Monitoriza o histórico da área de transferência localmente neste dispositivo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitora la cronologia degli appunti localmente su questo dispositivo."
+            "value": "Monitorizați istoricul clipboardului local pe acest dispozitiv."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitoruj historię schowka lokalnie na tym urządzeniu."
+            "value": "Sledujte históriu schránky lokálne na tomto zariadení."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monitor clipboard history locally on this device."
+            "value": "Övervaka urklippshistoriken lokalt på den här enheten."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отслеживайте историю буфера обмена локально на этом устройстве."
+            "value": "Відстежуйте історію буфера обміну локально на цьому пристрої."
           }
         }
       }
@@ -8014,25 +8014,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin registros del portapapeles"
+            "value": "Cap registre del porta-retalls"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zapisów w schowku"
+            "value": "Žádné záznamy schránky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "Ingen udklipsholderposter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "Καμία εγγραφή προχείρου"
           }
         },
         "es-419": {
@@ -8044,79 +8044,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "Ei leikepöytämerkintöjä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun enregistrement dans le presse-papiers"
+            "value": "Aucun enregistrement du presse-papiers"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "אין רשומות לוח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "कोई क्लिपबोर्ड रिकॉर्ड नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "Nema zapisa međuspremnika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "Nincsenek vágólaprekordok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada catatan papan klip"
+            "value": "Tiada rekod papan keratan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "Ingen utklippstavleoppføringer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum registro da área de transferência"
+            "value": "Sem registos da área de transferência"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun record negli appunti"
+            "value": "Nicio înregistrare a clipboardului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak zapisów w schowku"
+            "value": "Žiadne záznamy schránky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No clipboard records"
+            "value": "Inga urklippsposter"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет записей в буфере обмена"
+            "value": "Немає записів буфера обміну"
           }
         }
       }
@@ -8246,25 +8246,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -8276,49 +8276,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -8336,19 +8336,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -8478,37 +8478,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Portapapeles en la barra lateral."
+            "value": "Obre la pestanya Porta-retalls a la barra lateral."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz kartę Schowek na pasku bocznym."
+            "value": "Otevřete kartu Schránka na postranním panelu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "Åbn fanen Udklipsholder i sidepanelet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "Ανοίξτε την καρτέλα Πρόχειρο στην πλαϊνή στήλη."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Portapapeles en la barra lateral."
+            "value": "Abre la pestaña Portapapeles en la barra lateral."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "Avaa Leikepöytä-välilehti sivupalkissa."
           }
         },
         "fr-CA": {
@@ -8520,67 +8520,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "פתחו את לשונית הלוח בסרגל הצד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "साइडबार में क्लिपबोर्ड टैब खोलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "Otvorite karticu Međuspremnik na bočnoj traci."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "Nyissa meg a Vágólap lapot az oldalsávon."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka tab Clipboard di sidebar."
+            "value": "Buka tab Papan Keratan dalam bar sisi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "Åpne fanen Utklippstavle i sidepanelet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra a guia Área de transferência na barra lateral."
+            "value": "Abre o separador Área de transferência na barra lateral."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la scheda Appunti nella barra laterale."
+            "value": "Deschideți fila Clipboard în bara laterală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz kartę Schowek na pasku bocznym."
+            "value": "Otvorte kartu Schránka na bočnom paneli."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Clipboard tab in the sidebar."
+            "value": "Öppna fliken Urklipp i sidofältet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте вкладку «Буфер обмена» на боковой панели."
+            "value": "Відкрийте вкладку «Буфер обміну» на бічній панелі."
           }
         }
       }
@@ -8710,37 +8710,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -8752,37 +8752,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -8794,25 +8794,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -8942,67 +8942,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alfiler"
+            "value": "Fixa"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przypnij"
+            "value": "Připnout"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Fastgør"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Καρφίτσωμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alfiler"
+            "value": "Fijar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Kiinnitä"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Épingle"
+            "value": "Épingler"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "הצמד"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "पिन करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Prikvači"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Rögzítés"
           }
         },
         "ms": {
@@ -9014,7 +9014,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Fest"
           }
         },
         "pt-PT": {
@@ -9026,25 +9026,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Perno"
+            "value": "Fixează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przypnij"
+            "value": "Pripnúť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pin"
+            "value": "Fäst"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пин-код"
+            "value": "Закріпити"
           }
         }
       }
@@ -9175,25 +9175,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buscar en el historial del portapapeles..."
+            "value": "Cerca a l'historial del porta-retalls..."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeszukaj historię schowka..."
+            "value": "Hledat v historii schránky..."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "Søg i udklipsholderens historik..."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "Αναζήτηση στο ιστορικό προχείρου..."
           }
         },
         "es-419": {
@@ -9205,7 +9205,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "Hae leikepöydän historiasta..."
           }
         },
         "fr-CA": {
@@ -9217,67 +9217,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "חפש בהיסטוריית הלוח..."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "क्लिपबोर्ड इतिहास में खोजें..."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "Pretraži povijest međuspremnika..."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "Keresés a vágólap előzményeiben..."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Telusuri riwayat papan klip..."
+            "value": "Cari dalam sejarah papan keratan..."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "Søk i utklippstavlens historikk..."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesquisar histórico da área de transferência..."
+            "value": "Pesquisar no histórico da área de transferência..."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca nella cronologia degli appunti..."
+            "value": "Caută în istoricul clipboardului..."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeszukaj historię schowka..."
+            "value": "Hľadať v histórii schránky..."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search clipboard history..."
+            "value": "Sök i urklippshistoriken..."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск в истории буфера обмена..."
+            "value": "Пошук в історії буфера обміну..."
           }
         }
       }
@@ -9407,109 +9407,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración"
+            "value": "Ajustos"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Indstillinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Ρυθμίσεις"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configuración"
+            "value": "Ajustes"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Asetukset"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Paramètres"
+            "value": "Réglages"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "הגדרות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "सेटिंग्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Postavke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Beállítások"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengaturan"
+            "value": "Tetapan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Innstillinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Configurações"
+            "value": "Definições"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impostazioni"
+            "value": "Setări"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ustawienia"
+            "value": "Nastavenia"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Settings"
+            "value": "Inställningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Настройки"
+            "value": "Налаштування"
           }
         }
       }
@@ -9639,109 +9639,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Administrador del portapapeles: registra lo que copia y le permite explorar y reutilizar el contenido anterior del portapapeles."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques del Clipboard Manager: enregistra el que copies i et permet navegar i reutilitzar contingut previ del porta-retalls."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera Schowka: rejestruje to, co kopiujesz oraz umożliwia przeglądanie i ponowne wykorzystanie poprzedniej zawartości schowka."
+            "value": "Tento manuál popisuje rozhraní a základní operace Clipboard Manageru: zaznamenává, co zkopírujete, a umožňuje procházet a znovu použít dřívější obsah schránky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i Clipboard Manager: den registrerer, hvad du kopierer, og lader dig gennemse og genbruge tidligere indhold på udklipsholderen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του Clipboard Manager: καταγράφει ό,τι αντιγράφετε και σας επιτρέπει να περιηγείστε και να επαναχρησιμοποιείτε προηγούμενο περιεχόμενο του προχείρου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas del Administrador del portapapeles: registra lo que copia y le permite explorar y reutilizar el contenido anterior del portapapeles."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de Clipboard Manager: registra lo que copias y te permite explorar y reutilizar contenido anterior del portapapeles."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "Tämä käsikirja kattaa Clipboard Managerin käyttöliittymän ja perustoiminnot: se tallentaa kopioimasi sisällön, ja voit selata ja käyttää uudelleen aiempaa leikepöydän sisältöä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base du Clipboard Manager : il enregistre ce que vous copiez et vous permet de parcourir et de réutiliser le contenu précédent du presse-papiers."
+            "value": "Ce manuel couvre l'interface et les opérations de base de Clipboard Manager : il enregistre ce que vous copiez et vous permet de parcourir et de réutiliser le contenu précédent du presse-papiers."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של Clipboard Manager: הוא מתעד את מה שאתה מעתיק ומאפשר לך לעיין בתוכן קודם של הלוח ולהשתמש בו מחדש."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "यह मैन्युअल Clipboard Manager के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: यह आपके द्वारा कॉपी किए गए को रिकॉर्ड करता है और आपको पिछली क्लिपबोर्ड सामग्री ब्राउज़ करने और पुनः उपयोग करने देता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u Clipboard Manageru: bilježi što kopirate i omogućuje pregledavanje i ponovnu upotrebu prethodnog sadržaja međuspremnika."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "Ez a kézikönyv a Clipboard Manager felületét és alapvető műveleteit ismerteti: rögzíti, amit másol, és lehetővé teszi a korábbi vágólaptartalom böngészését és újrafelhasználását."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan pengoperasian dasar Manajer Clipboard: manual ini mencatat apa yang Anda salin dan memungkinkan Anda menelusuri dan menggunakan kembali konten clipboard sebelumnya."
+            "value": "Manual ini merangkumi antara muka dan operasi asas Clipboard Manager: ia merekodkan perkara yang anda salin dan membolehkan anda melayari dan menggunakan semula kandungan papan keratan terdahulu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i Clipboard Manager: den registrerer det du kopierer, og lar deg bla gjennom og gjenbruke tidligere utklippstavleinnhold."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cobre a interface e as operações básicas do Gerenciador da área de transferência: ele registra o que você copia e permite navegar e reutilizar o conteúdo anterior da área de transferência."
+            "value": "Este manual abrange a interface e as operações básicas do Clipboard Manager: regista o que copia e permite-lhe navegar e reutilizar conteúdo anterior da área de transferência."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base di Gestione Appunti: registra ciò che copi e ti consente di sfogliare e riutilizzare il contenuto precedente degli appunti."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale Clipboard Manager: înregistrează ceea ce copiați și vă permite să navigați și să reutilizați conținutul anterior din clipboard."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera Schowka: rejestruje to, co kopiujesz oraz umożliwia przeglądanie i ponowne wykorzystanie poprzedniej zawartości schowka."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie Clipboard Manager: zaznamenáva, čo skopírujete, a umožňuje prehliadať a znovu použiť predchádzajúci obsah schránky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Clipboard Manager: it records what you copy and lets you browse and reuse previous clipboard content."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i Clipboard Manager: den registrerar det du kopierar och låter dig bläddra bland och återanvända tidigare urklippsinnehåll."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом руководстве описываются интерфейс и основные операции диспетчера буфера обмена: он записывает то, что вы копируете, и позволяет просматривать и повторно использовать предыдущее содержимое буфера обмена."
+            "value": "Цей посібник охоплює інтерфейс і базові операції Clipboard Manager: він записує те, що ви копіюєте, і дає змогу переглядати та повторно використовувати попередній вміст буфера обміну."
           }
         }
       }
@@ -9871,25 +9871,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de herramientas"
+            "value": "Barra d'eines"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi"
+            "value": "Panel nástrojů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Værktøjslinje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Γραμμή εργαλείων"
           }
         },
         "es-419": {
@@ -9901,7 +9901,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Työkalupalkki"
           }
         },
         "fr-CA": {
@@ -9913,37 +9913,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "סרגל כלים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "टूलबार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Alatna traka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Eszköztár"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bilah Alat"
+            "value": "Bar alat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Verktøylinje"
           }
         },
         "pt-PT": {
@@ -9955,25 +9955,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra degli strumenti"
+            "value": "Bară de instrumente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi"
+            "value": "Panel nástrojov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Verktygsfält"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Панель инструментов"
+            "value": "Панель інструментів"
           }
         }
       }
@@ -10103,25 +10103,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de herramientas: el botón Borrar historial elimina todos los registros a la vez."
+            "value": "Barra d'eines: el botó Esborra l'historial elimina tots els registres alhora."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi: przycisk Wyczyść historię usuwa wszystkie rekordy na raz."
+            "value": "Panel nástrojů: tlačítko Vymazat historii odstraní všechny záznamy najednou."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "Værktøjslinje: knappen Ryd historik fjerner alle poster på én gang."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "Γραμμή εργαλείων: το κουμπί Εκκαθάριση ιστορικού αφαιρεί όλες τις εγγραφές ταυτόχρονα."
           }
         },
         "es-419": {
@@ -10133,79 +10133,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "Työkalupalkki: Tyhjennä historia -painike poistaa kaikki tietueet kerralla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barre d'outils : le bouton Effacer l'historique supprime tous les enregistrements en même temps."
+            "value": "Barre d'outils : le bouton Effacer l'historique supprime tous les enregistrements d'un coup."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "סרגל כלים: לחצן ניקוי ההיסטוריה מסיר את כל הרשומות בבת אחת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "टूलबार: इतिहास साफ़ करें बटन सभी रिकॉर्ड एक साथ हटा देता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "Alatna traka: gumb Očisti povijest uklanja sve zapise odjednom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "Eszköztár: Az Előzmények törlése gomb egyszerre eltávolít minden bejegyzést."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: tombol Hapus Riwayat menghapus semua catatan sekaligus."
+            "value": "Bar alat: butang Kosongkan Sejarah mengalih keluar semua rekod sekali gus."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "Verktøylinje: knappen Tøm historikk fjerner alle poster på én gang."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de ferramentas: o botão Limpar histórico remove todos os registros de uma vez."
+            "value": "Barra de ferramentas: o botão Limpar histórico remove todos os registos de uma vez."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra degli strumenti: il pulsante Cancella cronologia rimuove tutti i record contemporaneamente."
+            "value": "Bară de instrumente: butonul Șterge istoricul elimină toate înregistrările dintr-o dată."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi: przycisk Wyczyść historię usuwa wszystkie rekordy na raz."
+            "value": "Panel nástrojov: tlačidlo Vymazať históriu odstráni všetky záznamy naraz."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the Clear History button removes all records at once."
+            "value": "Verktygsfält: knappen Rensa historik tar bort alla poster på en gång."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Панель инструментов: кнопка «Очистить историю» удаляет все записи сразу."
+            "value": "Панель інструментів: кнопка Очистити історію видаляє всі записи одразу."
           }
         }
       }
@@ -10335,25 +10335,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ilimitado"
+            "value": "Il·limitat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieograniczony"
+            "value": "Neomezeno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "Ubegrænset"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "Απεριόριστο"
           }
         },
         "es-419": {
@@ -10365,7 +10365,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "Rajoittamaton"
           }
         },
         "fr-CA": {
@@ -10377,37 +10377,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "ללא הגבלה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "असीमित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "Neograničeno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "Korlátlan"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak terbatas"
+            "value": "Tanpa had"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "Ubegrenset"
           }
         },
         "pt-PT": {
@@ -10419,25 +10419,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Illimitato"
+            "value": "Nelimitat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieograniczony"
+            "value": "Neobmedzené"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unlimited"
+            "value": "Obegränsat"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Безлимитный"
+            "value": "Необмежено"
           }
         }
       }
@@ -10567,25 +10567,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desanclar"
+            "value": "Deixa de fixar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odepnij"
+            "value": "Odepnout"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Frigør"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Αποκαρφίτσωση"
           }
         },
         "es-419": {
@@ -10597,79 +10597,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Poista kiinnitys"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Désépingler"
+            "value": "Détacher"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "בטל הצמדה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "अनपिन करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Otkvači"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Kitűzés megszüntetése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lepas sematan"
+            "value": "Nyahpin"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Løsne"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liberar"
+            "value": "Desafixar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sblocca"
+            "value": "Anulează fixarea"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odepnij"
+            "value": "Odopnúť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unpin"
+            "value": "Frigör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открепить"
+            "value": "Відкріпити"
           }
         }
       }
@@ -10799,37 +10799,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -10841,67 +10841,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }

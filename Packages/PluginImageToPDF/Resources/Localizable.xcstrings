@@ -127,37 +127,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar archivos"
+            "value": "Afegeix fitxers"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj pliki"
+            "value": "Přidat soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "Tilføj filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "Προσθήκη αρχείων"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar archivos"
+            "value": "Añadir archivos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "Lisää tiedostoja"
           }
         },
         "fr-CA": {
@@ -169,67 +169,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "הוספת קבצים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "फ़ाइलें जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "Dodaj datoteke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "Fájlok hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan file"
+            "value": "Tambah fail"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "Legg til filer"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionar arquivos"
+            "value": "Adicionar ficheiros"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi file"
+            "value": "Adaugă fișiere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj pliki"
+            "value": "Pridať súbory"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add files"
+            "value": "Lägg till filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить файлы"
+            "value": "Додати файли"
           }
         }
       }
@@ -360,109 +360,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija una carpeta para exportar los archivos PDF"
+            "value": "Tria una carpeta on exportar els PDF"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz folder, do którego chcesz wyeksportować pliki PDF"
+            "value": "Zvolte složku pro export PDF"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "Vælg en mappe at eksportere PDF-filerne til"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "Επιλέξτε φάκελο για εξαγωγή των PDF"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elija una carpeta para exportar los archivos PDF"
+            "value": "Elige una carpeta para exportar los PDF"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "Valitse kansio, johon PDF-tiedostot viedään"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choisissez un dossier dans lequel exporter les PDF"
+            "value": "Choisissez un dossier pour y exporter les PDF"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "בחרו תיקייה לייצוא קובצי ה-PDF"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "PDF निर्यात करने के लिए फ़ोल्डर चुनें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "Odaberite mapu u koju izvesti PDF-ove"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "Válasszon mappát a PDF-ek exportálásához"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pilih folder untuk mengekspor PDF"
+            "value": "Pilih folder untuk mengeksport PDF"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "Velg en mappe å eksportere PDF-ene til"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escolha uma pasta para exportar os PDFs"
+            "value": "Escolhe uma pasta onde exportar os PDF"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scegli una cartella in cui esportare i PDF"
+            "value": "Alegeți un folder în care să exportați PDF-urile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wybierz folder, do którego chcesz wyeksportować pliki PDF"
+            "value": "Zvoľte priečinok na export PDF"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Choose a folder to export the PDFs into"
+            "value": "Välj en mapp att exportera PDF-filerna till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Выберите папку для экспорта PDF-файлов в"
+            "value": "Виберіть теку для експорту PDF"
           }
         }
       }
@@ -593,25 +593,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Borrar"
+            "value": "Esborra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Ryd"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Εκκαθάριση"
           }
         },
         "es-419": {
@@ -623,7 +623,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tyhjennä"
           }
         },
         "fr-CA": {
@@ -635,37 +635,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "נקה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "साफ़ करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Očisti"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Törlés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jelas"
+            "value": "Kosongkan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Tøm"
           }
         },
         "pt-PT": {
@@ -677,25 +677,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiaro"
+            "value": "Golește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jasne"
+            "value": "Vymazať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clear"
+            "value": "Rensa"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Очистить"
+            "value": "Очистити"
           }
         }
       }
@@ -826,25 +826,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convertir"
+            "value": "Converteix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwertuj"
+            "value": "Převést"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Konverter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Μετατροπή"
           }
         },
         "es-419": {
@@ -856,7 +856,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Muunna"
           }
         },
         "fr-CA": {
@@ -868,37 +868,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "המר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "रूपांतरित करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Pretvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Átalakítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengkonversi"
+            "value": "Tukar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Konverter"
           }
         },
         "pt-PT": {
@@ -910,25 +910,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convertire"
+            "value": "Convertește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konwertuj"
+            "value": "Konvertovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Convert"
+            "value": "Konvertera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конвертировать"
+            "value": "Перетворити"
           }
         }
       }
@@ -1059,79 +1059,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo exportar: %@"
+            "value": "No s'ha pogut exportar: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można wyeksportować: %@"
+            "value": "Export se nezdařil: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "Kunne ikke eksportere: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "Δεν ήταν δυνατή η εξαγωγή: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo exportar: %@"
+            "value": "No se ha podido exportar: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "Vienti ei onnistunut: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossible d'exporter : %@"
+            "value": "Impossible d'exporter : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "הייצוא נכשל: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "%@ निर्यात नहीं किया जा सका"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "Izvoz nije uspio: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "Nem sikerült exportálni: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat mengekspor: %@"
+            "value": "Tidak dapat mengeksport: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "Kunne ikke eksportere: %@"
           }
         },
         "pt-PT": {
@@ -1143,25 +1143,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile esportare: %@"
+            "value": "Exportul nu a reușit: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można wyeksportować: %@"
+            "value": "Export sa nepodaril: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not export: %@"
+            "value": "Det gick inte att exportera: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось экспортировать: %@"
+            "value": "Не вдалося експортувати: %@"
           }
         }
       }
@@ -1292,79 +1292,79 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo leer la imagen: %@"
+            "value": "No s'ha pogut llegir la imatge: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można odczytać obrazu: %@"
+            "value": "Obrázek se nepodařilo načíst: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "Kunne ikke læse billedet: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "Δεν ήταν δυνατή η ανάγνωση της εικόνας: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo leer la imagen: %@"
+            "value": "No se ha podido leer la imagen: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "Kuvan lukeminen ei onnistunut: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossible de lire l'image : %@"
+            "value": "Impossible de lire l'image : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "לא ניתן לקרוא את התמונה: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "%@ छवि नहीं पढ़ी जा सकी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "Sliku nije moguće učitati: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "A kép nem olvasható be: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak dapat membaca gambar: %@"
+            "value": "Imej tidak dapat dibaca: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "Kunne ikke lese bildet: %@"
           }
         },
         "pt-PT": {
@@ -1376,25 +1376,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile leggere l'immagine: %@"
+            "value": "Imaginea nu a putut fi citită: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie można odczytać obrazu: %@"
+            "value": "Obrázok sa nepodarilo načítať: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Could not read image: %@"
+            "value": "Det gick inte att läsa bilden: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось прочитать изображение: %@"
+            "value": "Не вдалося прочитати зображення: %@"
           }
         }
       }
@@ -1525,37 +1525,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "hecho"
+            "value": "Fet"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gotowe"
+            "value": "Hotovo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Fuldført"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Τέλος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "hecho"
+            "value": "Hecho"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Valmis"
           }
         },
         "fr-CA": {
@@ -1567,25 +1567,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "בוצע"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "हो गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Gotovo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Kész"
           }
         },
         "ms": {
@@ -1597,7 +1597,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Ferdig"
           }
         },
         "pt-PT": {
@@ -1609,19 +1609,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fatto"
+            "value": "Gata"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gotowe"
+            "value": "Hotovo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Done"
+            "value": "Klart"
           }
         },
         "uk": {
@@ -1758,109 +1758,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre y suelte archivos de imagen aquí"
+            "value": "Arrossega i deixa anar fitxers d'imatge aquí"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij i upuść tutaj pliki obrazów"
+            "value": "Přetáhněte sem obrázkové soubory"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "Træk og slip billedfiler her"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "Σύρετε και αποθέστε αρχεία εικόνων εδώ"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrastre y suelte archivos de imagen aquí"
+            "value": "Arrastra y suelta archivos de imagen aquí"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "Vedä ja pudota kuvatiedostot tähän"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Glissez et déposez les fichiers image ici"
+            "value": "Glissez-déposez des fichiers image ici"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "גררו ושחררו קובצי תמונה כאן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "यहाँ छवि फ़ाइलें खींचकर छोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "Ovdje povucite i ispustite datoteke slika"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "Húzzon ide képfájlokat"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tarik & letakkan file gambar di sini"
+            "value": "Seret dan lepas fail imej di sini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "Dra og slipp bildefiler her"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arraste e solte arquivos de imagem aqui"
+            "value": "Arrasta e larga ficheiros de imagem aqui"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trascina e rilascia i file immagine qui"
+            "value": "Trageți și plasați fișiere imagine aici"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeciągnij i upuść tutaj pliki obrazów"
+            "value": "Sem pretiahnite obrázkové súbory"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag & drop image files here"
+            "value": "Dra och släpp bildfiler här"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перетащите файлы изображений сюда"
+            "value": "Перетягніть сюди файли зображень"
           }
         }
       }
@@ -1991,109 +1991,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suelte archivos de imágenes y convierta cada uno en un PDF de una sola página."
+            "value": "Deixa anar fitxers d'imatge i converteix cadascun en un PDF d'una pàgina."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upuść pliki obrazów i przekonwertuj każdy z nich na jednostronicowy plik PDF."
+            "value": "Přetáhněte obrázkové soubory a každý převeďte na jednostránkové PDF."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "Slip billedfiler, og konverter hver enkelt til en PDF på én side."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "Αποθέστε αρχεία εικόνων και μετατρέψτε καθένα σε PDF μίας σελίδας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Suelte archivos de imágenes y convierta cada uno en un PDF de una sola página."
+            "value": "Suelta archivos de imagen y convierte cada uno en un PDF de una página."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "Pudota kuvatiedostoja ja muunna kukin yksisivuiseksi PDF:ksi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Déposez des fichiers image et convertissez chacun d’eux en PDF d’une seule page."
+            "value": "Déposez des fichiers image et convertissez chacun en PDF d'une page."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "שחררו קובצי תמונה והמירו כל אחד ל-PDF של עמוד אחד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "छवि फ़ाइलें छोड़ें और प्रत्येक को एक-पृष्ठ PDF में बदलें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "Ispustite datoteke slika i pretvorite svaku u PDF od jedne stranice."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "Húzzon be képfájlokat, és alakítson át mindegyiket egyoldalas PDF-fé."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Letakkan file gambar dan konversikan masing-masing file menjadi satu halaman PDF."
+            "value": "Lepas fail imej dan tukar setiap satu kepada PDF satu halaman."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "Slipp bildefiler, og konverter hver til en PDF på én side."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solte arquivos de imagem e converta cada um em um PDF de página única."
+            "value": "Larga ficheiros de imagem e converte cada um num PDF de uma página."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trascina i file immagine e convertili ciascuno in un PDF a pagina singola."
+            "value": "Plasați fișiere imagine și convertiți fiecare într-un PDF cu o singură pagină."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Upuść pliki obrazów i przekonwertuj każdy z nich na jednostronicowy plik PDF."
+            "value": "Pretiahnite obrázkové súbory a každý preveďte na jednostranové PDF."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drop image files and convert each one to a single-page PDF."
+            "value": "Släpp bildfiler och konvertera var och en till en en-sidig PDF."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перетащите файлы изображений и преобразуйте каждое из них в одностраничный PDF-файл."
+            "value": "Скиньте файли зображень і перетворіть кожен на односторінковий PDF."
           }
         }
       }
@@ -2224,25 +2224,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar"
+            "value": "Exporta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj"
+            "value": "Exportovat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Eksportér"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Εξαγωγή"
           }
         },
         "es-419": {
@@ -2254,7 +2254,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Vie"
           }
         },
         "fr-CA": {
@@ -2266,37 +2266,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "ייצוא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "निर्यात करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Izvezi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Exportálás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor"
+            "value": "Eksport"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Eksporter"
           }
         },
         "pt-PT": {
@@ -2308,25 +2308,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esportazione"
+            "value": "Exportă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj"
+            "value": "Exportovať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export"
+            "value": "Exportera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспорт"
+            "value": "Експортувати"
           }
         }
       }
@@ -2457,25 +2457,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Exportar a…"
+            "value": "Exporta a…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj do…"
+            "value": "Exportovat do…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "Eksportér til…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "Εξαγωγή σε…"
           }
         },
         "es-419": {
@@ -2487,7 +2487,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "Vie kohteeseen…"
           }
         },
         "fr-CA": {
@@ -2499,37 +2499,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "ייצוא אל…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "…में निर्यात करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "Izvezi u…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "Exportálás ide:…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekspor ke…"
+            "value": "Eksport ke…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "Eksporter til…"
           }
         },
         "pt-PT": {
@@ -2541,25 +2541,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esporta in…"
+            "value": "Exportă în…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eksportuj do…"
+            "value": "Exportovať do…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Export to…"
+            "value": "Exportera till…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Экспортировать в…"
+            "value": "Експортувати до…"
           }
         }
       }
@@ -2690,37 +2690,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fallido"
+            "value": "Ha fallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się"
+            "value": "Selhalo"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Mislykkedes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Απέτυχε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fallido"
+            "value": "Falló"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Epäonnistui"
           }
         },
         "fr-CA": {
@@ -2732,25 +2732,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "נכשל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Nije uspjelo"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Sikertelen"
           }
         },
         "ms": {
@@ -2762,37 +2762,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Mislyktes"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha"
+            "value": "Falhou"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fallito"
+            "value": "Eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się"
+            "value": "Zlyhalo"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed"
+            "value": "Misslyckades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось"
+            "value": "Не вдалося"
           }
         }
       }
@@ -2923,109 +2923,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo crear el contexto PDF para: %@"
+            "value": "No s'ha pogut crear el context PDF per a: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się utworzyć kontekstu PDF dla: %@"
+            "value": "Nepodařilo se vytvořit kontext PDF pro: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "Kunne ikke oprette PDF-kontekst for: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "Δεν ήταν δυνατή η δημιουργία περιβάλλοντος PDF για: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo crear el contexto PDF para: %@"
+            "value": "No se ha podido crear el contexto PDF para: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "PDF-kontekstin luominen epäonnistui kohteelle: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de la création du contexte PDF pour : %@"
+            "value": "Impossible de créer le contexte PDF pour : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "לא ניתן ליצור הקשר PDF עבור: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "इसके लिए PDF संदर्भ बनाने में विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "Nije moguće stvoriti PDF kontekst za: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "Nem sikerült PDF-kontextust létrehozni ehhez: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal membuat konteks PDF untuk: %@"
+            "value": "Gagal mencipta konteks PDF untuk: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "Kunne ikke opprette PDF-kontekst for: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao criar contexto PDF para: %@"
+            "value": "Não foi possível criar o contexto PDF para: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile creare il contesto PDF per: %@"
+            "value": "Contextul PDF nu a putut fi creat pentru: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się utworzyć kontekstu PDF dla: %@"
+            "value": "Nepodarilo sa vytvoriť kontext PDF pre: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to create PDF context for: %@"
+            "value": "Det gick inte att skapa PDF-kontext för: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось создать контекст PDF для: %@."
+            "value": "Не вдалося створити контекст PDF для: %@"
           }
         }
       }
@@ -3156,67 +3156,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo escribir PDF: %@"
+            "value": "No s'ha pogut escriure el PDF: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się zapisać pliku PDF: %@"
+            "value": "Nepodařilo se zapsat PDF: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "Kunne ikke skrive PDF: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "Δεν ήταν δυνατή η εγγραφή PDF: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se pudo escribir PDF: %@"
+            "value": "No se ha podido escribir el PDF: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "PDF:n kirjoittaminen epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'écriture du PDF : %@"
+            "value": "Impossible d'écrire le PDF : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "לא ניתן לכתוב PDF: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "PDF लिखने में विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "Nije moguće zapisati PDF: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "Nem sikerült PDF-et írni: %@"
           }
         },
         "ms": {
@@ -3228,37 +3228,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "Kunne ikke skrive PDF: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao gravar PDF: %@"
+            "value": "Não foi possível escrever o PDF: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile scrivere il PDF: %@"
+            "value": "PDF-ul nu a putut fi scris: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się zapisać pliku PDF: %@"
+            "value": "Nepodarilo sa zapísať PDF: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to write PDF: %@"
+            "value": "Det gick inte att skriva PDF: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось записать PDF: %@"
+            "value": "Не вдалося записати PDF: %@"
           }
         }
       }
@@ -3389,25 +3389,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Archivos: %lld"
+            "value": "Fitxers: %lld"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki: %lld"
+            "value": "Soubory: %lld"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "Filer: %lld"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "Αρχεία: %lld"
           }
         },
         "es-419": {
@@ -3419,79 +3419,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "Tiedostot: %lld"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fichiers : %lld"
+            "value": "Fichiers : %lld"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "קבצים: %lld"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "फ़ाइलें: %lld"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "Datoteke: %lld"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "Fájlok: %lld"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "File: %lld"
+            "value": "Fail: %lld"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "Filer: %lld"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arquivos: %lld"
+            "value": "Ficheiros: %lld"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "File: %lld"
+            "value": "Fișiere: %lld"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pliki: %lld"
+            "value": "Súbory: %lld"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Files: %lld"
+            "value": "Filer: %lld"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Файлы: %lld"
+            "value": "Файли: %lld"
           }
         }
       }
@@ -3622,25 +3622,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La imagen tiene tamaño cero: %@"
+            "value": "La imatge té mida zero: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obraz ma zerowy rozmiar: %@"
+            "value": "Obrázek má nulovou velikost: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "Billedet har nulstørrelse: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "Η εικόνα έχει μηδενικό μέγεθος: %@"
           }
         },
         "es-419": {
@@ -3652,49 +3652,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "Kuvan koko on nolla: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'image a une taille nulle : %@"
+            "value": "L'image a une taille nulle : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "גודל התמונה אפס: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "छवि का आकार शून्य है: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "Slika ima nultu veličinu: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "A kép mérete nulla: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar memiliki ukuran nol: %@"
+            "value": "Imej bersaiz sifar: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "Bildet har null størrelse: %@"
           }
         },
         "pt-PT": {
@@ -3706,25 +3706,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'immagine ha dimensione zero: %@"
+            "value": "Imaginea are dimensiune zero: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obraz ma zerowy rozmiar: %@"
+            "value": "Obrázok má nulovú veľkosť: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image has zero size: %@"
+            "value": "Bilden har nollstorlek: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изображение имеет нулевой размер: %@"
+            "value": "Зображення має нульовий розмір: %@"
           }
         }
       }
@@ -3855,25 +3855,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imagen a PDF"
+            "value": "Imatge a PDF"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obraz do pliku PDF"
+            "value": "Obrázek do PDF"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "Billede til PDF"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "Εικόνα σε PDF"
           }
         },
         "es-419": {
@@ -3885,7 +3885,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "Kuva PDF:ään"
           }
         },
         "fr-CA": {
@@ -3897,37 +3897,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "תמונה ל-PDF"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "छवि से PDF"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "Slika u PDF"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "Kép PDF-be"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar ke PDF"
+            "value": "Imej ke PDF"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "Bilde til PDF"
           }
         },
         "pt-PT": {
@@ -3939,25 +3939,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Immagine in PDF"
+            "value": "Imagine în PDF"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obraz do pliku PDF"
+            "value": "Obrázok do PDF"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Image to PDF"
+            "value": "Bild till PDF"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Изображение в PDF"
+            "value": "Зображення в PDF"
           }
         }
       }
@@ -4088,67 +4088,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay archivos PDF"
+            "value": "Encara no hi ha cap PDF"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze plików PDF"
+            "value": "Zatím žádná PDF"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "Endnu ingen PDF-filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "Δεν υπάρχουν ακόμη PDF"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay archivos PDF"
+            "value": "Aún no hay PDF"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "Ei vielä PDF-tiedostoja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pas encore de PDF"
+            "value": "Aucun PDF pour l'instant"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "אין עדיין קובצי PDF"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "अभी तक कोई PDF नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "Još nema PDF-ova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "Még nincsenek PDF-ek"
           }
         },
         "ms": {
@@ -4160,7 +4160,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "Ingen PDF-er ennå"
           }
         },
         "pt-PT": {
@@ -4172,25 +4172,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun PDF ancora"
+            "value": "Încă niciun PDF"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze plików PDF"
+            "value": "Zatiaľ žiadne PDF"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No PDFs yet"
+            "value": "Inga PDF:er än"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDF-файлов пока нет"
+            "value": "Ще немає PDF"
           }
         }
       }
@@ -4321,67 +4321,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abierto"
+            "value": "Obre"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz"
+            "value": "Otevřít"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Åbn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Άνοιγμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abierto"
+            "value": "Abrir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Avaa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvert"
+            "value": "Ouvrir"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "פתח"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "खोलें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Otvori"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Megnyitás"
           }
         },
         "ms": {
@@ -4393,7 +4393,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Åpne"
           }
         },
         "pt-PT": {
@@ -4405,25 +4405,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aperto"
+            "value": "Deschide"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz"
+            "value": "Otvoriť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open"
+            "value": "Öppna"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открыть"
+            "value": "Відкрити"
           }
         }
       }
@@ -4554,37 +4554,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "o haga clic para navegar"
+            "value": "o fes clic per explorar"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "lub kliknij, aby przeglądać"
+            "value": "nebo klikněte pro procházení"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "eller klik for at gennemse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "ή κάντε κλικ για περιήγηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "o haga clic para navegar"
+            "value": "o haz clic para explorar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "tai napsauta selataksesi"
           }
         },
         "fr-CA": {
@@ -4596,67 +4596,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "או לחצו לעיון"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "या ब्राउज़ करने के लिए क्लिक करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "ili kliknite za pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "vagy kattintson a böngészéshez"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "atau klik untuk menelusuri"
+            "value": "atau klik untuk melayari"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "eller klikk for å bla gjennom"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "ou clique para navegar"
+            "value": "ou clica para navegar"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "oppure clicca per sfogliare"
+            "value": "sau faceți clic pentru a răsfoi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "lub kliknij, aby przeglądać"
+            "value": "alebo kliknite na prehliadanie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "or click to browse"
+            "value": "eller klicka för att bläddra"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "или нажмите, чтобы просмотреть"
+            "value": "або клацніть, щоб оглянути"
           }
         }
       }
@@ -4793,19 +4793,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "pliki PDF"
+            "value": "PDF"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF-filer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF"
           }
         },
         "es-419": {
@@ -4817,7 +4817,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF-tiedostot"
           }
         },
         "fr-CA": {
@@ -4829,25 +4829,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "קובצי PDF"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF-ovi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF-ek"
           }
         },
         "ms": {
@@ -4859,37 +4859,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF-er"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDF"
+            "value": "PDF-uri"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "pliki PDF"
+            "value": "PDF"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDFs"
+            "value": "PDF-filer"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "PDF-файлы"
+            "value": "PDF"
           }
         }
       }
@@ -5020,25 +5020,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pendiente"
+            "value": "Pendent"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oczekujące"
+            "value": "Čeká"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "Afventer"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "Εκκρεμεί"
           }
         },
         "es-419": {
@@ -5050,7 +5050,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "Odottaa"
           }
         },
         "fr-CA": {
@@ -5062,37 +5062,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "ממתין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "लंबित"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "Na čekanju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "Függőben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tertunda"
+            "value": "Menunggu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "Venter"
           }
         },
         "pt-PT": {
@@ -5104,25 +5104,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "In sospeso"
+            "value": "În așteptare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oczekujące"
+            "value": "Čaká"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pending"
+            "value": "Väntar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ожидается"
+            "value": "Очікує"
           }
         }
       }
@@ -5253,25 +5253,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Procesando…"
+            "value": "S'està processant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przetwarzanie…"
+            "value": "Zpracovává se…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "Behandler…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "Επεξεργασία…"
           }
         },
         "es-419": {
@@ -5283,7 +5283,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "Käsitellään…"
           }
         },
         "fr-CA": {
@@ -5295,25 +5295,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "מעבד…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "प्रोसेस हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "Obrađuje se…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "Feldolgozás…"
           }
         },
         "ms": {
@@ -5325,37 +5325,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "Behandler…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processando…"
+            "value": "A processar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elaborazione..."
+            "value": "Se procesează…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przetwarzanie…"
+            "value": "Spracúva sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processing…"
+            "value": "Bearbetar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обработка…"
+            "value": "Обробка…"
           }
         }
       }
@@ -5486,37 +5486,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La reconversión reemplaza los archivos PDF anteriores en la lista de salida"
+            "value": "La reconversió substitueix els PDF anteriors a la llista de sortida"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ponowna konwersja powoduje zastąpienie poprzednich plików PDF na liście wyjściowej"
+            "value": "Opětovná konverze nahradí předchozí PDF v seznamu výstupů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "Genkonvertering erstatter de tidligere PDF'er på outputlisten"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "Η επαναμετατροπή αντικαθιστά τα προηγούμενα PDF στη λίστα εξόδου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La reconversión reemplaza los archivos PDF anteriores en la lista de salida"
+            "value": "La reconversión reemplaza los PDF anteriores en la lista de salida"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "Uudelleenmuunnos korvaa aiemmat PDF:t tulostusluettelossa"
           }
         },
         "fr-CA": {
@@ -5528,67 +5528,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "המרה מחדש מחליפה את קובצי ה-PDF הקודמים ברשימת הפלט"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "पुनः रूपांतरण आउटपुट सूची में पिछले PDF को बदल देता है"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "Ponovna pretvorba zamjenjuje prethodne PDF-ove na popisu izlaza"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "Az újrakonvertálás lecseréli a korábbi PDF-eket a kimeneti listában"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konversi ulang akan menggantikan PDF sebelumnya dalam daftar keluaran"
+            "value": "Penukaran semula menggantikan PDF terdahulu dalam senarai output"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "Konvertering på nytt erstatter de tidligere PDF-ene i utdatalisten"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A reconversão substitui os PDFs anteriores na lista de saída"
+            "value": "A reconversão substitui os PDF anteriores na lista de saída"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La riconversione sostituisce i PDF precedenti nell'elenco di output"
+            "value": "Reconversia înlocuiește PDF-urile anterioare din lista de ieșire"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ponowna konwersja powoduje zastąpienie poprzednich plików PDF na liście wyjściowej"
+            "value": "Opätovná konverzia nahradí predchádzajúce PDF v zozname výstupov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Re-converting replaces the previous PDFs in the output list"
+            "value": "Omvandling ersätter de tidigare PDF-filerna i utdatalistan"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повторное преобразование заменяет предыдущие PDF-файлы в выходном списке."
+            "value": "Повторне перетворення замінює попередні PDF у списку виводу"
           }
         }
       }
@@ -5719,37 +5719,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quitar"
+            "value": "Elimina"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odebrat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Fjern"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Αφαίρεση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quitar"
+            "value": "Eliminar"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Poista"
           }
         },
         "fr-CA": {
@@ -5761,37 +5761,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "הסר"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "हटाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Ukloni"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Eltávolítás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus"
+            "value": "Buang"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Fjern"
           }
         },
         "pt-PT": {
@@ -5803,25 +5803,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimuovi"
+            "value": "Elimină"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń"
+            "value": "Odstrániť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove"
+            "value": "Ta bort"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить"
+            "value": "Видалити"
           }
         }
       }
@@ -5952,109 +5952,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revelar en Finder"
+            "value": "Mostra al Finder"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż w Finderze"
+            "value": "Zobrazit ve Finderu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Vis i Finder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Εμφάνιση στο Finder"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revelar en Finder"
+            "value": "Mostrar en Finder"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Näytä Finderissa"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Révéler dans le Finder"
+            "value": "Afficher dans le Finder"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "הצג ב-Finder"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Finder में दिखाएँ"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Prikaži u Finderu"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Megjelenítés a Finderben"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka di Finder"
+            "value": "Tunjukkan dalam Finder"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Vis i Finder"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Revelar no Finder"
+            "value": "Mostrar no Finder"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rivela nel Finder"
+            "value": "Afișează în Finder"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pokaż w Finderze"
+            "value": "Zobraziť vo Finderi"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reveal in Finder"
+            "value": "Visa i Finder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Показать в Finder"
+            "value": "Показати у Finder"
           }
         }
       }
@@ -6185,25 +6185,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error desconocido"
+            "value": "Error desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany błąd"
+            "value": "Neznámá chyba"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ukendt fejl"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Άγνωστο σφάλμα"
           }
         },
         "es-419": {
@@ -6215,7 +6215,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Tuntematon virhe"
           }
         },
         "fr-CA": {
@@ -6227,37 +6227,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "שגיאה לא ידועה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "अज्ञात त्रुटि"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Nepoznata pogreška"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ismeretlen hiba"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kesalahan tidak diketahui"
+            "value": "Ralat tidak diketahui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ukjent feil"
           }
         },
         "pt-PT": {
@@ -6269,25 +6269,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Errore sconosciuto"
+            "value": "Eroare necunoscută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany błąd"
+            "value": "Neznáma chyba"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Okänt fel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неизвестная ошибка"
+            "value": "Невідома помилка"
           }
         }
       }

@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Está seguro de que desea finalizar el proceso %1$@ (PID: %2$@)?"
+            "value": "Segur que vols aturar el procés %1$@ (PID: %2$@)?"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czy na pewno chcesz zabić proces %1$@ (PID: %2$@)?"
+            "value": "Opravdu chcete ukončit proces %1$@ (PID: %2$@)?"
           }
         },
         "da": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "Er du sikker på, at du vil afslutte processen %1$@ (PID: %2$@)?"
           }
         },
         "el": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "Είστε βέβαιοι ότι θέλετε να τερματίσετε τη διεργασία %1$@ (PID: %2$@);"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "¿Está seguro de que desea finalizar el proceso %1$@ (PID: %2$@)?"
+            "value": "¿Seguro que quieres terminar el proceso %1$@ (PID: %2$@)?"
           }
         },
         "fi": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "Haluatko varmasti lopettaa prosessin %1$@ (PID: %2$@)?"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Êtes-vous sûr de vouloir tuer le processus %1$@ (PID : %2$@) ?"
+            "value": "Voulez-vous vraiment arrêter le processus %1$@ (PID : %2$@) ?"
           }
         },
         "he": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "האם אתם בטוחים שברצונכם לסיים את התהליך %1$@ (PID: %2$@)?"
           }
         },
         "hi": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "क्या आप वाकई प्रक्रिया %1$@ (PID: %2$@) समाप्त करना चाहते हैं?"
           }
         },
         "hr": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "Sigurno želite prekinuti proces %1$@ (PID: %2$@)?"
           }
         },
         "hu": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "Biztosan leállítja a(z) %1$@ folyamatot (PID: %2$@)?"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apakah Anda yakin ingin menghentikan proses %1$@ (PID: %2$@)?"
+            "value": "Adakah anda pasti mahu menamatkan proses %1$@ (PID: %2$@)?"
           }
         },
         "nb": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "Er du sikker på at du vil avslutte prosessen %1$@ (PID: %2$@)?"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tem certeza de que deseja encerrar o processo %1$@ (PID: %2$@)?"
+            "value": "Tens a certeza de que queres terminar o processo %1$@ (PID: %2$@)?"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sei sicuro di voler terminare il processo %1$@ (PID: %2$@)?"
+            "value": "Sigur doriți să opriți procesul %1$@ (PID: %2$@)?"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Czy na pewno chcesz zabić proces %1$@ (PID: %2$@)?"
+            "value": "Naozaj chcete ukončiť proces %1$@ (PID: %2$@)?"
           }
         },
         "sv": {
           "stringUnit": {
-            "state": "new",
-            "value": "Are you sure you want to kill process %1$@ (PID: %2$@)?"
+            "state": "translated",
+            "value": "Är du säker på att du vill avsluta processen %1$@ (PID: %2$@)?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Вы уверены, что хотите завершить процесс %1$@ (PID: %2$@)?"
+            "value": "Ви впевнені, що хочете завершити процес %1$@ (PID: %2$@)?"
           }
         }
       }
@@ -822,25 +822,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operaciones básicas"
+            "value": "Operacions bàsiques"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základní operace"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundlæggende handlinger"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Βασικές λειτουργίες"
           }
         },
         "es-419": {
@@ -852,7 +852,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Perustoiminnot"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "פעולות בסיסיות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "मूल संचालन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Osnovne radnje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Alapműveletek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operasi Dasar"
+            "value": "Operasi Asas"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grunnleggende handlinger"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operações Básicas"
+            "value": "Operações básicas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Operazioni di base"
+            "value": "Operațiuni de bază"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podstawowe operacje"
+            "value": "Základné operácie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Basic Operations"
+            "value": "Grundläggande åtgärder"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Основные операции"
+            "value": "Основні операції"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancelar"
+            "value": "Cancel·la"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Annuller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Άκυρο"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Peruuta"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "ביטול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "रद्द करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Odustani"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Mégse"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Batalkan"
+            "value": "Batal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Annulla"
+            "value": "Anulează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anuluj"
+            "value": "Zrušiť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cancel"
+            "value": "Avbryt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отмена"
+            "value": "Скасувати"
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Actualizar para volver a escanear los puertos en cualquier momento."
+            "value": "Fes clic a Actualitza per tornar a escanejar els ports quan vulguis."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij Odśwież, aby w dowolnym momencie ponownie przeskanować porty."
+            "value": "Kliknutím na Aktualizovat kdykoli znovu prohledáte porty."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "Klik på Opdater for at scanne portene igen når som helst."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "Κάντε κλικ στο Ανανέωση για να σαρώσετε ξανά τις θύρες οποιαδήποτε στιγμή."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Haga clic en Actualizar para volver a escanear los puertos en cualquier momento."
+            "value": "Haz clic en Actualizar para volver a escanear los puertos en cualquier momento."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "Skannaa portit uudelleen milloin tahansa napsauttamalla Päivitä."
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "לחצו על רענון כדי לסרוק מחדש את היציאות בכל עת."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "किसी भी समय पोर्ट फिर से स्कैन करने के लिए रीफ़्रेश पर क्लिक करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "Kliknite Osvježi da biste u bilo kojem trenutku ponovno pretražili priključke."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "Kattintson a Frissítés gombra a portok bármikori újraszkenneléséhez."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klik Refresh untuk memindai ulang port kapan saja."
+            "value": "Klik Muat Semula untuk mengimbas semula port pada bila-bila masa."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "Klikk Oppdater for å skanne portene på nytt når som helst."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clique em Atualizar para verificar novamente as portas a qualquer momento."
+            "value": "Clica em Atualizar para voltar a analisar as portas a qualquer momento."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fare clic su Aggiorna per eseguire nuovamente la scansione delle porte in qualsiasi momento."
+            "value": "Faceți clic pe Reîmprospătare pentru a scana din nou porturile oricând."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kliknij Odśwież, aby w dowolnym momencie ponownie przeskanować porty."
+            "value": "Kliknutím na Obnoviť kedykoľvek znova prehľadáte porty."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Click Refresh to rescan the ports at any time."
+            "value": "Klicka på Uppdatera för att skanna om portarna när som helst."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нажмите «Обновить», чтобы повторно сканировать порты в любое время."
+            "value": "Натисніть «Оновити», щоб будь-коли повторно просканувати порти."
           }
         }
       }
@@ -1518,37 +1518,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "error"
+            "value": "Error"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Błąd"
+            "value": "Chyba"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Fejl"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Σφάλμα"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "error"
+            "value": "Error"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Virhe"
           }
         },
         "fr-CA": {
@@ -1560,37 +1560,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "שגיאה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "त्रुटि"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Pogreška"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Hiba"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kesalahan"
+            "value": "Ralat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Feil"
           }
         },
         "pt-PT": {
@@ -1602,25 +1602,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Errore"
+            "value": "Eroare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Błąd"
+            "value": "Chyba"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Fel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ошибка"
+            "value": "Помилка"
           }
         }
       }
@@ -1750,109 +1750,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al escanear puertos: %@"
+            "value": "No s'han pogut analitzar els ports: %@"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się przeskanować portów: %@"
+            "value": "Nepodařilo se prohledat porty: %@"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "Kunne ikke scanne porte: %@"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "Δεν ήταν δυνατή η σάρωση θυρών: %@"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error al escanear puertos: %@"
+            "value": "No se han podido analizar los puertos: %@"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "Porttien skannaaminen epäonnistui: %@"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Échec de l'analyse des ports : %@"
+            "value": "Impossible d'analyser les ports : %@"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "לא ניתן לסרוק יציאות: %@"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "पोर्ट स्कैन करने में विफल: %@"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "Nije moguće skenirati priključke: %@"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "Nem sikerült átvizsgálni a portokat: %@"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gagal memindai port: %@"
+            "value": "Gagal mengimbas port: %@"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "Kunne ikke skanne porter: %@"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha ao verificar portas: %@"
+            "value": "Não foi possível analisar as portas: %@"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Impossibile eseguire la scansione delle porte: %@"
+            "value": "Porturile nu au putut fi scanate: %@"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie udało się przeskanować portów: %@"
+            "value": "Nepodarilo sa preskenovať porty: %@"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Failed to scan ports: %@"
+            "value": "Det gick inte att skanna portar: %@"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Не удалось просканировать порты: %@"
+            "value": "Не вдалося просканувати порти: %@"
           }
         }
       }
@@ -1982,109 +1982,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposició de la interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázek 1: rozvržení rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: Grænsefladelayout"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Εικόνα 1: διάταξη διεπαφής"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Diseño de la interfaz"
+            "value": "Figura 1: disposición de la interfaz"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Kuva 1: käyttöliittymän asettelu"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1 : Disposition de l'interface"
+            "value": "Figure 1 : disposition de l'interface"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "איור 1: פריסת הממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "चित्र 1: इंटरफ़ेस लेआउट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Slika 1: raspored sučelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "1. ábra: felületelrendezés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gambar 1: Tata letak antarmuka"
+            "value": "Rajah 1: susun atur antara muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: grensesnittoppsett"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: Layout da interface"
+            "value": "Figura 1: disposição da interface"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figura 1: layout dell'interfaccia"
+            "value": "Figura 1: aspectul interfeței"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rysunek 1: Układ interfejsu"
+            "value": "Obrázok 1: rozloženie rozhrania"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Figure 1: Interface layout"
+            "value": "Figur 1: gränssnittslayout"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Рисунок 1: Схема интерфейса"
+            "value": "Рисунок 1: компонування інтерфейсу"
           }
         }
       }
@@ -2214,25 +2214,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaz"
+            "value": "Interfície"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhraní"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grænseflade"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Διεπαφή"
           }
         },
         "es-419": {
@@ -2244,7 +2244,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Käyttöliittymä"
           }
         },
         "fr-CA": {
@@ -2256,37 +2256,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "ממשק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "इंटरफ़ेस"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Sučelje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Felület"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antarmuka"
+            "value": "Antara Muka"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Grensesnitt"
           }
         },
         "pt-PT": {
@@ -2298,25 +2298,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfaccia"
+            "value": "Interfață"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interfejs"
+            "value": "Rozhranie"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Interface"
+            "value": "Gränssnitt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Интерфейс"
+            "value": "Інтерфейс"
           }
         }
       }
@@ -2446,109 +2446,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proceso de matar"
+            "value": "Finalitza el procés"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zabij proces"
+            "value": "Ukončit proces"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "Afbryd proces"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "Τερματισμός διεργασίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Proceso de matar"
+            "value": "Finalizar proceso"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "Lopeta prosessi"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Processus de mise à mort"
+            "value": "Arrêter le processus"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "סיום תהליך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "प्रक्रिया समाप्त करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "Prekini proces"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "Folyamat leállítása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bunuh Proses"
+            "value": "Tamatkan Proses"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "Avslutt prosess"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Matar Processo"
+            "value": "Terminar processo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Uccidi il processo"
+            "value": "Oprește procesul"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zabij proces"
+            "value": "Ukončiť proces"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kill Process"
+            "value": "Avsluta process"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Убить процесс"
+            "value": "Завершити процес"
           }
         }
       }
@@ -2678,109 +2678,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puertos de carga"
+            "value": "S'estan carregant els ports"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie portów"
+            "value": "Načítání portů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "Indlæser porte"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "Φόρτωση θυρών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puertos de carga"
+            "value": "Cargando puertos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "Ladataan portteja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ports de chargement"
+            "value": "Chargement des ports"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "טוען פורטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "पोर्ट लोड हो रहे हैं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "Učitavanje portova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "Portok betöltése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memuat Port"
+            "value": "Memuatkan port"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "Laster inn porter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Carregando portas"
+            "value": "A carregar portas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Porte di caricamento"
+            "value": "Se încarcă porturile"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ładowanie portów"
+            "value": "Načítavajú sa porty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Loading Ports"
+            "value": "Läser in portar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Загрузка портов"
+            "value": "Завантаження портів"
           }
         }
       }
@@ -2910,109 +2910,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin puertos de escucha"
+            "value": "Cap port d'escolta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak portów nasłuchowych"
+            "value": "Žádné naslouchající porty"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "Ingen lyttende porte"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "Καμία θύρα ακρόασης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin puertos de escucha"
+            "value": "Ningún puerto en escucha"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "Ei kuuntelevia portteja"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun port d'écoute"
+            "value": "Aucun port en écoute"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "אין פורטים מאזינים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "कोई लिसनिंग पोर्ट नहीं"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "Nema portova koji slušaju"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "Nincsenek figyelő portok"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak Ada Port Mendengarkan"
+            "value": "Tiada Port Mendengar"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "Ingen lyttende porter"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem portas de escuta"
+            "value": "Nenhuma porta à escuta"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna porta di ascolto"
+            "value": "Niciun port în ascultare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Brak portów nasłuchowych"
+            "value": "Žiadne počúvajúce porty"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No Listening Ports"
+            "value": "Inga lyssnande portar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Нет прослушивающих портов"
+            "value": "Немає портів прослуховування"
           }
         }
       }
@@ -3142,109 +3142,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontraron puertos de escucha."
+            "value": "No s'ha trobat cap port d'escolta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono portów nasłuchowych."
+            "value": "Nebyly nalezeny žádné naslouchající porty."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "Ingen lyttende porte fundet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "Δεν βρέθηκαν θύρες ακρόασης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontraron puertos de escucha."
+            "value": "No se encontraron puertos en escucha."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "Ei kuuntelevia portteja löytynyt."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun port d'écoute trouvé."
+            "value": "Aucun port en écoute trouvé."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "לא נמצאו פורטים מאזינים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "कोई लिसनिंग पोर्ट नहीं मिला।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "Nema pronađenih portova koji slušaju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "Nem találhatók figyelő portok."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ditemukan port mendengarkan."
+            "value": "Tiada port mendengar dijumpai."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "Fant ingen lyttende porter."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhuma porta de escuta encontrada."
+            "value": "Não foram encontradas portas à escuta."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessuna porta di ascolto trovata."
+            "value": "Nu s-au găsit porturi în ascultare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono portów nasłuchowych."
+            "value": "Nenašli sa žiadne počúvajúce porty."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No listening ports found."
+            "value": "Inga lyssnande portar hittades."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Порты прослушивания не найдены."
+            "value": "Портів прослуховування не знайдено."
           }
         }
       }
@@ -3374,25 +3374,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notas"
+            "value": "Notes"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Noter"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Σημειώσεις"
           }
         },
         "es-419": {
@@ -3404,49 +3404,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Muistiinpanot"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remarques"
+            "value": "Notes"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "הערות"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "नोट्स"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Bilješke"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Jegyzetek"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Catatan"
+            "value": "Nota"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Notater"
           }
         },
         "pt-PT": {
@@ -3464,19 +3464,19 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notatki"
+            "value": "Poznámky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notes"
+            "value": "Anteckningar"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Примечания"
+            "value": "Нотатки"
           }
         }
       }
@@ -3606,7 +3606,7 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "bien"
+            "value": "OK"
           }
         },
         "cs": {
@@ -3630,7 +3630,7 @@
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "bien"
+            "value": "OK"
           }
         },
         "fi": {
@@ -3642,7 +3642,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "D'accord"
+            "value": "OK"
           }
         },
         "he": {
@@ -3672,7 +3672,7 @@
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Oke"
+            "value": "OK"
           }
         },
         "nb": {
@@ -3690,7 +3690,7 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Va bene"
+            "value": "OK"
           }
         },
         "sk": {
@@ -3708,7 +3708,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ОК"
+            "value": "OK"
           }
         }
       }
@@ -3838,109 +3838,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sólo se enumeran los puertos en estado de escucha."
+            "value": "Només es llisten els ports en estat d'escolta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na liście znajdują się tylko porty w stanie nasłuchiwania."
+            "value": "Jsou uvedeny pouze porty ve stavu naslouchání."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "Kun porte i lyttetilstand vises."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "Εμφανίζονται μόνο οι θύρες σε κατάσταση ακρόασης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sólo se enumeran los puertos en estado de escucha."
+            "value": "Solo se listan los puertos en estado de escucha."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "Vain kuuntelutilassa olevat portit luetellaan."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seuls les ports en état d'écoute sont répertoriés."
+            "value": "Seuls les ports en état d'écoute sont listés."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "רק פורטים במצב האזנה מוצגים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "केवल लिसनिंग स्थिति वाले पोर्ट सूचीबद्ध किए जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "Prikazuju se samo portovi u stanju slušanja."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "Csak a figyelő állapotban lévő portok jelennek meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hanya port dalam status mendengarkan yang terdaftar."
+            "value": "Hanya port dalam keadaan mendengar disenaraikan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "Bare porter i lyttetilstand vises."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Somente as portas no estado de escuta são listadas."
+            "value": "Apenas as portas em estado de escuta são listadas."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vengono elencate solo le porte nello stato di ascolto."
+            "value": "Sunt listate doar porturile în stare de ascultare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na liście znajdują się tylko porty w stanie nasłuchiwania."
+            "value": "Zobrazujú sa len porty v stave počúvania."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only ports in the listening state are listed."
+            "value": "Endast portar i lyssnande tillstånd visas."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В списке указаны только порты, находящиеся в состоянии прослушивания."
+            "value": "Показано лише порти в стані прослуховування."
           }
         }
       }
@@ -4070,109 +4070,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Administrador de puertos; la lista de puertos se escanea automáticamente."
+            "value": "Obre la pestanya Gestor de ports; la llista de ports s'explora automàticament."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz zakładkę Menedżer portów; lista portów jest skanowana automatycznie."
+            "value": "Otevřete kartu Správce portů; seznam portů se prohledává automaticky."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Åbn fanen Portstyring; portlisten scannes automatisk."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Ανοίξτε την καρτέλα Διαχείριση θυρών· η λίστα θυρών σαρώνεται αυτόματα."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra la pestaña Administrador de puertos; la lista de puertos se escanea automáticamente."
+            "value": "Abre la pestaña Gestor de puertos; la lista de puertos se escanea automáticamente."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Avaa Porttien hallinta -välilehti; porttiluettelo skannataan automaattisesti."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ouvrez l'onglet Gestionnaire de ports ; la liste des ports est analysée automatiquement."
+            "value": "Ouvrez l'onglet Gestionnaire de ports ; la liste des ports est analysée automatiquement."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "פתחו את לשונית מנהל הפורטים; רשימת הפורטים נסרקת אוטומטית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Port Manager टैब खोलें; पोर्ट सूची स्वचालित रूप से स्कैन होती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Otvorite karticu Upravitelj portova; popis portova automatski se skenira."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Nyissa meg a Portkezelő lapot; a portlista automatikusan beolvasásra kerül."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Buka tab Manajer Pelabuhan; daftar port dipindai secara otomatis."
+            "value": "Buka tab Pengurus Port; senarai port diimbas secara automatik."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Åpne fanen Porthåndtering; portlisten skannes automatisk."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra a aba Gerenciador de Portas; a lista de portas é verificada automaticamente."
+            "value": "Abre o separador Gestor de portas; a lista de portas é analisada automaticamente."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apri la scheda Gestore porta; l'elenco delle porte viene scansionato automaticamente."
+            "value": "Deschideți fila Manager de porturi; lista de porturi este scanată automat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Otwórz zakładkę Menedżer portów; lista portów jest skanowana automatycznie."
+            "value": "Otvorte kartu Správca portov; zoznam portov sa skenuje automaticky."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Open the Port Manager tab; the port list is scanned automatically."
+            "value": "Öppna fliken Porthanterare; portlistan genomsöks automatiskt."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Откройте вкладку «Диспетчер портов»; список портов сканируется автоматически."
+            "value": "Відкрийте вкладку «Менеджер портів»; список портів сканується автоматично."
           }
         }
       }
@@ -4302,37 +4302,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resum"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Přehled"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversigt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Επισκόπηση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Descripción general"
+            "value": "Resumen"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Yleiskatsaus"
           }
         },
         "fr-CA": {
@@ -4344,37 +4344,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "סקירה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "अवलोकन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Pregled"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Áttekintés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ikhtisar"
+            "value": "Gambaran keseluruhan"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Oversikt"
           }
         },
         "pt-PT": {
@@ -4386,25 +4386,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panoramica"
+            "value": "Prezentare generală"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przegląd"
+            "value": "Prehľad"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Overview"
+            "value": "Översikt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обзор"
+            "value": "Огляд"
           }
         }
       }
@@ -4541,7 +4541,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "PID4013"
+            "value": "PID 4013"
           }
         },
         "da": {
@@ -4571,7 +4571,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "NID 4013"
+            "value": "PID 4013"
           }
         },
         "he": {
@@ -4613,19 +4613,19 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "PID4013"
+            "value": "PID 4013"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "PID4013"
+            "value": "PID 4013"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "PID4013"
+            "value": "PID 4013"
           }
         },
         "sv": {
@@ -4637,7 +4637,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ПИД 4013"
+            "value": "PID 4013"
           }
         }
       }
@@ -4803,7 +4803,7 @@
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "NID : %@"
+            "value": "PID: %@"
           }
         },
         "he": {
@@ -4845,7 +4845,7 @@
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID: %@"
+            "value": "PID: %@"
           }
         },
         "ro": {
@@ -4869,7 +4869,7 @@
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "ПИД: %@"
+            "value": "PID: %@"
           }
         }
       }
@@ -4999,25 +4999,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de puertos"
+            "value": "Llista de ports"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista portów"
+            "value": "Seznam portů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "Portliste"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "Λίστα θυρών"
           }
         },
         "es-419": {
@@ -5029,7 +5029,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "Porttiluettelo"
           }
         },
         "fr-CA": {
@@ -5041,37 +5041,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "רשימת פורטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "पोर्ट सूची"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "Popis portova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "Portlista"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar Pelabuhan"
+            "value": "Senarai Port"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "Portliste"
           }
         },
         "pt-PT": {
@@ -5083,25 +5083,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco dei porti"
+            "value": "Listă de porturi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista portów"
+            "value": "Zoznam portov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port List"
+            "value": "Portlista"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список портов"
+            "value": "Список портів"
           }
         }
       }
@@ -5231,109 +5231,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de puertos: una tarjeta por puerto de escucha, que muestra el número de puerto, el nombre del proceso, la dirección, la insignia PID y el usuario, con un botón de finalización a la derecha."
+            "value": "Llista de ports: una targeta per cada port en escolta, amb el número de port, el nom del procés, l'adreça, la insígnia de PID i l'usuari, amb un botó de finalització a la dreta."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista portów: jedna karta na port nasłuchujący, pokazująca numer portu, nazwę procesu, adres, identyfikator PID i użytkownika, z przyciskiem zakończenia po prawej stronie."
+            "value": "Seznam portů: jedna karta pro každý naslouchající port se zobrazením čísla portu, názvu procesu, adresy, odznaku PID a uživatele, s tlačítkem ukončení vpravo."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "Portliste: ét kort pr. lyttende port med portnummer, processnavn, adresse, PID-badge og bruger samt en afslut-knap til højre."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "Λίστα θυρών: μία κάρτα ανά θύρα σε ακρόαση, με τον αριθμό θύρας, το όνομα διεργασίας, τη διεύθυνση, το σήμα PID και τον χρήστη, με κουμπί τερματισμού στα δεξιά."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de puertos: una tarjeta por puerto de escucha, que muestra el número de puerto, el nombre del proceso, la dirección, la insignia PID y el usuario, con un botón de finalización a la derecha."
+            "value": "Lista de puertos: una tarjeta por cada puerto en escucha, con el número de puerto, el nombre del proceso, la dirección, la insignia de PID y el usuario, con un botón de finalizar a la derecha."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "Porttiluettelo: yksi kortti kutakin kuuntelevaa porttia kohden, jossa näkyvät portin numero, prosessin nimi, osoite, PID-merkki ja käyttäjä sekä lopetuspainike oikealla."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Liste des ports : une carte par port d'écoute, affichant le numéro de port, le nom du processus, l'adresse, le badge PID et l'utilisateur, avec un bouton de terminaison à droite."
+            "value": "Liste des ports : une carte par port en écoute, affichant le numéro de port, le nom du processus, l'adresse, le badge PID et l'utilisateur, avec un bouton de terminaison à droite."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "רשימת פורטים: כרטיס אחד לכל פורט מאזין, המציג את מספר הפורט, שם התהליך, הכתובת, תג PID והמשתמש, עם לחצן סיום בצד ימין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "पोर्ट सूची: प्रत्येक सुनते पोर्ट के लिए एक कार्ड, जिसमें पोर्ट संख्या, प्रोसेस नाम, पता, PID बैज और उपयोगकर्ता दिखता है, दाईं ओर समाप्त करें बटन के साथ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "Popis portova: jedna kartica po portu koji sluša, s brojem porta, nazivom procesa, adresom, oznakom PID-a i korisnikom, uz gumb za prekid s desne strane."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "Portlista: egy kártya minden figyelő porthoz, a portszámmal, folyamatnévvel, címmel, PID-jelvénnyel és felhasználóval, a jobb oldalon leállítás gombbal."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Daftar port: satu kartu per port mendengarkan, menunjukkan nomor port, nama proses, alamat, lencana PID, dan pengguna, dengan tombol terminasi di sebelah kanan."
+            "value": "Senarai port: satu kad bagi setiap port yang mendengar, memaparkan nombor port, nama proses, alamat, lencana PID dan pengguna, dengan butang tamat di sebelah kanan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "Portliste: ett kort per lyttende port med portnummer, prosessnavn, adresse, PID-merke og bruker, samt en avslutt-knapp til høyre."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista de portas: um cartão por porta de escuta, mostrando o número da porta, nome do processo, endereço, crachá PID e usuário, com um botão encerrar à direita."
+            "value": "Lista de portas: um cartão por cada porta em escuta, com o número da porta, o nome do processo, o endereço, o distintivo de PID e o utilizador, com um botão de terminar à direita."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elenco porte: una scheda per porta in ascolto, che mostra il numero di porta, il nome del processo, l'indirizzo, il badge PID e l'utente, con un pulsante di terminazione sulla destra."
+            "value": "Listă de porturi: un card pentru fiecare port în ascultare, cu numărul portului, numele procesului, adresa, insigna PID și utilizatorul, cu un buton de terminare în dreapta."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lista portów: jedna karta na port nasłuchujący, pokazująca numer portu, nazwę procesu, adres, identyfikator PID i użytkownika, z przyciskiem zakończenia po prawej stronie."
+            "value": "Zoznam portov: jedna karta pre každý naslúchajúci port s číslom portu, názvom procesu, adresou, odznakom PID a používateľom a tlačidlom ukončenia vpravo."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port list: one card per listening port, showing the port number, process name, address, PID badge, and user, with a terminate button on the right."
+            "value": "Portlista: ett kort per lyssnande port med portnummer, processnamn, adress, PID-märke och användare samt en avsluta-knapp till höger."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Список портов: по одной карте на каждый порт прослушивания, на которой показаны номер порта, имя процесса, адрес, значок PID и пользователь, с кнопкой завершения справа."
+            "value": "Список портів: одна картка на кожен порт, що прослуховується, із номером порту, назвою процесу, адресою, значком PID і користувачем та кнопкою завершення праворуч."
           }
         }
       }
@@ -5463,109 +5463,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerente Portuario"
+            "value": "Gestor de ports"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kierownik Portu"
+            "value": "Správce portů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "Portstyring"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "Διαχείριση θυρών"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerente Portuario"
+            "value": "Gestor de puertos"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "Porttien hallinta"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gestionnaire portuaire"
+            "value": "Gestionnaire de ports"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "מנהל הפורטים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "पोर्ट मैनेजर"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "Upravitelj portova"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "Portkezelő"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manajer Pelabuhan"
+            "value": "Pengurus Port"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "Porthåndtering"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gerente Portuário"
+            "value": "Gestor de portas"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Direttore del porto"
+            "value": "Manager de porturi"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kierownik Portu"
+            "value": "Správca portov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Port Manager"
+            "value": "Porthanterare"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Менеджер порта"
+            "value": "Менеджер портів"
           }
         }
       }
@@ -5695,25 +5695,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Actualizar"
+            "value": "Actualitza"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnovit"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Opdater"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Ανανέωση"
           }
         },
         "es-419": {
@@ -5725,7 +5725,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Päivitä"
           }
         },
         "fr-CA": {
@@ -5737,37 +5737,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "רענן"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "रीफ़्रेश करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Osvježi"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Frissítés"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Segarkan"
+            "value": "Muat semula"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Oppdater"
           }
         },
         "pt-PT": {
@@ -5779,25 +5779,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiorna"
+            "value": "Reîmprospătează"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odśwież"
+            "value": "Obnoviť"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Refresh"
+            "value": "Uppdatera"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Обновить"
+            "value": "Оновити"
           }
         }
       }
@@ -5927,37 +5927,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puerto de búsqueda, PID o nombre de proceso"
+            "value": "Cerca port, PID o nom del procés"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj port, PID lub nazwę procesu"
+            "value": "Hledat port, PID nebo název procesu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "Søg port, PID eller procesnavn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "Αναζήτηση θύρας, PID ή ονόματος διεργασίας"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puerto de búsqueda, PID o nombre de proceso"
+            "value": "Buscar puerto, PID o nombre de proceso"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "Hae portti, PID tai prosessin nimi"
           }
         },
         "fr-CA": {
@@ -5969,67 +5969,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "חפש יציאה, PID או שם תהליך"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "पोर्ट, PID या प्रक्रिया नाम खोजें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "Pretraži port, PID ili naziv procesa"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "Port, PID vagy folyamatnév keresése"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cari port, PID, atau nama proses"
+            "value": "Cari port, PID atau nama proses"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "Søk port, PID eller prosessnavn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pesquise porta, PID ou nome do processo"
+            "value": "Pesquisar porta, PID ou nome de processo"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cerca porta, PID o nome del processo"
+            "value": "Caută port, PID sau nume de proces"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyszukaj port, PID lub nazwę procesu"
+            "value": "Hľadať port, PID alebo názov procesu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Search port, PID, or process name"
+            "value": "Sök port, PID eller processnamn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Поиск порта, PID или имени процесса"
+            "value": "Пошук порту, PID або назви процесу"
           }
         }
       }
@@ -6159,109 +6159,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Al finalizar un proceso se pueden perder los datos no guardados; comprobar antes de confirmar."
+            "value": "Finalitzar un procés pot fer perdre les dades no desades; comprova-ho abans de confirmar."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zakończenie procesu może spowodować utratę niezapisanych danych; sprawdź przed potwierdzeniem."
+            "value": "Ukončení procesu může vést ke ztrátě neuložených dat; zkontrolujte to před potvrzením."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "Afslutning af en proces kan medføre tab af ikke-gemte data; kontroller det, før du bekræfter."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "Ο τερματισμός μιας διεργασίας μπορεί να προκαλέσει απώλεια μη αποθηκευμένων δεδομένων· ελέγξτε το πριν επιβεβαιώσετε."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Al finalizar un proceso se pueden perder los datos no guardados; comprobar antes de confirmar."
+            "value": "Terminar un proceso puede hacer que se pierdan datos sin guardar; verifícalo antes de confirmar."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "Prosessin lopettaminen voi kadottaa tallentamattomat tiedot; tarkista ennen vahvistusta."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "La fin d'un processus peut perdre ses données non enregistrées ; vérifiez avant de confirmer."
+            "value": "Terminer un processus peut faire perdre des données non enregistrées ; vérifiez avant de confirmer."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "סיום תהליך עלול לגרום לאובדן נתונים שלא נשמרו; בדוק לפני האישור."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "किसी प्रक्रिया को समाप्त करने से उसका बिना सहेजा डेटा खो सकता है; पुष्टि करने से पहले जाँचें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "Prekidanje procesa može dovesti do gubitka nespremljenih podataka; provjerite prije potvrde."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "Egy folyamat lezárása elveszítheti a nem mentett adatait; ellenőrizze megerősítés előtt."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengakhiri suatu proses mungkin kehilangan data yang belum disimpan; periksa sebelum mengonfirmasi."
+            "value": "Menamatkan proses mungkin menghilangkan data yang belum disimpan; semak sebelum mengesahkan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "Å avslutte en prosess kan føre til tap av ulagrede data; sjekk før du bekrefter."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O encerramento de um processo pode perder seus dados não salvos; verifique antes de confirmar."
+            "value": "Terminar um processo pode perder dados não guardados; verifique antes de confirmar."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La chiusura di un processo potrebbe far perdere i dati non salvati; controllare prima di confermare."
+            "value": "Terminarea unui proces poate duce la pierderea datelor nesalvate; verificați înainte de a confirma."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zakończenie procesu może spowodować utratę niezapisanych danych; sprawdź przed potwierdzeniem."
+            "value": "Ukončenie procesu môže viesť k strate neuložených údajov; pred potvrdením to skontrolujte."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terminating a process may lose its unsaved data; check before confirming."
+            "value": "Att avsluta en process kan göra att osparade data går förlorade; kontrollera innan du bekräftar."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Завершение процесса может привести к потере несохраненных данных; проверьте перед подтверждением."
+            "value": "Завершення процесу може призвести до втрати незбережених даних; перевірте перед підтвердженням."
           }
         }
       }
@@ -6391,109 +6391,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta acción obligará a finalizar el proceso, lo que puede provocar la pérdida de datos."
+            "value": "Aquesta acció forçarà la finalització del procés, cosa que pot provocar pèrdua de dades."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ta czynność wymusi zakończenie procesu, co może doprowadzić do utraty danych."
+            "value": "Tato akce vynutí ukončení procesu, což může vést ke ztrátě dat."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "Denne handling vil fremtvinge afslutning af processen, hvilket kan føre til datatab."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "Αυτή η ενέργεια θα τερματίσει βίαια τη διεργασία, κάτι που μπορεί να οδηγήσει σε απώλεια δεδομένων."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta acción obligará a finalizar el proceso, lo que puede provocar la pérdida de datos."
+            "value": "Esta acción forzará la finalización del proceso, lo que podría provocar pérdida de datos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "Tämä toiminto päättää prosessin pakottamalla, mikä voi johtaa tietojen menetykseen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cette action forcera l'arrêt du processus, ce qui pourrait entraîner une perte de données."
+            "value": "Cette action force la fin du processus, ce qui peut entraîner une perte de données."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "פעולה זו תסיים בכפייה את התהליך, מה שעלול לגרום לאובדן נתונים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "यह क्रिया प्रक्रिया को ज़बरदस्ती समाप्त करेगी, जिससे डेटा हानि हो सकती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "Ova radnja prisilno će prekinuti proces, što može dovesti do gubitka podataka."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "Ez a művelet kényszerítve leállítja a folyamatot, ami adatvesztéshez vezethet."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tindakan ini akan menghentikan proses secara paksa, yang dapat mengakibatkan hilangnya data."
+            "value": "Tindakan ini akan menamatkan proses secara paksa, yang mungkin menyebabkan kehilangan data."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "Denne handlingen vil tvangsavslutte prosessen, noe som kan føre til tap av data."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta ação forçará o encerramento do processo, o que pode levar à perda de dados."
+            "value": "Esta ação irá forçar a terminação do processo, o que pode causar perda de dados."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questa azione forzerà l'interruzione del processo, il che potrebbe portare alla perdita di dati."
+            "value": "Această acțiune va forța terminarea procesului, ceea ce poate duce la pierderea datelor."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ta czynność wymusi zakończenie procesu, co może doprowadzić do utraty danych."
+            "value": "Táto akcia násilne ukončí proces, čo môže viesť k strate údajov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This action will force terminate the process, which may lead to data loss."
+            "value": "Den här åtgärden tvingar fram avslut av processen, vilket kan leda till dataförlust."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Это действие приведет к принудительному завершению процесса, что может привести к потере данных."
+            "value": "Ця дія примусово завершить процес, що може призвести до втрати даних."
           }
         }
       }
@@ -6623,109 +6623,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de Port Manager: escanear puertos de escucha locales, filtrar la lista y finalizar procesos."
+            "value": "Aquest manual tracta la interfície i les operacions bàsiques del Port Manager: cercar els ports d'escolta locals, filtrar la llista i finalitzar processos."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera Portów: skanowanie lokalnych portów nasłuchujących, filtrowanie listy i kończenie procesów."
+            "value": "Tento manuál popisuje rozhraní a základní operace Port Manageru: skenování místních naslouchajících portů, filtrování seznamu a ukončování procesů."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "Denne manual dækker grænsefladen og de grundlæggende handlinger i Port Manager: scanning af lokale lyttende porte, filtrering af listen og afslutning af processer."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "Αυτό το εγχειρίδιο καλύπτει τη διεπαφή και τις βασικές λειτουργίες του Port Manager: σάρωση τοπικών θυρών αναμονής, φιλτράρισμα της λίστας και τερματισμός διεργασιών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cubre la interfaz y las operaciones básicas de Port Manager: escanear puertos de escucha locales, filtrar la lista y finalizar procesos."
+            "value": "Este manual abarca la interfaz y las operaciones básicas de Port Manager: escanear los puertos de escucha locales, filtrar la lista y finalizar procesos."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "Tämä käsikirja kattaa Port Managerin käyttöliittymän ja perustoiminnot: paikallisten kuuntelevien porttien skannaaminen, luettelon suodattaminen ja prosessien päättäminen."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce manuel couvre l'interface et les opérations de base du gestionnaire de ports : analyse des ports d'écoute locaux, filtrage de la liste et terminaison des processus."
+            "value": "Ce manuel couvre l'interface et les opérations de base de Port Manager : analyser les ports d'écoute locaux, filtrer la liste et terminer des processus."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "מדריך זה עוסק בממשק ובפעולות הבסיסיות של Port Manager: סריקת פורטים מקומיים בהאזנה, סינון הרשימה וסיום תהליכים."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "यह मैन्युअल Port Manager के इंटरफ़ेस और बुनियादी संचालनों को कवर करता है: स्थानीय लिसनिंग पोर्ट स्कैन करना, सूची फ़िल्टर करना और प्रक्रियाएँ समाप्त करना।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "Ovaj priručnik obrađuje sučelje i osnovne radnje u Port Manageru: skeniranje lokalnih portova koji slušaju, filtriranje popisa i prekidanje procesa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "Ez a kézikönyv a Port Manager felületét és alapvető műveleteit ismerteti: a helyi figyelő portok vizsgálata, a lista szűrése és folyamatok leállítása."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan ini mencakup antarmuka dan pengoperasian dasar Manajer Pelabuhan: memindai port pendengaran lokal, memfilter daftar, dan menghentikan proses."
+            "value": "Manual ini merangkumi antara muka dan operasi asas Port Manager: mengimbas port mendengar setempat, menapis senarai dan menamatkan proses."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "Denne veiledningen dekker grensesnittet og grunnleggende operasjoner i Port Manager: skanne lokale lyttende porter, filtrere listen og avslutte prosesser."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este manual cobre a interface e as operações básicas do Port Manager: varredura de portas de escuta locais, filtragem da lista e encerramento de processos."
+            "value": "Este manual abrange a interface e as operações básicas do Port Manager: analisar as portas de escuta locais, filtrar a lista e terminar processos."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo manuale copre l'interfaccia e le operazioni di base del Port Manager: scansione delle porte di ascolto locali, filtraggio dell'elenco e terminazione dei processi."
+            "value": "Acest manual acoperă interfața și operațiunile de bază ale Port Manager: scanarea porturilor locale în ascultare, filtrarea listei și terminarea proceselor."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niniejsza instrukcja opisuje interfejs i podstawowe operacje Menedżera Portów: skanowanie lokalnych portów nasłuchujących, filtrowanie listy i kończenie procesów."
+            "value": "Tento manuál pokrýva rozhranie a základné operácie Port Manager: skenovanie lokálnych počúvajúcich portov, filtrovanie zoznamu a ukončovanie procesov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This manual covers the interface and basic operations of the Port Manager: scanning local listening ports, filtering the list, and terminating processes."
+            "value": "Den här handboken täcker gränssnittet och de grundläggande åtgärderna i Port Manager: skanna lokala lyssnande portar, filtrera listan och avsluta processer."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этом руководстве описаны интерфейс и основные операции диспетчера портов: сканирование локальных прослушиваемых портов, фильтрация списка и завершение процессов."
+            "value": "Цей посібник охоплює інтерфейс і базові операції Port Manager: сканування локальних портів прослуховування, фільтрування списку та завершення процесів."
           }
         }
       }
@@ -6855,109 +6855,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para finalizar un proceso, haga clic en el botón a la derecha de su tarjeta y confirme en el cuadro de diálogo."
+            "value": "Per finalitzar un procés, fes clic al botó de la dreta de la seva targeta i confirma al diàleg."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby zakończyć proces, kliknij przycisk po prawej stronie jego karty i potwierdź w oknie dialogowym."
+            "value": "Chcete-li ukončit proces, klikněte na tlačítko vpravo na jeho kartě a potvrďte v dialogovém okně."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "For at afslutte en proces skal du klikke på knappen til højre på dens kort og bekræfte i dialogen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "Για να τερματίσετε μια διεργασία, κάντε κλικ στο κουμπί στα δεξιά της κάρτας της και επιβεβαιώστε στο παράθυρο διαλόγου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para finalizar un proceso, haga clic en el botón a la derecha de su tarjeta y confirme en el cuadro de diálogo."
+            "value": "Para finalizar un proceso, haz clic en el botón a la derecha de su tarjeta y confirma en el diálogo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "Voit lopettaa prosessin napsauttamalla sen kortin oikealla puolella olevaa painiketta ja vahvistamalla valintaikkunassa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pour terminer un processus, cliquez sur le bouton à droite de sa fiche et confirmez dans la boîte de dialogue."
+            "value": "Pour arrêter un processus, cliquez sur le bouton à droite de sa carte et confirmez dans la boîte de dialogue."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "כדי לסיים תהליך, לחץ על הכפתור מימין לכרטיס שלו ואשר בתיבת הדו-שיח."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "किसी प्रक्रिया को समाप्त करने के लिए, उसके कार्ड के दाईं ओर बटन पर क्लिक करें और डायलॉग में पुष्टि करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "Da biste prekinuli proces, kliknite na gumb desno na njegovoj kartici i potvrdite u dijalogu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "Egy folyamat leállításához kattintson a kártyáján jobb oldali gombra, és erősítse meg a párbeszédablakban."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Untuk menghentikan suatu proses, klik tombol di sebelah kanan kartunya dan konfirmasi dalam dialog."
+            "value": "Untuk menamatkan proses, klik butang di sebelah kanan kadnya dan sahkan dalam dialog."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "For å avslutte en prosess klikker du på knappen til høyre på kortet og bekrefter i dialogen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para encerrar um processo, clique no botão à direita do cartão e confirme na caixa de diálogo."
+            "value": "Para terminar um processo, clique no botão à direita do respetivo cartão e confirme na caixa de diálogo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Per terminare un processo, fare clic sul pulsante a destra della sua scheda e confermare nella finestra di dialogo."
+            "value": "Pentru a termina un proces, faceți clic pe butonul din dreapta cardului acestuia și confirmați în caseta de dialog."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aby zakończyć proces, kliknij przycisk po prawej stronie jego karty i potwierdź w oknie dialogowym."
+            "value": "Ak chcete ukončiť proces, kliknite na tlačidlo vpravo na jeho karte a potvrďte v dialógovom okne."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "To terminate a process, click the button on the right of its card and confirm in the dialog."
+            "value": "Om du vill avsluta en process klickar du på knappen till höger på dess kort och bekräftar i dialogen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Чтобы завершить процесс, нажмите кнопку справа от его карточки и подтвердите действие в диалоговом окне."
+            "value": "Щоб завершити процес, натисніть кнопку праворуч від його картки та підтвердьте у діалозі."
           }
         }
       }
@@ -7087,25 +7087,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de herramientas"
+            "value": "Barra d'eines"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi"
+            "value": "Panel nástrojů"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Værktøjslinje"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Γραμμή εργαλείων"
           }
         },
         "es-419": {
@@ -7117,7 +7117,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Työkalupalkki"
           }
         },
         "fr-CA": {
@@ -7129,37 +7129,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "סרגל כלים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "टूलबार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Alatna traka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Eszköztár"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bilah Alat"
+            "value": "Bar alat"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Verktøylinje"
           }
         },
         "pt-PT": {
@@ -7171,25 +7171,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra degli strumenti"
+            "value": "Bară de instrumente"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi"
+            "value": "Panel nástrojov"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar"
+            "value": "Verktygsfält"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Панель инструментов"
+            "value": "Панель інструментів"
           }
         }
       }
@@ -7319,25 +7319,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra de herramientas: el campo de búsqueda y el botón Actualizar."
+            "value": "Barra d'eines: el camp de cerca i el botó Actualitza."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi: pole wyszukiwania i przycisk Odśwież."
+            "value": "Panel nástrojů: vyhledávací pole a tlačítko Obnovit."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "Værktøjslinje: søgefeltet og knappen Opdater."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "Γραμμή εργαλείων: το πεδίο αναζήτησης και το κουμπί Ανανέωση."
           }
         },
         "es-419": {
@@ -7349,49 +7349,49 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "Työkalupalkki: hakukenttä ja Päivitä-painike."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barre d'outils : le champ de recherche et le bouton Actualiser."
+            "value": "Barre d'outils : le champ de recherche et le bouton Actualiser."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "סרגל כלים: שדה החיפוש ולחצן הרענון."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "टूलबार: खोज फ़ील्ड और रीफ़्रेश बटन।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "Alatna traka: polje za pretraživanje i gumb Osvježi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "Eszköztár: a keresőmező és a Frissítés gomb."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: kolom pencarian dan tombol Refresh."
+            "value": "Bar alat: medan carian dan butang Muat Semula."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "Verktøylinje: søkefeltet og knappen Oppdater."
           }
         },
         "pt-PT": {
@@ -7403,25 +7403,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Barra degli strumenti: il campo di ricerca e il pulsante Aggiorna."
+            "value": "Bară de instrumente: câmpul de căutare și butonul Reîmprospătare."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pasek narzędzi: pole wyszukiwania i przycisk Odśwież."
+            "value": "Panel nástrojov: vyhľadávacie pole a tlačidlo Obnoviť."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toolbar: the search field and the Refresh button."
+            "value": "Verktygsfält: sökfältet och knappen Uppdatera."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Панель инструментов: поле поиска и кнопка «Обновить»."
+            "value": "Панель інструментів: поле пошуку та кнопка Оновити."
           }
         }
       }
@@ -7551,37 +7551,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escriba en el campo de búsqueda para filtrar la lista por número de puerto, PID o nombre de proceso."
+            "value": "Escriu al camp de cerca per filtrar la llista per número de port, PID o nom del procés."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz w polu wyszukiwania, aby przefiltrować listę według numeru portu, PID lub nazwy procesu."
+            "value": "Zadáním do vyhledávacího pole filtrujte seznam podle čísla portu, PID nebo názvu procesu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "Skriv i søgefeltet for at filtrere listen efter portnummer, PID eller procesnavn."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "Πληκτρολογήστε στο πεδίο αναζήτησης για να φιλτράρετε τη λίστα κατά αριθμό θύρας, PID ή όνομα διεργασίας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escriba en el campo de búsqueda para filtrar la lista por número de puerto, PID o nombre de proceso."
+            "value": "Escribe en el campo de búsqueda para filtrar la lista por número de puerto, PID o nombre del proceso."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "Suodata luetteloa kirjoittamalla hakukenttään portin numeron, PID:n tai prosessin nimen perusteella."
           }
         },
         "fr-CA": {
@@ -7593,67 +7593,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "הקלד בשדה החיפוש כדי לסנן את הרשימה לפי מספר יציאה, PID או שם תהליך."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "सूची को पोर्ट नंबर, PID या प्रक्रिया नाम से फ़िल्टर करने के लिए खोज फ़ील्ड में टाइप करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "Upišite u polje za pretraživanje da biste filtrirali popis po broju priključka, PID-u ili nazivu procesa."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "Írjon a keresőmezőbe, hogy a listát portsorszám, PID vagy folyamatnév szerint szűrje."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ketik di kolom pencarian untuk memfilter daftar berdasarkan nomor port, PID, atau nama proses."
+            "value": "Taip dalam medan carian untuk menapis senarai mengikut nombor port, PID atau nama proses."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "Skriv i søkefeltet for å filtrere listen etter portnummer, PID eller prosessnavn."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digite no campo de pesquisa para filtrar a lista por número de porta, PID ou nome do processo."
+            "value": "Escreva no campo de pesquisa para filtrar a lista por número de porta, PID ou nome do processo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Digita nel campo di ricerca per filtrare l'elenco in base al numero di porta, al PID o al nome del processo."
+            "value": "Tastați în câmpul de căutare pentru a filtra lista după numărul portului, PID sau numele procesului."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wpisz w polu wyszukiwania, aby przefiltrować listę według numeru portu, PID lub nazwy procesu."
+            "value": "Zadaním do vyhľadávacieho poľa filtrujte zoznam podľa čísla portu, PID alebo názvu procesu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Type in the search field to filter the list by port number, PID, or process name."
+            "value": "Skriv i sökfältet för att filtrera listan efter portnummer, PID eller processnamn."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Введите в поле поиска, чтобы отфильтровать список по номеру порта, PID или имени процесса."
+            "value": "Введіть у полі пошуку, щоб відфільтрувати список за номером порту, PID або назвою процесу."
           }
         }
       }
@@ -7783,25 +7783,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error desconocido"
+            "value": "Error desconegut"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany błąd"
+            "value": "Neznámá chyba"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ukendt fejl"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Άγνωστο σφάλμα"
           }
         },
         "es-419": {
@@ -7813,7 +7813,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Tuntematon virhe"
           }
         },
         "fr-CA": {
@@ -7825,37 +7825,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "שגיאה לא ידועה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "अज्ञात त्रुटि"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Nepoznata pogreška"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ismeretlen hiba"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kesalahan tidak diketahui"
+            "value": "Ralat tidak diketahui"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Ukjent feil"
           }
         },
         "pt-PT": {
@@ -7867,25 +7867,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Errore sconosciuto"
+            "value": "Eroare necunoscută"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nieznany błąd"
+            "value": "Neznáma chyba"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unknown error"
+            "value": "Okänt fel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Неизвестная ошибка"
+            "value": "Невідома помилка"
           }
         }
       }
@@ -8015,37 +8015,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual d'usuari"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Uživatelská příručka"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brugervejledning"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Εγχειρίδιο χρήσης"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual de usuario"
+            "value": "Manual del usuario"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Käyttöopas"
           }
         },
         "fr-CA": {
@@ -8057,67 +8057,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "מדריך למשתמש"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "उपयोगकर्ता मैनुअल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Korisnički priručnik"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Felhasználói kézikönyv"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Panduan Pengguna"
+            "value": "Manual Pengguna"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Brukermanual"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manual do usuário"
+            "value": "Manual do utilizador"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Manuale dell'utente"
+            "value": "Manual de utilizare"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Instrukcja obsługi"
+            "value": "Používateľská príručka"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "User Manual"
+            "value": "Användarhandbok"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Руководство пользователя"
+            "value": "Посібник користувача"
           }
         }
       }
@@ -8247,109 +8247,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando no se encuentran puertos de escucha, se muestra un estado vacío en lugar de la lista."
+            "value": "Quan no es troben ports en escolta, es mostra un estat buit al lloc de la llista."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli nie zostaną znalezione żadne porty nasłuchujące, zamiast listy wyświetlany jest pusty stan."
+            "value": "Pokud nejsou nalezeny žádné naslouchající porty, místo seznamu se zobrazí prázdný stav."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "Når der ikke findes nogen lyttende porte, vises en tom tilstand i stedet for listen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "Όταν δεν βρίσκονται θύρες σε αναμονή, εμφανίζεται κενή κατάσταση στη θέση της λίστας."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cuando no se encuentran puertos de escucha, se muestra un estado vacío en lugar de la lista."
+            "value": "Cuando no se encuentran puertos en escucha, se muestra un estado vacío en lugar de la lista."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "Kun kuuntelevia portteja ei löydy, listan tilalla näytetään tyhjä tila."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lorsqu'aucun port d'écoute n'est trouvé, un état vide s'affiche à la place de la liste."
+            "value": "Lorsqu'aucun port en écoute n'est trouvé, un état vide s'affiche à la place de la liste."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "כאשר לא נמצאו פורטים מאזינים, מוצג מצב ריק במקום הרשימה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "जब कोई सुनने वाला पोर्ट नहीं मिलता, तो सूची के स्थान पर एक खाली स्थिति दिखाई जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "Kada nema pronađenih portova koji slušaju, umjesto popisa prikazuje se prazno stanje."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "Ha nincs figyelő port, a lista helyén üres állapot jelenik meg."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jika tidak ada port mendengarkan yang ditemukan, status kosong akan ditampilkan di daftar."
+            "value": "Apabila tiada port mendengar ditemui, keadaan kosong dipaparkan menggantikan senarai."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "Når ingen lyttende porter blir funnet, vises en tom tilstand i stedet for listen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando nenhuma porta de escuta for encontrada, um estado vazio será mostrado no lugar da lista."
+            "value": "Quando não são encontradas portas à escuta, é apresentado um estado vazio no lugar da lista."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quando non viene trovata alcuna porta in ascolto, al posto dell'elenco viene visualizzato uno stato vuoto."
+            "value": "Când nu se găsesc porturi în ascultare, se afișează o stare goală în locul listei."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jeśli nie zostaną znalezione żadne porty nasłuchujące, zamiast listy wyświetlany jest pusty stan."
+            "value": "Ak sa nenájdu žiadne počúvajúce porty, namiesto zoznamu sa zobrazí prázdny stav."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "When no listening ports are found, an empty state is shown in place of the list."
+            "value": "När inga lyssnande portar hittas visas ett tomt tillstånd i stället för listan."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если прослушивающие порты не найдены, вместо списка отображается пустое состояние."
+            "value": "Коли не знайдено портів прослуховування, замість списку показується порожній стан."
           }
         }
       }

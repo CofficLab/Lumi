@@ -127,67 +127,67 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato API"
+            "value": "Format d'API"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format API"
+            "value": "Formát API"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "API-format"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "Μορφή API"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato API"
+            "value": "Formato de API"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "API-muoto"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format API"
+            "value": "Format d'API"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "פורמט API"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "API प्रारूप"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "Format API-ja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "API-formátum"
           }
         },
         "ms": {
@@ -199,31 +199,31 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "API-format"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato API"
+            "value": "Formato da API"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Formato API"
+            "value": "Format API"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Format API"
+            "value": "Formát API"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Format"
+            "value": "API-format"
           }
         },
         "uk": {
@@ -360,25 +360,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Clave API"
+            "value": "Clau API"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klucz API"
+            "value": "Klíč API"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "API-nøgle"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "Κλειδί API"
           }
         },
         "es-419": {
@@ -390,7 +390,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "API-avain"
           }
         },
         "fr-CA": {
@@ -402,25 +402,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "מפתח API"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "API कुंजी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "API ključ"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "API-kulcs"
           }
         },
         "ms": {
@@ -432,37 +432,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "API-nøkkel"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chave de API"
+            "value": "Chave da API"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chiave API"
+            "value": "Cheie API"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klucz API"
+            "value": "Kľúč API"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "API Key"
+            "value": "API-nyckel"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "API-ключ"
+            "value": "Ключ API"
           }
         }
       }
@@ -593,37 +593,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar"
+            "value": "Afegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Přidat"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Tilføj"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Προσθήκη"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar"
+            "value": "Añadir"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lisää"
           }
         },
         "fr-CA": {
@@ -635,37 +635,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "הוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Dodaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Hozzáadás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan"
+            "value": "Tambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Legg til"
           }
         },
         "pt-PT": {
@@ -677,25 +677,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi"
+            "value": "Adaugă"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj"
+            "value": "Pridať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add"
+            "value": "Lägg till"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить"
+            "value": "Додати"
           }
         }
       }
@@ -826,37 +826,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar proveedor de LLM"
+            "value": "Afegeix proveïdor de LLM"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj dostawcę LLM"
+            "value": "Přidat poskytovatele LLM"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "Tilføj LLM-udbyder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "Προσθήκη παρόχου LLM"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar proveedor de LLM"
+            "value": "Añadir proveedor de LLM"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "Lisää LLM-palveluntarjoaja"
           }
         },
         "fr-CA": {
@@ -868,67 +868,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "הוספת ספק LLM"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "LLM प्रदाता जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "Dodaj LLM pružatelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "LLM-szolgáltató hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Penyedia LLM"
+            "value": "Tambah Penyedia LLM"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "Legg til LLM-leverandør"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionar provedor LLM"
+            "value": "Adicionar fornecedor de LLM"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi fornitore LLM"
+            "value": "Adaugă furnizor LLM"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj dostawcę LLM"
+            "value": "Pridať poskytovateľa LLM"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add LLM Provider"
+            "value": "Lägg till LLM-leverantör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить поставщика LLM"
+            "value": "Додати постачальника LLM"
           }
         }
       }
@@ -1059,37 +1059,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar proveedor"
+            "value": "Afegeix proveïdor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj dostawcę"
+            "value": "Přidat poskytovatele"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "Tilføj udbyder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "Προσθήκη παρόχου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Agregar proveedor"
+            "value": "Añadir proveedor"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "Lisää palveluntarjoaja"
           }
         },
         "fr-CA": {
@@ -1101,67 +1101,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "הוספת ספק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "प्रदाता जोड़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "Dodaj pružatelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "Szolgáltató hozzáadása"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tambahkan Penyedia"
+            "value": "Tambah Penyedia"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "Legg til leverandør"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Adicionar provedor"
+            "value": "Adicionar fornecedor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiungi fornitore"
+            "value": "Adaugă furnizor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodaj dostawcę"
+            "value": "Pridať poskytovateľa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add Provider"
+            "value": "Lägg till leverantör"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавить поставщика"
+            "value": "Додати постачальника"
           }
         }
       }
@@ -1292,25 +1292,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Añadido"
+            "value": "Afegit"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodano"
+            "value": "Přidáno"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "Tilføjet"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "Προστέθηκε"
           }
         },
         "es-419": {
@@ -1322,7 +1322,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "Lisätty"
           }
         },
         "fr-CA": {
@@ -1334,37 +1334,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "נוסף"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "जोड़ा गया"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "Dodano"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "Hozzáadva"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ditambahkan"
+            "value": "Ditambah"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "Lagt til"
           }
         },
         "pt-PT": {
@@ -1376,25 +1376,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aggiunto"
+            "value": "Adăugat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dodano"
+            "value": "Pridané"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Added"
+            "value": "Tillagd"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Добавлено"
+            "value": "Додано"
           }
         }
       }
@@ -1525,25 +1525,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo predeterminado"
+            "value": "Model per defecte"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślny model"
+            "value": "Výchozí model"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "Standardmodel"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "Προεπιλεγμένο μοντέλο"
           }
         },
         "es-419": {
@@ -1555,7 +1555,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "Oletusmalli"
           }
         },
         "fr-CA": {
@@ -1567,67 +1567,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "מודל ברירת מחדל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "डिफ़ॉल्ट मॉडल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "Zadani model"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "Alapértelmezett modell"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model Bawaan"
+            "value": "Model Lalai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "Standardmodell"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelo padrão"
+            "value": "Modelo predefinido"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modello predefinito"
+            "value": "Model implicit"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Domyślny model"
+            "value": "Predvolený model"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Default Model"
+            "value": "Standardmodell"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Модель по умолчанию"
+            "value": "Модель за замовчуванням"
           }
         }
       }
@@ -1758,37 +1758,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punto final"
+            "value": "Punt final"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy"
+            "value": "Koncový bod"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "Slutpunkt"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "Τελικό σημείο"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punto final"
+            "value": "Punto de conexión"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "Päätepiste"
           }
         },
         "fr-CA": {
@@ -1800,25 +1800,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "נקודת קצה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "एंडपॉइंट"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "Krajnja točka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "Végpont"
           }
         },
         "ms": {
@@ -1830,7 +1830,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "Endepunkt"
           }
         },
         "pt-PT": {
@@ -1842,25 +1842,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punto finale"
+            "value": "Punct final"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy"
+            "value": "Koncový bod"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Endpoint"
+            "value": "Slutpunkt"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конечная точка"
+            "value": "Кінцева точка"
           }
         }
       }
@@ -1991,25 +1991,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID del modelo"
+            "value": "ID del model"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator modelu"
+            "value": "ID modelu"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "Model-ID"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "Αναγνωριστικό μοντέλου"
           }
         },
         "es-419": {
@@ -2021,7 +2021,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "Mallin tunnus"
           }
         },
         "fr-CA": {
@@ -2033,25 +2033,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "מזהה מודל"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "मॉडल ID"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "ID modela"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "Modellazonosító"
           }
         },
         "ms": {
@@ -2063,7 +2063,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "Modell-ID"
           }
         },
         "pt-PT": {
@@ -2075,25 +2075,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "ID modello"
+            "value": "ID model"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator modelu"
+            "value": "ID modelu"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Model ID"
+            "value": "Modell-ID"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Идентификатор модели"
+            "value": "ID моделі"
           }
         }
       }
@@ -2224,25 +2224,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelos"
+            "value": "Models"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modele"
+            "value": "Modely"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "Modeller"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "Μοντέλα"
           }
         },
         "es-419": {
@@ -2254,7 +2254,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "Mallit"
           }
         },
         "fr-CA": {
@@ -2266,25 +2266,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "מודלים"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "मॉडल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "Modeli"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "Modellek"
           }
         },
         "ms": {
@@ -2296,7 +2296,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "Modeller"
           }
         },
         "pt-PT": {
@@ -2308,25 +2308,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modelli"
+            "value": "Modele"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modele"
+            "value": "Modely"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Models"
+            "value": "Modeller"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Модели"
+            "value": "Моделі"
           }
         }
       }
@@ -2457,109 +2457,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay modelos: agregue al menos una identificación de modelo."
+            "value": "Encara no hi ha models: afegeix almenys un ID de model."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze modeli — dodaj co najmniej jeden identyfikator modelu."
+            "value": "Zatím žádné modely – přidejte alespoň jedno ID modelu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "Endnu ingen modeller – tilføj mindst ét model-id."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "Δεν υπάρχουν ακόμη μοντέλα — προσθέστε τουλάχιστον ένα αναγνωριστικό μοντέλου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aún no hay modelos: agregue al menos una identificación de modelo."
+            "value": "Aún no hay modelos: añade al menos un ID de modelo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "Ei vielä malleja – lisää vähintään yksi mallin tunnus."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun modèle pour l'instant : ajoutez au moins un identifiant de modèle."
+            "value": "Aucun modèle pour l'instant — ajoutez au moins un ID de modèle."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "אין עדיין מודלים — הוסיפו לפחות מזהה מודל אחד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "अभी तक कोई मॉडल नहीं — कम से कम एक मॉडल ID जोड़ें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "Još nema modela — dodajte barem jedan ID modela."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "Még nincsenek modellek – adjon hozzá legalább egy modellazonosítót."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Belum ada model — tambahkan setidaknya satu id model."
+            "value": "Belum ada model — tambah sekurang-kurangnya satu id model."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "Ingen modeller ennå – legg til minst én modell-ID."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenhum modelo ainda — adicione pelo menos um ID de modelo."
+            "value": "Ainda não há modelos — adiciona pelo menos um ID de modelo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun modello ancora: aggiungi almeno un ID modello."
+            "value": "Încă niciun model — adăugați cel puțin un ID de model."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie ma jeszcze modeli — dodaj co najmniej jeden identyfikator modelu."
+            "value": "Zatiaľ žiadne modely – pridajte aspoň jedno ID modelu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "No models yet — add at least one model id."
+            "value": "Inga modeller än – lägg till minst ett modell-ID."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Моделей пока нет — добавьте хотя бы один идентификатор модели."
+            "value": "Ще немає моделей — додайте принаймні один ID моделі."
           }
         }
       }
@@ -2690,25 +2690,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nombre del proveedor"
+            "value": "Nom del proveïdor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa dostawcy"
+            "value": "Název poskytovatele"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "Udbydernavn"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "Όνομα παρόχου"
           }
         },
         "es-419": {
@@ -2720,7 +2720,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "Palveluntarjoajan nimi"
           }
         },
         "fr-CA": {
@@ -2732,25 +2732,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "שם הספק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "प्रदाता नाम"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "Naziv pružatelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "Szolgáltató neve"
           }
         },
         "ms": {
@@ -2762,37 +2762,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "Leverandørnavn"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome do provedor"
+            "value": "Nome do fornecedor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nome del fornitore"
+            "value": "Numele furnizorului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nazwa dostawcy"
+            "value": "Názov poskytovateľa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provider Name"
+            "value": "Leverantörsnamn"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Имя поставщика"
+            "value": "Ім'я постачальника"
           }
         }
       }
@@ -2923,25 +2923,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guardando…"
+            "value": "S'està desant…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisuję…"
+            "value": "Ukládání…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "Arkiverer…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "Αποθήκευση…"
           }
         },
         "es-419": {
@@ -2953,37 +2953,37 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "Tallennetaan…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sauvegarde…"
+            "value": "Enregistrement…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "שומר…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "सहेजा जा रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "Spremanje…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "Mentés…"
           }
         },
         "ms": {
@@ -2995,37 +2995,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "Lagrer…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvando…"
+            "value": "A guardar…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salvataggio…"
+            "value": "Se salvează…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisuję…"
+            "value": "Ukladá sa…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Saving…"
+            "value": "Sparar…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сохранение…"
+            "value": "Збереження…"
           }
         }
       }
@@ -3156,37 +3156,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La clave API se almacena únicamente en el llavero."
+            "value": "La clau API només s'emmagatzema al clauer."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klucz API jest przechowywany wyłącznie w pęku kluczy."
+            "value": "Klíč API je uložen pouze v klíčence."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "API-nøglen gemmes kun i nøgleringen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "Το κλειδί API αποθηκεύεται μόνο στην αλυσίδα κλειδιών."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La clave API se almacena únicamente en el llavero."
+            "value": "La clave API solo se guarda en el llavero."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "API-avain tallennetaan vain avainnippuun."
           }
         },
         "fr-CA": {
@@ -3198,67 +3198,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "מפתח ה-API נשמר במחזיק המפתחות בלבד."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "API कुंजी केवल कीचेन में संग्रहीत की जाती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "API ključ pohranjuje se samo u privjesku ključeva."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "Az API-kulcs csak a kulcskarikán van tárolva."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kunci API hanya disimpan di gantungan kunci."
+            "value": "Kunci API hanya disimpan dalam rantai kunci."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "API-nøkkelen lagres bare i nøkkelringen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A chave API é armazenada apenas nas chaves."
+            "value": "A chave API é guardada apenas no porta-chaves."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "La chiave API è archiviata solo nel portachiavi."
+            "value": "Cheia API este stocată doar în trousseau."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Klucz API jest przechowywany wyłącznie w pęku kluczy."
+            "value": "Kľúč API je uložený iba vo zväzku kľúčov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The API key is stored in the keychain only."
+            "value": "API-nyckeln lagras endast i nyckelringen."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ключ API хранится только в связке ключей."
+            "value": "Ключ API зберігається лише у зв'язці ключів."
           }
         }
       }
@@ -3389,37 +3389,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El punto final no es una URL válida."
+            "value": "El punt final no és un URL vàlid."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy nie jest prawidłowym adresem URL."
+            "value": "Koncový bod není platná URL."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "Endepunktet er ikke en gyldig URL."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "Το τελικό σημείο δεν είναι έγκυρο URL."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El punto final no es una URL válida."
+            "value": "El punto de conexión no es una URL válida."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "Päätepiste ei ole kelvollinen URL."
           }
         },
         "fr-CA": {
@@ -3431,37 +3431,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "נקודת הקצה אינה כתובת URL חוקית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "एंडपॉइंट मान्य URL नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "Krajnja točka nije valjan URL."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "A végpont nem érvényes URL."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titik akhir bukan URL yang valid."
+            "value": "Titik akhir bukan URL yang sah."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "Endepunktet er ikke en gyldig URL."
           }
         },
         "pt-PT": {
@@ -3473,25 +3473,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'endpoint non è un URL valido."
+            "value": "Punctul final nu este un URL valid."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy nie jest prawidłowym adresem URL."
+            "value": "Koncový bod nie je platná URL."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint is not a valid URL."
+            "value": "Slutpunkten är inte en giltig URL."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конечная точка не является допустимым URL-адресом."
+            "value": "Кінцева точка не є дійсним URL."
           }
         }
       }
@@ -3622,37 +3622,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El punto final debe utilizar https."
+            "value": "El punt final ha d'utilitzar https."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy musi używać protokołu https."
+            "value": "Koncový bod musí používat https."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "Endepunktet skal bruge https."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "Το τελικό σημείο πρέπει να χρησιμοποιεί https."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El punto final debe utilizar https."
+            "value": "El punto de conexión debe usar https."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "Päätepisteen on käytettävä https-yhteyttä."
           }
         },
         "fr-CA": {
@@ -3664,67 +3664,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "נקודת הקצה חייבת להשתמש ב-https."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "एंडपॉइंट को https का उपयोग करना चाहिए।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "Krajnja točka mora koristiti https."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "A végpontnak https-t kell használnia."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titik akhir harus menggunakan https."
+            "value": "Titik akhir mesti menggunakan https."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "Endepunktet må bruke https."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O endpoint deve usar https."
+            "value": "O endpoint tem de utilizar https."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'endpoint deve utilizzare https."
+            "value": "Punctul final trebuie să folosească https."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy musi używać protokołu https."
+            "value": "Koncový bod musí používať https."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint must use https."
+            "value": "Slutpunkten måste använda https."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конечная точка должна использовать https."
+            "value": "Кінцева точка повинна використовувати https."
           }
         }
       }
@@ -3855,37 +3855,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El punto final apunta a una dirección de red local o privada."
+            "value": "El punt final apunta a una adreça de xarxa privada o local."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy wskazuje adres sieci prywatnej lub lokalnej."
+            "value": "Koncový bod odkazuje na privátní nebo místní síťovou adresu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "Endepunktet peger på en privat eller lokal netværksadresse."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "Το τελικό σημείο δείχνει σε διεύθυνση ιδιωτικού ή τοπικού δικτύου."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El punto final apunta a una dirección de red local o privada."
+            "value": "El punto de conexión apunta a una dirección de red privada o local."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "Päätepiste osoittaa yksityiseen tai paikalliseen verkko-osoitteeseen."
           }
         },
         "fr-CA": {
@@ -3897,67 +3897,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "נקודת הקצה מצביעה על כתובת רשת פרטית או מקומית."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "एंडपॉइंट किसी निजी या स्थानीय नेटवर्क पते की ओर इंगित करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "Krajnja točka pokazuje na privatnu ili lokalnu mrežnu adresu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "A végpont privát vagy helyi hálózati címre mutat."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Titik akhir menunjuk ke alamat jaringan pribadi atau lokal."
+            "value": "Titik akhir menghala ke alamat rangkaian peribadi atau setempat."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "Endepunktet peker på en privat eller lokal nettverksadresse."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O endpoint aponta para um endereço de rede local ou privado."
+            "value": "O endpoint aponta para um endereço de rede privado ou local."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'endpoint punta a un indirizzo di rete privato o locale."
+            "value": "Punctul final indică o adresă de rețea privată sau locală."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Punkt końcowy wskazuje adres sieci prywatnej lub lokalnej."
+            "value": "Koncový bod ukazuje na súkromnú alebo miestnu sieťovú adresu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint points to a private or local network address."
+            "value": "Slutpunkten pekar på en privat eller lokal nätverksadress."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Конечная точка указывает на адрес частной или локальной сети."
+            "value": "Кінцева точка вказує на приватну або локальну мережеву адресу."
           }
         }
       }
@@ -4088,109 +4088,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El esquema de punto final no es compatible. Utilice http o https."
+            "value": "L'esquema del punt final no és compatible. Utilitza http o https."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schemat punktu końcowego nie jest obsługiwany. Użyj http lub https."
+            "value": "Schéma koncového bodu není podporována. Použijte http nebo https."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "Endepunktets skema understøttes ikke. Brug http eller https."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "Το σχήμα του τελικού σημείου δεν υποστηρίζεται. Χρησιμοποιήστε http ή https."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El esquema de punto final no es compatible. Utilice http o https."
+            "value": "El esquema del punto de conexión no es compatible. Usa http o https."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "Päätepisteen skeemaa ei tueta. Käytä http- tai https-skeemaa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le schéma de point de terminaison n'est pas pris en charge. Utilisez http ou https."
+            "value": "Le schéma du point de terminaison n'est pas pris en charge. Utilisez http ou https."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "סכמת נקודת הקצה אינה נתמכת. השתמש ב-http או https."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "एंडपॉइंट स्कीम समर्थित नहीं है। http या https का उपयोग करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "Shema krajnje točke nije podržana. Koristite http ili https."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "A végpont sémája nem támogatott. Használjon http-t vagy https-t."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skema titik akhir tidak didukung. Gunakan http atau https."
+            "value": "Skema titik akhir tidak disokong. Gunakan http atau https."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "Endepunktets skjema støttes ikke. Bruk http eller https."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O esquema de endpoint não é suportado. Use http ou https."
+            "value": "O esquema do endpoint não é suportado. Utilize http ou https."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lo schema dell'endpoint non è supportato. Utilizzare http o https."
+            "value": "Schema punctului final nu este acceptată. Folosiți http sau https."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Schemat punktu końcowego nie jest obsługiwany. Użyj http lub https."
+            "value": "Schéma koncového bodu nie je podporovaná. Použite http alebo https."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The endpoint scheme is not supported. Use http or https."
+            "value": "Slutpunktens schema stöds inte. Använd http eller https."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Схема конечной точки не поддерживается. Используйте http или https."
+            "value": "Схема кінцевої точки не підтримується. Використовуйте http або https."
           }
         }
       }
@@ -4321,37 +4321,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El identificador '%@' ya lo utiliza otro proveedor."
+            "value": "L'identificador '%@' ja l'utilitza un altre proveïdor."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator „%@” jest już używany przez innego dostawcę."
+            "value": "Identifikátor '%@' už používá jiný poskytovatel."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "Identifikatoren '%@' bruges allerede af en anden udbyder."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "Το αναγνωριστικό '%@' χρησιμοποιείται ήδη από άλλον πάροχο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "El identificador '%@' ya lo utiliza otro proveedor."
+            "value": "El identificador '%@' ya lo usa otro proveedor."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "Tunnistetta '%@' käyttää jo toinen tarjoaja."
           }
         },
         "fr-CA": {
@@ -4363,67 +4363,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "המזהה '%@' כבר בשימוש על ידי ספק אחר."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "पहचानकर्ता '%@' पहले से किसी अन्य प्रदाता द्वारा उपयोग किया जा रहा है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "Identifikator '%@' već koristi drugi davatelj."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "A(z) '%@' azonosítót már használja egy másik szolgáltató."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pengidentifikasi '%@' sudah digunakan oleh penyedia lain."
+            "value": "Pengecam '%@' sudah digunakan oleh penyedia lain."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "Identifikatoren '%@' brukes allerede av en annen leverandør."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O identificador '%@' já é utilizado por outro provedor."
+            "value": "O identificador '%@' já é utilizado por outro fornecedor."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "L'identificatore '%@' è già utilizzato da un altro provider."
+            "value": "Identificatorul '%@' este deja folosit de un alt furnizor."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Identyfikator „%@” jest już używany przez innego dostawcę."
+            "value": "Identifikátor '%@' už používa iný poskytovateľ."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The identifier '%@' is already used by another provider."
+            "value": "Identifieraren '%@' används redan av en annan leverantör."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Идентификатор «%@» уже используется другим провайдером."
+            "value": "Ідентифікатор '%@' уже використовує інший постачальник."
           }
         }
       }
@@ -4554,25 +4554,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El proveedor aún no está disponible."
+            "value": "El proveïdor encara no està disponible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie jest jeszcze dostępny."
+            "value": "Poskytovatel zatím není k dispozici."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "Udbyderen er ikke tilgængelig endnu."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "Ο πάροχος δεν είναι ακόμη διαθέσιμος."
           }
         },
         "es-419": {
@@ -4584,7 +4584,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "Tarjoaja ei ole vielä käytettävissä."
           }
         },
         "fr-CA": {
@@ -4596,25 +4596,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "הספק אינו זמין עדיין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "प्रदाता अभी उपलब्ध नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "Davatelj još nije dostupan."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "A szolgáltató még nem érhető el."
           }
         },
         "ms": {
@@ -4626,37 +4626,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "Leverandøren er ikke tilgjengelig ennå."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O provedor ainda não está disponível."
+            "value": "O fornecedor ainda não está disponível."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il fornitore non è ancora disponibile."
+            "value": "Furnizorul nu este încă disponibil."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dostawca nie jest jeszcze dostępny."
+            "value": "Poskytovateľ zatiaľ nie je dostupný."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider is not available yet."
+            "value": "Leverantören är inte tillgänglig ännu."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Провайдер пока недоступен."
+            "value": "Постачальник ще недоступний."
           }
         }
       }
@@ -4787,25 +4787,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El servicio del proveedor no está disponible."
+            "value": "El servei del proveïdor no està disponible."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usługa dostawcy jest niedostępna."
+            "value": "Služba poskytovatele není dostupná."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "Udbyderens tjeneste er utilgængelig."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "Η υπηρεσία παρόχου δεν είναι διαθέσιμη."
           }
         },
         "es-419": {
@@ -4817,79 +4817,79 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "Tarjoajan palvelu ei ole käytettävissä."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Le service du fournisseur n'est pas disponible."
+            "value": "Le service du fournisseur est indisponible."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "שירות הספק אינו זמין."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "प्रदाता सेवा अनुपलब्ध है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "Usluga davatelja nije dostupna."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "A szolgáltató szolgáltatása nem érhető el."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Layanan penyedia tidak tersedia."
+            "value": "Perkhidmatan penyedia tidak tersedia."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "Leverandørtjenesten er utilgjengelig."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O serviço do provedor não está disponível."
+            "value": "O serviço do fornecedor está indisponível."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il servizio del fornitore non è disponibile."
+            "value": "Serviciul furnizorului este indisponibil."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usługa dostawcy jest niedostępna."
+            "value": "Služba poskytovateľa nie je dostupná."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "The provider service is unavailable."
+            "value": "Leverantörens tjänst är otillgänglig."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Услуга провайдера недоступна."
+            "value": "Служба постачальника недоступна."
           }
         }
       }
@@ -5020,109 +5020,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este proveedor ya existe; al guardarlo se reemplaza su configuración."
+            "value": "Aquest proveïdor ja existeix: desar-lo en substitueix la configuració."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten dostawca już istnieje — zapisanie zastępuje jego konfigurację."
+            "value": "Tento poskytovatel už existuje – uložením nahradíte jeho konfiguraci."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "Denne udbyder findes allerede – lagring erstatter dens konfiguration."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "Αυτός ο πάροχος υπάρχει ήδη — η αποθήκευση αντικαθιστά τη διαμόρφωσή του."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este proveedor ya existe; al guardarlo se reemplaza su configuración."
+            "value": "Este proveedor ya existe: guardarlo reemplaza su configuración."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "Tämä tarjoaja on jo olemassa – tallentaminen korvaa sen kokoonpanon."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce fournisseur existe déjà — la sauvegarde remplace sa configuration."
+            "value": "Ce fournisseur existe déjà — l'enregistrement remplace sa configuration."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "הספק הזה כבר קיים — שמירה מחליפה את התצורה שלו."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "यह प्रदाता पहले से मौजूद है — सहेजने पर इसका कॉन्फ़िगरेशन बदल जाएगा।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "Ovaj davatelj već postoji — spremanjem se zamjenjuje njegova konfiguracija."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "Ez a szolgáltató már létezik — a mentés lecseréli a konfigurációját."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Penyedia ini sudah ada — penyimpanan menggantikan konfigurasinya."
+            "value": "Penyedia ini sudah wujud — menyimpan akan menggantikan konfigurasinya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "Denne leverandøren finnes allerede – lagring erstatter konfigurasjonen."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este provedor já existe — salvar substitui sua configuração."
+            "value": "Este fornecedor já existe — guardar substitui a respetiva configuração."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo provider esiste già: il salvataggio ne sostituisce la configurazione."
+            "value": "Acest furnizor există deja — salvarea îi înlocuiește configurația."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ten dostawca już istnieje — zapisanie zastępuje jego konfigurację."
+            "value": "Tento poskytovateľ už existuje – uložením nahradíte jeho konfiguráciu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "This provider already exists — saving replaces its configuration."
+            "value": "Den här leverantören finns redan – spara ersätter dess konfiguration."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Этот провайдер уже существует — при сохранении заменяется его конфигурация."
+            "value": "Цей постачальник уже існує — збереження замінить його конфігурацію."
           }
         }
       }
@@ -5253,37 +5253,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilice este proveedor"
+            "value": "Utilitza aquest proveïdor"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skorzystaj z tego dostawcy"
+            "value": "Použít tohoto poskytovatele"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "Brug denne udbyder"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "Χρήση αυτού του παρόχου"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Utilice este proveedor"
+            "value": "Usar este proveedor"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "Käytä tätä tarjoajaa"
           }
         },
         "fr-CA": {
@@ -5295,67 +5295,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "השתמש בספק הזה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "यह प्रदाता उपयोग करें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "Koristi ovog davatelja"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "Szolgáltató használata"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gunakan Penyedia Ini"
+            "value": "Guna Penyedia Ini"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "Bruk denne leverandøren"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use este provedor"
+            "value": "Utilizar este fornecedor"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usa questo fornitore"
+            "value": "Folosește acest furnizor"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Skorzystaj z tego dostawcy"
+            "value": "Použiť tohto poskytovateľa"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use This Provider"
+            "value": "Använd den här leverantören"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Используйте этого провайдера"
+            "value": "Використовувати цього постачальника"
           }
         }
       }

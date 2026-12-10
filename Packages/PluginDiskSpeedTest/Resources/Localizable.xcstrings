@@ -358,25 +358,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prueba de velocidad del disco"
+            "value": "Prova de velocitat del disc"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test szybkości dysku"
+            "value": "Test rychlosti disku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "Diskhastighedstest"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "Δοκιμή ταχύτητας δίσκου"
           }
         },
         "es-419": {
@@ -388,7 +388,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "Levyn nopeustesti"
           }
         },
         "fr-CA": {
@@ -400,67 +400,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "בדיקת מהירות דיסק"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "डिस्क गति परीक्षण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "Test brzine diska"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "Lemezsebesség-teszt"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tes Kecepatan Disk"
+            "value": "Ujian Kelajuan Cakera"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "Diskhastighetstest"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Teste de velocidade de disco"
+            "value": "Teste de velocidade do disco"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test della velocità del disco"
+            "value": "Test de viteză a discului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test szybkości dysku"
+            "value": "Test rýchlosti disku"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk Speed Test"
+            "value": "Diskhastighetstest"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тест скорости диска"
+            "value": "Тест швидкості диска"
           }
         }
       }
@@ -590,109 +590,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mida la velocidad de lectura y escritura secuencial del disco y muestre el progreso en el chat."
+            "value": "Mesura la velocitat seqüencial de lectura i escriptura del disc i mostra el progrés al xat."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmierz prędkość sekwencyjnego odczytu i zapisu dysku i pokaż postęp na czacie."
+            "value": "Změřte sekvenční rychlost čtení a zápisu disku a zobrazte průběh v chatu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "Mål diskens sekventielle læse- og skrivehastighed, og vis fremdriften i chatten."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "Μετρήστε την ταχύτητα διαδοχικής ανάγνωσης και εγγραφής του δίσκου και δείξτε την πρόοδο στη συνομιλία."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mida la velocidad de lectura y escritura secuencial del disco y muestre el progreso en el chat."
+            "value": "Mide la velocidad secuencial de lectura y escritura del disco y muestra el progreso en el chat."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "Mittaa levyn peräkkäinen luku- ja kirjoitusnopeus ja näytä edistyminen keskustelussa."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mesurez la vitesse de lecture et d'écriture séquentielle du disque et affichez la progression dans le chat."
+            "value": "Mesurez la vitesse de lecture et d'écriture séquentielle du disque et affichez la progression dans le clavardage."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "מדדו מהירות קריאה וכתיבה סדרתית של הדיסק והציגו התקדמות בצ'אט."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "डिस्क की क्रमिक पढ़ने और लिखने की गति मापें, और चैट में प्रगति दिखाएँ।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "Izmjerite sekvencijalnu brzinu čitanja i pisanja diska i prikažite napredak u razgovoru."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "Mérje meg a lemez szekvenciális olvasási és írási sebességét, és mutassa a haladást a csevegésben."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukur kecepatan baca dan tulis sekuensial disk, dan tunjukkan kemajuan dalam obrolan."
+            "value": "Ukur kelajuan baca dan tulis cakera berjujukan, dan tunjukkan kemajuan dalam sembang."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "Mål diskens sekvensielle lese- og skrivehastighet, og vis fremdriften i chatten."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Meça a velocidade de leitura e gravação sequencial do disco e mostre o progresso no chat."
+            "value": "Mede a velocidade sequencial de leitura e escrita do disco e mostra o progresso no chat."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Misura la velocità di lettura e scrittura sequenziale del disco e mostra i progressi nella chat."
+            "value": "Măsurați viteza secvențială de citire și scriere a discului și afișați progresul în chat."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zmierz prędkość sekwencyjnego odczytu i zapisu dysku i pokaż postęp na czacie."
+            "value": "Zmerajte sekvenčnú rýchlosť čítania a zápisu disku a zobrazte priebeh v chate."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Measure disk sequential read and write speed, and show progress in the chat."
+            "value": "Mät diskens sekventiella läs- och skrivhastighet och visa förloppet i chatten."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Измеряйте скорость последовательного чтения и записи диска и показывайте прогресс в чате."
+            "value": "Виміряйте послідовну швидкість читання й запису диска та показуйте поступ у чаті."
           }
         }
       }
@@ -822,37 +822,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Probando la velocidad del disco..."
+            "value": "S'està provant la velocitat del disc…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testuję prędkość dysku…"
+            "value": "Testování rychlosti disku…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "Tester diskhastighed…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "Δοκιμή ταχύτητας δίσκου…"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Probando la velocidad del disco..."
+            "value": "Probando la velocidad del disco…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "Testataan levyn nopeutta…"
           }
         },
         "fr-CA": {
@@ -864,67 +864,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "בודק מהירות דיסק…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "डिस्क गति का परीक्षण हो रहा है…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "Testiranje brzine diska…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "Lemezsebesség tesztelése…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menguji kecepatan disk…"
+            "value": "Menguji kelajuan cakera…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "Tester diskhastighet…"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testando a velocidade do disco…"
+            "value": "A testar a velocidade do disco…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test della velocità del disco…"
+            "value": "Se testează viteza discului…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testuję prędkość dysku…"
+            "value": "Testovanie rýchlosti disku…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Testing disk speed…"
+            "value": "Testar diskhastighet…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Тестирование скорости диска…"
+            "value": "Тестування швидкості диска…"
           }
         }
       }
@@ -1054,25 +1054,25 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prueba de velocidad del disco completada"
+            "value": "Prova de velocitat del disc completada"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zakończono test szybkości dysku"
+            "value": "Test rychlosti disku dokončen"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "Diskhastighedstest fuldført"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "Η δοκιμή ταχύτητας δίσκου ολοκληρώθηκε"
           }
         },
         "es-419": {
@@ -1084,7 +1084,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "Levyn nopeustesti valmis"
           }
         },
         "fr-CA": {
@@ -1096,37 +1096,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "בדיקת מהירות הדיסק הושלמה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "डिस्क गति परीक्षण पूर्ण"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "Test brzine diska dovršen"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "A lemezsebesség-teszt befejeződött"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tes kecepatan disk selesai"
+            "value": "Ujian kelajuan cakera selesai"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "Diskhastighetstestet er fullført"
           }
         },
         "pt-PT": {
@@ -1138,25 +1138,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test della velocità del disco completato"
+            "value": "Testul de viteză a discului s-a încheiat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zakończono test szybkości dysku"
+            "value": "Test rýchlosti disku dokončený"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test completed"
+            "value": "Diskhastighetstestet är klart"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверка скорости диска завершена"
+            "value": "Тест швидкості диска завершено"
           }
         }
       }
@@ -1286,37 +1286,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "La prueba de velocidad del disco falló"
+            "value": "La prova de velocitat del disc ha fallat"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test szybkości dysku nie powiódł się"
+            "value": "Test rychlosti disku se nezdařil"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "Diskhastighedstest mislykkedes"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "Η δοκιμή ταχύτητας δίσκου απέτυχε"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "La prueba de velocidad del disco falló"
+            "value": "La prueba de velocidad del disco ha fallado"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "Levyn nopeustesti epäonnistui"
           }
         },
         "fr-CA": {
@@ -1328,67 +1328,67 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "בדיקת מהירות הדיסק נכשלה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "डिस्क गति परीक्षण विफल"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "Test brzine diska nije uspio"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "A lemezsebesség-teszt sikertelen"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tes kecepatan disk gagal"
+            "value": "Ujian kelajuan cakera gagal"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "Diskhastighetstestet mislyktes"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Falha no teste de velocidade do disco"
+            "value": "O teste de velocidade do disco falhou"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Il test della velocità del disco non è riuscito"
+            "value": "Testul de viteză a discului a eșuat"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Test szybkości dysku nie powiódł się"
+            "value": "Test rýchlosti disku zlyhal"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Disk speed test failed"
+            "value": "Diskhastighetstestet misslyckades"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Проверка скорости диска не удалась"
+            "value": "Тест швидкості диска не вдався"
           }
         }
       }
@@ -1518,109 +1518,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribir y leer un archivo temporal para medir el rendimiento."
+            "value": "S'escriu i es llegeix un fitxer temporal per mesurar el rendiment."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisywanie i odczytywanie pliku tymczasowego w celu pomiaru przepustowości."
+            "value": "Zapisuje a čte dočasný soubor pro měření propustnosti."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "Skriver og læser en midlertidig fil for at måle gennemstrømning."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "Εγγράφει και διαβάζει ένα προσωρινό αρχείο για τη μέτρηση της απόδοσης."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escribir y leer un archivo temporal para medir el rendimiento."
+            "value": "Escribe y lee un archivo temporal para medir el rendimiento."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "Kirjoittaa ja lukee väliaikaistiedoston suorituskyvyn mittaamiseksi."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écriture et lecture d'un fichier temporaire pour mesurer le débit."
+            "value": "Écrit et lit un fichier temporaire pour mesurer le débit."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "כותב וקורא קובץ זמני כדי למדוד תפוקה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "थ्रूपुट मापने के लिए एक अस्थायी फ़ाइल लिखता और पढ़ता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "Zapisuje i čita privremenu datoteku radi mjerenja propusnosti."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "Egy ideiglenes fájl írásával és olvasásával méri az átviteli sebességet."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menulis dan membaca file sementara untuk mengukur throughput."
+            "value": "Menulis dan membaca fail sementara untuk mengukur daya pemprosesan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "Skriver og leser en midlertidig fil for å måle gjennomstrømning."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escrever e ler um arquivo temporário para medir o rendimento."
+            "value": "Escreve e lê um ficheiro temporário para medir o débito."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scrittura e lettura di un file temporaneo per misurare la velocità effettiva."
+            "value": "Scrie și citește un fișier temporar pentru a măsura debitul."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapisywanie i odczytywanie pliku tymczasowego w celu pomiaru przepustowości."
+            "value": "Zapisuje a číta dočasný súbor na meranie priepustnosti."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Writing and reading a temporary file to measure throughput."
+            "value": "Skriver och läser en tillfällig fil för att mäta genomströmning."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запись и чтение временного файла для измерения пропускной способности."
+            "value": "Записує та читає тимчасовий файл, щоб виміряти пропускну здатність."
           }
         }
       }
@@ -1750,37 +1750,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tamaño de la muestra"
+            "value": "Mida de la mostra"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar próbki"
+            "value": "Velikost vzorku"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "Stikprøvestørrelse"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "Μέγεθος δείγματος"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tamaño de la muestra"
+            "value": "Tamaño de muestra"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "Otoskoko"
           }
         },
         "fr-CA": {
@@ -1792,37 +1792,37 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "גודל מדגם"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "नमूना आकार"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "Veličina uzorka"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "Mintaméret"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukuran sampel"
+            "value": "Saiz sampel"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "Utvalgsstørrelse"
           }
         },
         "pt-PT": {
@@ -1834,25 +1834,25 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dimensione del campione"
+            "value": "Dimensiunea eșantionului"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rozmiar próbki"
+            "value": "Veľkosť vzorky"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sample size"
+            "value": "Stickprovsstorlek"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Размер выборки"
+            "value": "Розмір вибірки"
           }
         }
       }
@@ -1982,37 +1982,37 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "leer"
+            "value": "Llegeix"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj"
+            "value": "Číst"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Læs"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Ανάγνωση"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "leer"
+            "value": "Leer"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Lue"
           }
         },
         "fr-CA": {
@@ -2024,25 +2024,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "קרא"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "पढ़ें"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Čitaj"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Olvasás"
           }
         },
         "ms": {
@@ -2054,37 +2054,37 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Les"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leia"
+            "value": "Ler"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leggi"
+            "value": "Citește"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj"
+            "value": "Čítať"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Read"
+            "value": "Läs"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Читать"
+            "value": "Читати"
           }
         }
       }
@@ -2214,109 +2214,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "escribir"
+            "value": "Escriptura"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Napisz"
+            "value": "Zápis"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Skriv"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Εγγραφή"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "escribir"
+            "value": "Escritura"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Kirjoitus"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Écrire"
+            "value": "Écriture"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "כתיבה"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "लेखन"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Pisanje"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Írás"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Menulis"
+            "value": "Tulis"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Skriv"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escreva"
+            "value": "Escrita"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scrivi"
+            "value": "Scriere"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Napisz"
+            "value": "Zápis"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Write"
+            "value": "Skriv"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Написать"
+            "value": "Запис"
           }
         }
       }
@@ -2452,19 +2452,19 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niedostępne"
+            "value": "Nedostupné"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "Utilgængelig"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "Μη διαθέσιμο"
           }
         },
         "es-419": {
@@ -2476,7 +2476,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "Ei saatavilla"
           }
         },
         "fr-CA": {
@@ -2488,25 +2488,25 @@
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "לא זמין"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "अनुपलब्ध"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "Nedostupno"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "Nem érhető el"
           }
         },
         "ms": {
@@ -2518,7 +2518,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "Utilgjengelig"
           }
         },
         "pt-PT": {
@@ -2530,19 +2530,19 @@
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Non disponibile"
+            "value": "Indisponibil"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Niedostępne"
+            "value": "Nedostupné"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Unavailable"
+            "value": "Otillgänglig"
           }
         },
         "uk": {
