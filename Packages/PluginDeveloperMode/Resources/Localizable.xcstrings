@@ -1,506 +1,938 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Developer mode" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Developer mode"
+  "sourceLanguage": "en",
+  "strings": {
+    "Developer mode": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "开发者模式"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开发者模式"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発者モード"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発者モード"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발자 모드"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발자 모드"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mode développeur"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode développeur"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Entwicklermodus"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entwicklermodus"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modo desarrollador"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo desarrollador"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modalità sviluppatore"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modalità sviluppatore"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modo de desenvolvedor"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de desenvolvedor"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Режим разработчика"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Режим разработчика"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "وضع المطور"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وضع المطور"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geliştirici modu"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geliştirici modu"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ontwikkelaarsmodus"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontwikkelaarsmodus"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tryb programisty"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chế độ nhà phát triển"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chế độ nhà phát triển"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โหมดนักพัฒนา"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โหมดนักพัฒนา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mode pengembang"
-          }
-        }
-      }
-    },
-    "DEV" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode pengembang"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo desarrollador"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発者"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo desarrollador"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DÉVELOPPEUR"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode développeur"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ENTW"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DESARROLLO"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "РАЗРАБОТЧИК"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode pengembang"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ديف"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de desenvolvedor"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modalità sviluppatore"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ROZW"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "DEV"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การพัฒนา"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "PERANGKAT"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Режим разработчика"
           }
         }
       }
     },
-    "Developer mode is enabled" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Developer mode is enabled"
+    "DEV": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "开发者模式已开启"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式已開啟"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式已開啟"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式已開啟"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発者モードが有効になっています"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発者"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발자 모드가 활성화되었습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le mode développeur est activé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DÉVELOPPEUR"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Entwicklermodus ist aktiviert"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ENTW"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El modo desarrollador está habilitado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DESARROLLO"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La modalità sviluppatore è abilitata"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O modo de desenvolvedor está ativado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Режим разработчика включен"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РАЗРАБОТЧИК"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم تمكين وضع المطور"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ديف"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geliştirici modu etkin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ontwikkelaarsmodus is ingeschakeld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tryb programisty jest włączony"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROZW"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đã bật chế độ nhà phát triển"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดใช้งานโหมดนักพัฒนาซอฟต์แวร์แล้ว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การพัฒนา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mode pengembang diaktifkan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PERANGKAT"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DESARROLLO"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROZW"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DESARROLLO"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DÉVELOPPEUR"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PERANGKAT"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ROZW"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DEV"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "РАЗРАБОТЧИК"
           }
         }
       }
     },
-    "Developer mode is disabled" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Developer mode is disabled"
+    "Developer mode is enabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "开发者模式已关闭"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开发者模式已开启"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式已關閉"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式已開啟"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式已關閉"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式已開啟"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開發者模式已關閉"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式已開啟"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開発者モードが無効になっています"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発者モードが有効になっています"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개발자 모드가 비활성화되었습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발자 모드가 활성화되었습니다"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le mode développeur est désactivé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode développeur est activé"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Entwicklermodus ist deaktiviert"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Entwicklermodus ist aktiviert"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El modo desarrollador está deshabilitado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo desarrollador está habilitado"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La modalità sviluppatore è disabilitata"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La modalità sviluppatore è abilitata"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O modo de desenvolvedor está desativado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O modo de desenvolvedor está ativado"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Режим разработчика отключен"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Режим разработчика включен"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم تعطيل وضع المطور"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تمكين وضع المطور"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geliştirici modu devre dışı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geliştirici modu etkin"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ontwikkelaarsmodus is uitgeschakeld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontwikkelaarsmodus is ingeschakeld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tryb programisty jest wyłączony"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty jest włączony"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chế độ nhà phát triển bị tắt"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã bật chế độ nhà phát triển"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โหมดนักพัฒนาซอฟต์แวร์ถูกปิดใช้งาน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดใช้งานโหมดนักพัฒนาซอฟต์แวร์แล้ว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mode pengembang dinonaktifkan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode pengembang diaktifkan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo desarrollador está habilitado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty jest włączony"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo desarrollador está habilitado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode développeur est activé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode pengembang diaktifkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O modo de desenvolvedor está ativado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La modalità sviluppatore è abilitata"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty jest włączony"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is enabled"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Режим разработчика включен"
+          }
+        }
+      }
+    },
+    "Developer mode is disabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开发者模式已关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式已關閉"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式已關閉"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開發者模式已關閉"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開発者モードが無効になっています"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "개발자 모드가 비활성화되었습니다."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode développeur est désactivé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Entwicklermodus ist deaktiviert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo desarrollador está deshabilitado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La modalità sviluppatore è disabilitata"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O modo de desenvolvedor está desativado"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Режим разработчика отключен"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تعطيل وضع المطور"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geliştirici modu devre dışı"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ontwikkelaarsmodus is uitgeschakeld"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty jest wyłączony"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chế độ nhà phát triển bị tắt"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โหมดนักพัฒนาซอฟต์แวร์ถูกปิดใช้งาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode pengembang dinonaktifkan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo desarrollador está deshabilitado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty jest wyłączony"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El modo desarrollador está deshabilitado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode développeur est désactivé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode pengembang dinonaktifkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O modo de desenvolvedor está desativado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La modalità sviluppatore è disabilitata"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tryb programisty jest wyłączony"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer mode is disabled"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Режим разработчика отключен"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

@@ -1,502 +1,934 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "30d: %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30d: %@"
+  "sourceLanguage": "en",
+  "strings": {
+    "30d: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30天：%@"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30天：%@"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30天：%@"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30天：%@"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30天：%@"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30天：%@"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30天：%@"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30天：%@"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30日: %@"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30日: %@"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30일: %@"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30일: %@"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30j : %@"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30j : %@"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30d: %@"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30d: %@"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30 gg: %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 gg: %@"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30d: %@"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30д: %@"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30д: %@"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30د: %@"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30د: %@"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30g: %@"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30g: %@"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30d: %@"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30d: %@"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30 ngày: %@"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 ngày: %@"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30d: %@"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "30 hari: %@"
-          }
-        }
-      }
-    },
-    "No token usage yet" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No token usage yet"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 hari: %@"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暂无 token 用量"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無 token 用量"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無 token 用量"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無 token 用量"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "まだトークンの使用はありません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "아직 토큰 사용이 없습니다"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucune utilisation de jeton pour l'instant"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30j : %@"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine Token-Nutzung"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aún no hay uso de token"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun utilizzo ancora del token"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ainda não há uso de token"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Токен пока не используется"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 hari: %@"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يوجد استخدام رمزي حتى الآن"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Henüz jeton kullanımı yok"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nog geen tokengebruik"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 gg: %@"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie ma jeszcze użycia tokena"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chưa sử dụng mã thông báo nào"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30d: %@"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No token usage yet"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Belum ada penggunaan token"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30д: %@"
           }
         }
       }
     },
-    "Token Trend" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token Trend"
+    "No token usage yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 趋势"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无 token 用量"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 趨勢"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無 token 用量"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 趨勢"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無 token 用量"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 趨勢"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無 token 用量"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークンのトレンド"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだトークンの使用はありません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "토큰 동향"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 토큰 사용이 없습니다"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendance des jetons"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune utilisation de jeton pour l'instant"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token-Trend"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Token-Nutzung"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendencia simbólica"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay uso de token"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendenza dei gettoni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun utilizzo ancora del token"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tendência de token"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há uso de token"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Токен Тренд"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Токен пока не используется"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اتجاه الرمز المميز"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد استخدام رمزي حتى الآن"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token Trendi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz jeton kullanımı yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tokentrend"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog geen tokengebruik"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trend tokenowy"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze użycia tokena"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xu hướng mã thông báo"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa sử dụng mã thông báo nào"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เทรนด์โทเค็น"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tren Token"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada penggunaan token"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay uso de token"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze użycia tokena"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay uso de token"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune utilisation de jeton pour l'instant"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada penggunaan token"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há uso de token"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun utilizzo ancora del token"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze użycia tokena"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No token usage yet"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Токен пока не используется"
           }
         }
       }
     },
-    "Token usage trend chart" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token usage trend chart"
+    "Token Trend": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量趋势图"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 趋势"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量趨勢圖"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 趨勢"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量趨勢圖"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 趨勢"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token 用量趨勢圖"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 趨勢"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トークン使用量の傾向グラフ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークンのトレンド"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "토큰 사용 추세 차트"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "토큰 동향"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tableau de tendance de l'utilisation des jetons"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendance des jetons"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trenddiagramm zur Token-Nutzung"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token-Trend"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gráfico de tendencias de uso de tokens"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencia simbólica"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Grafico delle tendenze di utilizzo dei token"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendenza dei gettoni"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gráfico de tendência de uso de token"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendência de token"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "График тенденций использования токенов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Токен Тренд"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مخطط اتجاه استخدام الرمز المميز"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اتجاه الرمز المميز"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Token kullanımı trend tablosu"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trendi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trendgrafiek voor tokengebruik"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tokentrend"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wykres trendu użycia tokena"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend tokenowy"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Biểu đồ xu hướng sử dụng token"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xu hướng mã thông báo"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แผนภูมิแนวโน้มการใช้โทเค็น"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เทรนด์โทเค็น"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Grafik tren penggunaan token"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tren Token"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencia simbólica"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend tokenowy"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendencia simbólica"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendance des jetons"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tren Token"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendência de token"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tendenza dei gettoni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trend tokenowy"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token Trend"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Токен Тренд"
+          }
+        }
+      }
+    },
+    "Token usage trend chart": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量趋势图"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量趨勢圖"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量趨勢圖"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token 用量趨勢圖"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "トークン使用量の傾向グラフ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "토큰 사용 추세 차트"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tableau de tendance de l'utilisation des jetons"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trenddiagramm zur Token-Nutzung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de tendencias de uso de tokens"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grafico delle tendenze di utilizzo dei token"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de tendência de uso de token"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "График тенденций использования токенов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مخطط اتجاه استخدام الرمز المميز"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token kullanımı trend tablosu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trendgrafiek voor tokengebruik"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wykres trendu użycia tokena"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biểu đồ xu hướng sử dụng token"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แผนภูมิแนวโน้มการใช้โทเค็น"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grafik tren penggunaan token"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de tendencias de uso de tokens"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wykres trendu użycia tokena"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de tendencias de uso de tokens"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tableau de tendance de l'utilisation des jetons"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grafik tren penggunaan token"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de tendência de uso de token"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grafico delle tendenze di utilizzo dei token"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wykres trendu użycia tokena"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token usage trend chart"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "График тенденций использования токенов"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

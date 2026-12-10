@@ -1,1370 +1,2558 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+  "sourceLanguage": "en",
+  "strings": {
+    "": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : ""
-          }
-        }
-      }
-    },
-    "Disk Speed Test" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disk Speed Test"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬盘测速"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ディスク速度テスト"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "디스크 속도 테스트"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test de vitesse du disque"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Festplattengeschwindigkeitstest"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prueba de velocidad del disco"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test della velocità del disco"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Teste de velocidade de disco"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тест скорости диска"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اختبار سرعة القرص"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disk Hız Testi"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schijfsnelheidstest"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test szybkości dysku"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kiểm tra tốc độ ổ đĩa"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การทดสอบความเร็วของดิสก์"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tes Kecepatan Disk"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
           }
         }
       }
     },
-    "Measure disk sequential read and write speed, and show progress in the chat." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Measure disk sequential read and write speed, and show progress in the chat."
+    "Disk Speed Test": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "测量硬盘的顺序读写速度，并在聊天区展示测速进度。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬盘测速"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "測量硬碟的循序讀寫速度，並在聊天區顯示測速進度。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "測量硬碟的循序讀寫速度，並在聊天區顯示測速進度。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "測量硬碟的循序讀寫速度，並在聊天區顯示測速進度。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ディスクのシーケンシャル読み取りおよび書き込み速度を測定し、チャットで進行状況を表示します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスク速度テスト"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "디스크 순차 읽기 및 쓰기 속도를 측정하고 채팅에 진행 상황을 표시합니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크 속도 테스트"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mesurez la vitesse de lecture et d'écriture séquentielle du disque et affichez la progression dans le chat."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test de vitesse du disque"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Messen Sie die sequentielle Lese- und Schreibgeschwindigkeit der Festplatte und zeigen Sie den Fortschritt im Chat an."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Festplattengeschwindigkeitstest"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mida la velocidad de lectura y escritura secuencial del disco y muestre el progreso en el chat."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba de velocidad del disco"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Misura la velocità di lettura e scrittura sequenziale del disco e mostra i progressi nella chat."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test della velocità del disco"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Meça a velocidade de leitura e gravação sequencial do disco e mostre o progresso no chat."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teste de velocidade de disco"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Измеряйте скорость последовательного чтения и записи диска и показывайте прогресс в чате."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тест скорости диска"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قياس سرعة القراءة والكتابة التسلسلية للقرص وإظهار التقدم في الدردشة."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختبار سرعة القرص"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Diskin sıralı okuma ve yazma hızını ölçün ve sohbette ilerlemeyi gösterin."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Hız Testi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Meet de sequentiële lees- en schrijfsnelheid van schijven en toon de voortgang in de chat."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schijfsnelheidstest"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zmierz prędkość sekwencyjnego odczytu i zapisu dysku i pokaż postęp na czacie."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test szybkości dysku"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đo tốc độ đọc và ghi tuần tự của đĩa và hiển thị tiến trình trong cuộc trò chuyện."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra tốc độ ổ đĩa"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "วัดความเร็วการอ่านและเขียนตามลำดับของดิสก์ และแสดงความคืบหน้าในการแชท"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การทดสอบความเร็วของดิสก์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ukur kecepatan baca dan tulis sekuensial disk, dan tunjukkan kemajuan dalam obrolan."
-          }
-        }
-      }
-    },
-    "Testing disk speed…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Testing disk speed…"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes Kecepatan Disk"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在测试硬盘速度…"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba de velocidad del disco"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在測試硬碟速度…"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test szybkości dysku"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在測試硬碟速度…"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在測試硬碟速度…"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ディスク速度をテストしています…"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba de velocidad del disco"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "디스크 속도 테스트 중…"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test de la vitesse du disque…"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test de vitesse du disque"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Festplattengeschwindigkeit testen…"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Probando la velocidad del disco..."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test della velocità del disco…"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Testando a velocidade do disco…"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тестирование скорости диска…"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes Kecepatan Disk"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "جارٍ اختبار سرعة القرص…"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disk hızı test ediliyor…"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teste de velocidade de disco"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schijfsnelheid testen…"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test della velocità del disco"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Testuję prędkość dysku…"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test szybkości dysku"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đang kiểm tra tốc độ ổ đĩa…"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk Speed Test"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังทดสอบความเร็วดิสก์..."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Menguji kecepatan disk…"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тест скорости диска"
           }
         }
       }
     },
-    "Disk speed test completed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disk speed test completed"
+    "Measure disk sequential read and write speed, and show progress in the chat.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬盘测速完成"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测量硬盘的顺序读写速度，并在聊天区展示测速进度。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速完成"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測量硬碟的循序讀寫速度，並在聊天區顯示測速進度。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速完成"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測量硬碟的循序讀寫速度，並在聊天區顯示測速進度。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速完成"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測量硬碟的循序讀寫速度，並在聊天區顯示測速進度。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ディスク速度テストが完了しました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスクのシーケンシャル読み取りおよび書き込み速度を測定し、チャットで進行状況を表示します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "디스크 속도 테스트 완료"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크 순차 읽기 및 쓰기 속도를 측정하고 채팅에 진행 상황을 표시합니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test de vitesse du disque terminé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesurez la vitesse de lecture et d'écriture séquentielle du disque et affichez la progression dans le chat."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Festplattengeschwindigkeitstest abgeschlossen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messen Sie die sequentielle Lese- und Schreibgeschwindigkeit der Festplatte und zeigen Sie den Fortschritt im Chat an."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prueba de velocidad del disco completada"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mida la velocidad de lectura y escritura secuencial del disco y muestre el progreso en el chat."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test della velocità del disco completato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misura la velocità di lettura e scrittura sequenziale del disco e mostra i progressi nella chat."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Teste de velocidade do disco concluído"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meça a velocidade de leitura e gravação sequencial do disco e mostre o progresso no chat."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проверка скорости диска завершена"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Измеряйте скорость последовательного чтения и записи диска и показывайте прогресс в чате."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم الانتهاء من اختبار سرعة القرص"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قياس سرعة القراءة والكتابة التسلسلية للقرص وإظهار التقدم في الدردشة."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disk hızı testi tamamlandı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diskin sıralı okuma ve yazma hızını ölçün ve sohbette ilerlemeyi gösterin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schijfsnelheidstest voltooid"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meet de sequentiële lees- en schrijfsnelheid van schijven en toon de voortgang in de chat."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zakończono test szybkości dysku"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmierz prędkość sekwencyjnego odczytu i zapisu dysku i pokaż postęp na czacie."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kiểm tra tốc độ ổ đĩa đã hoàn tất"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đo tốc độ đọc và ghi tuần tự của đĩa và hiển thị tiến trình trong cuộc trò chuyện."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การทดสอบความเร็วดิสก์เสร็จสมบูรณ์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "วัดความเร็วการอ่านและเขียนตามลำดับของดิสก์ และแสดงความคืบหน้าในการแชท"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tes kecepatan disk selesai"
-          }
-        }
-      }
-    },
-    "Disk speed test failed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disk speed test failed"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukur kecepatan baca dan tulis sekuensial disk, dan tunjukkan kemajuan dalam obrolan."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬盘测速失败"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mida la velocidad de lectura y escritura secuencial del disco y muestre el progreso en el chat."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速失敗"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmierz prędkość sekwencyjnego odczytu i zapisu dysku i pokaż postęp na czacie."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速失敗"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "硬碟測速失敗"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ディスク速度テストに失敗しました"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mida la velocidad de lectura y escritura secuencial del disco y muestre el progreso en el chat."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "디스크 속도 테스트 실패"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le test de vitesse du disque a échoué"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesurez la vitesse de lecture et d'écriture séquentielle du disque et affichez la progression dans le chat."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Festplattengeschwindigkeitstest ist fehlgeschlagen"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La prueba de velocidad del disco falló"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il test della velocità del disco non è riuscito"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Falha no teste de velocidade do disco"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проверка скорости диска не удалась"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukur kecepatan baca dan tulis sekuensial disk, dan tunjukkan kemajuan dalam obrolan."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فشل اختبار سرعة القرص"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disk hızı testi başarısız oldu"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meça a velocidade de leitura e gravação sequencial do disco e mostre o progresso no chat."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schijfsnelheidstest mislukt"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misura la velocità di lettura e scrittura sequenziale del disco e mostra i progressi nella chat."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Test szybkości dysku nie powiódł się"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmierz prędkość sekwencyjnego odczytu i zapisu dysku i pokaż postęp na czacie."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kiểm tra tốc độ đĩa không thành công"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measure disk sequential read and write speed, and show progress in the chat."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การทดสอบความเร็วของดิสก์ล้มเหลว"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tes kecepatan disk gagal"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Измеряйте скорость последовательного чтения и записи диска и показывайте прогресс в чате."
           }
         }
       }
     },
-    "Writing and reading a temporary file to measure throughput." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Writing and reading a temporary file to measure throughput."
+    "Testing disk speed…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在写入并读取临时文件以测量吞吐速度。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在测试硬盘速度…"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在寫入並讀取暫存檔以測量傳輸速度。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在測試硬碟速度…"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在寫入並讀取暫存檔以測量傳輸速度。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在測試硬碟速度…"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在寫入並讀取暫存檔以測量傳輸速度。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在測試硬碟速度…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一時ファイルの書き込みと読み取りを行ってスループットを測定します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスク速度をテストしています…"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "처리량을 측정하기 위해 임시 파일을 쓰고 읽습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크 속도 테스트 중…"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Écriture et lecture d'un fichier temporaire pour mesurer le débit."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test de la vitesse du disque…"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schreiben und Lesen einer temporären Datei zur Messung des Durchsatzes."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Festplattengeschwindigkeit testen…"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escribir y leer un archivo temporal para medir el rendimiento."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probando la velocidad del disco..."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scrittura e lettura di un file temporaneo per misurare la velocità effettiva."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test della velocità del disco…"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escrever e ler um arquivo temporário para medir o rendimento."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testando a velocidade do disco…"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Запись и чтение временного файла для измерения пропускной способности."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тестирование скорости диска…"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "كتابة وقراءة ملف مؤقت لقياس الإنتاجية."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ اختبار سرعة القرص…"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verimi ölçmek için geçici bir dosya yazma ve okuma."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk hızı test ediliyor…"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Een tijdelijk bestand schrijven en lezen om de doorvoer te meten."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schijfsnelheid testen…"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zapisywanie i odczytywanie pliku tymczasowego w celu pomiaru przepustowości."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testuję prędkość dysku…"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Viết và đọc một tập tin tạm thời để đo thông lượng."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang kiểm tra tốc độ ổ đĩa…"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การเขียนและการอ่านไฟล์ชั่วคราวเพื่อวัดปริมาณงาน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กำลังทดสอบความเร็วดิสก์..."
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Menulis dan membaca file sementara untuk mengukur throughput."
-          }
-        }
-      }
-    },
-    "Sample size" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sample size"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menguji kecepatan disk…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "测试数据量"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probando la velocidad del disco..."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "測試資料量"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testuję prędkość dysku…"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "測試資料量"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "測試資料量"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サンプルサイズ"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probando la velocidad del disco..."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "샘플 크기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taille de l'échantillon"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test de la vitesse du disque…"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Probengröße"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamaño de la muestra"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dimensione del campione"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamanho da amostra"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Размер выборки"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menguji kecepatan disk…"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حجم العينة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Örnek boyutu"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testando a velocidade do disco…"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Steekproefgrootte"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test della velocità del disco…"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rozmiar próbki"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testuję prędkość dysku…"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cỡ mẫu"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing disk speed…"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ขนาดตัวอย่าง"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ukuran sampel"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тестирование скорости диска…"
           }
         }
       }
     },
-    "Read" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Read"
+    "Disk speed test completed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "读取"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬盘测速完成"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "讀取"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速完成"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "讀取"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速完成"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "讀取"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速完成"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "読む"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスク速度テストが完了しました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "읽기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크 속도 테스트 완료"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lire"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test de vitesse du disque terminé"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lesen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Festplattengeschwindigkeitstest abgeschlossen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "leer"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba de velocidad del disco completada"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leggi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test della velocità del disco completato"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leia"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teste de velocidade do disco concluído"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Читать"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка скорости диска завершена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اقرأ"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم الانتهاء من اختبار سرعة القرص"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oku"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk hızı testi tamamlandı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lees"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schijfsnelheidstest voltooid"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przeczytaj"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zakończono test szybkości dysku"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đọc"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra tốc độ ổ đĩa đã hoàn tất"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อ่าน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การทดสอบความเร็วดิสก์เสร็จสมบูรณ์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Baca"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes kecepatan disk selesai"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba de velocidad del disco completada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zakończono test szybkości dysku"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba de velocidad del disco completada"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test de vitesse du disque terminé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes kecepatan disk selesai"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teste de velocidade do disco concluído"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test della velocità del disco completato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zakończono test szybkości dysku"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test completed"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка скорости диска завершена"
           }
         }
       }
     },
-    "Write" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Write"
+    "Disk speed test failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "写入"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬盘测速失败"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "寫入"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速失敗"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "寫入"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速失敗"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "寫入"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬碟測速失敗"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "書く"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスク速度テストに失敗しました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "쓰기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "디스크 속도 테스트 실패"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Écrire"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le test de vitesse du disque a échoué"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schreiben"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Festplattengeschwindigkeitstest ist fehlgeschlagen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "escribir"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La prueba de velocidad del disco falló"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scrivi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il test della velocità del disco non è riuscito"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escreva"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha no teste de velocidade do disco"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Написать"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка скорости диска не удалась"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اكتب"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل اختبار سرعة القرص"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yaz"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk hızı testi başarısız oldu"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schrijf"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schijfsnelheidstest mislukt"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Napisz"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test szybkości dysku nie powiódł się"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Viết"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra tốc độ đĩa không thành công"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เขียน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การทดสอบความเร็วของดิสก์ล้มเหลว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Menulis"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes kecepatan disk gagal"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La prueba de velocidad del disco falló"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test szybkości dysku nie powiódł się"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La prueba de velocidad del disco falló"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le test de vitesse du disque a échoué"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tes kecepatan disk gagal"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha no teste de velocidade do disco"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il test della velocità del disco non è riuscito"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test szybkości dysku nie powiódł się"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disk speed test failed"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка скорости диска не удалась"
           }
         }
       }
     },
-    "Unavailable" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unavailable"
+    "Writing and reading a temporary file to measure throughput.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "不可用"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在写入并读取临时文件以测量吞吐速度。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法使用"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在寫入並讀取暫存檔以測量傳輸速度。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法使用"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在寫入並讀取暫存檔以測量傳輸速度。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法使用"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在寫入並讀取暫存檔以測量傳輸速度。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "利用不可"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一時ファイルの書き込みと読み取りを行ってスループットを測定します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이용 불가"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "처리량을 측정하기 위해 임시 파일을 쓰고 읽습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indisponible"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écriture et lecture d'un fichier temporaire pour mesurer le débit."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nicht verfügbar"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreiben und Lesen einer temporären Datei zur Messung des Durchsatzes."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No disponible"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir y leer un archivo temporal para medir el rendimiento."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Non disponibile"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrittura e lettura di un file temporaneo per misurare la velocità effettiva."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indisponível"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escrever e ler um arquivo temporário para medir o rendimento."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Недоступно"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запись и чтение временного файла для измерения пропускной способности."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "غير متاح"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كتابة وقراءة ملف مؤقت لقياس الإنتاجية."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kullanılamıyor"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verimi ölçmek için geçici bir dosya yazma ve okuma."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niet beschikbaar"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een tijdelijk bestand schrijven en lezen om de doorvoer te meten."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Niedostępne"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisywanie i odczytywanie pliku tymczasowego w celu pomiaru przepustowości."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có sẵn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viết và đọc một tập tin tạm thời để đo thông lượng."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่พร้อมใช้งาน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การเขียนและการอ่านไฟล์ชั่วคราวเพื่อวัดปริมาณงาน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak tersedia"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menulis dan membaca file sementara untuk mengukur throughput."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir y leer un archivo temporal para medir el rendimiento."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisywanie i odczytywanie pliku tymczasowego w celu pomiaru przepustowości."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir y leer un archivo temporal para medir el rendimiento."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écriture et lecture d'un fichier temporaire pour mesurer le débit."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menulis dan membaca file sementara untuk mengukur throughput."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escrever e ler um arquivo temporário para medir o rendimento."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrittura e lettura di un file temporaneo per misurare la velocità effettiva."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapisywanie i odczytywanie pliku tymczasowego w celu pomiaru przepustowości."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing and reading a temporary file to measure throughput."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запись и чтение временного файла для измерения пропускной способности."
+          }
+        }
+      }
+    },
+    "Sample size": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测试数据量"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測試資料量"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測試資料量"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測試資料量"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サンプルサイズ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "샘플 크기"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taille de l'échantillon"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probengröße"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamaño de la muestra"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimensione del campione"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho da amostra"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Размер выборки"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حجم العينة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Örnek boyutu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steekproefgrootte"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozmiar próbki"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cỡ mẫu"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ขนาดตัวอย่าง"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukuran sampel"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamaño de la muestra"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozmiar próbki"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamaño de la muestra"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taille de l'échantillon"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukuran sampel"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho da amostra"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimensione del campione"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozmiar próbki"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample size"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Размер выборки"
+          }
+        }
+      }
+    },
+    "Read": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读取"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "読む"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "읽기"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "leer"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leia"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Читать"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرأ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oku"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lees"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeczytaj"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อ่าน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baca"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "leer"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeczytaj"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "leer"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baca"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leia"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leggi"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przeczytaj"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Читать"
+          }
+        }
+      }
+    },
+    "Write": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写入"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫入"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "쓰기"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreiben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "escribir"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escreva"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Написать"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yaz"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schrijf"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisz"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viết"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เขียน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menulis"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "escribir"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisz"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "escribir"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menulis"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escreva"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napisz"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Написать"
+          }
+        }
+      }
+    },
+    "Unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不可用"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法使用"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法使用"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法使用"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用不可"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이용 불가"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indisponible"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht verfügbar"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No disponible"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non disponibile"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indisponível"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недоступно"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير متاح"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kullanılamıyor"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niet beschikbaar"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niedostępne"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có sẵn"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่พร้อมใช้งาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak tersedia"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No disponible"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niedostępne"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No disponible"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indisponible"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak tersedia"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indisponível"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non disponibile"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niedostępne"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unavailable"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недоступно"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

@@ -1,1494 +1,2790 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Auto-check" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Auto-check"
+  "sourceLanguage": "en",
+  "strings": {
+    "Auto-check": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自动检查"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动检查"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動檢查"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動檢查"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動檢查"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動檢查"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動檢查"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動檢查"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動チェック"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動チェック"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "자동 확인"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동 확인"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vérification automatique"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification automatique"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatische Überprüfung"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatische Überprüfung"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "verificación automática"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "verificación automática"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Controllo automatico"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controllo automatico"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verificação automática"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificação automática"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Автопроверка"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автопроверка"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الفحص التلقائي"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفحص التلقائي"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otomatik kontrol"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatik kontrol"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatische controle"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatische controle"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatyczne sprawdzenie"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczne sprawdzenie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tự động kiểm tra"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tự động kiểm tra"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตรวจสอบอัตโนมัติ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ตรวจสอบอัตโนมัติ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Periksa otomatis"
-          }
-        }
-      }
-    },
-    "Auto-install" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Auto-install"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Periksa otomatis"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自动安装"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "verificación automática"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動安裝"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczne sprawdzenie"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動安裝"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動安裝"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動インストール"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "verificación automática"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "자동 설치"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installation automatique"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification automatique"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatische Installation"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalación automática"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installazione automatica"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalação automática"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Автоматическая установка"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Periksa otomatis"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التثبيت التلقائي"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otomatik yükleme"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificação automática"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatische installatie"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controllo automatico"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatyczna instalacja"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczne sprawdzenie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tự động cài đặt"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-check"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ติดตั้งอัตโนมัติ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instal otomatis"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автопроверка"
           }
         }
       }
     },
-    "Automatic Updates" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatic Updates"
+    "Auto-install": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自动更新"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动安装"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動更新"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動安裝"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動更新"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動安裝"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動更新"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動安裝"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "自動更新"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動インストール"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "자동 업데이트"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동 설치"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mises à jour automatiques"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation automatique"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatische Updates"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatische Installation"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actualizaciones automáticas"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalación automática"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aggiornamenti automatici"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installazione automatica"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atualizações Automáticas"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalação automática"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Автоматические обновления"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автоматическая установка"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التحديثات التلقائية"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التثبيت التلقائي"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otomatik Güncellemeler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatik yükleme"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatische updates"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatische installatie"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Automatyczne aktualizacje"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczna instalacja"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cập nhật tự động"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tự động cài đặt"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อัพเดตอัตโนมัติ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ติดตั้งอัตโนมัติ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pembaruan Otomatis"
-          }
-        }
-      }
-    },
-    "Check for new versions in the background." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Check for new versions in the background."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instal otomatis"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "后台检查新版本。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalación automática"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "背景檢查新版本。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczna instalacja"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "背景檢查新版本。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "背景檢查新版本。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "バックグラウンドで新しいバージョンを確認します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalación automática"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "백그라운드에서 새 버전을 확인하세요."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recherchez les nouvelles versions en arrière-plan."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation automatique"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Suchen Sie im Hintergrund nach neuen Versionen."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Busque nuevas versiones en segundo plano."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verifica la presenza di nuove versioni in background."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verifique se há novas versões em segundo plano."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проверьте наличие новых версий в фоновом режиме."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instal otomatis"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التحقق من وجود إصدارات جديدة في الخلفية."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Arka planda yeni sürümleri kontrol edin."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalação automática"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Controleer op nieuwe versies op de achtergrond."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installazione automatica"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sprawdź dostępność nowych wersji w tle."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczna instalacja"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kiểm tra các phiên bản mới trong nền."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-install"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตรวจสอบเวอร์ชันใหม่ในเบื้องหลัง"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Periksa versi baru di latar belakang."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автоматическая установка"
           }
         }
       }
     },
-    "Core Capabilities" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Core Capabilities"
+    "Automatic Updates": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动更新"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動更新"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動更新"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "核心能力"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動更新"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "コア機能"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動更新"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "핵심 역량"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동 업데이트"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacités de base"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mises à jour automatiques"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kernkompetenzen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatische Updates"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacidades principales"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizaciones automáticas"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacità fondamentali"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiornamenti automatici"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacidades principais"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizações Automáticas"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Основные возможности"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автоматические обновления"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "القدرات الأساسية"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التحديثات التلقائية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temel Yetenekler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatik Güncellemeler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kerncapaciteiten"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatische updates"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podstawowe możliwości"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczne aktualizacje"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Năng lực cốt lõi"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cập nhật tự động"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ความสามารถหลัก"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อัพเดตอัตโนมัติ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kemampuan Inti"
-          }
-        }
-      }
-    },
-    "Download and apply updates with Sparkle." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Download and apply updates with Sparkle."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembaruan Otomatis"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "通过 Sparkle 下载并应用更新。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizaciones automáticas"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "透過 Sparkle 下載並套用更新。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczne aktualizacje"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "透過 Sparkle 下載並套用更新。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "透過 Sparkle 下載並套用更新。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sparkle を使用してアップデートをダウンロードして適用します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizaciones automáticas"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sparkle로 업데이트를 다운로드하고 적용하세요."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Téléchargez et appliquez les mises à jour avec Sparkle."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mises à jour automatiques"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laden Sie Updates mit Sparkle herunter und wenden Sie sie an."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Descargue y aplique actualizaciones con Sparkle."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scarica e applica gli aggiornamenti con Sparkle."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Baixe e aplique atualizações com Sparkle."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Загрузите и примените обновления с помощью Sparkle."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembaruan Otomatis"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قم بتنزيل التحديثات وتطبيقها باستخدام Sparkle."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sparkle ile güncellemeleri indirin ve uygulayın."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizações Automáticas"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Download and apply updates with Sparkle."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiornamenti automatici"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pobierz i zastosuj aktualizacje za pomocą Sparkle."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatyczne aktualizacje"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tải xuống và áp dụng các bản cập nhật với Sparkle."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic Updates"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดาวน์โหลดและใช้การอัปเดตด้วย Sparkle"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unduh dan terapkan pembaruan dengan Sparkle."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автоматические обновления"
           }
         }
       }
     },
-    "Integrates Sparkle to check for and install app updates automatically." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integrates Sparkle to check for and install app updates automatically."
+    "Check for new versions in the background.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "集成 Sparkle，自动检查并安装应用更新。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后台检查新版本。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "集成 Sparkle，自动检查并安装应用更新。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景檢查新版本。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "集成 Sparkle，自动检查并安装应用更新。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景檢查新版本。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "集成 Sparkle，自动检查并安装应用更新。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景檢查新版本。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sparkle を統合して、アプリの更新を自動的に確認してインストールします。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バックグラウンドで新しいバージョンを確認します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sparkle을 통합하여 앱 업데이트를 자동으로 확인하고 설치합니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "백그라운드에서 새 버전을 확인하세요."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Intègre Sparkle pour rechercher et installer automatiquement les mises à jour des applications."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherchez les nouvelles versions en arrière-plan."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integriert Sparkle, um automatisch nach App-Updates zu suchen und diese zu installieren."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchen Sie im Hintergrund nach neuen Versionen."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integra Sparkle para buscar e instalar actualizaciones de aplicaciones automáticamente."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busque nuevas versiones en segundo plano."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integra Sparkle per verificare e installare automaticamente gli aggiornamenti delle app."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica la presenza di nuove versioni in background."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integra o Sparkle para verificar e instalar atualizações de aplicativos automaticamente."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifique se há novas versões em segundo plano."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Интегрирует Sparkle для автоматической проверки и установки обновлений приложений."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверьте наличие новых версий в фоновом режиме."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يدمج Sparkle للتحقق من تحديثات التطبيق وتثبيتها تلقائيًا."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التحقق من وجود إصدارات جديدة في الخلفية."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uygulama güncellemelerini otomatik olarak kontrol etmek ve yüklemek için Sparkle'ı entegre eder."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arka planda yeni sürümleri kontrol edin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integreert Sparkle om app-updates automatisch te controleren en te installeren."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controleer op nieuwe versies op de achtergrond."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Integruje Sparkle w celu automatycznego sprawdzania i instalowania aktualizacji aplikacji."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdź dostępność nowych wersji w tle."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tích hợp Sparkle để tự động kiểm tra và cài đặt các bản cập nhật ứng dụng."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra các phiên bản mới trong nền."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ผสานรวม Sparkle เพื่อตรวจสอบและติดตั้งการอัปเดตแอปโดยอัตโนมัติ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ตรวจสอบเวอร์ชันใหม่ในเบื้องหลัง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mengintegrasikan Sparkle untuk memeriksa dan menginstal pembaruan aplikasi secara otomatis."
-          }
-        }
-      }
-    },
-    "Seamless Install" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seamless Install"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Periksa versi baru di latar belakang."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无缝安装"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busque nuevas versiones en segundo plano."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無縫安裝"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdź dostępność nowych wersji w tle."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無縫安裝"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無縫安裝"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "シームレスなインストール"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busque nuevas versiones en segundo plano."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "원활한 설치"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installation transparente"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherchez les nouvelles versions en arrière-plan."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nahtlose Installation"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalación perfecta"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Installazione senza interruzioni"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instalação perfeita"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Бесшовная установка"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Periksa versi baru di latar belakang."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تثبيت سلس"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sorunsuz Kurulum"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifique se há novas versões em segundo plano."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Naadloze installatie"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica la presenza di nuove versioni in background."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bezproblemowa instalacja"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprawdź dostępność nowych wersji w tle."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cài đặt liền mạch"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for new versions in the background."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การติดตั้งที่ไร้รอยต่อ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pemasangan yang Mulus"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверьте наличие новых версий в фоновом режиме."
           }
         }
       }
     },
-    "Settings → General → Updates" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Settings → General → Updates"
+    "Core Capabilities": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "设置 → 通用 → 更新"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定 → 一般 → 更新"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定 → 一般 → 更新"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定 → 一般 → 更新"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心能力"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定→一般→アップデート"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コア機能"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정 → 일반 → 업데이트"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "핵심 역량"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paramètres → Général → Mises à jour"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacités de base"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einstellungen → Allgemein → Updates"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kernkompetenzen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Configuración → General → Actualizaciones"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principales"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impostazioni → Generali → Aggiornamenti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità fondamentali"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Configurações → Geral → Atualizações"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Настройки → Общие → Обновления."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные возможности"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الإعدادات → عام → التحديثات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "القدرات الأساسية"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayarlar → Genel → Güncellemeler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temel Yetenekler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Instellingen → Algemeen → Updates"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kerncapaciteiten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ustawienia → Ogólne → Aktualizacje"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cài đặt → Chung → Cập nhật"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Năng lực cốt lõi"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การตั้งค่า → ทั่วไป → อัปเดต"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ความสามารถหลัก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pengaturan → Umum → Pembaruan"
-          }
-        }
-      }
-    },
-    "Surface update availability when found." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Surface update availability when found."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan Inti"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "发现新版本时提示可用更新。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principales"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "發現新版本時提示可用更新。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "發現新版本時提示可用更新。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "發現新版本時提示可用更新。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "見つかった場合は、Surface アップデートが利用可能になります。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principales"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "발견되면 Surface 업데이트를 사용할 수 있습니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disponibilité des mises à jour Surface une fois trouvées."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacités de base"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verfügbarkeit von Oberflächenaktualisierungen, wenn gefunden."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disponibilidad de actualización de Surface cuando se encuentre."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disponibilità dell'aggiornamento di Surface quando trovato."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disponibilidade de atualização do Surface quando encontrada."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Доступность обновления Surface при его обнаружении."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kemampuan Inti"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "توفر تحديث Surface عند العثور عليه."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bulunduğunda yüzey güncellemesinin kullanılabilirliği."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacidades principais"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beschikbaarheid van Surface-updates wanneer gevonden."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità fondamentali"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dostępność aktualizacji Surface po znalezieniu."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podstawowe możliwości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tính khả dụng của bản cập nhật bề mặt khi được tìm thấy."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core Capabilities"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ความพร้อมใช้งานของการอัปเดต Surface เมื่อพบ"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ketersediaan pembaruan permukaan saat ditemukan."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Основные возможности"
           }
         }
       }
     },
-    "Update Notices" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Update Notices"
+    "Download and apply updates with Sparkle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新提醒"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过 Sparkle 下载并应用更新。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新提醒"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透過 Sparkle 下載並套用更新。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新提醒"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透過 Sparkle 下載並套用更新。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新提醒"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透過 Sparkle 下載並套用更新。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アップデートのお知らせ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sparkle を使用してアップデートをダウンロードして適用します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "업데이트 공지"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sparkle로 업데이트를 다운로드하고 적용하세요."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avis de mise à jour"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargez et appliquez les mises à jour avec Sparkle."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualisierungshinweise"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden Sie Updates mit Sparkle herunter und wenden Sie sie an."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avisos de actualización"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargue y aplique actualizaciones con Sparkle."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avvisi di aggiornamento"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica e applica gli aggiornamenti con Sparkle."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avisos de atualização"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixe e aplique atualizações com Sparkle."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Уведомления об обновлении"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузите и примените обновления с помощью Sparkle."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إشعارات التحديث"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قم بتنزيل التحديثات وتطبيقها باستخدام Sparkle."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bildirimleri Güncelle"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sparkle ile güncellemeleri indirin ve uygulayın."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Update mededelingen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualizuj powiadomienia"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz i zastosuj aktualizacje za pomocą Sparkle."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cập nhật thông báo"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải xuống và áp dụng các bản cập nhật với Sparkle."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปรับปรุงประกาศ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดาวน์โหลดและใช้การอัปเดตด้วย Sparkle"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Perbarui Pemberitahuan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh dan terapkan pembaruan dengan Sparkle."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargue y aplique actualizaciones con Sparkle."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz i zastosuj aktualizacje za pomocą Sparkle."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargue y aplique actualizaciones con Sparkle."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Téléchargez et appliquez les mises à jour avec Sparkle."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh dan terapkan pembaruan dengan Sparkle."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixe e aplique atualizações com Sparkle."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica e applica gli aggiornamenti con Sparkle."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz i zastosuj aktualizacje za pomocą Sparkle."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and apply updates with Sparkle."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузите и примените обновления с помощью Sparkle."
           }
         }
       }
     },
-    "Where to Find It" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Where to Find It"
+    "Integrates Sparkle to check for and install app updates automatically.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用入口"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "集成 Sparkle，自动检查并安装应用更新。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用入口"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "集成 Sparkle，自动检查并安装应用更新。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用入口"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "集成 Sparkle，自动检查并安装应用更新。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用入口"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "集成 Sparkle，自动检查并安装应用更新。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "どこで見つけられるか"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sparkle を統合して、アプリの更新を自動的に確認してインストールします。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "찾을 수 있는 곳"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sparkle을 통합하여 앱 업데이트를 자동으로 확인하고 설치합니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Où le trouver"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intègre Sparkle pour rechercher et installer automatiquement les mises à jour des applications."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wo es zu finden ist"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integriert Sparkle, um automatisch nach App-Updates zu suchen und diese zu installieren."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dónde encontrarlo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integra Sparkle para buscar e instalar actualizaciones de aplicaciones automáticamente."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dove trovarlo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integra Sparkle per verificare e installare automaticamente gli aggiornamenti delle app."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Onde encontrar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integra o Sparkle para verificar e instalar atualizações de aplicativos automaticamente."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Где это найти"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Интегрирует Sparkle для автоматической проверки и установки обновлений приложений."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "أين يمكن العثور عليه"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يدمج Sparkle للتحقق من تحديثات التطبيق وتثبيتها تلقائيًا."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerede Bulunur?"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulama güncellemelerini otomatik olarak kontrol etmek ve yüklemek için Sparkle'ı entegre eder."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Waar u het kunt vinden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integreert Sparkle om app-updates automatisch te controleren en te installeren."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gdzie to znaleźć"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integruje Sparkle w celu automatycznego sprawdzania i instalowania aktualizacji aplikacji."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tìm nó ở đâu"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tích hợp Sparkle để tự động kiểm tra và cài đặt các bản cập nhật ứng dụng."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จะหาได้ที่ไหน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ผสานรวม Sparkle เพื่อตรวจสอบและติดตั้งการอัปเดตแอปโดยอัตโนมัติ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dimana Menemukannya"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengintegrasikan Sparkle untuk memeriksa dan menginstal pembaruan aplikasi secara otomatis."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integra Sparkle para buscar e instalar actualizaciones de aplicaciones automáticamente."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integruje Sparkle w celu automatycznego sprawdzania i instalowania aktualizacji aplikacji."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integra Sparkle para buscar e instalar actualizaciones de aplicaciones automáticamente."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intègre Sparkle pour rechercher et installer automatiquement les mises à jour des applications."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengintegrasikan Sparkle untuk memeriksa dan menginstal pembaruan aplikasi secara otomatis."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integra o Sparkle para verificar e instalar atualizações de aplicativos automaticamente."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integra Sparkle per verificare e installare automaticamente gli aggiornamenti delle app."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integruje Sparkle w celu automatycznego sprawdzania i instalowania aktualizacji aplikacji."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrates Sparkle to check for and install app updates automatically."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Интегрирует Sparkle для автоматической проверки и установки обновлений приложений."
+          }
+        }
+      }
+    },
+    "Seamless Install": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无缝安装"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無縫安裝"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無縫安裝"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無縫安裝"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "シームレスなインストール"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원활한 설치"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation transparente"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nahtlose Installation"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalación perfecta"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installazione senza interruzioni"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalação perfeita"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бесшовная установка"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تثبيت سلس"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorunsuz Kurulum"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naadloze installatie"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezproblemowa instalacja"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt liền mạch"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การติดตั้งที่ไร้รอยต่อ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pemasangan yang Mulus"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalación perfecta"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezproblemowa instalacja"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalación perfecta"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation transparente"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pemasangan yang Mulus"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalação perfeita"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installazione senza interruzioni"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezproblemowa instalacja"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seamless Install"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бесшовная установка"
+          }
+        }
+      }
+    },
+    "Settings → General → Updates": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置 → 通用 → 更新"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定 → 一般 → 更新"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定 → 一般 → 更新"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定 → 一般 → 更新"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定→一般→アップデート"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "설정 → 일반 → 업데이트"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paramètres → Général → Mises à jour"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen → Allgemein → Updates"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración → General → Actualizaciones"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni → Generali → Aggiornamenti"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurações → Geral → Atualizações"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки → Общие → Обновления."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعدادات → عام → التحديثات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar → Genel → Güncellemeler"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instellingen → Algemeen → Updates"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustawienia → Ogólne → Aktualizacje"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt → Chung → Cập nhật"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การตั้งค่า → ทั่วไป → อัปเดต"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengaturan → Umum → Pembaruan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración → General → Actualizaciones"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustawienia → Ogólne → Aktualizacje"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración → General → Actualizaciones"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paramètres → Général → Mises à jour"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengaturan → Umum → Pembaruan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurações → Geral → Atualizações"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni → Generali → Aggiornamenti"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ustawienia → Ogólne → Aktualizacje"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings → General → Updates"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки → Общие → Обновления."
+          }
+        }
+      }
+    },
+    "Surface update availability when found.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发现新版本时提示可用更新。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "發現新版本時提示可用更新。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "發現新版本時提示可用更新。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "發現新版本時提示可用更新。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "見つかった場合は、Surface アップデートが利用可能になります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "발견되면 Surface 업데이트를 사용할 수 있습니다."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilité des mises à jour Surface une fois trouvées."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verfügbarkeit von Oberflächenaktualisierungen, wenn gefunden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilidad de actualización de Surface cuando se encuentre."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilità dell'aggiornamento di Surface quando trovato."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilidade de atualização do Surface quando encontrada."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступность обновления Surface при его обнаружении."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توفر تحديث Surface عند العثور عليه."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bulunduğunda yüzey güncellemesinin kullanılabilirliği."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschikbaarheid van Surface-updates wanneer gevonden."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostępność aktualizacji Surface po znalezieniu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tính khả dụng của bản cập nhật bề mặt khi được tìm thấy."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ความพร้อมใช้งานของการอัปเดต Surface เมื่อพบ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketersediaan pembaruan permukaan saat ditemukan."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilidad de actualización de Surface cuando se encuentre."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostępność aktualizacji Surface po znalezieniu."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilidad de actualización de Surface cuando se encuentre."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilité des mises à jour Surface une fois trouvées."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketersediaan pembaruan permukaan saat ditemukan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilidade de atualização do Surface quando encontrada."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibilità dell'aggiornamento di Surface quando trovato."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dostępność aktualizacji Surface po znalezieniu."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Surface update availability when found."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступность обновления Surface при его обнаружении."
+          }
+        }
+      }
+    },
+    "Update Notices": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新提醒"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新提醒"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新提醒"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新提醒"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートのお知らせ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "업데이트 공지"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avis de mise à jour"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisierungshinweise"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de actualización"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvisi di aggiornamento"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de atualização"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уведомления об обновлении"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إشعارات التحديث"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bildirimleri Güncelle"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update mededelingen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualizuj powiadomienia"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cập nhật thông báo"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปรับปรุงประกาศ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perbarui Pemberitahuan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de actualización"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualizuj powiadomienia"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de actualización"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avis de mise à jour"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perbarui Pemberitahuan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de atualização"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvisi di aggiornamento"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualizuj powiadomienia"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update Notices"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Уведомления об обновлении"
+          }
+        }
+      }
+    },
+    "Where to Find It": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用入口"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用入口"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用入口"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用入口"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どこで見つけられるか"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "찾을 수 있는 곳"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Où le trouver"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wo es zu finden ist"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dónde encontrarlo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dove trovarlo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onde encontrar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Где это найти"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أين يمكن العثور عليه"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nerede Bulunur?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waar u het kunt vinden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gdzie to znaleźć"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm nó ở đâu"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จะหาได้ที่ไหน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimana Menemukannya"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dónde encontrarlo"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gdzie to znaleźć"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dónde encontrarlo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Où le trouver"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimana Menemukannya"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onde encontrar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dove trovarlo"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gdzie to znaleźć"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Find It"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Где это найти"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

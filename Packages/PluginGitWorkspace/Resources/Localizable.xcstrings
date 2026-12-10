@@ -1,2486 +1,4646 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%lld" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld"
-          }
-        }
-      }
-    },
-    "Branch" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Branch"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分支"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分支"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分支"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分支"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支店"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "지점"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Branche"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zweig"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sucursal"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ramo"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Filial"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Филиал"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فرع"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Şube"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tak"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oddział"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "chi nhánh"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สาขา"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cabang"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
           }
         }
       }
     },
-    "Changes" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Changes"
+    "Branch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "变更"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分支"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "變更"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分支"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "變更"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分支"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "變更"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分支"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "変更点"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支店"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "변경 사항"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지점"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Changements"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branche"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Änderungen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zweig"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cambios"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sucursal"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cambiamenti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ramo"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mudanças"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filial"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Изменения"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Филиал"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التغييرات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فرع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Değişiklikler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şube"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Veranderingen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tak"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zmiany"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oddział"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thay đổi"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chi nhánh"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การเปลี่ยนแปลง"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สาขา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Perubahan"
-          }
-        }
-      }
-    },
-    "Choose a project to view its Git history and working tree." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose a project to view its Git history and working tree."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cabang"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择一个项目以查看其 Git 历史和工作区。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sucursal"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇一個專案以檢視其 Git 歷史和工作區。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oddział"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇一個專案以檢視其 Git 歷史和工作區。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇一個專案以檢視其 Git 歷史和工作區。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトを選択すると、その Git 履歴と作業ツリーが表示されます。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sucursal"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git 기록과 작업 트리를 보려면 프로젝트를 선택하세요."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez un projet pour afficher son historique Git et son arborescence de travail."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branche"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wählen Sie ein Projekt aus, um dessen Git-Verlauf und Arbeitsbaum anzuzeigen."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elija un proyecto para ver su historial de Git y su árbol de trabajo."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli un progetto per visualizzarne la cronologia Git e l'albero di lavoro."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escolha um projeto para visualizar seu histórico e árvore de trabalho do Git."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите проект, чтобы просмотреть его историю Git и рабочее дерево."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cabang"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اختر مشروعًا لعرض سجل Git وشجرة العمل الخاصة به."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git geçmişini ve çalışma ağacını görüntülemek için bir proje seçin."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filial"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kies een project om de Git-geschiedenis en werkboom te bekijken."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ramo"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz projekt, aby wyświetlić jego historię Git i drzewo robocze."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oddział"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn một dự án để xem lịch sử Git và sơ đồ hoạt động của nó."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branch"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกโปรเจ็กต์เพื่อดูประวัติ Git และแผนผังการทำงาน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih proyek untuk melihat riwayat Git dan pohon kerjanya."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Филиал"
           }
         }
       }
     },
-    "Detached HEAD" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Detached HEAD"
+    "Changes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分离 HEAD"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "变更"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分離 HEAD"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "變更"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分離 HEAD"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "變更"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "分離 HEAD"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "變更"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "デタッチドヘッド"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変更点"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "분리된 HEAD"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "변경 사항"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TÊTE détachée"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changements"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Freistehender KOPF"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Änderungen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CABEZA independiente"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambios"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TESTA staccata"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiamenti"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "CABEÇA Destacada"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudanças"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Отдельная ГОЛОВКА"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменения"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "رأس منفصل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التغييرات"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Müstakil BAŞLIK"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Değişiklikler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vrijstaand HOOFD"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veranderingen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Odłączona GŁOWA"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmiany"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ĐẦU tách rời"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thay đổi"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HEAD เดี่ยว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การเปลี่ยนแปลง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "KEPALA terpisah"
-          }
-        }
-      }
-    },
-    "Git Workspace" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git Workspace"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perubahan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git 工作区"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambios"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git 工作區"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmiany"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git 工作區"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git 工作區"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git ワークスペース"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambios"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git 작업공간"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Espace de travail Git"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changements"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git-Arbeitsbereich"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Espacio de trabajo de Git"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Area di lavoro Git"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Espaço de trabalho Git"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Рабочая область Git"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perubahan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مساحة عمل جيت"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git Çalışma Alanı"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudanças"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git-werkruimte"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiamenti"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obszar roboczy Gita"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zmiany"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không gian làm việc Git"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "พื้นที่ทำงาน Git"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ruang Kerja Git"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменения"
           }
         }
       }
     },
-    "Loading Git status…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Loading Git status…"
+    "Choose a project to view its Git history and working tree.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在加载 Git 状态…"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择一个项目以查看其 Git 历史和工作区。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在載入 Git 狀態…"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個專案以檢視其 Git 歷史和工作區。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在載入 Git 狀態…"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個專案以檢視其 Git 歷史和工作區。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在載入 Git 狀態…"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個專案以檢視其 Git 歷史和工作區。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git ステータスを読み込み中…"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトを選択すると、その Git 履歴と作業ツリーが表示されます。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git 상태 로드 중…"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 기록과 작업 트리를 보려면 프로젝트를 선택하세요."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chargement du statut Git…"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez un projet pour afficher son historique Git et son arborescence de travail."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git-Status wird geladen…"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wählen Sie ein Projekt aus, um dessen Git-Verlauf und Arbeitsbaum anzuzeigen."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cargando estado de Git..."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elija un proyecto para ver su historial de Git y su árbol de trabajo."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Caricamento stato Git…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli un progetto per visualizzarne la cronologia Git e l'albero di lavoro."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Carregando o status do Git…"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha um projeto para visualizar seu histórico e árvore de trabalho do Git."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Загрузка статуса Git…"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите проект, чтобы просмотреть его историю Git и рабочее дерево."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "جارٍ تحميل حالة Git..."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر مشروعًا لعرض سجل Git وشجرة العمل الخاصة به."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git durumu yükleniyor…"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git geçmişini ve çalışma ağacını görüntülemek için bir proje seçin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git-status laden…"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kies een project om de Git-geschiedenis en werkboom te bekijken."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ładowanie statusu Gita…"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt, aby wyświetlić jego historię Git i drzewo robocze."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đang tải trạng thái Git…"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn một dự án để xem lịch sử Git và sơ đồ hoạt động của nó."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังโหลดสถานะ Git..."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกโปรเจ็กต์เพื่อดูประวัติ Git และแผนผังการทำงาน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memuat status Git…"
-          }
-        }
-      }
-    },
-    "No commits yet." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No commits yet."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih proyek untuk melihat riwayat Git dan pohon kerjanya."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暂无提交。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elija un proyecto para ver su historial de Git y su árbol de trabajo."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無提交。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt, aby wyświetlić jego historię Git i drzewo robocze."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無提交。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫無提交。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "まだコミットはありません。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elija un proyecto para ver su historial de Git y su árbol de trabajo."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "아직 커밋이 없습니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun commit pour l'instant."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez un projet pour afficher son historique Git et son arborescence de travail."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Noch keine Commits."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aún no hay compromisos."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun impegno ancora."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ainda não há commits."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Никаких коммитов пока нет."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih proyek untuk melihat riwayat Git dan pohon kerjanya."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يلتزم بعد."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Henüz taahhüt yok."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha um projeto para visualizar seu histórico e árvore de trabalho do Git."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nog geen toezeggingen."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli un progetto per visualizzarne la cronologia Git e l'albero di lavoro."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie ma jeszcze żadnych zatwierdzeń."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt, aby wyświetlić jego historię Git i drzewo robocze."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chưa có cam kết nào."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a project to view its Git history and working tree."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยังไม่มีข้อผูกพัน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Belum ada komitmen."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите проект, чтобы просмотреть его историю Git и рабочее дерево."
           }
         }
       }
     },
-    "No project selected" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No project selected"
+    "Detached HEAD": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未选择项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分离 HEAD"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇專案"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分離 HEAD"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇專案"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分離 HEAD"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇專案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分離 HEAD"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトが選択されていません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デタッチドヘッド"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택한 프로젝트가 없습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "분리된 HEAD"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun projet sélectionné"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TÊTE détachée"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kein Projekt ausgewählt"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freistehender KOPF"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ningún proyecto seleccionado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CABEZA independiente"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun progetto selezionato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TESTA staccata"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhum projeto selecionado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CABEÇA Destacada"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проект не выбран"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отдельная ГОЛОВКА"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لم يتم تحديد أي مشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رأس منفصل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiçbir proje seçilmedi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Müstakil BAŞLIK"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen project geselecteerd"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrijstaand HOOFD"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie wybrano projektu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odłączona GŁOWA"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có dự án nào được chọn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ĐẦU tách rời"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่ได้เลือกโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HEAD เดี่ยว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada proyek yang dipilih"
-          }
-        }
-      }
-    },
-    "None" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "None"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KEPALA terpisah"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CABEZA independiente"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odłączona GŁOWA"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "なし"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CABEZA independiente"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "없음"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TÊTE détachée"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ninguno"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessuno"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhum"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нет"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KEPALA terpisah"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا شيء"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yok"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CABEÇA Destacada"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TESTA staccata"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Żadne"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odłączona GŁOWA"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "không có"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detached HEAD"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มี"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отдельная ГОЛОВКА"
           }
         }
       }
     },
-    "Recent Commits" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recent Commits"
+    "Git Workspace": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最近提交"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 工作区"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最近提交"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 工作區"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最近提交"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 工作區"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最近提交"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 工作區"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "最近のコミット"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git ワークスペース"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "최근 커밋"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 작업공간"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Engagements récents"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espace de travail Git"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktuelle Commits"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git-Arbeitsbereich"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Confirmaciones recientes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espacio de trabajo de Git"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impegni recenti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Area di lavoro Git"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Confirmações recentes"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espaço de trabalho Git"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Недавние коммиты"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рабочая область Git"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الالتزامات الأخيرة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساحة عمل جيت"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Son Taahhütler"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Çalışma Alanı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recente toezeggingen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git-werkruimte"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ostatnie zobowiązania"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obszar roboczy Gita"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cam kết gần đây"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không gian làm việc Git"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ความมุ่งมั่นล่าสุด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "พื้นที่ทำงาน Git"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Komitmen Terbaru"
-          }
-        }
-      }
-    },
-    "Refresh" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Refresh"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruang Kerja Git"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "刷新"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espacio de trabajo de Git"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新整理"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obszar roboczy Gita"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新整理"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "重新整理"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "リフレッシュ"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espacio de trabajo de Git"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "새로고침"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actualiser"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espace de travail Git"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualisieren"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actualizar"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aggiorna"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Atualizar"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обновить"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruang Kerja Git"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تحديث"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yenile"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espaço de trabalho Git"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vernieuwen"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Area di lavoro Git"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Odśwież"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obszar roboczy Gita"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Làm mới"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Workspace"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รีเฟรช"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Segarkan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рабочая область Git"
           }
         }
       }
     },
-    "Remote" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remote"
+    "Loading Git status…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "远程"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在加载 Git 状态…"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "遠端"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入 Git 狀態…"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "遠端"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入 Git 狀態…"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "遠端"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入 Git 狀態…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "リモート"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git ステータスを読み込み中…"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "원격"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git 상태 로드 중…"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "À distance"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargement du statut Git…"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fernbedienung"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git-Status wird geladen…"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remoto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando estado de Git..."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remoto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricamento stato Git…"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remoto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carregando o status do Git…"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Удаленный"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузка статуса Git…"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "بعيد"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ تحميل حالة Git..."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uzaktan"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git durumu yükleniyor…"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Op afstand"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git-status laden…"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zdalny"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ładowanie statusu Gita…"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Từ xa"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải trạng thái Git…"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ระยะไกล"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กำลังโหลดสถานะ Git..."
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Terpencil"
-          }
-        }
-      }
-    },
-    "Repository Status" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Repository Status"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memuat status Git…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "仓库状态"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando estado de Git..."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "儲存庫狀態"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ładowanie statusu Gita…"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "儲存庫狀態"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "儲存庫狀態"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "リポジトリのステータス"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando estado de Git..."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "저장소 상태"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Statut du référentiel"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargement du statut Git…"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Repository-Status"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Estado del repositorio"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stato dell'archivio"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Status do repositório"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Статус репозитория"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memuat status Git…"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حالة المستودع"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Depo Durumu"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carregando o status do Git…"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bewaarplaatsstatus"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricamento stato Git…"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stan repozytorium"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ładowanie statusu Gita…"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trạng thái kho lưu trữ"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading Git status…"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สถานะพื้นที่เก็บข้อมูล"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Status Repositori"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузка статуса Git…"
           }
         }
       }
     },
-    "Select a Project" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select a Project"
+    "No commits yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择一个项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无提交。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇一個專案"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無提交。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇一個專案"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無提交。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇一個專案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫無提交。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトを選択してください"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだコミットはありません。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 선택"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "아직 커밋이 없습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sélectionnez un projet"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun commit pour l'instant."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wählen Sie ein Projekt aus"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Commits."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleccione un proyecto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay compromisos."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona un progetto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun impegno ancora."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione um projeto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há commits."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите проект"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Никаких коммитов пока нет."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حدد المشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يلتزم بعد."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bir Proje Seçin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henüz taahhüt yok."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer een project"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nog geen toezeggingen."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz projekt"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze żadnych zatwierdzeń."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn một dự án"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có cam kết nào."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยังไม่มีข้อผูกพัน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih Proyek"
-          }
-        }
-      }
-    },
-    "Staged" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Staged"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada komitmen."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暂存"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay compromisos."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫存"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze żadnych zatwierdzeń."
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫存"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "暫存"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "段階的"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay compromisos."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "단계적"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mise en scène"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun commit pour l'instant."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inszeniert"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "puesta en escena"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In scena"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Encenado"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Постановочный"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum ada komitmen."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "نظموا"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aşamalı"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há commits."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geënsceneerd"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun impegno ancora."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inscenizacja"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie ma jeszcze żadnych zatwierdzeń."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đã dàn dựng"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No commits yet."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จัดฉาก"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dipentaskan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Никаких коммитов пока нет."
           }
         }
       }
     },
-    "Unable to Load Git" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unable to Load Git"
+    "No project selected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法加载 Git"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未选择项目"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法載入 Git"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇專案"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法載入 Git"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇專案"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法載入 Git"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇專案"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gitをロードできません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトが選択されていません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git을 로드할 수 없습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택한 프로젝트가 없습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossible de charger Git"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun projet sélectionné"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git kann nicht geladen werden"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Projekt ausgewählt"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se puede cargar Git"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún proyecto seleccionado"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile caricare Git"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun progetto selezionato"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Não foi possível carregar o Git"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum projeto selecionado"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Невозможно загрузить Git"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проект не выбран"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "غير قادر على تحميل جيت"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم تحديد أي مشروع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Git Yüklenemiyor"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiçbir proje seçilmedi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kan Git niet laden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen project geselecteerd"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie można załadować Gita"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không thể tải Git"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có dự án nào được chọn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โหลด Git ไม่ได้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่ได้เลือกโครงการ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak Dapat Memuat Git"
-          }
-        }
-      }
-    },
-    "View the current project's commit history and working tree status." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "View the current project's commit history and working tree status."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada proyek yang dipilih"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "查看当前项目的提交历史和工作区状态。"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún proyecto seleccionado"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "檢視當前專案的提交歷史和工作區狀態。"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano projektu"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "檢視當前專案的提交歷史和工作區狀態。"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "檢視當前專案的提交歷史和工作區狀態。"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在のプロジェクトのコミット履歴と作業ツリーのステータスを表示します。"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún proyecto seleccionado"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "현재 프로젝트의 커밋 내역과 작업 트리 상태를 확인합니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Affichez l'historique des validations du projet en cours et l'état de l'arborescence de travail."
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun projet sélectionné"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zeigen Sie den Commit-Verlauf und den Status des Arbeitsbaums des aktuellen Projekts an."
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ver el historial de confirmaciones del proyecto actual y el estado del árbol de trabajo."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualizza la cronologia dei commit del progetto corrente e lo stato dell'albero di lavoro."
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualize o histórico de commits e o status da árvore de trabalho do projeto atual."
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Просмотрите историю коммитов текущего проекта и состояние рабочего дерева."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada proyek yang dipilih"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عرض سجل التزام المشروع الحالي وحالة شجرة العمل."
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geçerli projenin taahhüt geçmişini ve çalışma ağacı durumunu görüntüleyin."
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum projeto selecionado"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bekijk de commitgeschiedenis en de werkboomstatus van het huidige project."
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun progetto selezionato"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyświetl historię zatwierdzeń bieżącego projektu i status drzewa roboczego."
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xem lịch sử cam kết của dự án hiện tại và trạng thái cây làm việc."
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดูประวัติการคอมมิตของโปรเจ็กต์ปัจจุบันและสถานะแผนผังการทำงาน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lihat riwayat penerapan proyek saat ini dan status pohon kerja."
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проект не выбран"
           }
         }
       }
     },
-    "Working Tree" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Working Tree"
+    "None": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作区"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ワーキングツリー"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "なし"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "워킹 트리"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "없음"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Arbre de travail"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Arbeitsbaum"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Árbol de trabajo"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguno"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Albero di lavoro"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuno"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Árvore de trabalho"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Рабочее дерево"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شجرة العمل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا شيء"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çalışma Ağacı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yok"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werkende boom"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Drzewo robocze"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żadne"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cây làm việc"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "không có"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ต้นไม้ทำงาน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มี"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pohon Kerja"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguno"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żadne"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguno"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuno"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żadne"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет"
           }
         }
       }
     },
-    "Working tree is clean" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Working tree is clean"
+    "Recent Commits": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作区是干净的"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近提交"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區是乾淨的"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近提交"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區是乾淨的"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近提交"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "工作區是乾淨的"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近提交"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "作業ツリーはきれいです"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近のコミット"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "일하는 나무가 깨끗하다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 커밋"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'arbre de travail est propre"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Engagements récents"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Arbeitsbaum ist sauber"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle Commits"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El árbol de trabajo está limpio."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmaciones recientes"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'albero funzionante è pulito"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impegni recenti"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A árvore de trabalho está limpa"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmações recentes"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Рабочее дерево чистое"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недавние коммиты"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شجرة العمل نظيفة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الالتزامات الأخيرة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Çalışan ağaç temiz"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son Taahhütler"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Werkende boom is schoon"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recente toezeggingen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Drzewo robocze jest czyste"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnie zobowiązania"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cây làm việc sạch sẽ"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cam kết gần đây"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ต้นไม้ทำงานมีความสะอาด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ความมุ่งมั่นล่าสุด"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pohon yang berfungsi bersih"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komitmen Terbaru"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmaciones recientes"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnie zobowiązania"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmaciones recientes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Engagements récents"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komitmen Terbaru"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmações recentes"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impegni recenti"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnie zobowiązania"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recent Commits"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недавние коммиты"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リフレッシュ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새로고침"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualiser"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizar"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحديث"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenile"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vernieuwen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odśwież"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Làm mới"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รีเฟรช"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segarkan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odśwież"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualiser"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segarkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odśwież"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить"
+          }
+        }
+      }
+    },
+    "Remote": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远程"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遠端"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遠端"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遠端"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモート"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "원격"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À distance"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fernbedienung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remoto"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remoto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remoto"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удаленный"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعيد"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzaktan"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Op afstand"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdalny"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Từ xa"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ระยะไกล"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terpencil"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remoto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdalny"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remoto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À distance"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terpencil"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remoto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remoto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zdalny"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remote"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удаленный"
+          }
+        }
+      }
+    },
+    "Repository Status": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仓库状态"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存庫狀態"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存庫狀態"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存庫狀態"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リポジトリのステータス"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "저장소 상태"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statut du référentiel"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository-Status"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado del repositorio"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato dell'archivio"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status do repositório"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Статус репозитория"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حالة المستودع"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depo Durumu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bewaarplaatsstatus"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stan repozytorium"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trạng thái kho lưu trữ"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สถานะพื้นที่เก็บข้อมูล"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status Repositori"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado del repositorio"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stan repozytorium"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado del repositorio"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statut du référentiel"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status Repositori"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status do repositório"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato dell'archivio"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stan repozytorium"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository Status"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Статус репозитория"
+          }
+        }
+      }
+    },
+    "Select a Project": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择一个项目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個專案"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個專案"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇一個專案"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトを選択してください"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 선택"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un projet"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wählen Sie ein Projekt aus"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccione un proyecto"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un progetto"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um projeto"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите проект"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدد المشروع"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir Proje Seçin"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een project"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn một dự án"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกโครงการ"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih Proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccione un proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccione un proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un projet"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih Proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a Project"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите проект"
+          }
+        }
+      }
+    },
+    "Staged": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂存"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫存"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫存"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫存"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "段階的"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "단계적"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mise en scène"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inszeniert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "puesta en escena"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In scena"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encenado"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Постановочный"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نظموا"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aşamalı"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geënsceneerd"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscenizacja"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã dàn dựng"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "จัดฉาก"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dipentaskan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "puesta en escena"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscenizacja"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "puesta en escena"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mise en scène"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dipentaskan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encenado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In scena"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inscenizacja"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Staged"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Постановочный"
+          }
+        }
+      }
+    },
+    "Unable to Load Git": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法加载 Git"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法載入 Git"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法載入 Git"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法載入 Git"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gitをロードできません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git을 로드할 수 없습니다."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de charger Git"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git kann nicht geladen werden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede cargar Git"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile caricare Git"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível carregar o Git"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Невозможно загрузить Git"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير قادر على تحميل جيت"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Git Yüklenemiyor"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan Git niet laden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można załadować Gita"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể tải Git"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โหลด Git ไม่ได้"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Dapat Memuat Git"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede cargar Git"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można załadować Gita"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede cargar Git"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de charger Git"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak Dapat Memuat Git"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível carregar o Git"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile caricare Git"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można załadować Gita"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Load Git"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Невозможно загрузить Git"
+          }
+        }
+      }
+    },
+    "View the current project's commit history and working tree status.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看当前项目的提交历史和工作区状态。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢視當前專案的提交歷史和工作區狀態。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢視當前專案的提交歷史和工作區狀態。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢視當前專案的提交歷史和工作區狀態。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のプロジェクトのコミット履歴と作業ツリーのステータスを表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현재 프로젝트의 커밋 내역과 작업 트리 상태를 확인합니다."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affichez l'historique des validations du projet en cours et l'état de l'arborescence de travail."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeigen Sie den Commit-Verlauf und den Status des Arbeitsbaums des aktuellen Projekts an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver el historial de confirmaciones del proyecto actual y el estado del árbol de trabajo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizza la cronologia dei commit del progetto corrente e lo stato dell'albero di lavoro."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualize o histórico de commits e o status da árvore de trabalho do projeto atual."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотрите историю коммитов текущего проекта и состояние рабочего дерева."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض سجل التزام المشروع الحالي وحالة شجرة العمل."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçerli projenin taahhüt geçmişini ve çalışma ağacı durumunu görüntüleyin."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekijk de commitgeschiedenis en de werkboomstatus van het huidige project."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyświetl historię zatwierdzeń bieżącego projektu i status drzewa roboczego."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem lịch sử cam kết của dự án hiện tại và trạng thái cây làm việc."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดูประวัติการคอมมิตของโปรเจ็กต์ปัจจุบันและสถานะแผนผังการทำงาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat riwayat penerapan proyek saat ini dan status pohon kerja."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver el historial de confirmaciones del proyecto actual y el estado del árbol de trabajo."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyświetl historię zatwierdzeń bieżącego projektu i status drzewa roboczego."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver el historial de confirmaciones del proyecto actual y el estado del árbol de trabajo."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affichez l'historique des validations du projet en cours et l'état de l'arborescence de travail."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lihat riwayat penerapan proyek saat ini dan status pohon kerja."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualize o histórico de commits e o status da árvore de trabalho do projeto atual."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualizza la cronologia dei commit del progetto corrente e lo stato dell'albero di lavoro."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyświetl historię zatwierdzeń bieżącego projektu i status drzewa roboczego."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View the current project's commit history and working tree status."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Просмотрите историю коммитов текущего проекта и состояние рабочего дерева."
+          }
+        }
+      }
+    },
+    "Working Tree": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作区"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ワーキングツリー"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "워킹 트리"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbre de travail"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbeitsbaum"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Árbol de trabajo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albero di lavoro"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Árvore de trabalho"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рабочее дерево"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شجرة العمل"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çalışma Ağacı"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkende boom"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drzewo robocze"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cây làm việc"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ต้นไม้ทำงาน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohon Kerja"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Árbol de trabajo"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drzewo robocze"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Árbol de trabajo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arbre de travail"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohon Kerja"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Árvore de trabalho"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albero di lavoro"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drzewo robocze"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working Tree"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рабочее дерево"
+          }
+        }
+      }
+    },
+    "Working tree is clean": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作区是干净的"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區是乾淨的"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區是乾淨的"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作區是乾淨的"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作業ツリーはきれいです"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일하는 나무가 깨끗하다"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'arbre de travail est propre"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Arbeitsbaum ist sauber"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El árbol de trabajo está limpio."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'albero funzionante è pulito"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A árvore de trabalho está limpa"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рабочее дерево чистое"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شجرة العمل نظيفة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çalışan ağaç temiz"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkende boom is schoon"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drzewo robocze jest czyste"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cây làm việc sạch sẽ"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ต้นไม้ทำงานมีความสะอาด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohon yang berfungsi bersih"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El árbol de trabajo está limpio."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drzewo robocze jest czyste"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El árbol de trabajo está limpio."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'arbre de travail est propre"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pohon yang berfungsi bersih"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A árvore de trabalho está limpa"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'albero funzionante è pulito"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drzewo robocze jest czyste"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working tree is clean"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рабочее дерево чистое"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

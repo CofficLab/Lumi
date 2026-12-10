@@ -1,626 +1,1166 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "%lld × %lld" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "%1$lld × %2$lld"
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld × %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$lld × %2$lld"
-          }
-        }
-      }
-    },
-    "HTML Canvas" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML Canvas"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 画布"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 畫布"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 畫布"
+        "da": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 畫布"
+        "el": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTMLキャンバス"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 캔버스"
+        "fi": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toile HTML"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-Canvas"
+        "he": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lienzo HTML"
+        "hi": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tela HTML"
+        "hr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tela HTML"
+        "hu": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-холст"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قماش HTML"
+        "nb": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML Kanvası"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-canvas"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Płótno HTML"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Canvas HTML"
+        "sv": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld × %2$lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ผ้าใบ HTML"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kanvas HTML"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld × %2$lld"
           }
         }
       }
     },
-    "HTML content is no longer available" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML content is no longer available"
+    "HTML Canvas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 内容已不可用"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 画布"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 內容已不可用"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 畫布"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 內容已不可用"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 畫布"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 內容已不可用"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 畫布"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML コンテンツは利用できなくなりました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTMLキャンバス"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 콘텐츠를 더 이상 사용할 수 없습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 캔버스"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le contenu HTML n'est plus disponible"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toile HTML"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-Inhalte sind nicht mehr verfügbar"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-Canvas"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El contenido HTML ya no está disponible"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lienzo HTML"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il contenuto HTML non è più disponibile"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tela HTML"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O conteúdo HTML não está mais disponível"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tela HTML"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-контент больше не доступен"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-холст"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "محتوى HTML لم يعد متوفرا"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قماش HTML"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML içeriği artık mevcut değil"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Kanvası"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-inhoud is niet langer beschikbaar"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-canvas"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Treść HTML nie jest już dostępna"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Płótno HTML"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nội dung HTML không còn có sẵn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canvas HTML"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เนื้อหา HTML ไม่สามารถใช้งานได้อีกต่อไป"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ผ้าใบ HTML"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Konten HTML tidak lagi tersedia"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanvas HTML"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lienzo HTML"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Płótno HTML"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lienzo HTML"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toile HTML"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanvas HTML"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tela HTML"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tela HTML"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Płótno HTML"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Canvas"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-холст"
           }
         }
       }
     },
-    "HTML Preview" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML Preview"
+    "HTML content is no longer available": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 预览"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 内容已不可用"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 預覽"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 內容已不可用"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 預覽"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 內容已不可用"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 預覽"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 內容已不可用"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTMLプレビュー"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML コンテンツは利用できなくなりました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML 미리보기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 콘텐츠를 더 이상 사용할 수 없습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aperçu HTML"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le contenu HTML n'est plus disponible"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-Vorschau"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-Inhalte sind nicht mehr verfügbar"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vista previa HTML"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El contenido HTML ya no está disponible"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anteprima HTML"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il contenuto HTML non è più disponibile"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualização HTML"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O conteúdo HTML não está mais disponível"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Предварительный просмотр HTML"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-контент больше не доступен"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "معاينة HTML"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محتوى HTML لم يعد متوفرا"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML Önizlemesi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML içeriği artık mevcut değil"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-voorbeeld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-inhoud is niet langer beschikbaar"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Podgląd HTML"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treść HTML nie jest już dostępna"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xem trước HTML"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nội dung HTML không còn có sẵn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดูตัวอย่าง HTML"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เนื้อหา HTML ไม่สามารถใช้งานได้อีกต่อไป"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pratinjau HTML"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konten HTML tidak lagi tersedia"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El contenido HTML ya no está disponible"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treść HTML nie jest już dostępna"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El contenido HTML ya no está disponible"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le contenu HTML n'est plus disponible"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konten HTML tidak lagi tersedia"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O conteúdo HTML não está mais disponível"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il contenuto HTML non è più disponibile"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treść HTML nie jest już dostępna"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML content is no longer available"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-контент больше не доступен"
           }
         }
       }
     },
-    "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+    "HTML Preview": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在聊天中展示 HTML 界面。助手会把你写的 HTML 渲染成一张卡片。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 预览"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在聊天中顯示 HTML 介面。助理會把你寫的 HTML 算繪成一張卡片。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 預覽"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在聊天中顯示 HTML 介面。助理會把你寫的 HTML 算繪成一張卡片。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 預覽"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在聊天中顯示 HTML 介面。助理會把你寫的 HTML 算繪成一張卡片。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 預覽"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "チャットに HTML インターフェースを表示します。エージェントは、作成した HTML をレンダリングし、カードとして表示します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTMLプレビュー"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "채팅에 HTML 인터페이스를 표시합니다. 에이전트는 사용자가 작성한 HTML을 렌더링하여 카드로 표시합니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML 미리보기"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Afficher les interfaces HTML dans le chat. L'agent restitue le code HTML que vous écrivez et l'affiche sous forme de carte."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu HTML"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "HTML-Schnittstellen im Chat anzeigen. Der Agent rendert den von Ihnen geschriebenen HTML-Code und zeigt ihn als Karte an."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-Vorschau"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostrar interfaces HTML en el chat. El Agente representa el HTML que usted escribe y lo muestra como una tarjeta."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista previa HTML"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra le interfacce HTML nella chat. L'agente esegue il rendering dell'HTML che scrivi e lo visualizza come una scheda."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anteprima HTML"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostre interfaces HTML no chat. O Agente renderiza o HTML que você escreve e o exibe como um cartão."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualização HTML"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Показывать HTML-интерфейсы в чате. Агент визуализирует написанный вами HTML-код и отображает его в виде карточки."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предварительный просмотр HTML"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إظهار واجهات HTML في الدردشة. يعرض الوكيل HTML الذي تكتبه ويعرضه كبطاقة."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "معاينة HTML"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sohbette HTML arayüzlerini gösterin. Aracı, yazdığınız HTML'yi işler ve bunu bir kart olarak görüntüler."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Önizlemesi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toon HTML-interfaces in de chat. De Agent geeft de door u geschreven HTML weer en geeft deze weer als een kaart."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-voorbeeld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pokaż interfejsy HTML na czacie. Agent renderuje zapisany kod HTML i wyświetla go jako kartę."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podgląd HTML"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiển thị giao diện HTML trong cuộc trò chuyện. Tác nhân hiển thị HTML mà bạn viết và hiển thị nó dưới dạng thẻ."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem trước HTML"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แสดงอินเทอร์เฟซ HTML ในการแชท เอเจนต์จะเรนเดอร์ HTML ที่คุณเขียนและแสดงเป็นการ์ด"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดูตัวอย่าง HTML"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tampilkan antarmuka HTML dalam obrolan. Agen merender HTML yang Anda tulis dan menampilkannya sebagai kartu."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pratinjau HTML"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista previa HTML"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podgląd HTML"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista previa HTML"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu HTML"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pratinjau HTML"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualização HTML"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anteprima HTML"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Podgląd HTML"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML Preview"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предварительный просмотр HTML"
+          }
+        }
+      }
+    },
+    "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在聊天中展示 HTML 界面。助手会把你写的 HTML 渲染成一张卡片。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在聊天中顯示 HTML 介面。助理會把你寫的 HTML 算繪成一張卡片。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在聊天中顯示 HTML 介面。助理會把你寫的 HTML 算繪成一張卡片。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在聊天中顯示 HTML 介面。助理會把你寫的 HTML 算繪成一張卡片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャットに HTML インターフェースを表示します。エージェントは、作成した HTML をレンダリングし、カードとして表示します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "채팅에 HTML 인터페이스를 표시합니다. 에이전트는 사용자가 작성한 HTML을 렌더링하여 카드로 표시합니다."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher les interfaces HTML dans le chat. L'agent restitue le code HTML que vous écrivez et l'affiche sous forme de carte."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTML-Schnittstellen im Chat anzeigen. Der Agent rendert den von Ihnen geschriebenen HTML-Code und zeigt ihn als Karte an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar interfaces HTML en el chat. El Agente representa el HTML que usted escribe y lo muestra como una tarjeta."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra le interfacce HTML nella chat. L'agente esegue il rendering dell'HTML che scrivi e lo visualizza come una scheda."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostre interfaces HTML no chat. O Agente renderiza o HTML que você escreve e o exibe como um cartão."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показывать HTML-интерфейсы в чате. Агент визуализирует написанный вами HTML-код и отображает его в виде карточки."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار واجهات HTML في الدردشة. يعرض الوكيل HTML الذي تكتبه ويعرضه كبطاقة."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sohbette HTML arayüzlerini gösterin. Aracı, yazdığınız HTML'yi işler ve bunu bir kart olarak görüntüler."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toon HTML-interfaces in de chat. De Agent geeft de door u geschreven HTML weer en geeft deze weer als een kaart."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż interfejsy HTML na czacie. Agent renderuje zapisany kod HTML i wyświetla go jako kartę."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiển thị giao diện HTML trong cuộc trò chuyện. Tác nhân hiển thị HTML mà bạn viết và hiển thị nó dưới dạng thẻ."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แสดงอินเทอร์เฟซ HTML ในการแชท เอเจนต์จะเรนเดอร์ HTML ที่คุณเขียนและแสดงเป็นการ์ด"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan antarmuka HTML dalam obrolan. Agen merender HTML yang Anda tulis dan menampilkannya sebagai kartu."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar interfaces HTML en el chat. El Agente representa el HTML que usted escribe y lo muestra como una tarjeta."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż interfejsy HTML na czacie. Agent renderuje zapisany kod HTML i wyświetla go jako kartę."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar interfaces HTML en el chat. El Agente representa el HTML que usted escribe y lo muestra como una tarjeta."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher les interfaces HTML dans le chat. L'agent restitue le code HTML que vous écrivez et l'affiche sous forme de carte."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilkan antarmuka HTML dalam obrolan. Agen merender HTML yang Anda tulis dan menampilkannya sebagai kartu."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostre interfaces HTML no chat. O Agente renderiza o HTML que você escreve e o exibe como um cartão."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra le interfacce HTML nella chat. L'agente esegue il rendering dell'HTML che scrivi e lo visualizza come una scheda."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokaż interfejsy HTML na czacie. Agent renderuje zapisany kod HTML i wyświetla go jako kartę."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show HTML interfaces in the chat. The Agent renders HTML you write and displays it as a card."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показывать HTML-интерфейсы в чате. Агент визуализирует написанный вами HTML-код и отображает его в виде карточки."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

@@ -1,378 +1,702 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Open In Cursor" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open In Cursor"
+  "sourceLanguage": "en",
+  "strings": {
+    "Open In Cursor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 Cursor 中打开"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Cursor 中打开"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 Cursor 中開啟"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Cursor 中開啟"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 Cursor 中開啟"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Cursor 中開啟"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 Cursor 中開啟"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Cursor 中開啟"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "カーソルで開く"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カーソルで開く"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "커서에서 열기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "커서에서 열기"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir avec le curseur"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir avec le curseur"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Im Cursor öffnen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Cursor öffnen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir en el cursor"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en el cursor"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri nel cursore"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri nel cursore"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir no cursor"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir no cursor"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть в курсоре"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть в курсоре"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فتح في المؤشر"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح في المؤشر"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "İmleçte Aç"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İmleçte Aç"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Openen in Cursor"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Openen in Cursor"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwórz w kursorze"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz w kursorze"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở bằng con trỏ"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở bằng con trỏ"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดในเคอร์เซอร์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดในเคอร์เซอร์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka Di Kursor"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Di Kursor"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en el cursor"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz w kursorze"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en el cursor"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir avec le curseur"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Di Kursor"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir no cursor"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri nel cursore"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz w kursorze"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In Cursor"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть в курсоре"
           }
         }
       }
     },
-    "Allow LLM to open projects in Cursor." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allow LLM to open projects in Cursor."
+    "Allow LLM to open projects in Cursor.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允许 AI 在 Cursor 中打开项目。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许 AI 在 Cursor 中打开项目。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允許 AI 在 Cursor 中開啟專案。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許 AI 在 Cursor 中開啟專案。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允許 AI 在 Cursor 中開啟專案。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許 AI 在 Cursor 中開啟專案。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允許 AI 在 Cursor 中開啟專案。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許 AI 在 Cursor 中開啟專案。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM がカーソルでプロジェクトを開くことを許可します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM がカーソルでプロジェクトを開くことを許可します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM이 커서에서 프로젝트를 열 수 있도록 허용합니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM이 커서에서 프로젝트를 열 수 있도록 허용합니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Autoriser LLM à ouvrir des projets dans Cursor."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser LLM à ouvrir des projets dans Cursor."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Erlauben Sie LLM, Projekte im Cursor zu öffnen."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlauben Sie LLM, Projekte im Cursor zu öffnen."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permita que LLM abra proyectos en Cursor."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita que LLM abra proyectos en Cursor."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Consenti a LLM di aprire progetti nel cursore."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti a LLM di aprire progetti nel cursore."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permitir que o LLM abra projetos no Cursor."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir que o LLM abra projetos no Cursor."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Разрешить LLM открывать проекты в Cursor."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить LLM открывать проекты в Cursor."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "السماح لـ LLM بفتح المشاريع في Cursor."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح لـ LLM بفتح المشاريع في Cursor."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM'nin projeleri İmleç'te açmasına izin verin."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM'nin projeleri İmleç'te açmasına izin verin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laat LLM projecten openen in Cursor."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laat LLM projecten openen in Cursor."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zezwól LLM na otwieranie projektów w Kursorze."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól LLM na otwieranie projektów w Kursorze."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cho phép LLM mở dự án trong Con trỏ."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép LLM mở dự án trong Con trỏ."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อนุญาตให้ LLM เปิดโครงการในเคอร์เซอร์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อนุญาตให้ LLM เปิดโครงการในเคอร์เซอร์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Izinkan LLM membuka proyek di Cursor."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izinkan LLM membuka proyek di Cursor."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita que LLM abra proyectos en Cursor."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól LLM na otwieranie projektów w Kursorze."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita que LLM abra proyectos en Cursor."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser LLM à ouvrir des projets dans Cursor."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izinkan LLM membuka proyek di Cursor."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir que o LLM abra projetos no Cursor."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti a LLM di aprire progetti nel cursore."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól LLM na otwieranie projektów w Kursorze."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in Cursor."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить LLM открывать проекты в Cursor."
           }
         }
       }
     },
-    "Cannot open project" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cannot open project"
+    "Cannot open project": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法打开项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法打开项目"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟專案"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟專案"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟專案"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟專案"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟專案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟專案"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトを開けません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトを開けません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트를 열 수 없습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트를 열 수 없습니다"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossible d'ouvrir le projet"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ouvrir le projet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projekt kann nicht geöffnet werden"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt kann nicht geöffnet werden"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se puede abrir el proyecto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el proyecto"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile aprire il progetto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire il progetto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Não é possível abrir o projeto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível abrir o projeto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не могу открыть проект"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не могу открыть проект"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يمكن فتح المشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن فتح المشروع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proje açılamıyor"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proje açılamıyor"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kan project niet openen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan project niet openen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie można otworzyć projektu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không thể mở dự án"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể mở dự án"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่สามารถเปิดโครงการได้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่สามารถเปิดโครงการได้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak dapat membuka proyek"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat membuka proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć projektu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ouvrir le projet"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat membuka proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível abrir o projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire il progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć projektu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не могу открыть проект"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

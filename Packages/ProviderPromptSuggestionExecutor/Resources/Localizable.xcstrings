@@ -1,375 +1,699 @@
 {
-  "sourceLanguage" : "en",
-  "version" : "1.0",
-  "strings" : {
-    "Plugin Enabled" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plugin Enabled"
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "Plugin Enabled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "插件已启用"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "插件已启用"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "插件已啟用"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "插件已啟用"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "插件已啟用"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "插件已啟用"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "插件已啟用"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "插件已啟用"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プラグインが有効です"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プラグインが有効です"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "플러그인 활성화됨"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "플러그인 활성화됨"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plugin activé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin activé"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plugin aktiviert"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin aktiviert"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Complemento habilitado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complemento habilitado"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plug-in abilitato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plug-in abilitato"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plug-in ativado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plug-in ativado"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Плагин включен"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Плагин включен"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم تمكين البرنامج المساعد"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تمكين البرنامج المساعد"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eklenti Etkin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eklenti Etkin"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plug-in ingeschakeld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plug-in ingeschakeld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wtyczka włączona"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wtyczka włączona"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đã bật plugin"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã bật plugin"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดใช้งานปลั๊กอินแล้ว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดใช้งานปลั๊กอินแล้ว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plugin Diaktifkan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Diaktifkan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complemento habilitado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wtyczka włączona"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complemento habilitado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin activé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Diaktifkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plug-in ativado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plug-in abilitato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wtyczka włączona"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plugin Enabled"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Плагин включен"
           }
         }
       }
     },
-    "is now enabled." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "is now enabled."
+    "is now enabled.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已启用。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已启用。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已啟用。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已啟用。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已啟用。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已啟用。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已啟用。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已啟用。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "が有効になりました。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "が有効になりました。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이제 활성화되었습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이제 활성화되었습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "est maintenant activé."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "est maintenant activé."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ist jetzt aktiviert."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ist jetzt aktiviert."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ahora está habilitado."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ahora está habilitado."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "è ora abilitato."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "è ora abilitato."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "agora está habilitado."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agora está habilitado."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "теперь включен."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "теперь включен."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم تمكينه الآن."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم تمكينه الآن."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "artık etkinleştirildi."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "artık etkinleştirildi."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "is nu ingeschakeld."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is nu ingeschakeld."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "jest teraz włączony."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jest teraz włączony."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "hiện đã được kích hoạt."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hiện đã được kích hoạt."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดใช้งานแล้ว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดใช้งานแล้ว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "sekarang diaktifkan."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sekarang diaktifkan."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ahora está habilitado."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jest teraz włączony."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ahora está habilitado."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "est maintenant activé."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sekarang diaktifkan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agora está habilitado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "è ora abilitato."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jest teraz włączony."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "is now enabled."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "теперь включен."
           }
         }
       }
     },
-    "Failed to Send Message" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Failed to Send Message"
+    "Failed to Send Message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "消息发送失败"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消息发送失败"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "訊息傳送失敗"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訊息傳送失敗"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "訊息傳送失敗"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訊息傳送失敗"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "訊息傳送失敗"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訊息傳送失敗"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "メッセージの送信に失敗しました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メッセージの送信に失敗しました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "메시지를 보내지 못했습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메시지를 보내지 못했습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Échec de l'envoi du message"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de l'envoi du message"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nachricht konnte nicht gesendet werden"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachricht konnte nicht gesendet werden"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se pudo enviar el mensaje"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo enviar el mensaje"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile inviare il messaggio"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile inviare il messaggio"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Falha ao enviar mensagem"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha ao enviar mensagem"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не удалось отправить сообщение"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось отправить сообщение"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فشل في إرسال الرسالة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل في إرسال الرسالة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mesaj Gönderilemedi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesaj Gönderilemedi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kan bericht niet verzenden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan bericht niet verzenden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie udało się wysłać wiadomości"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się wysłać wiadomości"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không gửi được tin nhắn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không gửi được tin nhắn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่สามารถส่งข้อความได้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่สามารถส่งข้อความได้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gagal Mengirim Pesan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gagal Mengirim Pesan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo enviar el mensaje"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się wysłać wiadomości"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo enviar el mensaje"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de l'envoi du message"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gagal Mengirim Pesan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha ao enviar mensagem"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile inviare il messaggio"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się wysłać wiadomości"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to Send Message"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось отправить сообщение"
           }
         }
       }

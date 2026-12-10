@@ -1,130 +1,238 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "WebFetch" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+  "sourceLanguage": "en",
+  "strings": {
+    "WebFetch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "网页抓取"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页抓取"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "网页抓取"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页抓取"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "网页抓取"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页抓取"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "网页抓取"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页抓取"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ウェブフェッチ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウェブフェッチ"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "웹 가져오기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "웹 가져오기"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebRecupera"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebRecupera"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebGetirme"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebGetirme"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "WebFetch"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tìm nạp web"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm nạp web"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เว็บดึงข้อมูล"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เว็บดึงข้อมูล"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ambil Web"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambil Web"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ambil Web"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebRecupera"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WebFetch"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

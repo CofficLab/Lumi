@@ -1,256 +1,472 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "question is required and cannot be empty" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "question is required and cannot be empty"
+  "sourceLanguage": "en",
+  "strings": {
+    "question is required and cannot be empty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "问题不能为空"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题不能为空"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "问题不能为空"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题不能为空"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "问题不能为空"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题不能为空"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "问题不能为空"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "问题不能为空"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "質問は必須であり、空にすることはできません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "質問は必須であり、空にすることはできません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "질문은 필수이므로 비워둘 수 없습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "질문은 필수이므로 비워둘 수 없습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "la question est obligatoire et ne peut pas être vide"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la question est obligatoire et ne peut pas être vide"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Frage ist erforderlich und darf nicht leer sein"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Frage ist erforderlich und darf nicht leer sein"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La pregunta es obligatoria y no puede estar vacía."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pregunta es obligatoria y no puede estar vacía."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "la domanda è obbligatoria e non può essere vuota"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la domanda è obbligatoria e non può essere vuota"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "a pergunta é obrigatória e não pode ficar vazia"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a pergunta é obrigatória e não pode ficar vazia"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "вопрос обязателен и не может быть пустым"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "вопрос обязателен и не может быть пустым"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "السؤال مطلوب ولا يمكن أن يكون فارغا"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السؤال مطلوب ولا يمكن أن يكون فارغا"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "soru zorunludur ve boş bırakılamaz"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "soru zorunludur ve boş bırakılamaz"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De vraag is verplicht en kan niet leeg zijn"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De vraag is verplicht en kan niet leeg zijn"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "pytanie jest wymagane i nie może być puste"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pytanie jest wymagane i nie może być puste"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "câu hỏi là bắt buộc và không được để trống"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "câu hỏi là bắt buộc và không được để trống"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ต้องระบุคำถามและต้องไม่เว้นว่าง"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ต้องระบุคำถามและต้องไม่เว้นว่าง"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "pertanyaan wajib diisi dan tidak boleh kosong"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pertanyaan wajib diisi dan tidak boleh kosong"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pregunta es obligatoria y no puede estar vacía."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pytanie jest wymagane i nie może być puste"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pregunta es obligatoria y no puede estar vacía."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la question est obligatoire et ne peut pas être vide"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pertanyaan wajib diisi dan tidak boleh kosong"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a pergunta é obrigatória e não pode ficar vazia"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "la domanda è obbligatoria e non può essere vuota"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pytanie jest wymagane i nie może być puste"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "question is required and cannot be empty"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "вопрос обязателен и не может быть пустым"
           }
         }
       }
     },
-    "Type your answer…" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Type your answer…"
+    "Type your answer…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "输入回答…"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入回答…"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入回答…"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入回答…"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入回答…"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入回答…"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "輸入回答…"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入回答…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "答えを入力してください…"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "答えを入力してください…"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "답을 입력하세요…"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "답을 입력하세요…"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tapez votre réponse…"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tapez votre réponse…"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geben Sie Ihre Antwort ein ..."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geben Sie Ihre Antwort ein ..."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escribe tu respuesta…"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe tu respuesta…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Digita la tua risposta..."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digita la tua risposta..."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Digite sua resposta…"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite sua resposta…"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Введите ответ…"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите ответ…"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اكتب إجابتك..."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب إجابتك..."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cevabınızı yazın…"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cevabınızı yazın…"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Typ uw antwoord…"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typ uw antwoord…"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wpisz swoją odpowiedź…"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpisz swoją odpowiedź…"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhập câu trả lời của bạn…"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập câu trả lời của bạn…"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "พิมพ์คำตอบของคุณ..."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "พิมพ์คำตอบของคุณ..."
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ketik jawaban Anda…"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketik jawaban Anda…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe tu respuesta…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpisz swoją odpowiedź…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe tu respuesta…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tapez votre réponse…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketik jawaban Anda…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite sua resposta…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digita la tua risposta..."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wpisz swoją odpowiedź…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type your answer…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите ответ…"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

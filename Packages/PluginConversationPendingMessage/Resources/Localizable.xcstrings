@@ -1,130 +1,238 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Cancel Pending Message" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancel Pending Message"
+  "sourceLanguage": "en",
+  "strings": {
+    "Cancel Pending Message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消待发送消息"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消待发送消息"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消待傳送訊息"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消待傳送訊息"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消待傳送訊息"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消待傳送訊息"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "取消待傳送訊息"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消待傳送訊息"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "保留中のメッセージをキャンセルする"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留中のメッセージをキャンセルする"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "보류 중인 메시지 취소"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보류 중인 메시지 취소"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annuler le message en attente"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler le message en attente"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ausstehende Nachricht abbrechen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausstehende Nachricht abbrechen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancelar mensaje pendiente"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar mensaje pendiente"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annulla il messaggio in sospeso"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla il messaggio in sospeso"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancelar mensagem pendente"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar mensagem pendente"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Отменить ожидающее сообщение"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отменить ожидающее сообщение"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إلغاء الرسالة المعلقة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء الرسالة المعلقة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bekleyen Mesajı İptal Et"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekleyen Mesajı İptal Et"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annuleer het wachtende bericht"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuleer het wachtende bericht"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anuluj oczekującą wiadomość"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj oczekującą wiadomość"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hủy tin nhắn đang chờ xử lý"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hủy tin nhắn đang chờ xử lý"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ยกเลิกข้อความที่ค้างอยู่"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ยกเลิกข้อความที่ค้างอยู่"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Batalkan Pesan yang Tertunda"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batalkan Pesan yang Tertunda"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar mensaje pendiente"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj oczekującą wiadomość"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar mensaje pendiente"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler le message en attente"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batalkan Pesan yang Tertunda"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar mensagem pendente"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla il messaggio in sospeso"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anuluj oczekującą wiadomość"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Pending Message"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отменить ожидающее сообщение"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

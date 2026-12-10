@@ -1,874 +1,1630 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Agent turn cancelled" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent turn cancelled"
+  "sourceLanguage": "en",
+  "strings": {
+    "Agent turn cancelled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已取消"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已取消"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已取消"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已取消"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已取消"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已取消"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已取消"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已取消"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "エージェントのターンがキャンセルされました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントのターンがキャンセルされました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "에이전트 차례가 취소되었습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 차례가 취소되었습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tour d'agent annulé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour d'agent annulé"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Agentenzug wurde abgebrochen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Agentenzug wurde abgebrochen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno de agente cancelado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno de agente cancelado"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno dell'agente annullato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno dell'agente annullato"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno do agente cancelado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno do agente cancelado"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выезд агента отменен"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выезд агента отменен"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم إلغاء دور الوكيل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إلغاء دور الوكيل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temsilci devri iptal edildi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temsilci devri iptal edildi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agentbeurt geannuleerd"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agentbeurt geannuleerd"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tura agenta anulowana"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta anulowana"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lượt đại lý bị hủy"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lượt đại lý bị hủy"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การหมุนของตัวแทนถูกยกเลิก"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การหมุนของตัวแทนถูกยกเลิก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giliran agen dibatalkan"
-          }
-        }
-      }
-    },
-    "Agent turn failed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent turn failed"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran agen dibatalkan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合执行失败"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno de agente cancelado"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合執行失敗"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta anulowana"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合執行失敗"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合執行失敗"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "エージェントのターンに失敗しました"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno de agente cancelado"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "에이전트 차례 실패"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le tour de l'agent a échoué"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour d'agent annulé"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Agentenwechsel ist fehlgeschlagen"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El turno del agente falló"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno dell'agente fallito"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Falha na mudança do agente"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не удалось выполнить поворот агента"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran agen dibatalkan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فشل دور الوكيل"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Temsilci dönüşü başarısız oldu"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno do agente cancelado"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agentbeurt mislukt"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno dell'agente annullato"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tura agenta nie powiodła się"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta anulowana"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lần lượt đại lý không thành công"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn cancelled"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การเปลี่ยนตัวแทนล้มเหลว"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giliran agen gagal"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выезд агента отменен"
           }
         }
       }
     },
-    "Agent turn finished" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent turn finished"
+    "Agent turn failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已结束"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合执行失败"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已結束"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合執行失敗"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已結束"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合執行失敗"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent 回合已結束"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合執行失敗"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "エージェントのターンが終了しました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントのターンに失敗しました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "에이전트 차례가 완료되었습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 차례 실패"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tour d'agent terminé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le tour de l'agent a échoué"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Agentenzug ist beendet"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Agentenwechsel ist fehlgeschlagen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno de agente terminado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El turno del agente falló"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il turno dell'agente è terminato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno dell'agente fallito"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno do agente finalizado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na mudança do agente"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Очередь агента завершена"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось выполнить поворот агента"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "انتهى دور الوكيل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشل دور الوكيل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajan devri bitti"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temsilci dönüşü başarısız oldu"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agentenbeurt is afgelopen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agentbeurt mislukt"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tura agenta dobiegła końca"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta nie powiodła się"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lần lượt đại lý đã hoàn thành"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lần lượt đại lý không thành công"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เทิร์นตัวแทนเสร็จแล้ว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การเปลี่ยนตัวแทนล้มเหลว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giliran agen selesai"
-          }
-        }
-      }
-    },
-    "Task Cancelled" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Task Cancelled"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran agen gagal"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任务已取消"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El turno del agente falló"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務已取消"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta nie powiodła się"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務已取消"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務已取消"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "タスクがキャンセルされました"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El turno del agente falló"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작업이 취소되었습니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tâche annulée"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le tour de l'agent a échoué"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aufgabe abgebrochen"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tarea cancelada"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attività annullata"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tarefa cancelada"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Задача отменена"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran agen gagal"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تم إلغاء المهمة"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Görev İptal Edildi"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na mudança do agente"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taak geannuleerd"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno dell'agente fallito"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zadanie anulowane"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta nie powiodła się"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhiệm vụ đã hủy"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn failed"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "งานถูกยกเลิก"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tugas Dibatalkan"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось выполнить поворот агента"
           }
         }
       }
     },
-    "Task Completed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Task Completed"
+    "Agent turn finished": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任务完成"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已结束"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務完成"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已結束"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務完成"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已結束"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務完成"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent 回合已結束"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "タスクが完了しました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エージェントのターンが終了しました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작업 완료"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 차례가 완료되었습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tâche terminée"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour d'agent terminé"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aufgabe abgeschlossen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Agentenzug ist beendet"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tarea completada"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno de agente terminado"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attività completata"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il turno dell'agente è terminato"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tarefa concluída"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno do agente finalizado"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Задача выполнена"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очередь агента завершена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اكتملت المهمة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى دور الوكيل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Görev Tamamlandı"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajan devri bitti"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taak voltooid"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agentenbeurt is afgelopen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zadanie ukończone"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta dobiegła końca"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhiệm vụ đã hoàn thành"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lần lượt đại lý đã hoàn thành"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "งานเสร็จสมบูรณ์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เทิร์นตัวแทนเสร็จแล้ว"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tugas Selesai"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran agen selesai"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno de agente terminado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta dobiegła końca"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno de agente terminado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour d'agent terminé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giliran agen selesai"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno do agente finalizado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il turno dell'agente è terminato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tura agenta dobiegła końca"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent turn finished"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очередь агента завершена"
           }
         }
       }
     },
-    "Task Failed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Task Failed"
+    "Task Cancelled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任务失败"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务已取消"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務失敗"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務已取消"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務失敗"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務已取消"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "任務失敗"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務已取消"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "タスクが失敗しました"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスクがキャンセルされました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "작업 실패"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업이 취소되었습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La tâche a échoué"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tâche annulée"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aufgabe fehlgeschlagen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufgabe abgebrochen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tarea fallida"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea cancelada"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attività non riuscita"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attività annullata"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Falha na tarefa"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarefa cancelada"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Задача не выполнена"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Задача отменена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فشلت المهمة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم إلغاء المهمة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Görev Başarısız Oldu"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Görev İptal Edildi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taak mislukt"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taak geannuleerd"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zadanie nie powiodło się"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie anulowane"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhiệm vụ thất bại"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhiệm vụ đã hủy"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "งานล้มเหลว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "งานถูกยกเลิก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tugas Gagal"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tugas Dibatalkan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea cancelada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie anulowane"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea cancelada"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tâche annulée"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tugas Dibatalkan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarefa cancelada"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attività annullata"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie anulowane"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Cancelled"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Задача отменена"
           }
         }
       }
     },
-    "Turn Finished" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turn Finished"
+    "Task Completed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "回合结束"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务完成"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "回合結束"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務完成"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "回合結束"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務完成"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "回合結束"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務完成"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ターン終了"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスクが完了しました"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "턴 완료"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 완료"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tour terminé"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tâche terminée"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Drehen Sie fertig"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufgabe abgeschlossen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno terminado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea completada"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno finito"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attività completata"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turno concluído"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarefa concluída"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поворот завершен"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Задача выполнена"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "انتهى الدور"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتملت المهمة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bitti"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Görev Tamamlandı"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beurt voltooid"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taak voltooid"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skończ Zakończ"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie ukończone"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lượt hoàn thành"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhiệm vụ đã hoàn thành"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลี้ยวเสร็จแล้ว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "งานเสร็จสมบูรณ์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Putar Selesai"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tugas Selesai"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea completada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie ukończone"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea completada"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tâche terminée"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tugas Selesai"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarefa concluída"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attività completata"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie ukończone"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Completed"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Задача выполнена"
+          }
+        }
+      }
+    },
+    "Task Failed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任务失败"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務失敗"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務失敗"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任務失敗"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスクが失敗しました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 실패"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tâche a échoué"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufgabe fehlgeschlagen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea fallida"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attività non riuscita"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na tarefa"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Задача не выполнена"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فشلت المهمة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Görev Başarısız Oldu"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taak mislukt"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie nie powiodło się"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhiệm vụ thất bại"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "งานล้มเหลว"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tugas Gagal"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea fallida"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie nie powiodło się"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarea fallida"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tâche a échoué"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tugas Gagal"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na tarefa"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attività non riuscita"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadanie nie powiodło się"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Failed"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Задача не выполнена"
+          }
+        }
+      }
+    },
+    "Turn Finished": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回合结束"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回合結束"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回合結束"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回合結束"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターン終了"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "턴 완료"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour terminé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drehen Sie fertig"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno terminado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno finito"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno concluído"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поворот завершен"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهى الدور"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitti"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beurt voltooid"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skończ Zakończ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lượt hoàn thành"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลี้ยวเสร็จแล้ว"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Putar Selesai"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno terminado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skończ Zakończ"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno terminado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tour terminé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Putar Selesai"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno concluído"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turno finito"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skończ Zakończ"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Finished"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поворот завершен"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

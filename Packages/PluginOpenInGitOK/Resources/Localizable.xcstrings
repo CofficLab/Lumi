@@ -1,378 +1,702 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Open In GitOK" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open In GitOK"
+  "sourceLanguage": "en",
+  "strings": {
+    "Open In GitOK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 GitOK 中打开"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 GitOK 中打开"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 GitOK 中開啟"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 GitOK 中開啟"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 GitOK 中開啟"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 GitOK 中開啟"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在 GitOK 中開啟"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 GitOK 中開啟"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitOKで開く"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitOKで開く"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitOK에서 열기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitOK에서 열기"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir dans GitOK"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir dans GitOK"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In GitOK öffnen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In GitOK öffnen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir en GitOK"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en GitOK"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri in GitOK"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri in GitOK"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abra no GitOK"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra no GitOK"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть в GitOK"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть в GitOK"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "افتح في جيتوك"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح في جيتوك"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "GitOK'ta aç"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitOK'ta aç"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Openen in GitOK"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Openen in GitOK"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwórz w GitOK"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz w GitOK"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở trong GitOK"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở trong GitOK"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดใน GitOK"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดใน GitOK"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka Di GitOK"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Di GitOK"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en GitOK"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz w GitOK"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en GitOK"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir dans GitOK"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka Di GitOK"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra no GitOK"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri in GitOK"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz w GitOK"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In GitOK"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть в GitOK"
           }
         }
       }
     },
-    "Allow LLM to open projects in GitOK." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allow LLM to open projects in GitOK."
+    "Allow LLM to open projects in GitOK.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允许 AI 在 GitOK 中打开项目。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许 AI 在 GitOK 中打开项目。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允許 AI 在 GitOK 中開啟專案。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許 AI 在 GitOK 中開啟專案。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允許 AI 在 GitOK 中開啟專案。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許 AI 在 GitOK 中開啟專案。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "允許 AI 在 GitOK 中開啟專案。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許 AI 在 GitOK 中開啟專案。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM が GitOK でプロジェクトを開くことを許可します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM が GitOK でプロジェクトを開くことを許可します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM이 GitOK에서 프로젝트를 열 수 있도록 허용합니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM이 GitOK에서 프로젝트를 열 수 있도록 허용합니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Autorisez LLM à ouvrir des projets dans GitOK."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisez LLM à ouvrir des projets dans GitOK."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Erlauben Sie LLM, Projekte in GitOK zu öffnen."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlauben Sie LLM, Projekte in GitOK zu öffnen."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permita que LLM abra proyectos en GitOK."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita que LLM abra proyectos en GitOK."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Consenti a LLM di aprire progetti in GitOK."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti a LLM di aprire progetti in GitOK."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Permitir que o LLM abra projetos no GitOK."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir que o LLM abra projetos no GitOK."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Разрешить LLM открывать проекты в GitOK."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить LLM открывать проекты в GitOK."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "السماح لـ LLM بفتح المشاريع في GitOK."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السماح لـ LLM بفتح المشاريع في GitOK."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "LLM'nin GitOK'ta proje açmasına izin verin."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LLM'nin GitOK'ta proje açmasına izin verin."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sta LLM toe projecten te openen in GitOK."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sta LLM toe projecten te openen in GitOK."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zezwól LLM na otwieranie projektów w GitOK."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól LLM na otwieranie projektów w GitOK."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cho phép LLM mở dự án trong GitOK."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép LLM mở dự án trong GitOK."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "อนุญาตให้ LLM เปิดโครงการใน GitOK"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อนุญาตให้ LLM เปิดโครงการใน GitOK"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Izinkan LLM membuka proyek di GitOK."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izinkan LLM membuka proyek di GitOK."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita que LLM abra proyectos en GitOK."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól LLM na otwieranie projektów w GitOK."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita que LLM abra proyectos en GitOK."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisez LLM à ouvrir des projets dans GitOK."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izinkan LLM membuka proyek di GitOK."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir que o LLM abra projetos no GitOK."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti a LLM di aprire progetti in GitOK."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól LLM na otwieranie projektów w GitOK."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow LLM to open projects in GitOK."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить LLM открывать проекты в GitOK."
           }
         }
       }
     },
-    "Cannot open project" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cannot open project"
+    "Cannot open project": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法打开项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法打开项目"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟專案"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟專案"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟專案"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟專案"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟專案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟專案"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトを開けません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトを開けません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트를 열 수 없습니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트를 열 수 없습니다"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossible d'ouvrir le projet"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ouvrir le projet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projekt kann nicht geöffnet werden"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt kann nicht geöffnet werden"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se puede abrir el proyecto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el proyecto"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile aprire il progetto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire il progetto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Não é possível abrir o projeto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível abrir o projeto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не могу открыть проект"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не могу открыть проект"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يمكن فتح المشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن فتح المشروع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proje açılamıyor"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proje açılamıyor"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kan project niet openen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan project niet openen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie można otworzyć projektu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không thể mở dự án"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể mở dự án"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่สามารถเปิดโครงการได้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่สามารถเปิดโครงการได้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak dapat membuka proyek"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat membuka proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć projektu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ouvrir le projet"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat membuka proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível abrir o projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire il progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć projektu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cannot open project"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не могу открыть проект"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

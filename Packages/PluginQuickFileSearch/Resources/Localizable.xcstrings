@@ -1,2239 +1,4183 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "+%lld" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+  "sourceLanguage": "en",
+  "strings": {
+    "+%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%ld"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%ld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%ll"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%ll"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld"
-          }
-        }
-      }
-    },
-    "Close search" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Close search"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "关闭搜索"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "关闭搜索"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "关闭搜索"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "关闭搜索"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "検索を閉じる"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "검색 닫기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fermer la recherche"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%ld"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Suche schließen"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cerrar búsqueda"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chiudi la ricerca"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fechar pesquisa"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Закрыть поиск"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "إغلاق البحث"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aramayı kapat"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zoekopdracht sluiten"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zamknij wyszukiwanie"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đóng tìm kiếm"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปิดการค้นหา"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tutup pencarian"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
           }
         }
       }
     },
-    "Current Status" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Current Status"
+    "Close search": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "当前状态"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭搜索"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "當前狀態"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭搜索"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "當前狀態"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭搜索"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "當前狀態"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭搜索"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "現在の状況"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索を閉じる"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "현황"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "검색 닫기"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Statut actuel"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer la recherche"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktueller Status"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche schließen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Estado actual"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar búsqueda"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stato attuale"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiudi la ricerca"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Status atual"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar pesquisa"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Текущий статус"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрыть поиск"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الوضع الحالي"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إغلاق البحث"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mevcut Durum"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aramayı kapat"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Huidige status"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoekopdracht sluiten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aktualny stan"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknij wyszukiwanie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tình trạng hiện tại"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng tìm kiếm"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "สถานะปัจจุบัน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปิดการค้นหา"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Status Saat Ini"
-          }
-        }
-      }
-    },
-    "Esc" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutup pencarian"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar búsqueda"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknij wyszukiwanie"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar búsqueda"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Échap"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer la recherche"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ESC"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutup pencarian"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "خروج"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar pesquisa"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opl"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiudi la ricerca"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyjście"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamknij wyszukiwanie"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close search"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esc"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрыть поиск"
           }
         }
       }
     },
-    "Fast file search with Cmd+P" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fast file search with Cmd+P"
+    "Current Status": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 Cmd+P 快速搜索文件"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当前状态"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 Cmd+P 快速搜索文件"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "當前狀態"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 Cmd+P 快速搜索文件"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "當前狀態"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用 Cmd+P 快速搜索檔案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "當前狀態"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cmd+P による高速ファイル検索"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在の状況"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cmd+P를 이용한 빠른 파일 검색"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "현황"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recherche rapide de fichiers avec Cmd+P"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statut actuel"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schnelle Dateisuche mit Cmd+P"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktueller Status"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Búsqueda rápida de archivos con Cmd+P"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado actual"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ricerca rapida dei file con Cmd+P"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato attuale"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pesquisa rápida de arquivos com Cmd+P"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status atual"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Быстрый поиск файлов с помощью Cmd+P"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текущий статус"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "البحث السريع عن الملفات باستخدام Cmd+P"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوضع الحالي"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cmd+P ile hızlı dosya arama"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mevcut Durum"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Snel zoeken naar bestanden met Cmd+P"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Huidige status"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Szybkie wyszukiwanie plików za pomocą Cmd+P"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualny stan"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tìm kiếm file nhanh với Cmd+P"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tình trạng hiện tại"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ค้นหาไฟล์อย่างรวดเร็วด้วย Cmd+P"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สถานะปัจจุบัน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pencarian file cepat dengan Cmd+P"
-          }
-        }
-      }
-    },
-    "File indexing is automatic when switching projects" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "File indexing is automatic when switching projects"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status Saat Ini"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切换项目时自动进行文件索引"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado actual"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換項目時自動進行檔案索引"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualny stan"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換項目時自動進行檔案索引"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "切換項目時自動進行檔案索引"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトを切り替えるとファイルのインデックスが自動的に作成されます"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado actual"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 전환 시 파일 인덱싱이 자동으로 수행됩니다."
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'indexation des fichiers est automatique lors du changement de projet"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statut actuel"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die Dateiindizierung erfolgt automatisch beim Projektwechsel"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La indexación de archivos es automática al cambiar de proyecto."
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'indicizzazione dei file è automatica quando si cambia progetto"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A indexação de arquivos é automática ao alternar projetos"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Индексация файлов происходит автоматически при переключении проектов."
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status Saat Ini"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تتم فهرسة الملفات تلقائيًا عند تبديل المشاريع"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projeler arasında geçiş yaparken dosya indeksleme otomatiktir"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status atual"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bestandsindexering vindt automatisch plaats bij het wisselen van project"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato attuale"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indeksowanie plików odbywa się automatycznie przy przełączaniu projektów"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualny stan"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lập chỉ mục tệp tự động khi chuyển đổi dự án"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Status"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การจัดทำดัชนีไฟล์จะเป็นไปโดยอัตโนมัติเมื่อมีการสลับโปรเจ็กต์"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pengindeksan file dilakukan secara otomatis saat berpindah proyek"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текущий статус"
           }
         }
       }
     },
-    "How to Use" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How to Use"
+    "Esc": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用方法"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用方法"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用方法"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用方法"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "使用方法"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사용방법"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Comment utiliser"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échap"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verwendung"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cómo utilizar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ESC"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Come usare"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Como usar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Как использовать"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "كيفية الاستخدام"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خروج"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nasıl Kullanılır"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hoe te gebruiken"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opl"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jak używać"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyjście"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cách sử dụng"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "วิธีใช้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cara Menggunakan"
-          }
-        }
-      }
-    },
-    "Navigate results" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Navigate results"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "浏览结果"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ESC"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "浏览结果"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyjście"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "浏览结果"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "浏览结果"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "結果をナビゲートする"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ESC"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "결과 탐색"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Naviguer dans les résultats"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échap"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Navigieren Sie durch die Ergebnisse"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Navegar por los resultados"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esplora i risultati"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Navegue pelos resultados"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Навигация по результатам"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التنقل في النتائج"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sonuçlara göz atın"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Navigeer door resultaten"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nawiguj po wynikach"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyjście"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Điều hướng kết quả"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "นำทางผลลัพธ์"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Navigasi hasil"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc"
           }
         }
       }
     },
-    "No project selected" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No project selected"
+    "Fast file search with Cmd+P": {
+      "extractionState": "stale",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未选择项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 Cmd+P 快速搜索文件"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇項目"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 Cmd+P 快速搜索文件"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇項目"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 Cmd+P 快速搜索文件"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未選擇項目"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 Cmd+P 快速搜索檔案"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトが選択されていません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cmd+P による高速ファイル検索"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택한 프로젝트가 없습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cmd+P를 이용한 빠른 파일 검색"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun projet sélectionné"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche rapide de fichiers avec Cmd+P"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kein Projekt ausgewählt"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schnelle Dateisuche mit Cmd+P"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ningún proyecto seleccionado"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Búsqueda rápida de archivos con Cmd+P"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun progetto selezionato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ricerca rapida dei file con Cmd+P"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhum projeto selecionado"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisa rápida de arquivos com Cmd+P"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проект не выбран"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Быстрый поиск файлов с помощью Cmd+P"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لم يتم تحديد أي مشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث السريع عن الملفات باستخدام Cmd+P"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiçbir proje seçilmedi"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cmd+P ile hızlı dosya arama"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen project geselecteerd"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snel zoeken naar bestanden met Cmd+P"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie wybrano projektu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szybkie wyszukiwanie plików za pomocą Cmd+P"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có dự án nào được chọn"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm kiếm file nhanh với Cmd+P"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่ได้เลือกโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ค้นหาไฟล์อย่างรวดเร็วด้วย Cmd+P"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada proyek yang dipilih"
-          }
-        }
-      }
-    },
-    "Open file search" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open file search"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencarian file cepat dengan Cmd+P"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开文件搜索"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Búsqueda rápida de archivos con Cmd+P"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开文件搜索"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szybkie wyszukiwanie plików za pomocą Cmd+P"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开文件搜索"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开文件搜索"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイル検索を開く"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Búsqueda rápida de archivos con Cmd+P"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 검색 열기"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir la recherche de fichiers"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche rapide de fichiers avec Cmd+P"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dateisuche öffnen"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir búsqueda de archivos"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri la ricerca file"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abra a pesquisa de arquivos"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть поиск файла"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencarian file cepat dengan Cmd+P"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فتح ملف البحث"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dosya aramayı aç"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisa rápida de arquivos com Cmd+P"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bestand zoeken openen"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ricerca rapida dei file con Cmd+P"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwórz wyszukiwanie plików"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szybkie wyszukiwanie plików za pomocą Cmd+P"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở tìm kiếm tập tin"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast file search with Cmd+P"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดการค้นหาไฟล์"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka pencarian file"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Быстрый поиск файлов с помощью Cmd+P"
           }
         }
       }
     },
-    "Please select a project to enable file search" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Please select a project to enable file search"
+    "File indexing is automatic when switching projects": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请选择一个项目以启用文件搜索"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切换项目时自动进行文件索引"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請選擇一個項目以啟用檔案搜索"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換項目時自動進行檔案索引"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請選擇一個項目以啟用檔案搜索"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換項目時自動進行檔案索引"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "請選擇一個項目以啟用檔案搜索"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切換項目時自動進行檔案索引"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイル検索を有効にするにはプロジェクトを選択してください"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトを切り替えるとファイルのインデックスが自動的に作成されます"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 검색을 활성화하려면 프로젝트를 선택하세요."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 전환 시 파일 인덱싱이 자동으로 수행됩니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Veuillez sélectionner un projet pour activer la recherche de fichiers"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'indexation des fichiers est automatique lors du changement de projet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bitte wählen Sie ein Projekt aus, um die Dateisuche zu aktivieren"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Dateiindizierung erfolgt automatisch beim Projektwechsel"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleccione un proyecto para habilitar la búsqueda de archivos"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La indexación de archivos es automática al cambiar de proyecto."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona un progetto per abilitare la ricerca dei file"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'indicizzazione dei file è automatica quando si cambia progetto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione um projeto para ativar a pesquisa de arquivos"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A indexação de arquivos é automática ao alternar projetos"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пожалуйста, выберите проект, чтобы включить поиск файлов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индексация файлов происходит автоматически при переключении проектов."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الرجاء تحديد مشروع لتمكين البحث عن الملفات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تتم فهرسة الملفات تلقائيًا عند تبديل المشاريع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lütfen dosya aramayı etkinleştirmek için bir proje seçin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projeler arasında geçiş yaparken dosya indeksleme otomatiktir"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer een project om het zoeken naar bestanden in te schakelen"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestandsindexering vindt automatisch plaats bij het wisselen van project"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz projekt, aby umożliwić wyszukiwanie plików"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeksowanie plików odbywa się automatycznie przy przełączaniu projektów"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vui lòng chọn một dự án để kích hoạt tìm kiếm tập tin"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lập chỉ mục tệp tự động khi chuyển đổi dự án"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โปรดเลือกโปรเจ็กต์เพื่อเปิดใช้การค้นหาไฟล์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การจัดทำดัชนีไฟล์จะเป็นไปโดยอัตโนมัติเมื่อมีการสลับโปรเจ็กต์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Silakan pilih proyek untuk mengaktifkan pencarian file"
-          }
-        }
-      }
-    },
-    "Project indexed" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Project indexed"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengindeksan file dilakukan secara otomatis saat berpindah proyek"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目已索引"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La indexación de archivos es automática al cambiar de proyecto."
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "項目已索引"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeksowanie plików odbywa się automatycznie przy przełączaniu projektów"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "項目已索引"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "項目已索引"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "インデックス付きプロジェクト"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La indexación de archivos es automática al cambiar de proyecto."
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 색인이 생성됨"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projet indexé"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'indexation des fichiers est automatique lors du changement de projet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projekt indiziert"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proyecto indexado"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Progetto indicizzato"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projeto indexado"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Проект проиндексирован"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengindeksan file dilakukan secara otomatis saat berpindah proyek"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فهرسة المشروع"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proje dizine eklendi"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A indexação de arquivos é automática ao alternar projetos"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Project geïndexeerd"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'indicizzazione dei file è automatica quando si cambia progetto"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projekt zaindeksowany"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeksowanie plików odbywa się automatycznie przy przełączaniu projektów"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dự án được lập chỉ mục"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File indexing is automatic when switching projects"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "โครงการจัดทำดัชนีแล้ว"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proyek diindeks"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индексация файлов происходит автоматически при переключении проектов."
           }
         }
       }
     },
-    "Quick File Search" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Quick File Search"
+    "How to Use": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快速文件搜索"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用方法"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快速文件搜索"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用方法"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快速文件搜索"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用方法"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "快速文件搜索"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用方法"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "クイックファイル検索"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用方法"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "빠른 파일 검색"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용방법"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Recherche rapide de fichiers"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment utiliser"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Schnelle Dateisuche"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendung"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Búsqueda rápida de archivos"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo utilizar"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ricerca rapida dei file"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come usare"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pesquisa rápida de arquivos"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como usar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Быстрый поиск файлов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как использовать"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "البحث السريع عن الملفات"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيفية الاستخدام"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hızlı Dosya Arama"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nasıl Kullanılır"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Snel zoeken naar bestanden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoe te gebruiken"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Szybkie wyszukiwanie plików"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak używać"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tìm kiếm tệp nhanh"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cách sử dụng"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ค้นหาไฟล์อย่างรวดเร็ว"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "วิธีใช้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pencarian File Cepat"
-          }
-        }
-      }
-    },
-    "Select file" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select file"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Menggunakan"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择文件"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo utilizar"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择文件"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak używać"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择文件"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择文件"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイルを選択"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cómo utilizar"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 선택"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sélectionner un fichier"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment utiliser"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Datei auswählen"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleccionar archivo"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona file"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione o arquivo"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите файл"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cara Menggunakan"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حدد الملف"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dosya seç"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como usar"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer bestand"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come usare"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz plik"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak używać"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn tập tin"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกไฟล์"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih berkas"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как использовать"
           }
         }
       }
     },
-    "搜索文件..." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Search files..."
+    "Navigate results": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜索文件..."
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浏览结果"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋檔案..."
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浏览结果"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋文件..."
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浏览结果"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "搜尋檔案..."
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浏览结果"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイルを検索..."
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結果をナビゲートする"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 검색..."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "결과 탐색"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rechercher des fichiers..."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naviguer dans les résultats"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dateien durchsuchen..."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigieren Sie durch die Ergebnisse"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buscar archivos..."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegar por los resultados"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cerca file..."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esplora i risultati"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pesquisar arquivos..."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegue pelos resultados"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Поиск файлов..."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навигация по результатам"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "بحث في الملفات..."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التنقل في النتائج"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dosyaları ara..."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonuçlara göz atın"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bestanden zoeken..."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigeer door resultaten"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wyszukaj pliki..."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nawiguj po wynikach"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tìm kiếm tập tin..."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Điều hướng kết quả"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ค้นหาไฟล์..."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "นำทางผลลัพธ์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cari file..."
-          }
-        }
-      }
-    },
-    "无法打开所选文件" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Can't open the selected file"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigasi hasil"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法打开所选文件"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegar por los resultados"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟所選檔案"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nawiguj po wynikach"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟所選檔案"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "無法開啟所選檔案"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選択したファイルを開けません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegar por los resultados"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "선택한 파일을 열 수 없습니다"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossible d'ouvrir le fichier sélectionné"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naviguer dans les résultats"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Die ausgewählte Datei kann nicht geöffnet werden"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No se puede abrir el archivo seleccionado"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile aprire il file selezionato"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Não é possível abrir o arquivo selecionado"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не могу открыть выбранный файл"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigasi hasil"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يمكن فتح الملف المحدد"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seçilen dosya açılamıyor"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegue pelos resultados"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kan het geselecteerde bestand niet openen"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esplora i risultati"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie można otworzyć wybranego pliku"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nawiguj po wynikach"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không thể mở tệp đã chọn"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigate results"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่สามารถเปิดไฟล์ที่เลือกได้"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak dapat membuka file yang dipilih"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Навигация по результатам"
           }
         }
       }
     },
-    "未找到匹配文件" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No matching files"
+    "No project selected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未找到匹配文件"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未选择项目"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未找到匹配檔案"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇項目"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未找到匹配檔案"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇項目"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未找到匹配檔案"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未選擇項目"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一致するファイルがありません"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトが選択されていません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "일치하는 파일이 없습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택한 프로젝트가 없습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun fichier correspondant"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun projet sélectionné"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine passenden Dateien"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Projekt ausgewählt"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No hay archivos coincidentes"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún proyecto seleccionado"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun file corrispondente"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun progetto selezionato"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhum arquivo correspondente"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum projeto selecionado"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нет подходящих файлов"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проект не выбран"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا توجد ملفات مطابقة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتم تحديد أي مشروع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eşleşen dosya yok"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiçbir proje seçilmedi"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen overeenkomende bestanden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen project geselecteerd"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Brak pasujących plików"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có tập tin phù hợp"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có dự án nào được chọn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีไฟล์ที่ตรงกัน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่ได้เลือกโครงการ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada file yang cocok"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada proyek yang dipilih"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún proyecto seleccionado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano projektu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún proyecto seleccionado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun projet sélectionné"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada proyek yang dipilih"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum projeto selecionado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun progetto selezionato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie wybrano projektu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No project selected"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проект не выбран"
           }
         }
       }
     },
-    "正在索引文件..." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indexing files..."
+    "Open file search": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在索引文件..."
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开文件搜索"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在索引檔案..."
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开文件搜索"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在索引檔案..."
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开文件搜索"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在索引檔案..."
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开文件搜索"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイルのインデックス作成中..."
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイル検索を開く"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 인덱싱 중..."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 검색 열기"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indexation des fichiers..."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir la recherche de fichiers"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dateien indizieren..."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateisuche öffnen"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indexando archivos..."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir búsqueda de archivos"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indicizzazione dei file..."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri la ricerca file"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indexando arquivos..."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra a pesquisa de arquivos"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Индексирование файлов..."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть поиск файла"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فهرسة الملفات..."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح ملف البحث"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dosyalar indeksleniyor..."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosya aramayı aç"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bestanden indexeren..."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestand zoeken openen"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indeksowanie plików..."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz wyszukiwanie plików"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lập chỉ mục các tập tin..."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở tìm kiếm tập tin"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังจัดทำดัชนีไฟล์..."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดการค้นหาไฟล์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mengindeks file..."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka pencarian file"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir búsqueda de archivos"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz wyszukiwanie plików"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir búsqueda de archivos"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir la recherche de fichiers"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka pencarian file"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra a pesquisa de arquivos"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri la ricerca file"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwórz wyszukiwanie plików"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open file search"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открыть поиск файла"
+          }
+        }
+      }
+    },
+    "Please select a project to enable file search": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请选择一个项目以启用文件搜索"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請選擇一個項目以啟用檔案搜索"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請選擇一個項目以啟用檔案搜索"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請選擇一個項目以啟用檔案搜索"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイル検索を有効にするにはプロジェクトを選択してください"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 검색을 활성화하려면 프로젝트를 선택하세요."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veuillez sélectionner un projet pour activer la recherche de fichiers"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte wählen Sie ein Projekt aus, um die Dateisuche zu aktivieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccione un proyecto para habilitar la búsqueda de archivos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un progetto per abilitare la ricerca dei file"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um projeto para ativar a pesquisa de arquivos"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пожалуйста, выберите проект, чтобы включить поиск файлов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرجاء تحديد مشروع لتمكين البحث عن الملفات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lütfen dosya aramayı etkinleştirmek için bir proje seçin"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een project om het zoeken naar bestanden in te schakelen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt, aby umożliwić wyszukiwanie plików"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vui lòng chọn một dự án để kích hoạt tìm kiếm tập tin"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โปรดเลือกโปรเจ็กต์เพื่อเปิดใช้การค้นหาไฟล์"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silakan pilih proyek untuk mengaktifkan pencarian file"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccione un proyecto para habilitar la búsqueda de archivos"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt, aby umożliwić wyszukiwanie plików"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccione un proyecto para habilitar la búsqueda de archivos"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veuillez sélectionner un projet pour activer la recherche de fichiers"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silakan pilih proyek untuk mengaktifkan pencarian file"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um projeto para ativar a pesquisa de arquivos"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un progetto per abilitare la ricerca dei file"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz projekt, aby umożliwić wyszukiwanie plików"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please select a project to enable file search"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пожалуйста, выберите проект, чтобы включить поиск файлов"
+          }
+        }
+      }
+    },
+    "Project indexed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目已索引"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目已索引"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目已索引"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目已索引"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "インデックス付きプロジェクト"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 색인이 생성됨"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projet indexé"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt indiziert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyecto indexado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progetto indicizzato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projeto indexado"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проект проиндексирован"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فهرسة المشروع"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proje dizine eklendi"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project geïndexeerd"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt zaindeksowany"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dự án được lập chỉ mục"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "โครงการจัดทำดัชนีแล้ว"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyek diindeks"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyecto indexado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt zaindeksowany"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyecto indexado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projet indexé"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyek diindeks"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projeto indexado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progetto indicizzato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projekt zaindeksowany"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project indexed"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проект проиндексирован"
+          }
+        }
+      }
+    },
+    "Quick File Search": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速文件搜索"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速文件搜索"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速文件搜索"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速文件搜索"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クイックファイル検索"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "빠른 파일 검색"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche rapide de fichiers"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schnelle Dateisuche"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Búsqueda rápida de archivos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ricerca rapida dei file"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisa rápida de arquivos"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Быстрый поиск файлов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البحث السريع عن الملفات"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hızlı Dosya Arama"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snel zoeken naar bestanden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szybkie wyszukiwanie plików"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm kiếm tệp nhanh"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ค้นหาไฟล์อย่างรวดเร็ว"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencarian File Cepat"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Búsqueda rápida de archivos"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szybkie wyszukiwanie plików"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Búsqueda rápida de archivos"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche rapide de fichiers"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencarian File Cepat"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisa rápida de arquivos"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ricerca rapida dei file"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szybkie wyszukiwanie plików"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick File Search"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Быстрый поиск файлов"
+          }
+        }
+      }
+    },
+    "Select file": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择文件"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择文件"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择文件"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 선택"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner un fichier"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datei auswählen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar archivo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona file"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione o arquivo"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите файл"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدد الملف"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosya seç"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer bestand"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz plik"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn tập tin"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกไฟล์"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih berkas"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar archivo"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz plik"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar archivo"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionner un fichier"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih berkas"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione o arquivo"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona file"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz plik"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select file"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите файл"
+          }
+        }
+      }
+    },
+    "搜索文件...": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索文件..."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋檔案..."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋文件..."
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜尋檔案..."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルを検索..."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 검색..."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher des fichiers..."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateien durchsuchen..."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar archivos..."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca file..."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisar arquivos..."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск файлов..."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بحث في الملفات..."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosyaları ara..."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestanden zoeken..."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyszukaj pliki..."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm kiếm tập tin..."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ค้นหาไฟล์..."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cari file..."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar archivos..."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyszukaj pliki..."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar archivos..."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher des fichiers..."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cari file..."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisar arquivos..."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca file..."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyszukaj pliki..."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search files..."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поиск файлов..."
+          }
+        }
+      }
+    },
+    "无法打开所选文件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法打开所选文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟所選檔案"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟所選檔案"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟所選檔案"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択したファイルを開けません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택한 파일을 열 수 없습니다"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ouvrir le fichier sélectionné"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die ausgewählte Datei kann nicht geöffnet werden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el archivo seleccionado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire il file selezionato"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível abrir o arquivo selecionado"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не могу открыть выбранный файл"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن فتح الملف المحدد"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seçilen dosya açılamıyor"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan het geselecteerde bestand niet openen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć wybranego pliku"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể mở tệp đã chọn"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่สามารถเปิดไฟล์ที่เลือกได้"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat membuka file yang dipilih"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el archivo seleccionado"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć wybranego pliku"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede abrir el archivo seleccionado"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'ouvrir le fichier sélectionné"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat membuka file yang dipilih"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível abrir o arquivo selecionado"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire il file selezionato"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie można otworzyć wybranego pliku"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't open the selected file"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не могу открыть выбранный файл"
+          }
+        }
+      }
+    },
+    "未找到匹配文件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到匹配文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到匹配檔案"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到匹配檔案"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到匹配檔案"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一致するファイルがありません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "일치하는 파일이 없습니다."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun fichier correspondant"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine passenden Dateien"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay archivos coincidentes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun file corrispondente"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum arquivo correspondente"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет подходящих файлов"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد ملفات مطابقة"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eşleşen dosya yok"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen overeenkomende bestanden"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak pasujących plików"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có tập tin phù hợp"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีไฟล์ที่ตรงกัน"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada file yang cocok"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay archivos coincidentes"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak pasujących plików"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay archivos coincidentes"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun fichier correspondant"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada file yang cocok"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum arquivo correspondente"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun file corrispondente"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak pasujących plików"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No matching files"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет подходящих файлов"
+          }
+        }
+      }
+    },
+    "正在索引文件...": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在索引文件..."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在索引檔案..."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在索引檔案..."
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在索引檔案..."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルのインデックス作成中..."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 인덱싱 중..."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexation des fichiers..."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateien indizieren..."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexando archivos..."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicizzazione dei file..."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexando arquivos..."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индексирование файлов..."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فهرسة الملفات..."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosyalar indeksleniyor..."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestanden indexeren..."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeksowanie plików..."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lập chỉ mục các tập tin..."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กำลังจัดทำดัชนีไฟล์..."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengindeks file..."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexando archivos..."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeksowanie plików..."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexando archivos..."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexation des fichiers..."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengindeks file..."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexando arquivos..."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicizzazione dei file..."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeksowanie plików..."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indexing files..."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Индексирование файлов..."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

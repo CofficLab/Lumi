@@ -1,378 +1,702 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Project Overview" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Project Overview"
+  "sourceLanguage": "en",
+  "strings": {
+    "Project Overview": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目概览"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目概览"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "項目概覽"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目概覽"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "項目概覽"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目概覽"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "項目概覽"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目概覽"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクト概要"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクト概要"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 개요"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 개요"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aperçu du projet"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu du projet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projektübersicht"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projektübersicht"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Descripción general del proyecto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción general del proyecto"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Panoramica del progetto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panoramica del progetto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visão geral do projeto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visão geral do projeto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обзор проекта"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обзор проекта"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "نظرة عامة على المشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نظرة عامة على المشروع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projeye Genel Bakış"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projeye Genel Bakış"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projectoverzicht"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projectoverzicht"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przegląd projektu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przegląd projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tổng quan dự án"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng quan dự án"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ภาพรวมโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ภาพรวมโครงการ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ikhtisar Proyek"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikhtisar Proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción general del proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przegląd projektu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción general del proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu du projet"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikhtisar Proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visão geral do projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panoramica del progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przegląd projektu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Project Overview"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обзор проекта"
           }
         }
       }
     },
-    "ProjectOverview" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ProjectOverview"
+    "ProjectOverview": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目概览"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目概览"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目概览"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目概览"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目概览"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目概览"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "项目概览"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "项目概览"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクト概要"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクト概要"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트개요"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트개요"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ProjectVue d'ensemble"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectVue d'ensemble"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ProjektÜbersicht"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjektÜbersicht"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Descripción general del proyecto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción general del proyecto"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Panoramica del progetto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panoramica del progetto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visão geral do projeto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visão geral do projeto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обзор проекта"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обзор проекта"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "نظرة عامة على المشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نظرة عامة على المشروع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projeye Genel Bakış"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projeye Genel Bakış"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ProjectOverzicht"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverzicht"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przegląd projektu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przegląd projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tổng quan dự án"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng quan dự án"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ภาพรวมโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ภาพรวมโครงการ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ikhtisar Proyek"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikhtisar Proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción general del proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przegląd projektu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descripción general del proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectVue d'ensemble"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikhtisar Proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visão geral do projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panoramica del progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przegląd projektu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProjectOverview"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обзор проекта"
           }
         }
       }
     },
-    "Prompt.Suggestion.Overview" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Get a project overview"
+    "Prompt.Suggestion.Overview": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "了解当前项目"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "了解当前项目"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "瞭解當前項目"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "瞭解當前項目"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "瞭解當前項目"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "瞭解當前項目"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "瞭解當前項目"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "瞭解當前項目"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "プロジェクトの概要を取得する"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロジェクトの概要を取得する"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "프로젝트 개요 보기"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "프로젝트 개요 보기"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obtenez un aperçu du projet"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenez un aperçu du projet"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Verschaffen Sie sich einen Projektüberblick"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verschaffen Sie sich einen Projektüberblick"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obtenga una descripción general del proyecto"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenga una descripción general del proyecto"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ottieni una panoramica del progetto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottieni una panoramica del progetto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obtenha uma visão geral do projeto"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenha uma visão geral do projeto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Получить обзор проекта"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Получить обзор проекта"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "الحصول على نظرة عامة على المشروع"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحصول على نظرة عامة على المشروع"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Projeye genel bakış alın"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projeye genel bakış alın"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Krijg een projectoverzicht"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Krijg een projectoverzicht"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uzyskaj przegląd projektu"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzyskaj przegląd projektu"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nhận tổng quan về dự án"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhận tổng quan về dự án"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "รับภาพรวมโครงการ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รับภาพรวมโครงการ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dapatkan ikhtisar proyek"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dapatkan ikhtisar proyek"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenga una descripción general del proyecto"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzyskaj przegląd projektu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenga una descripción general del proyecto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenez un aperçu du projet"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dapatkan ikhtisar proyek"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenha uma visão geral do projeto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottieni una panoramica del progetto"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uzyskaj przegląd projektu"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a project overview"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Получить обзор проекта"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
