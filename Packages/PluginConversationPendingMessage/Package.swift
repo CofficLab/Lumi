@@ -24,6 +24,7 @@ let package = Package(
             name: "PluginConversationPendingMessage",
             dependencies: [
                 .product(name: "KernelCore", package: "LumiKernel"),
+                .product(name: "LumiLoggingKit", package: "LumiLogging"),
                 .product(name: "ProviderChatSection", package: "LumiProviders"),
                 .product(name: "ProviderConversation", package: "LumiProviders"),
                 .product(name: "ProviderMessageSender", package: "LumiProviderMessageSender"),
