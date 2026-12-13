@@ -105,8 +105,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
       "state" : {
-        "revision" : "7cc0f9e4d891abd8527ecced3854e560721c7ce4",
-        "version" : "1.10.0"
+        "revision" : "339e55e0aad6e8b1ba1d07c8dd949f6194ad3fd2",
+        "version" : "1.11.0"
       }
     },
     {

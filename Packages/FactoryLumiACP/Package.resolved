@@ -1,5 +1,5 @@
 {
-  "originHash" : "2b308c8dac5e22798a8fcef351c4c8f1fa65c9037201d4f9e27c322f85ffd32c",
+  "originHash" : "9162299fcc2a1dc71396ef2636129ccc7426d6d0831e6c30227dc38a5a7ac6ca",
   "pins" : [
     {
       "identity" : "beautiful-mermaid-swift",
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
       "state" : {
-        "revision" : "fa10717650fee6edc1944f7df27e820c0601825a",
-        "version" : "1.7.13"
+        "revision" : "339e55e0aad6e8b1ba1d07c8dd949f6194ad3fd2",
+        "version" : "1.11.0"
       }
     },
     {
@@ -285,8 +285,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviders.git",
       "state" : {
-        "revision" : "6f925154206ac54eeb2960e78ab5ff560458855a",
-        "version" : "1.28.4"
+        "revision" : "273cdc4e02f07a3f6ee595a51b10a75a442e47f1",
+        "version" : "1.30.0"
+      }
+    },
+    {
+      "identity" : "lumiproviderslayout",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProvidersLayout.git",
+      "state" : {
+        "revision" : "0df572d7082397934ac489b3ea83e339b2a2d84b",
+        "version" : "1.1.1"
       }
     },
     {
