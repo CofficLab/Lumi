@@ -13,7 +13,6 @@ Lumi 编辑器主应用入口。
 | `LumiPlugins.swift` | Lumi 的插件目录（唯一「装哪些插件」的声明） |
 | `LumiExternalPaths.swift` | Finder 深链（`lumi://`）与外部路径分发 |
 | `LumiLoadingBrandMark.swift` | 启动品牌标 |
-| `LumiStatusBarView.swift` | 状态栏图标区的常驻小组件 |
 | `Config/` | 应用配置 |
 | `Assets.xcassets/` | 应用资源 |
 

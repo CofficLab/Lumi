@@ -126,7 +126,6 @@ enum LumiAssembly {
                     popoverMaximumHeight: 800,
                     // 已发布的 UI 测试锚点，不随前缀约定改名。
                     accessibilityIdentifier: "lumi.menu-bar",
-                    makeIconView: { kernel in AnyView(LumiStatusBarView(kernel: kernel)) },
                     menuItems: statusMenuItems()
                 )
             )
