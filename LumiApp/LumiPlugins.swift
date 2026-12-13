@@ -1,7 +1,6 @@
 import Foundation
 import KernelCore
 import LumiFactory
-import ProviderChatSection
 import PluginACP
 import PluginAgentRules
 import PluginAgentTempStorage
@@ -180,35 +179,11 @@ import PluginWhiteNoise
 import PluginXcodeBuild
 import NettoPlugin
 
-/// Booklet Maker 工作台代理：把聊天区显隐收敛到 Lumi 侧。
-///
-/// 共享包 `PluginBookletMaker` 不依赖 `ProviderChatSection`（GameFactory 无聊天区），
-/// 改由宿主注入 `onWorkspaceActivate` / `onWorkspaceDeactivate` 闭包。
-///
-/// Provider 在 `ProviderFactory.registerProviders` 阶段即完成注册，早于插件启动，
-/// 因此这里在 `makePlugins()` 之前从全局装配入口取得容器即可；容器为 nil 时
-/// 闭包退化为空操作，不影响插件其余行为。
-@MainActor
-private final class BookletMakerChatVisibilityProxy {
-    private weak var kernel: KernelCoreContainer?
-
-    func attach(kernel: KernelCoreContainer) {
-        self.kernel = kernel
-    }
-
-    func activate() {
-        kernel?.resolveProvider((any ChatSectionProviding).self)?.setVisible(false)
-    }
-
-    func deactivate() {
-        kernel?.resolveProvider((any ChatSectionProviding).self)?.setVisible(true)
-    }
-}
-
 /// Lumi 的插件目录：App 侧唯一的「装哪些插件」声明。
 @MainActor
 public struct LumiPluginCatalog: PluginFactory {
-    private let chatVisibility = BookletMakerChatVisibilityProxy()
+    // Booklet Maker 工作台激活时收起聊天区；机制在 LumiFactory，插件包不依赖聊天契约。
+    private let chatVisibility = HostChatVisibilityProxy()
 
     public init() {}
 

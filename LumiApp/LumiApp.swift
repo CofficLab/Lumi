@@ -1,4 +1,3 @@
-import AppKit
 import AppUpdatePlugin
 import Foundation
 import KernelCore
@@ -27,11 +26,9 @@ struct LumiApp: App {
     @StateObject private var bootstrapper: KernelBootstrapper
 
     init() {
-        // 必须在窗口恢复之前禁用状态恢复，否则设置窗会在启动时自己冒出来。
-        HostAppDelegate.prepareForLaunch()
-        let bootstrapper = KernelBootstrapper(manifest: LumiAssembly.makeManifest())
-        _bootstrapper = StateObject(wrappedValue: bootstrapper)
-        appDelegate.bootstrapper = bootstrapper
+        _bootstrapper = StateObject(
+            wrappedValue: HostAppEntry.makeBootstrapper(manifest: LumiAssembly.makeManifest())
+        )
     }
 
     var body: some Scene {
@@ -126,7 +123,14 @@ enum LumiAssembly {
                     popoverMaximumHeight: 800,
                     // 已发布的 UI 测试锚点，不随前缀约定改名。
                     accessibilityIdentifier: "lumi.menu-bar",
-                    menuItems: statusMenuItems()
+                    // 默认三行（主窗口 / 设置 / 退出）之外只加「检查更新」。
+                    extraMenuItems: [
+                        HostStatusMenuItem(
+                            title: NSLocalizedString("Check for Updates", comment: ""),
+                            accessibilityIdentifier: "lumi.statusbar.updates",
+                            action: { UpdateService.shared.checkForUpdates() }
+                        )
+                    ]
                 )
             )
             .features { features in
@@ -156,27 +160,5 @@ enum LumiAssembly {
             return withImageOverlay
         }
         return AnyView(ToastOverlay(content: withImageOverlay, center: center))
-    }
-
-    private static func statusMenuItems() -> [HostStatusMenuItem] {
-        [
-            HostStatusMenuItem(
-                title: NSLocalizedString("Open Lumi", comment: ""),
-                windowID: "lumi.main",
-                accessibilityIdentifier: "lumi.statusbar.main",
-                action: { NSApp.activate(ignoringOtherApps: true) }
-            ),
-            HostStatusMenuItem(
-                title: NSLocalizedString("Check for Updates", comment: ""),
-                accessibilityIdentifier: "lumi.statusbar.updates",
-                action: { UpdateService.shared.checkForUpdates() }
-            ),
-            HostStatusMenuItem(
-                title: NSLocalizedString("Quit Lumi", comment: ""),
-                accessibilityIdentifier: "lumi.statusbar.quit",
-                isDestructive: true,
-                action: { NSApp.terminate(nil) }
-            ),
-        ]
     }
 }

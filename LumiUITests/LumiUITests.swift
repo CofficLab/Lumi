@@ -58,7 +58,8 @@ final class LumiUITests: LumiUITestCase {
         XCTAssertTrue(statusItem.waitForExistence(timeout: 30))
 
         statusItem.click()
-        let openAction = element(anyLabelOf: ["Open Lumi"])
+        // 主窗口行由 LumiFactory 默认菜单提供，标题是 App 名「Lumi」，按稳定标识定位。
+        let openAction = element(identifier: "lumi.statusbar.main")
         XCTAssertTrue(openAction.waitForExistence(timeout: 15))
 
         statusItem.click()
