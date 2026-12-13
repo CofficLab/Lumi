@@ -169,7 +169,7 @@ manager.register(MessageRendererItem(
 
 ## 7. 守卫测试
 
-`Packages/FactoryLumi/Tests/FactoryLumiTests/MessageRendererDirectoryConformanceTests.swift`
+`LumiAppTests/Factory/MessageRendererDirectoryConformanceTests.swift`
 是本规范的守卫测试：扫描 `Packages/**/Sources/**`，断言所有渲染器类型所在文件
 的**祖先目录链中必须存在名为 `Renderers` 的目录**（允许 `Renderers/Core/` 这类
 二级分组）。

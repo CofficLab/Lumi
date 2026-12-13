@@ -1,5 +1,6 @@
 import Foundation
 import KernelCore
+import LumiFactory
 import ProviderChatSection
 import PluginACP
 import PluginAgentRules
@@ -204,9 +205,9 @@ private final class BookletMakerChatVisibilityProxy {
     }
 }
 
-/// 默认 `PluginFactory` 实现：产出默认插件。
+/// Lumi 的插件目录：App 侧唯一的「装哪些插件」声明。
 @MainActor
-public struct DefaultPluginFactory: PluginFactory {
+public struct LumiPluginCatalog: PluginFactory {
     private let chatVisibility = BookletMakerChatVisibilityProxy()
 
     public init() {}
@@ -470,34 +471,5 @@ public struct DefaultPluginFactory: PluginFactory {
         plugins.append(PluginUITestProvider())
         #endif
         return plugins
-    }
-}
-
-/// V2 plugin catalog filtered to an explicit host allow-list.
-///
-/// Dedicated applications can retain the old `FactoryLumi.configuration`
-/// behavior while moving their composition root to `KernelCore`. Filtering is
-/// performed before kernel startup, so excluded plugins never boot or publish
-/// UI contributions.
-@MainActor
-public struct SelectedPluginFactory: PluginFactory {
-    private let base: any PluginFactory
-    public let allowedPluginIDs: Set<String>
-
-    public init(allowedPluginIDs: Set<String>) {
-        self.allowedPluginIDs = allowedPluginIDs
-        self.base = DefaultPluginFactory()
-    }
-
-    public init(
-        allowedPluginIDs: Set<String>,
-        base: any PluginFactory
-    ) {
-        self.allowedPluginIDs = allowedPluginIDs
-        self.base = base
-    }
-
-    public func makePlugins() -> [any SuperPlugin] {
-        base.makePlugins().filter { allowedPluginIDs.contains($0.id) }
     }
 }

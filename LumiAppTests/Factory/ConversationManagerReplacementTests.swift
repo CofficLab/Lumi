@@ -1,10 +1,11 @@
-import FactoryLumi
+import LumiFactory
+import Lumi
 import KernelCore
 import PluginConversationManager
 import ProviderConversation
 import Testing
 
-/// 验证 ConversationManagerPlugin 在 FactoryLumi 装配中
+/// 验证 ConversationManagerPlugin 在 LumiAssembly 装配中
 /// 替代默认的内存版 `DefaultConversationManaging`。
 @Suite("ConversationManagerPlugin Replacement")
 @MainActor

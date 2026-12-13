@@ -1,6 +1,7 @@
+import LumiFactory
 import Foundation
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// 「ShowImage」插件 overlay 的装配层接线验证。
 ///
@@ -11,7 +12,7 @@ import Testing
 /// 把它挂到主视图树上用户才能看到图片。插件自身的测试覆盖工具与状态
 /// 行为，但装配层漏挂不会让它们失败——只会让功能静默消失。
 @MainActor
-@Suite("FactoryLumi · PluginShowImage")
+@Suite("LumiAssembly · PluginShowImage")
 struct ShowImageOverlayAssemblyTests {
 
     @Test("makeMainView 挂载 ShowImageOverlay")

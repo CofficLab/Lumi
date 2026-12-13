@@ -1,3 +1,4 @@
+import LumiFactory
 import Foundation
 import KitAgentTool
 import KernelCore
@@ -6,7 +7,7 @@ import ProviderMessageRendering
 import ProviderStorage
 import ProviderToolManager
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// 「LLM 调用工具 → 聊天区出现 HTML 卡片 → 卡片可被渲染」这条主链路的端到端验证。
 ///
@@ -19,7 +20,7 @@ import Testing
 /// 会不会把消息插进消息管理器、渲染器会不会命中这条消息——这两件事没人验证过。
 /// 而这正是用户实际会走的路径。
 @MainActor
-@Suite("FactoryLumi · PluginHTMLCanvas 端到端")
+@Suite("LumiAssembly · PluginHTMLCanvas 端到端")
 struct HTMLCanvasEndToEndTests {
 
     private static let pluginID = "com.coffic.lumi.plugin.html-canvas"
@@ -134,10 +135,10 @@ struct HTMLCanvasEndToEndTests {
         )
         stateStore.setEnabled(true, pluginID: Self.pluginID)
 
-        let providerFactory = DefaultProviderFactory(dataRootDirectory: root)
+        let providerFactory = LumiTestAssembly.providerFactory(dataRootDirectory: root)
         return try KernelFactory.makeKernel(
             providerFactory: providerFactory,
-            pluginFactory: DefaultPluginFactory()
+            pluginFactory: LumiPluginCatalog()
         )
     }
 }

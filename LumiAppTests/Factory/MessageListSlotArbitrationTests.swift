@@ -11,7 +11,7 @@ import ProviderChatSection
 import ProviderConversation
 import ProviderMessage
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// 复现「消息列表没加载出来（显示了空态）」的问题。
 ///

@@ -1,3 +1,4 @@
+import LumiFactory
 import Foundation
 import KernelCore
 import ProviderMessage
@@ -5,7 +6,7 @@ import ProviderMessageRendering
 import ProviderStorage
 import ProviderToolManager
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// 「Finder」插件的运行时启停验证。
 ///
@@ -19,7 +20,7 @@ import Testing
 /// `show_folder_card`，聊天区也仍会渲染卡片。这类问题只靠读代码看不出来，
 /// 必须真的启停一次才能发现。
 @MainActor
-@Suite("FactoryLumi · PluginFinder 启停")
+@Suite("LumiAssembly · PluginFinder 启停")
 struct FinderPluginToggleTests {
 
     private static let pluginID = "com.coffic.lumi.plugin.finder"
@@ -72,10 +73,10 @@ struct FinderPluginToggleTests {
         )
         stateStore.setEnabled(true, pluginID: Self.pluginID)
 
-        let providerFactory = DefaultProviderFactory(dataRootDirectory: root)
+        let providerFactory = LumiTestAssembly.providerFactory(dataRootDirectory: root)
         return try KernelFactory.makeKernel(
             providerFactory: providerFactory,
-            pluginFactory: DefaultPluginFactory()
+            pluginFactory: LumiPluginCatalog()
         )
     }
 }

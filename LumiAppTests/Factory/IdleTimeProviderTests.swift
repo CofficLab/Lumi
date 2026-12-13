@@ -1,21 +1,22 @@
+import LumiFactory
 import Foundation
 import ProviderIdleTime
 import ProviderStorage
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
-/// IdleTime Provider 装配测试：验证 FactoryLumi 把完整服务装配进内核，
+/// IdleTime Provider 装配测试：验证 LumiAssembly 把完整服务装配进内核，
 /// 而非占位内存桩。
-@Suite("FactoryLumi IdleTime 装配")
+@Suite("LumiAssembly IdleTime 装配")
 @MainActor
-struct FactoryLumiIdleTimeTests {
+struct LumiAssemblyIdleTimeTests {
 
     private final class TestStorage: StorageProviding {
         let dataRootDirectory: URL
 
         init() {
             dataRootDirectory = FileManager.default.temporaryDirectory
-                .appendingPathComponent("FactoryLumiIdleTimeTests-\(UUID().uuidString)")
+                .appendingPathComponent("LumiAssemblyIdleTimeTests-\(UUID().uuidString)")
         }
 
         func pluginDataDirectory(for pluginID: String) -> URL {
@@ -32,7 +33,7 @@ struct FactoryLumiIdleTimeTests {
         let storage = TestStorage()
         defer { try? FileManager.default.removeItem(at: storage.dataRootDirectory) }
 
-        let factory = DefaultProviderFactory()
+        let factory = LumiTestAssembly.providerFactory()
         let provider = factory.makeIdleTimeProvider(storage: storage)
 
         // 必须是完整服务实现，而非占位内存桩。

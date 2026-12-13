@@ -306,7 +306,7 @@ private final class FreshInstallHarness {
         try kernel.registerProvider((any MessageManaging).self, messages)
 
         // 四个真实插件按真实顺序装配：ChatPanel 先于 ConversationList，
-        // 与 FactoryLumi 的插件顺序一致（ChatPanel order = 1）。
+        // 与 LumiAssembly 的插件顺序一致（ChatPanel order = 1）。
         let chatPanel = ChatPanelPlugin()
         try chatPanel.onBoot(kernel: kernel)
 

@@ -1,4 +1,5 @@
-import FactoryLumi
+import LumiFactory
+import Lumi
 import KernelCore
 import ProviderPluginControl
 import ProviderPluginManaging
@@ -8,7 +9,7 @@ import ProviderStorage
 import Foundation
 import Testing
 
-@Suite("FactoryLumi Infrastructure")
+@Suite("LumiAssembly Infrastructure")
 @MainActor
 struct KernelFactoryInfrastructureTests {
     private final class MigrationProbePlugin: SuperPlugin, PluginDataMigrating {
@@ -77,7 +78,7 @@ struct KernelFactoryInfrastructureTests {
     @Test("KernelFactory 在插件启动前迁移全部旧版本目录")
     func migratesPluginDataBeforeBoot() throws {
         let parent = FileManager.default.temporaryDirectory
-            .appendingPathComponent("FactoryLumiMigration-\(UUID().uuidString)", isDirectory: true)
+            .appendingPathComponent("LumiAssemblyMigration-\(UUID().uuidString)", isDirectory: true)
         let currentRoot = parent.appendingPathComponent("db_production_v6", isDirectory: true)
         let previousRoot = parent.appendingPathComponent("db_production_v5", isDirectory: true)
         defer { try? FileManager.default.removeItem(at: parent) }
@@ -101,7 +102,7 @@ struct KernelFactoryInfrastructureTests {
         )
 
         _ = try KernelFactory.makeKernel(
-            providerFactory: DefaultProviderFactory(dataRootDirectory: currentRoot),
+            providerFactory: LumiTestAssembly.providerFactory(dataRootDirectory: currentRoot),
             pluginFactory: SinglePluginFactory(plugin: plugin)
         )
 
@@ -137,14 +138,14 @@ struct KernelFactoryInfrastructureTests {
     @Test("插件数据迁移失败不阻断内核启动")
     func migrationFailureDoesNotBlockStartup() throws {
         let parent = FileManager.default.temporaryDirectory
-            .appendingPathComponent("FactoryLumiFailingMigration-\(UUID().uuidString)", isDirectory: true)
+            .appendingPathComponent("LumiAssemblyFailingMigration-\(UUID().uuidString)", isDirectory: true)
         let currentRoot = parent.appendingPathComponent("db_production_v6", isDirectory: true)
         defer { try? FileManager.default.removeItem(at: parent) }
 
         let failing = FailingMigrationPlugin()
 
         let kernel = try KernelFactory.makeKernel(
-            providerFactory: DefaultProviderFactory(dataRootDirectory: currentRoot),
+            providerFactory: LumiTestAssembly.providerFactory(dataRootDirectory: currentRoot),
             pluginFactory: SinglePluginFactory(plugin: failing)
         )
 

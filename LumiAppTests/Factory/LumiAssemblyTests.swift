@@ -1,3 +1,4 @@
+import LumiFactory
 import Foundation
 import KernelCore
 import ProviderActivityBar
@@ -29,16 +30,16 @@ import PluginConversationManager
 import PluginEditorPreview
 import SwiftUI
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 @MainActor
-@Suite("FactoryLumi")
-struct FactoryLumiTests {
+@Suite("LumiAssembly")
+struct LumiAssemblyTests {
 
     /// 使用隔离的插件状态目录，避免测试读取或修改开发者本机的真实配置。
     private func makeKernelWithAllConfigurablePluginsEnabled() throws -> KernelCoreContainer {
         let root = FileManager.default.temporaryDirectory
-            .appendingPathComponent("FactoryLumiTests-\(UUID().uuidString)", isDirectory: true)
+            .appendingPathComponent("LumiAssemblyTests-\(UUID().uuidString)", isDirectory: true)
         let storage = DefaultStorageProvider(dataRootDirectory: root)
         let stateStore = PluginEnabledStateStore(
             pluginDirectory: storage.pluginDataDirectory(for: "com.coffic.lumi.plugin.plugin-manager")
@@ -58,17 +59,17 @@ struct FactoryLumiTests {
             stateStore.setEnabled(true, pluginID: pluginID)
         }
 
-        let providerFactory = DefaultProviderFactory(dataRootDirectory: root)
+        let providerFactory = LumiTestAssembly.providerFactory(dataRootDirectory: root)
         return try KernelFactory.makeKernel(
             providerFactory: providerFactory,
-            pluginFactory: DefaultPluginFactory()
+            pluginFactory: LumiPluginCatalog()
         )
     }
 
     @Test("默认插件目录包含编辑器基础设施、语言包和可选工作区")
     func defaultFactoryIncludesEditorPluginStack() throws {
         let plugins = Dictionary(
-            uniqueKeysWithValues: DefaultPluginFactory().makePlugins().map { ($0.id, $0) }
+            uniqueKeysWithValues: LumiPluginCatalog().makePlugins().map { ($0.id, $0) }
         )
 
         let host = try #require(plugins["com.coffic.lumi.plugin.editor-host"])
@@ -98,7 +99,7 @@ struct FactoryLumiTests {
     @Test("默认目录包含「用对话添加 LLM 供应商」插件，启动后工具与渲染器都注册进内核")
     func defaultFactoryIncludesLLMProviderToolPlugin() throws {
         let plugins = Dictionary(
-            uniqueKeysWithValues: DefaultPluginFactory().makePlugins().map { ($0.id, $0) }
+            uniqueKeysWithValues: LumiPluginCatalog().makePlugins().map { ($0.id, $0) }
         )
         let plugin = try #require(plugins["com.coffic.lumi.plugin.tool-llm-provider"])
         #expect(plugin.metadata.policy == .alwaysOn)
@@ -117,7 +118,7 @@ struct FactoryLumiTests {
     @Test("默认目录包含邮件插件（disabledByDefault）")
     func defaultFactoryIncludesMailPlugin() throws {
         let plugins = Dictionary(
-            uniqueKeysWithValues: DefaultPluginFactory().makePlugins().map { ($0.id, $0) }
+            uniqueKeysWithValues: LumiPluginCatalog().makePlugins().map { ($0.id, $0) }
         )
         let mail = try #require(plugins["com.coffic.lumi.plugin.mail"])
         #expect(mail.metadata.policy == .disabledByDefault)
@@ -126,7 +127,7 @@ struct FactoryLumiTests {
 
     @Test("默认目录包含共享喝水提醒插件")
     func defaultFactoryIncludesHydrationReminder() throws {
-        let plugins = DefaultPluginFactory().makePlugins()
+        let plugins = LumiPluginCatalog().makePlugins()
         let hydration = try #require(plugins.first { $0.id == "com.coffic.lumi.plugin.hydration" })
 
         // 喝水提醒默认不启用，用户需在「插件管理」中显式开启，
@@ -152,7 +153,8 @@ struct FactoryLumiTests {
             allowedPluginIDs: [
                 "com.coffic.lumi.plugin.command",
                 "com.coffic.lumi.plugin.toast",
-            ]
+            ],
+            base: LumiPluginCatalog()
         )
 
         #expect(factory.makePlugins().map(\.id) == [
@@ -358,7 +360,7 @@ struct FactoryLumiTests {
 
     @Test("ProviderFactory 产出默认 Provider 实现")
     func providerFactoryMakesDefaults() {
-        let factory = DefaultProviderFactory()
+        let factory = LumiTestAssembly.providerFactory()
 
         let storage = factory.makeStorageProvider()
         let project = factory.makeProjectProvider()
@@ -454,7 +456,7 @@ struct FactoryLumiTests {
 
     @Test("ProviderFactory 产出默认 LogoProviding 实现")
     func providerFactoryMakesDefaultLogo() {
-        let factory = DefaultProviderFactory()
+        let factory = LumiTestAssembly.providerFactory()
 
         let logo = factory.makeLogoProvider()
 
@@ -550,8 +552,8 @@ struct FactoryLumiTests {
         // 重启必须用与首次启动**同一份**插件目录：RootViewPlugin 在其中注册
         // RootViewProviding，缺了它 ProjectFilesPlugin 的 onBoot 会抛错。
         try kernel.start(plugins: KernelFactory.makePlugins(
-            providerFactory: DefaultProviderFactory(),
-            pluginFactory: DefaultPluginFactory()
+            providerFactory: LumiTestAssembly.providerFactory(),
+            pluginFactory: LumiPluginCatalog()
         ))
         #expect(kernel.lifecycleState == .running)
         #expect(kernel.resolveProvider((any ThemeProviding).self)?.themes.count == 34)
@@ -575,7 +577,7 @@ struct FactoryLumiTests {
 
     @Test("ProviderFactory 产出默认 LLMManaging 实现")
     func providerFactoryMakesDefaultLLMProviderManager() {
-        let factory = DefaultProviderFactory()
+        let factory = LumiTestAssembly.providerFactory()
 
         let manager = factory.makeLLMProviderManagerProvider()
 

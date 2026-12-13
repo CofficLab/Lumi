@@ -10,7 +10,7 @@ import ProviderMessageStreaming
 import PluginMessageManager
 import SwiftUI
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// V5（ChatGPT）消息列表的**端到端**验证。
 ///

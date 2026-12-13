@@ -1,3 +1,4 @@
+import LumiFactory
 import Foundation
 import KitAgentTool
 import KernelCore
@@ -6,7 +7,7 @@ import ProviderMessageRendering
 import ProviderStorage
 import ProviderToolManager
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// 「LLM 调用工具 → 聊天区出现卡片 → 卡片可被渲染」这条主链路的端到端验证。
 ///
@@ -22,7 +23,7 @@ import Testing
 /// 因此这里用真实的 Kernel 跑一遍：提交一次工具调用，等它结束，
 /// 然后检查消息管理器里真的多了一条卡片消息，且渲染器认它。
 @MainActor
-@Suite("FactoryLumi · PluginFinder 端到端")
+@Suite("LumiAssembly · PluginFinder 端到端")
 struct FinderEndToEndTests {
 
     private static let pluginID = "com.coffic.lumi.plugin.finder"
@@ -135,10 +136,10 @@ struct FinderEndToEndTests {
         )
         stateStore.setEnabled(true, pluginID: Self.pluginID)
 
-        let providerFactory = DefaultProviderFactory(dataRootDirectory: root)
+        let providerFactory = LumiTestAssembly.providerFactory(dataRootDirectory: root)
         return try KernelFactory.makeKernel(
             providerFactory: providerFactory,
-            pluginFactory: DefaultPluginFactory()
+            pluginFactory: LumiPluginCatalog()
         )
     }
 }

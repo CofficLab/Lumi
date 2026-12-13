@@ -40,6 +40,17 @@
                ReferencedContainer = "container:Lumi.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "UT0000000000000000000003"
+               BuildableName = "LumiAppTests.xctest"
+               BlueprintName = "LumiAppTests"
+               ReferencedContainer = "container:Lumi.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

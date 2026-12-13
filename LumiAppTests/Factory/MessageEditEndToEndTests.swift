@@ -1,3 +1,4 @@
+import LumiFactory
 import Foundation
 import KernelCore
 import KitAgentTool
@@ -12,11 +13,11 @@ import ProviderMessageSender
 import ProviderStorage
 import ProviderToolManager
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// #1331 编辑并重发：真实内核（消息、发送、AgentLoop、工具记录）下的端到端行为。
 @MainActor
-@Suite("FactoryLumi · 编辑并重发 端到端", .serialized)
+@Suite("LumiAssembly · 编辑并重发 端到端", .serialized)
 struct MessageEditEndToEndTests {
     private static let pluginID = "com.coffic.lumi.tests.message-edit-e2e"
     private static let backgroundNotificationKey = "lumi.backgroundNotification"
@@ -396,8 +397,8 @@ struct MessageEditEndToEndTests {
         let root = FileManager.default.temporaryDirectory
             .appendingPathComponent("MessageEditE2ETests-\(UUID().uuidString)", isDirectory: true)
         let kernel = try KernelFactory.makeKernel(
-            providerFactory: DefaultProviderFactory(dataRootDirectory: root),
-            pluginFactory: DefaultPluginFactory(),
+            providerFactory: LumiTestAssembly.providerFactory(dataRootDirectory: root),
+            pluginFactory: LumiPluginCatalog(),
             additionalPlugins: [EditStubLLMInstallerPlugin(stub: stub)]
         )
         let toolManager = try #require(kernel.resolveProvider((any ToolManagerProviding).self))

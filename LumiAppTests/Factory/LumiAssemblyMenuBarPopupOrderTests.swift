@@ -1,26 +1,27 @@
+import LumiFactory
 import Foundation
 import KernelCore
 import ProviderMenuBar
 import ProviderStorage
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// 菜单栏弹出菜单的呈现顺序（集成层）。
 ///
 /// 远程包 `LumiPluginCaffeinate` 把弹窗的**呈现权重**与插件**启动顺序**解耦，
 /// 默认把防休眠排在弹出菜单最前。这里用真实内核启动验证最终结果。
-@Suite("FactoryLumi 菜单栏弹出顺序")
+@Suite("LumiAssembly 菜单栏弹出顺序")
 @MainActor
-struct FactoryLumiMenuBarPopupOrderTests {
+struct LumiAssemblyMenuBarPopupOrderTests {
 
     /// 用隔离的数据目录启动真实内核，避免读写开发者本机的真实配置。
     private func makeKernel() throws -> KernelCoreContainer {
         let root = FileManager.default.temporaryDirectory
-            .appendingPathComponent("FactoryLumiMenuBarOrderTests-\(UUID().uuidString)", isDirectory: true)
-        let providerFactory = DefaultProviderFactory(dataRootDirectory: root)
+            .appendingPathComponent("LumiAssemblyMenuBarOrderTests-\(UUID().uuidString)", isDirectory: true)
+        let providerFactory = LumiTestAssembly.providerFactory(dataRootDirectory: root)
         return try KernelFactory.makeKernel(
             providerFactory: providerFactory,
-            pluginFactory: DefaultPluginFactory()
+            pluginFactory: LumiPluginCatalog()
         )
     }
 

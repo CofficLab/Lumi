@@ -1,3 +1,4 @@
+import LumiFactory
 import Foundation
 import KernelCore
 import KitAgentTool
@@ -12,7 +13,7 @@ import ProviderMessageRendering
 import ProviderStorage
 import ProviderToolManager
 import Testing
-@testable import FactoryLumi
+@testable import Lumi
 
 /// 「父会话调用 run_subagent → 隐藏子会话跑完一个回合 → 父工具结果只拿到结论」
 /// 这条主链路的端到端验证（#1313 Task 2）。
@@ -21,7 +22,7 @@ import Testing
 /// 只有 LLM 换成脚本化替身——替身在 PluginAgentLoop 启动**之前**注入内核，
 /// 因为 AgentLoopManager 在 onBoot 时快照持有 LLMManaging。
 @MainActor
-@Suite("FactoryLumi · PluginSubagent 端到端", .serialized)
+@Suite("LumiAssembly · PluginSubagent 端到端", .serialized)
 struct SubagentEndToEndTests {
 
     @Test("同步委托只返回子代理结论与用量摘要，子会话对列表隐藏")
@@ -1112,10 +1113,10 @@ struct SubagentEndToEndTests {
     private func makeKernel(stub: ScriptedLLMManager) throws -> KernelCoreContainer {
         let root = FileManager.default.temporaryDirectory
             .appendingPathComponent("SubagentE2ETests-\(UUID().uuidString)", isDirectory: true)
-        let providerFactory = DefaultProviderFactory(dataRootDirectory: root)
+        let providerFactory = LumiTestAssembly.providerFactory(dataRootDirectory: root)
         return try KernelFactory.makeKernel(
             providerFactory: providerFactory,
-            pluginFactory: DefaultPluginFactory(),
+            pluginFactory: LumiPluginCatalog(),
             additionalPlugins: [StubLLMInstallerPlugin(stub: stub)]
         )
     }
