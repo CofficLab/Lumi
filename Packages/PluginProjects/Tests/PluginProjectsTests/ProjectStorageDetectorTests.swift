@@ -128,9 +128,36 @@ struct ProjectStorageDetectorTests {
     /// 真实文件系统：不存在的路径应判定为 missingDirectory（目录已被删除）。
     @Test("真实不存在路径判定为目录缺失")
     func realMissingPathIsMissingDirectory() {
-        let missing = "/Volumes/LumiDoesNotExist-\(UUID().uuidString)/project"
+        let missing = FileManager.default.temporaryDirectory
+            .appendingPathComponent("LumiMissing-\(UUID().uuidString)")
+            .path
         ProjectStorageDetector.invalidateAll()
         #expect(ProjectStorageDetector.probeAndCache(for: missing) == .missingDirectory)
+    }
+
+    /// 外置盘拔出后 `/Volumes/<名字>` 挂载点目录会整体消失，
+    /// `/Volumes/<名字>/project` 在 `fileExists` 上与「目录被删除」完全一样。
+    /// 必须判成「卷不可达」，否则清理失效项目会把未挂载设备上的项目清掉。
+    @Test("未挂载卷上的路径判定为卷不可达")
+    func unmountedVolumePathIsUnreachable() {
+        let missing = "/Volumes/LumiNotMounted-\(UUID().uuidString)/project"
+        ProjectStorageDetector.invalidateAll()
+        #expect(ProjectStorageDetector.probeAndCache(for: missing) == .unreachableVolume)
+    }
+
+    @Test("只有 /Volumes 下缺失挂载点的路径才算未挂载卷")
+    func unmountedVolumePathDetection() {
+        let absentVolume = "/Volumes/LumiNotMounted-\(UUID().uuidString)"
+        #expect(ProjectStorageDetector.isUnmountedVolumePath("\(absentVolume)/project"))
+
+        // 已挂载卷（根卷）下的普通目录缺失，不是「卷没挂载」。
+        let missingUnderHome = FileManager.default.temporaryDirectory
+            .appendingPathComponent("LumiMissing-\(UUID().uuidString)")
+            .path
+        #expect(!ProjectStorageDetector.isUnmountedVolumePath(missingUnderHome))
+
+        // `/Volumes` 自身存在，缺失它的子路径仍可能是目录被删。
+        #expect(!ProjectStorageDetector.isUnmountedVolumePath("/Volumes"))
     }
 
     /// 真实文件系统：目录被删除后，缓存失效能重新探测到「已缺失」。

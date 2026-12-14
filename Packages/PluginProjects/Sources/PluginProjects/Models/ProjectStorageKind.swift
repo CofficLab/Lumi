@@ -36,4 +36,14 @@ enum ProjectStorageKind: Equatable, Sendable {
         case .internalDisk, .externalDisk, .networkVolume: false
         }
     }
+
+    /// 是否可以被判定为「已失效、可从项目列表中清理」。
+    ///
+    /// 只有 `missingDirectory`（目录在磁盘上确实不存在）才可清理。
+    /// `unreachableVolume` 是「当前读不到」——U 盘被拔出、网络卷断开时
+    /// 挂载点目录会整体消失，设备接回来项目就恢复有效；把它当成失效清理掉
+    /// 等于丢用户数据。探测器已把「/Volumes 下挂载点缺失」归为不可达。
+    var isCleanable: Bool {
+        self == .missingDirectory
+    }
 }

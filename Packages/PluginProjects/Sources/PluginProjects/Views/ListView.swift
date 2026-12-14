@@ -15,13 +15,14 @@ struct ListView: View {
 
     var body: some View {
         // 显式读取存储状态修订号：缓存失效后需要重新探测存储类型，
-        // 依赖它才能让列表图标随之刷新。
+        // 依赖它才能让列表图标、失效项目清理入口随之刷新。
         let _ = viewModel.storageRevision
 
         return VStack(spacing: 0) {
             header
             Divider()
             list
+            cleanupSection
         }
     }
 
@@ -73,6 +74,19 @@ struct ListView: View {
                 .padding(8)
             }
             .frame(maxHeight: 300)
+        }
+    }
+
+    // MARK: - 失效项目清理
+
+    /// 清理入口：仅当存在「目录已从磁盘消失」的项目时出现。
+    @ViewBuilder
+    private var cleanupSection: some View {
+        let count = viewModel.missingProjects.count
+        if count > 0 {
+            ProjectCleanupFooter(count: count) {
+                viewModel.removeMissingProjects()
+            }
         }
     }
 }

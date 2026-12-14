@@ -5,15 +5,26 @@ import Testing
 
 /// MiniMax 模型的思考能力声明。
 ///
-/// 官方文档（2026-11 `platform.minimaxi.com/docs/api-reference/text-chat-openai`）：
-/// - M3.1-Flash 强制开启思考，`thinking: {"type": "disabled"}` / `effort: "none"`
+/// 官方文档（2026-12 `platform.minimaxi.com/docs/api-reference/text-chat-openai`）：
+/// - M4 / M3.1-Flash 强制开启思考，`thinking: {"type": "disabled"}` / `effort: "none"`
 ///   会返回 400；思考深度用 `reasoning_effort`（low/medium/high/xhigh/max，
 ///   省略时默认 `max`）。
 /// - M3 默认开启 adaptive thinking，`thinking: {"type": "disabled"}` 可真正关闭；
-///   `reasoning_effort` 只对 M3.1-Flash 生效。
+///   `reasoning_effort` 只对 M4 / M3.1-Flash 生效。
 /// - M2.x 思考无法关闭（传入 disabled 被接受但不生效）。
 @Suite("MiniMax 思考能力声明")
 struct MiniMaxReasoningCapabilityTests {
+
+    @Test("M4 强制思考：五档可调，关闭降为最低档")
+    func m4IsAlwaysThinking() throws {
+        let capability = try #require(
+            MiniMaxModelFamily.reasoningCapability(for: "MiniMax-M4")
+        )
+        #expect(capability.supportedEfforts == ["low", "medium", "high", "xhigh", "max"])
+        #expect(capability.offStrategy == .lowestEffort("low"))
+        #expect(!capability.supportsDisabling)
+        #expect(capability.degradesToLowestEffort)
+    }
 
     @Test("M3.1 强制思考：五档可调，关闭降为最低档")
     func m31IsAlwaysThinking() throws {
@@ -56,6 +67,11 @@ struct MiniMaxReasoningCapabilityTests {
 
     @Test("静态清单带上思考能力")
     func staticCatalogCarriesCapability() throws {
+        let m4 = try #require(
+            MiniMaxVendorModels.all.first { $0.id == "MiniMax-M4" }
+        )
+        #expect(m4.reasoning?.offStrategy == .lowestEffort("low"))
+
         let flash = try #require(
             MiniMaxVendorModels.all.first { $0.id == "MiniMax-M3.1-Flash" }
         )
