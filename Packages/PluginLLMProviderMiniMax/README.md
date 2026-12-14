@@ -23,8 +23,8 @@ MiniMax Token Plan 供应商插件：注册 MiniMax 的 OpenAI 兼容供应商�
 |------|------|
 | `MiniMaxProviderPlugin` | 装配插件：注册供应商、绑定存储、注册工具栏配额 chip |
 | `MiniMaxOpenAIProvider` | 当前启用的供应商：OpenAI 兼容协议 + 远程模型列表 |
-| `MiniMaxVendorModels` | 静态模型清单（两个模型的完整元信息） |
-| `MiniMaxModelFamily` | 按模型 id 推断家族（M3.x 1M / M2.x 204.8K）与上下文、视觉能力 |
+| `MiniMaxVendorModels` | 静态模型清单（三个模型的完整元信息） |
+| `MiniMaxModelFamily` | 按模型 id 推断家族（M4.x / M3.x 1M、M2.x 204.8K）与上下文、视觉能力 |
 | `MiniMaxRemoteModelListLoader` | 远程 `/v1/models` 拉取与合并逻辑 |
 | `MiniMaxLocalStore` | 远程模型快照的内存 + 磁盘缓存（`models.json`，TTL 24h） |
 | `TokenPlanService` | 配额查询：请求 `GET https://www.minimaxi.com/v1/token_plan/remains` |
@@ -48,8 +48,8 @@ MiniMax Token Plan 供应商插件：注册 MiniMax 的 OpenAI 兼容供应商�
 | 推荐工具模型 | `MiniMax-M3.1-Flash`（对话标题、上下文摘要等幕后调用用它，约为 M3 价格的 2.1 分之一） |
 | API Key 槽位 | `DevAssistant_ApiKey_MiniMax` |
 
-静态清单（`MiniMaxVendorModels.all`）只有两个模型，均 `supportsVision: true`、上下文 1M：
-`MiniMax-M3.1-Flash` 与 `MiniMax-M3`。上游 `/v1/models` 不返回上下文窗口与视觉能力，因此远程拉到的模型由 `MiniMaxModelFamily` 按 id 补全，避免退化成 32K 兜底预算。
+静态清单（`MiniMaxVendorModels.all`）只有三个模型，均 `supportsVision: true`、上下文 1M：
+`MiniMax-M4`（2026-12-03 发布的旗舰）、`MiniMax-M3.1-Flash` 与 `MiniMax-M3`。上游 `/v1/models` 不返回上下文窗口与视觉能力，因此远程拉到的模型由 `MiniMaxModelFamily` 按 id 补全，避免退化成 32K 兜底预算。
 
 ### 动态模型池
 
@@ -144,7 +144,7 @@ kernel.registerPlugin(MiniMaxProviderPlugin())
 guard let manager = kernel.resolveProvider((any LLMManaging).self) else { return }
 
 // 静态 + 远程合并后的模型池
-print(manager.models(for: "minimax-tokenplan"))   // ["MiniMax-M3.1-Flash", "MiniMax-M3", ...]
+print(manager.models(for: "minimax-tokenplan"))   // ["MiniMax-M4", "MiniMax-M3.1-Flash", "MiniMax-M3", ...]
 
 // 切换到 MiniMax
 manager.select(providerID: "minimax-tokenplan", model: nil, reason: .userSelected)

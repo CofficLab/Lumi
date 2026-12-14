@@ -5,12 +5,13 @@ import ProviderLLMManager
 
 /// MiniMax 供应商族：三个协议变体共用的模型列表。
 ///
-/// 元数据来源（2026-11 实测国内站 `GET /v1/models` + 官方文档）：
-/// - **可用语言模型只有两个**：`MiniMax-M3.1-Flash` 与 `MiniMax-M3`。
+/// 元数据来源（2026-12 官方《模型调用》文档 + 国内站 `GET /v1/models`）：
+/// - **可用语言模型**：`MiniMax-M4`（2026-12-03 发布的旗舰）、`MiniMax-M3.1-Flash`
+///   与 `MiniMax-M3`。
 ///   官方《模型列表》把 M2 / M2.1 / M2.5 / M2.7 全系列标为「已下线」，
 ///   其中 M2.5 / M2.7 系列**正式下线日为 2026-11-18**。
-/// - 上下文窗口：官方文档标注 M3 系列为 1,000,000。
-/// - 视觉能力：官方文档明确「仅 M3 / M3.1-Flash 支持图片」输入。
+/// - 上下文窗口：官方文档标注 M4 / M3 系列均为 1,000,000。
+/// - 视觉能力：M4 与 M3 / M3.1-Flash 均为原生多模态，支持图片 / 视频输入。
 ///
 /// - Important: id 必须与上游 `/v1/models` **完全一致**，否则远程刷新后
 ///   会出现「清单里的旧 id」与「远程的真实 id」两个条目并存。历史清单里的
@@ -18,6 +19,12 @@ import ProviderLLMManager
 ///   已修正。
 enum MiniMaxVendorModels {
     static let all: [LLMModelInfo] = [
+        LLMModelInfo(
+            id: "MiniMax-M4",
+            contextWindowSize: 1_000_000,
+            supportsVision: true,
+            reasoning: MiniMaxModelFamily.reasoningCapability(for: "MiniMax-M4")
+        ),
         LLMModelInfo(
             id: "MiniMax-M3.1-Flash",
             contextWindowSize: 1_000_000,

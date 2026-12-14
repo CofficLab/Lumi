@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginLLMProviderMiniMax 的实现包，包含 18 个主要类型；当前测试覆盖 149 条用例。
+PluginLLMProviderMiniMax 的实现包，包含 18 个主要类型；当前测试覆盖 152 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 15 个，用例总数: 149
+测试文件: 15 个，用例总数: 152
 
 核心组件（源码目录）:
 - `LLMProviders/`
@@ -55,7 +55,7 @@ PluginLLMProviderMiniMax 的实现包，包含 18 个主要类型；当前测试
 - **TokenPlanToolbarRegistration**（9 条）：由 `registersToolbarItemOnTrailing`、`toolbarItemIDIsNamespaced` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **TokenPlanViewModel**（10 条）：由 `startsLoadingWithoutChipText`、`nonSuccessStatesHaveNoChipText` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **TokenPlanQuotaLayout**（4 条）：由 `quotaListDoesNotOverflowWidth`、`quotaListFitsWithoutScrolling` 等用例锁定；改动该模块时优先跑对应测试文件。
-- **MiniMax 模型家族推断**（12 条）：由 `recognizesM3Family`、`recognizesM2Family` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **MiniMax 模型家族推断**（14 条）：由 `recognizesM4Family`、`recognizesM3Family`、`recognizesM2Family` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **SingleModelProvider**（8 条）：由 `conversationPinnedToMiniMaxWinsOverGlobalSelection`、`conversationPinnedToOtherProviderHidesMiniMaxQuota` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **MiniMax 退役模型标记**（6 条）：由 `marksAbsentCatalogModelsRetired`、`doesNotMarkPresentModelsRetired` 等用例锁定；改动该模块时优先跑对应测试文件。
 
@@ -82,7 +82,7 @@ PluginLLMProviderMiniMax 的实现包，包含 18 个主要类型；当前测试
 | 17 | MiniMaxProviderPlugin | 合并策略保留静态元数据并追加远程新增模型 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `remoteMergeKeepsStaticMetadata` |
 | 18 | MiniMaxProviderPlugin | onBoot 在缺少 LLM 管理器时不抛错 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `onBootWithoutManagerDoesNotThrow` |
 | 19 | MiniMaxProviderPlugin | onShutdown 不抛错 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `onShutdownDoesNotThrow` |
-| 20 | MiniMaxRefreshReproduction | 刷新后模型池保持 9 个，不因 id 错位产生重复条目 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshKeepsModelPoolAlignedWithRemote` |
+| 20 | MiniMaxRefreshReproduction | 刷新后模型池保持 3 个，不因 id 错位产生重复条目 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `refreshKeepsModelPoolAlignedWithRemote` |
 | 21 | MiniMaxRefreshReproduction | 远程新增模型应追加到静态清单之后 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `remoteOnlyModelsAreAppended` |
 | 22 | MiniMaxSelectionGate | 三个 MiniMax 协议变体都算选中 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `allVariantIDsEnableGate` |
 | 23 | MiniMaxSelectionGate | 其它供应商不展示 chip | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `otherProvidersDisableGate` |
@@ -212,21 +212,24 @@ PluginLLMProviderMiniMax 的实现包，包含 18 个主要类型；当前测试
 | 147 | MiniMax 退役模型标记 | 远程清单为空时不标记退役 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `doesNotMarkRetiredWhenRemoteEmpty` |
 | 148 | MiniMax 退役模型标记 | 标记退役时保留既有元数据 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `retiringPreservesMetadata` |
 | 149 | MiniMax 退役模型标记 | 静态清单初始不带退役标记 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `staticCatalogHasNoRetiredFlag` |
+| 150 | MiniMax 模型家族推断 | 识别 M4 家族 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `recognizesM4Family` |
+| 151 | MiniMax 模型家族推断 | M4 家族的上下文窗口与视觉能力元数据 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `m4FamilyMetadata` |
+| 152 | MiniMax 思考能力声明 | M4 强制思考：五档可调，关闭降为最低档 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `m4IsAlwaysThinking` |
 
-> 说明：全部 **149 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **152 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
 - P0: 已覆盖 10 / 10
-- P1: 已覆盖 114 / 114
+- P1: 已覆盖 117 / 117
 - P2: 已覆盖 25 / 25
-- **合计: 149 / 149**（仅表示清单场景，非源码覆盖率）
+- **合计: 152 / 152**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
 - **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（10 条）
-- **P1**: 其余功能性用例（114 条）
+- **P1**: 其余功能性用例（117 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（25 条）
 
 ## 跨平台说明
