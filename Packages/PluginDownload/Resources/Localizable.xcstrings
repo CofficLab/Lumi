@@ -1,130 +1,238 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Download Agent" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Download Agent"
+  "sourceLanguage": "en",
+  "strings": {
+    "Download Agent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download Agent"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "下载助手"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下载助手"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "下載助手"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載助手"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "下載助手"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載助手"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "下載助手"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載助手"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ダウンロードエージェント"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロードエージェント"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "에이전트 다운로드"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "에이전트 다운로드"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent de téléchargement"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent de téléchargement"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Laden Sie den Agenten herunter"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden Sie den Agenten herunter"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Descargar Agente"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar Agente"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scarica Agente"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica Agente"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agente de download"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agente de download"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Скачать агент"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скачать агент"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "وكيل التحميل"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وكيل التحميل"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aracıyı İndir"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aracıyı İndir"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Agent downloaden"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agent downloaden"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pobierz agenta"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pobierz agenta"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tải đại lý"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải đại lý"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดาวน์โหลดตัวแทน"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดาวน์โหลดตัวแทน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unduh Agen"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh Agen"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixa l'agent"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stáhnout agenta"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download agent"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Λήψη πράκτορα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar el agente"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lataa agentti"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Télécharger l'agent"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הורד סוכן"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एजेंट डाउनलोड करें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preuzmi agenta"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ügynök letöltése"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muat Turun Ejen"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last ned agent"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transferir o agente"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descarcă agentul"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stiahnuť agenta"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ladda ner agent"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завантажити агента"
           }
         }
       }
     }
   },
-  "version" : "1.1"
+  "version": "1.1"
 }

@@ -7,7 +7,9 @@ import ProviderLLMManager
 import ProviderStorage
 @testable import PluginLLMProviderMLX
 
-@Suite("PluginLLMProviderMLX")
+/// boot 会写入进程级的注入目录（`MLXModelPaths` / `MLXProviderRuntime`），
+/// 与其它同样读写该状态的套件串行执行，避免互相污染。
+@Suite("PluginLLMProviderMLX", .serialized)
 struct MLXProviderPluginTests {
     @Test("注册 5.16.0 的本地 MLX 供应商")
     @MainActor
@@ -26,13 +28,14 @@ struct MLXProviderPluginTests {
 
         try MLXProviderPlugin().onBoot(kernel: kernel)
 
-        #expect(manager.providerCount == 9)
+        #expect(manager.providerCount == 11)
         #expect(manager.allProviders().allSatisfy { $0.providerInfo.isLocal })
         #expect(manager.allProviders().allSatisfy { $0 is any LLMModelDownloadProviding })
-        #expect(MLXProviderCatalog.registrations.count == 44)
+        #expect(MLXProviderCatalog.registrations.count == 49)
         #expect(manager.allProviders().map { $0.providerInfo.id } == [
             "mlx-qwen", "mlx-llama", "mlx-mistral", "mlx-gemma4",
             "mlx-deepseek", "mlx-coder", "mlx-microsoft", "mlx-gptoss", "mlx-glm",
+            "mlx-ornith", "mlx-nemotron",
         ])
     }
 

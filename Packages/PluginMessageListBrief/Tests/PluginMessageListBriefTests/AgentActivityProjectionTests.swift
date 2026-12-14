@@ -209,4 +209,94 @@ struct AgentActivityProjectionTests {
             #expect(!projection.statusLineText.contains("\n"), "\(stage) 阶段的状态文本不应换行")
         }
     }
+
+    // MARK: - 供应商阶段与已等待时长
+
+    @Test("供应商阶段文案接管等待阶段标题")
+    func providerPhaseOverridesWaitingTitle() {
+        let projection = AgentActivityProjection.resolve(
+            conversationState: nil,
+            streamingStage: .thinking,
+            providerPhase: "正在加载模型…",
+            resolve: Self.identity
+        )
+
+        #expect(projection?.title == "正在加载模型…")
+        #expect(projection?.detail == nil)
+    }
+
+    @Test("工具执行阶段不被供应商阶段覆盖")
+    func providerPhaseDoesNotOverrideToolPhase() {
+        let state = ConversationStateSnapshot(
+            conversationID: conversationID,
+            activity: .executingTool,
+            jobActivity: ConversationJobActivity(
+                currentJobCount: 1,
+                runningJobCount: 1,
+                recentJobDescription: "读取 Sources/App.swift"
+            )
+        )
+
+        let projection = AgentActivityProjection.resolve(
+            conversationState: state,
+            streamingStage: .idle,
+            providerPhase: "正在加载模型…",
+            resolve: Self.identity
+        )
+
+        #expect(projection?.title == "Executing")
+        #expect(projection?.detail == "读取 Sources/App.swift")
+    }
+
+    @Test("空供应商阶段不接管标题")
+    func emptyProviderPhaseKeepsGenericTitle() {
+        let projection = AgentActivityProjection.resolve(
+            conversationState: nil,
+            streamingStage: .thinking,
+            providerPhase: "",
+            resolve: Self.identity
+        )
+
+        #expect(projection?.title == "Thinking…")
+    }
+
+    @Test("等待起点存在时状态行追加已等待时长")
+    func statusLineAppendsElapsedWait() {
+        let started = Date(timeIntervalSince1970: 1_000)
+        let projection = AgentActivityProjection(
+            phase: .thinking,
+            title: "正在思考…",
+            detail: nil,
+            waitStartedAt: started
+        )
+
+        let line = projection.statusLineText(now: started.addingTimeInterval(5))
+        #expect(line.hasPrefix("正在思考… · "))
+        #expect(line.contains("5"))
+        #expect(projection.statusLineText == "正在思考…")
+    }
+
+    @Test("不足一秒不追加已等待时长")
+    func statusLineOmitsSubSecondWait() {
+        let started = Date(timeIntervalSince1970: 1_000)
+        let projection = AgentActivityProjection(
+            phase: .thinking,
+            title: "正在思考…",
+            detail: nil,
+            waitStartedAt: started
+        )
+
+        #expect(projection.statusLineText(now: started.addingTimeInterval(0.5)) == "正在思考…")
+    }
+
+    @Test("无等待起点时不追加已等待时长")
+    func statusLineWithoutWaitStartOmitsElapsed() {
+        let projection = AgentActivityProjection(
+            phase: .thinking,
+            title: "正在思考…",
+            detail: nil
+        )
+
+        #expect(projection.statusLineText(now: Date(timeIntervalSince1970: 2_000)) == "正在思考…")
+    }
 }

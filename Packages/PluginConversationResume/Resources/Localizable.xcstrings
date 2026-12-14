@@ -1,254 +1,470 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Continue" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continue"
+  "sourceLanguage": "en",
+  "strings": {
+    "Continue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "继续"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繼續"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繼續"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繼續"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繼續"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "繼續"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繼續"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "続ける"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "続ける"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "계속"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "계속"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continuer"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Weiter"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continuar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continua"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Continuar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Продолжить"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Продолжить"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "متابعة"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Devam et"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam et"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ga door"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ga door"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kontynuuj"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontynuuj"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tiếp tục"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiếp tục"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดำเนินการต่อ"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดำเนินการต่อ"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lanjutkan"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lanjutkan"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continua"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokračovat"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortsæt"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Συνέχεια"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jatka"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "המשך"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जारी रखें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nastavi"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folytatás"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teruskan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortsett"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuă"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pokračovať"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortsätt"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Продовжити"
           }
         }
       }
     },
-    "The previous run was interrupted. You can continue." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The previous run was interrupted. You can continue."
+    "The previous run was interrupted. You can continue.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The previous run was interrupted. You can continue."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上一轮执行被中断，可以继续"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一轮执行被中断，可以继续"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上一輪執行被中斷，可以繼續"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一輪執行被中斷，可以繼續"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上一輪執行被中斷，可以繼續"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一輪執行被中斷，可以繼續"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "上一輪執行被中斷，可以繼續"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一輪執行被中斷，可以繼續"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "前回の実行が中断されました。続行できます。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前回の実行が中断されました。続行できます。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이전 실행이 중단되었습니다. 계속할 수 있습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이전 실행이 중단되었습니다. 계속할 수 있습니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La course précédente a été interrompue. Vous pouvez continuer."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La course précédente a été interrompue. Vous pouvez continuer."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der vorherige Lauf wurde unterbrochen. Sie können fortfahren."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der vorherige Lauf wurde unterbrochen. Sie können fortfahren."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La carrera anterior fue interrumpida. Puedes continuar."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La carrera anterior fue interrumpida. Puedes continuar."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La corsa precedente è stata interrotta. Puoi continuare."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La corsa precedente è stata interrotta. Puoi continuare."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A corrida anterior foi interrompida. Você pode continuar."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A corrida anterior foi interrompida. Você pode continuar."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Предыдущий запуск был прерван. Вы можете продолжить."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Предыдущий запуск был прерван. Вы можете продолжить."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "تمت مقاطعة التشغيل السابق. يمكنك الاستمرار."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمت مقاطعة التشغيل السابق. يمكنك الاستمرار."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Önceki çalıştırma kesintiye uğradı. Devam edebilirsiniz."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önceki çalıştırma kesintiye uğradı. Devam edebilirsiniz."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De vorige run werd onderbroken. Je kunt doorgaan."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De vorige run werd onderbroken. Je kunt doorgaan."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Poprzedni bieg został przerwany. Możesz kontynuować."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poprzedni bieg został przerwany. Możesz kontynuować."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lần chạy trước đó đã bị gián đoạn. Bạn có thể tiếp tục."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lần chạy trước đó đã bị gián đoạn. Bạn có thể tiếp tục."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การวิ่งครั้งก่อนถูกขัดจังหวะ คุณสามารถดำเนินการต่อได้"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "การวิ่งครั้งก่อนถูกขัดจังหวะ คุณสามารถดำเนินการต่อได้"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proses sebelumnya terhenti. Anda dapat melanjutkan."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proses sebelumnya terhenti. Anda dapat melanjutkan."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'execució anterior es va interrompre. Pots continuar."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Předchozí běh byl přerušen. Můžete pokračovat."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den forrige kørsel blev afbrudt. Du kan fortsætte."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η προηγούμενη εκτέλεση διακόπηκε. Μπορείτε να συνεχίσετε."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La ejecución anterior se interrumpió. Puedes continuar."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edellinen ajo keskeytyi. Voit jatkaa."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'exécution précédente a été interrompue. Vous pouvez continuer."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הריצה הקודמת הופסקה. אפשר להמשיך."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पिछला रन बाधित हुआ था। आप जारी रख सकते हैं।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prethodno izvršavanje prekinuto je. Možete nastaviti."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az előző futás megszakadt. Folytathatja."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Larian sebelumnya terganggu. Anda boleh meneruskan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forrige kjøring ble avbrutt. Du kan fortsette."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A execução anterior foi interrompida. Pode continuar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rularea anterioară a fost întreruptă. Puteți continua."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predchádzajúce spustenie bolo prerušené. Môžete pokračovať."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den föregående körningen avbröts. Du kan fortsätta."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Попередній запуск було перервано. Ви можете продовжити."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

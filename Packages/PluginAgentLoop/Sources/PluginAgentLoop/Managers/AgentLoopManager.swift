@@ -255,6 +255,11 @@ final class StreamingBridge: @unchecked Sendable {
         streaming.appendThinking(content, conversationID: conversationID)
     }
 
+    @MainActor
+    func setPhase(_ phase: String, conversationID: UUID) {
+        streaming.setPhase(phase, conversationID: conversationID)
+    }
+
     /// 参数已完整的流式工具调用：满足只读门槛时立即提交执行。
     @MainActor
     func considerSpeculativeToolCalls(

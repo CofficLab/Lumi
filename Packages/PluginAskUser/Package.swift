@@ -29,6 +29,7 @@ let package = Package(
             dependencies: [
                 .product(name: "KernelCore", package: "LumiKernel"),
                 .product(name: "KitAgentTool", package: "LumiKitAgentTool"),
+                .product(name: "LumiLoggingKit", package: "LumiLogging"),
                 "LumiUI",
                 .product(name: "ProviderConversation", package: "LumiProviders"),
                 .product(name: "ProviderChatSection", package: "LumiProviders"),

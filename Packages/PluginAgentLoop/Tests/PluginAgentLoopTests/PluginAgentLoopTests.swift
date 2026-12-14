@@ -728,3 +728,81 @@ private final class RecordingAgentLoop: AgentLoopProviding {
 private final class NoopAgentLoopObserverHandle: AgentLoopObserverHandle {
     func cancel() {}
 }
+
+@MainActor
+@Test("纯阶段 chunk 转发为流式阶段文案，正文到达后清除")
+func testAgentLoopForwardsProviderPhaseChunks() async throws {
+    let messages = DefaultMessageManager()
+    let conversations = DefaultConversationManager()
+    let streaming = DefaultMessageStreamingProviding()
+    let llmManager = RoutingRecordingLLMManager()
+    llmManager.streamedChunks = [
+        LLMStreamChunk(eventTitle: "正在加载模型…"),
+        LLMStreamChunk(content: "hello"),
+    ]
+    let conversationID = try conversations.createConversation(
+        title: nil,
+        projectPath: nil,
+        providerID: "conversation-provider",
+        modelName: "conversation-model"
+    )
+    var phases: [String?] = []
+    let observer = streaming.addMessageStreamingObserver { _ in
+        phases.append(streaming.phase(for: conversationID))
+    }
+    defer { observer.cancel() }
+
+    let loop = AgentLoopManager(
+        messages: messages,
+        llmManager: llmManager,
+        toolManager: DefaultToolManagerProviding(),
+        streaming: streaming,
+        conversations: conversations,
+        contextProvider: PassthroughLLMContextProvider(messages: messages)
+    )
+
+    let outcome = try await loop.runTurn(in: conversationID)
+
+    #expect(outcome == .completed)
+    let phaseIndex = try #require(phases.firstIndex(of: "正在加载模型…"))
+    // 正文到达后阶段必须清除，回合结束后同样为空。
+    #expect(phases[phases.index(after: phaseIndex)...].allSatisfy { $0 == nil })
+    #expect(streaming.phase(for: conversationID) == nil)
+}
+
+@MainActor
+@Test("带正文或工具调用的 chunk 不上报阶段文案")
+func testAgentLoopIgnoresPhaseOnOutputChunks() async throws {
+    let messages = DefaultMessageManager()
+    let conversations = DefaultConversationManager()
+    let streaming = DefaultMessageStreamingProviding()
+    let llmManager = RoutingRecordingLLMManager()
+    llmManager.streamedChunks = [
+        LLMStreamChunk(content: "hello", eventTitle: "生成中"),
+    ]
+    let conversationID = try conversations.createConversation(
+        title: nil,
+        projectPath: nil,
+        providerID: "conversation-provider",
+        modelName: "conversation-model"
+    )
+    var phases: [String?] = []
+    let observer = streaming.addMessageStreamingObserver { _ in
+        phases.append(streaming.phase(for: conversationID))
+    }
+    defer { observer.cancel() }
+
+    let loop = AgentLoopManager(
+        messages: messages,
+        llmManager: llmManager,
+        toolManager: DefaultToolManagerProviding(),
+        streaming: streaming,
+        conversations: conversations,
+        contextProvider: PassthroughLLMContextProvider(messages: messages)
+    )
+
+    let outcome = try await loop.runTurn(in: conversationID)
+
+    #expect(outcome == .completed)
+    #expect(phases.allSatisfy { $0 == nil })
+}

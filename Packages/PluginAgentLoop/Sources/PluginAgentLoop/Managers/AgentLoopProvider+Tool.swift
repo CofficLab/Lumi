@@ -812,6 +812,14 @@ extension AgentLoopManager {
                     timingRecorder.markFirstOutput()
                 }
                 guard let bridge else { return }
+                // 纯阶段上报（无正文 / 思考 / 工具调用）：首 token 之前的加载与
+                // 预填充只能靠它让状态行显示真实进度。
+                if let title = chunk.eventTitle, !title.isEmpty, !chunk.isDone,
+                   chunk.content?.isEmpty != false,
+                   chunk.reasoningContent?.isEmpty != false,
+                   chunk.toolCalls?.isEmpty ?? true {
+                    await bridge.setPhase(title, conversationID: conversationID)
+                }
                 if let reasoning = chunk.reasoningContent, !reasoning.isEmpty {
                     await bridge.appendThinking(reasoning, conversationID: conversationID)
                 }
@@ -899,7 +907,14 @@ extension AgentLoopManager {
                 content: response.content,
                 turnID: turnID,
                 providerID: response.model.flatMap { _ in nil } ?? nil,
-                modelName: response.model,
+                // 记录本次请求**实际下发的**模型 id，而不是 `response.model`。
+                //
+                // 供应商回显的模型名是别名归一化后的结果（例如阿里云把
+                // `deepseek-v4.1-flash-1017` 回显成 `deepseek-v4.1-flash`），
+                // 与模型选择框展示的 id 属于两套字符串：消息头一旦存回显值，
+                // 用户就会看到「消息头写着 A、选择框写着 B」这一无法对齐的
+                // 现象。路由缺失（未注册供应商）时才回落到回显值。
+                modelName: modelName ?? response.model,
                 reasoningContent: response.reasoningContent,
                 thinkingSignature: response.thinkingSignature,
                 redactedThinkingData: response.redactedThinking?.map(\.data),

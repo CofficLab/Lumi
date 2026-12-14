@@ -28,8 +28,10 @@ enum AgentActivityPhase: Equatable, Sendable {
 /// 以及必要的工具描述。
 struct AgentActivityProjection: Equatable, Sendable {
     let phase: AgentActivityPhase
-    let title: String
-    let detail: String?
+    var title: String
+    var detail: String?
+    /// 当前等待的起点；非 nil 时状态行追加「已等待 N 秒」。
+    var waitStartedAt: Date? = nil
 
     /// 状态卡那一行的完整文本。
     ///
@@ -44,10 +46,43 @@ struct AgentActivityProjection: Equatable, Sendable {
         return "\(title) · \(detail)"
     }
 
+    /// 带已等待时长的状态行；视图用 `TimelineView` 每秒传入当前时间。
+    func statusLineText(now: Date) -> String {
+        let base = statusLineText
+        guard let waitStartedAt else { return base }
+        let seconds = Int(now.timeIntervalSince(waitStartedAt))
+        guard seconds >= 1 else { return base }
+        let waited = String(format: pluginLocalization.string("Waited %lld s"), seconds)
+        return "\(base) · \(waited)"
+    }
+
     static func resolve(
         conversationState: ConversationStateSnapshot?,
         streamingStage: MessageStreamingStage,
+        providerPhase: String? = nil,
+        waitStartedAt: Date? = nil,
         resolve: (String) -> String = { pluginLocalization.string($0) }
+    ) -> AgentActivityProjection? {
+        guard var projection = baseProjection(
+            conversationState: conversationState,
+            streamingStage: streamingStage,
+            resolve: resolve
+        ) else { return nil }
+        // 供应商阶段文案只在等待首 token 的阶段接管标题；工具执行与等待确认
+        // 仍以会话状态为准。
+        if let providerPhase, !providerPhase.isEmpty,
+           projection.phase == .sending || projection.phase == .thinking {
+            projection.title = providerPhase
+            projection.detail = nil
+        }
+        projection.waitStartedAt = waitStartedAt
+        return projection
+    }
+
+    private static func baseProjection(
+        conversationState: ConversationStateSnapshot?,
+        streamingStage: MessageStreamingStage,
+        resolve: (String) -> String
     ) -> AgentActivityProjection? {
         if let activity = conversationState?.activity {
             switch activity {

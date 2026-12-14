@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginComputerUse 的实现包，包含 14 个主要类型；当前测试覆盖 123 条用例。
+PluginComputerUse 的实现包，包含 14 个主要类型；当前测试覆盖 130 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 16 个，用例总数: 123
+测试文件: 17 个，用例总数: 130
 
 核心组件（源码目录）:
 - `Models/`
@@ -65,6 +65,7 @@ PluginComputerUse 的实现包，包含 14 个主要类型；当前测试覆盖 
 - **None**（2 条）：由 `autonomousSessionSkipsNativeConsentButKeepsStopAvailable`、`legacyExplicitAllowlistIsPurged` 用例锁定；改动该模块时优先跑对应测试文件。
 - **原生控制租约授权**（4 条）：由 `unattendedLeaseIsApprovedWithoutPersistedWhitelist`、`attendedLeaseRequiresConsentBeforeApproval`、`stopRevokesLeaseApproval`、`releasedOrForeignLeaseIsNotApproved` 锁定输入前校验必须复用租约的 `approved` 语义——A3 自主租约即使持久白名单为空也已授权，停止/释放/外来会话立即撤销（**回归 #826**）；改动原生控制授权路径时优先跑对应测试文件。
 - **Computer Use 目标窗口可见区域**（17 条）：由 `cornerOccluderKeepsMostOfTarget`、`degenerateTargetHasNoVisibleRegion` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **原生控制整屏遮罩**（7 条）：由 `pointerPolicyPassesLumiOwnEvents`、`pointerPolicySwallowsUserMouseOutsideStopButton`、`pointerBlockerNeverInterceptsKeyboard` 等用例锁定——原生输入接管桌面期间，用户鼠标事件被 event tap 静默吞掉，Lumi 自己带标记的合成事件一律放行；键盘不拦（⌘⇧Esc 与强制退出始终可用），只有落在遮罩停止按钮上的**左键按下**才触发取消；遮罩面板必须 `ignoresMouseEvents` 且不参与焦点，否则 Lumi 的合成点击会被遮罩吃掉。
 
 ## 测试用例清单
 
@@ -194,8 +195,15 @@ PluginComputerUse 的实现包，包含 14 个主要类型；当前测试覆盖 
 | 121 | 原生控制租约授权 | 有人值守租约在用户同意前不得被视为已授权（**回归 #826**） | unattended=false 获取租约 | 同意前后分别调用 `isApproved` | 同意前 false（.permission），allow() 后 true | P0 | ✅ 已覆盖 | `attendedLeaseRequiresConsentBeforeApproval` |
 | 122 | 原生控制租约授权 | 停止必须立即撤销租约授权（**回归 #826**） | unattended 租约已授权 | 调用 `stop()` 后再查 `isApproved` | 返回 false | P0 | ✅ 已覆盖 | `stopRevokesLeaseApproval` |
 | 123 | 原生控制租约授权 | 释放后的租约与外来会话都不得被视为已授权（**回归 #826**） | unattended 租约 | 查外来会话；release 后再查原会话 | 两者均 false | P0 | ✅ 已覆盖 | `releasedOrForeignLeaseIsNotApproved` |
+| 124 | 原生控制整屏遮罩 | Lumi 自己合成的事件必须放行，否则 Lumi 会把自己锁在门外 | — | 传入 isOwnEvent 为 true 的鼠标事件（含落在停止按钮上的左键按下） | 判定为放行 | P0 | ✅ 已覆盖 | `pointerPolicyPassesLumiOwnEvents` |
+| 125 | 原生控制整屏遮罩 | 遮罩期间用户的鼠标事件必须被静默吞掉 | — | 对拦截列表里的每种鼠标事件传入停止按钮之外的坐标 | 全部判定为吞掉 | P0 | ✅ 已覆盖 | `pointerPolicySwallowsUserMouseOutsideStopButton` |
+| 126 | 原生控制整屏遮罩 | 只有落在停止按钮上的左键按下才触发取消，其余一律吞掉 | — | 分别传入按钮内左键按下、按钮内右键按下、按钮内左键抬起、按钮外左键按下与空取消矩形 | 仅按钮内左键按下判定为取消 | P0 | ✅ 已覆盖 | `pointerPolicyCancelsOnlyOnLeftClickInsideStopButton` |
+| 127 | 原生控制整屏遮罩 | 拦截列表不得包含键盘事件，鼠标被锁死时 ⌘⇧Esc 与强制退出必须仍可用 | — | 检查拦截的事件类型列表 | 不含 keyDown、keyUp、flagsChanged，含鼠标移动、左键按下与滚轮 | P0 | ✅ 已覆盖 | `pointerBlockerNeverInterceptsKeyboard` |
+| 128 | 原生控制整屏遮罩 | 停止按钮落在居中的卡片内，尺寸与常量一致 | — | 用 1600×900 屏幕计算卡片与按钮矩形 | 卡片居中且完整包含按钮，按钮尺寸等于常量 | P1 | ✅ 已覆盖 | `stopButtonSitsInsideCenteredCard` |
+| 129 | 原生控制整屏遮罩 | 停止按钮的 Quartz 矩形按桌面顶边翻转，副屏在主屏上方时不失准 | — | 用主屏与上方副屏两块屏幕计算按钮的 Quartz 矩形 | 主屏按钮 y 为 1380，上方副屏为 480，横坐标一致 | P1 | ✅ 已覆盖 | `stopButtonQuartzRectUsesDesktopTop` |
+| 130 | 原生控制整屏遮罩 | 遮罩面板不得拦截鼠标事件也不得参与焦点，否则 Lumi 的合成点击会被吃掉 | — | 构造遮罩面板并读取属性 | ignoresMouseEvents 为真，canBecomeKey 与 canBecomeMain 为假，层级为 screenSaver | P0 | ✅ 已覆盖 | `pointerShieldPanelIgnoresMouseAndFocus` |
 
-> 说明：全部 **123 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **130 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 > 变异验证（**#826**，`NativeControlCoordinator.isApproved` 统一授权语义）：
@@ -204,10 +212,10 @@ PluginComputerUse 的实现包，包含 14 个主要类型；当前测试覆盖 
 
 ## 覆盖率统计
 
-- P0: 已覆盖 17 / 17
-- P1: 已覆盖 93 / 93
+- P0: 已覆盖 22 / 22
+- P1: 已覆盖 95 / 95
 - P2: 已覆盖 13 / 13
-- **合计: 123 / 123**（仅表示清单场景，非源码覆盖率）
+- **合计: 130 / 130**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
@@ -218,7 +226,7 @@ PluginComputerUse 的实现包，包含 14 个主要类型；当前测试覆盖 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 123 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 130 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

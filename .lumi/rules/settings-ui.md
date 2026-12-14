@@ -63,7 +63,7 @@ All settings surfaces — built-in core tabs, plugin-contributed sidebar tabs, a
   `.environment(\.appSettingsCardStyleOverride, .subtle)`。
 - 禁止自建外框内边距（如 `.padding(18)`）绕过共享 scaffold。
 
-`Packages/FactoryLumi/Tests/FactoryLumiTests/SettingsLayoutConformanceTests.swift`
+`LumiAppTests/Factory/SettingsLayoutConformanceTests.swift`
 是上述基准的守卫测试，改动设置页布局时必须让它保持绿色。
 
 其中「贴边分栏页不得使用 `PluginSettingsScaffold`」这一条由
@@ -158,7 +158,7 @@ AppSettingSection(title: "新手引导", titleAlignment: .leading) {
 - 图表 / 指标面板（活动热力图、性能跑分、设备信息）可以用自绘圆角块承载图表，
   但其中的**设置分组**仍走原生 `AppSettingSection`。
 
-`Packages/FactoryLumi/Tests/FactoryLumiTests/SettingsLayoutConformanceTests.swift`
+`LumiAppTests/Factory/SettingsLayoutConformanceTests.swift`
 是本节的守卫测试（会扫描设置入口详情页与插件面板设置页），改设置页卡片时必须让它保持绿色。
 
 ## Avoid

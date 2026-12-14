@@ -275,10 +275,18 @@ struct ListV3View: View {
 
     @ViewBuilder
     private var activityRowView: some View {
-        if let activity = viewModel.activityMessage, viewModel.streamingRow == nil {
-            MessageRowView(services: services, developerModeState: developerModeState, message: activity, verbosity: viewModel.verbosity)
-                .id("conversation-activity")
-                .plainMessageListRow()
+        if viewModel.activityMessage != nil, viewModel.streamingRow == nil {
+            // 阶段文案与已等待时长随时间推进，每秒重算一次状态行。
+            TimelineView(.periodic(from: .now, by: 1)) { context in
+                if let activity = services.activityMessage(
+                    for: viewModel.selectedConversationID,
+                    now: context.date
+                ) {
+                    MessageRowView(services: services, developerModeState: developerModeState, message: activity, verbosity: viewModel.verbosity)
+                        .id("conversation-activity")
+                        .plainMessageListRow()
+                }
+            }
         }
     }
 

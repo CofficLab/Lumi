@@ -1,874 +1,1630 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Editor Host" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editor Host"
+  "sourceLanguage": "en",
+  "strings": {
+    "Editor Host": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor Host"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "编辑器宿主"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编辑器宿主"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器主機"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器主機"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器主機"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器主機"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器主機"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器主機"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編集者ホスト"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編集者ホスト"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "편집자 호스트"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "편집자 호스트"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hôte de l'éditeur"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hôte de l'éditeur"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Herausgeber-Host"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herausgeber-Host"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anfitrión del editor"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anfitrión del editor"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ospite redattore"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ospite redattore"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anfitrião do Editor"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anfitrião do Editor"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Редактор Хозяин"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Редактор Хозяин"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مضيف المحرر"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مضيف المحرر"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editör Sunucusu"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editör Sunucusu"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Redacteur Gastheer"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redacteur Gastheer"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Redaktor Gospodarz"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redaktor Gospodarz"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Máy chủ biên tập"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máy chủ biên tập"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "บรรณาธิการโฮสต์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "บรรณาธิการโฮสต์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pembawa acara Editor"
-          }
-        }
-      }
-    },
-    "Editor unavailable" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editor unavailable"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pembawa acara Editor"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "编辑器不可用"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amfitrió de l'editor"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器無法使用"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hostitel editoru"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器無法使用"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editorvært"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器無法使用"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κεντρικός υπολογιστής επεξεργαστή"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "エディターが使用できません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Host del editor"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "편집자를 사용할 수 없음"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editorin isäntä"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Éditeur indisponible"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hôte de l'éditeur"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editor nicht verfügbar"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מארח העורך"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editor no disponible"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एडिटर होस्ट"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Redattore non disponibile"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Host uređivača"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editor indisponível"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szerkesztő gazdagépe"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Редактор недоступен"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hos Editor"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "المحرر غير متاح"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editorvert"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Düzenleyici kullanılamıyor"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anfitrião do editor"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editor niet beschikbaar"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gazda editorului"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Edytor niedostępny"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hostiteľ editora"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trình chỉnh sửa không có sẵn"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redigerarvärd"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ตัวแก้ไขไม่พร้อมใช้งาน"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editor tidak tersedia"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хост редактора"
           }
         }
       }
     },
-    "Opening file…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opening file…"
+    "Editor unavailable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor unavailable"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在打开文件…"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编辑器不可用"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在開啟檔案…"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器無法使用"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在開啟檔案…"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器無法使用"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在開啟檔案…"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器無法使用"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイルを開いています…"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エディターが使用できません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "파일 여는 중…"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "편집자를 사용할 수 없음"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouverture du fichier…"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éditeur indisponible"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Datei wird geöffnet…"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor nicht verfügbar"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abriendo archivo…"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor no disponible"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apertura del file…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redattore non disponibile"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrindo arquivo…"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor indisponível"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открытие файла…"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Редактор недоступен"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "جارٍ فتح الملف…"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المحرر غير متاح"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dosya açılıyor…"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Düzenleyici kullanılamıyor"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bestand openen…"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor niet beschikbaar"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwieram plik…"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edytor niedostępny"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đang mở tệp…"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trình chỉnh sửa không có sẵn"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังเปิดไฟล์..."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ตัวแก้ไขไม่พร้อมใช้งาน"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Membuka berkas…"
-          }
-        }
-      }
-    },
-    "No file open" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No file open"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor tidak tersedia"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "未打开文件"
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor no disponible"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有開啟檔案"
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor není k dispozici"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有開啟檔案"
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor utilgængelig"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "沒有開啟檔案"
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ο επεξεργαστής δεν είναι διαθέσιμος"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ファイルが開いていません"
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor no disponible"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "열린 파일 없음"
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editori ei ole käytettävissä"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aucun fichier ouvert"
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éditeur indisponible"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Keine Datei geöffnet"
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "העורך אינו זמין"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ningún archivo abierto"
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एडिटर अनुपलब्ध"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun file aperto"
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uređivač nedostupan"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nenhum arquivo aberto"
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A szerkesztő nem érhető el"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ни один файл не открыт"
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor tidak tersedia"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "لا يوجد ملف مفتوح"
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editoren er utilgjengelig"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hiçbir dosya açık değil"
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor indisponível"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Geen bestand geopend"
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editorul este indisponibil"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Żaden plik nie jest otwarty"
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor nie je k dispozícii"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không có tập tin nào mở"
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redigeraren är otillgänglig"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่มีไฟล์เปิดอยู่"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tidak ada file yang terbuka"
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Редактор недоступний"
           }
         }
       }
     },
-    "Provides shared source editing and syntax highlighting." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Provides shared source editing and syntax highlighting."
+    "Opening file…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening file…"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提供共享的源代码编辑和语法高亮功能。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在打开文件…"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提供共用的原始碼編輯與語法高亮功能。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在開啟檔案…"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提供共用的原始碼編輯與語法高亮功能。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在開啟檔案…"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "提供共用的原始碼編輯與語法高亮功能。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在開啟檔案…"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "共有ソース編集と構文ハイライトを提供します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルを開いています…"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "공유 소스 편집 및 구문 강조 기능을 제공합니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "파일 여는 중…"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fournit une édition de source partagée et une coloration syntaxique."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouverture du fichier…"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bietet gemeinsame Quellbearbeitung und Syntaxhervorhebung."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datei wird geöffnet…"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Proporciona edición de código fuente compartido y resaltado de sintaxis."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abriendo archivo…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fornisce la modifica della fonte condivisa e l'evidenziazione della sintassi."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apertura del file…"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fornece edição de código-fonte compartilhada e destaque de sintaxe."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrindo arquivo…"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Обеспечивает редактирование общего исходного кода и подсветку синтаксиса."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открытие файла…"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "يوفر تحريرًا مشتركًا للمصدر وإبراز بناء الجملة."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ فتح الملف…"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paylaşılan kaynak düzenleme ve sözdizimi vurgulama sağlar."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosya açılıyor…"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Biedt gedeelde bronbewerking en syntaxisaccentuering."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestand openen…"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zapewnia współdzieloną edycję źródeł i podświetlanie składni."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otwieram plik…"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cung cấp tính năng chỉnh sửa nguồn được chia sẻ và đánh dấu cú pháp."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang mở tệp…"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ให้การแก้ไขแหล่งที่มาที่ใช้ร่วมกันและการเน้นไวยากรณ์"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กำลังเปิดไฟล์..."
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Menyediakan pengeditan sumber bersama dan penyorotan sintaksis."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka berkas…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'està obrint el fitxer…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevírání souboru…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbner fil…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Άνοιγμα αρχείου…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abriendo archivo…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avataan tiedostoa…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouverture du fichier…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פותח קובץ…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "फ़ाइल खोली जा रही है…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvaranje datoteke…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fájl megnyitása…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membuka fail…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åpner fil…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A abrir ficheiro…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se deschide fișierul…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvára sa súbor…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öppnar fil…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкриття файлу…"
           }
         }
       }
     },
-    "Select a file from the Explorer to begin editing." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select a file from the Explorer to begin editing."
+    "No file open": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No file open"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从资源管理器中选择一个文件开始编辑。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未打开文件"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從資源管理器中選取檔案以開始編輯。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有開啟檔案"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從資源管理器中選取檔案以開始編輯。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有開啟檔案"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從資源管理器中選取檔案以開始編輯。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有開啟檔案"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "エクスプローラーからファイルを選択して編集を開始します。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルが開いていません"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "편집을 시작하려면 탐색기에서 파일을 선택하세요."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "열린 파일 없음"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sélectionnez un fichier dans l'Explorateur pour commencer l'édition."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun fichier ouvert"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wählen Sie im Explorer eine Datei aus, um mit der Bearbeitung zu beginnen."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Datei geöffnet"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleccione un archivo del Explorador para comenzar a editarlo."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ningún archivo abierto"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona un file da Explorer per iniziare la modifica."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun file aperto"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione um arquivo no Explorer para começar a editar."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum arquivo aberto"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите файл в Проводнике, чтобы начать редактирование."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ни один файл не открыт"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حدد ملفًا من Explorer لبدء التحرير."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد ملف مفتوح"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Düzenlemeye başlamak için Explorer'dan bir dosya seçin."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiçbir dosya açık değil"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer een bestand in de Verkenner om te beginnen met bewerken."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen bestand geopend"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aby rozpocząć edycję, wybierz plik w Eksploratorze."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Żaden plik nie jest otwarty"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn một tệp từ Explorer để bắt đầu chỉnh sửa."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có tập tin nào mở"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกไฟล์จาก Explorer เพื่อเริ่มแก้ไข"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่มีไฟล์เปิดอยู่"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih file dari Explorer untuk mulai mengedit."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada file yang terbuka"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cap fitxer obert"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žádný otevřený soubor"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen fil åben"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κανένα αρχείο ανοιχτό"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún archivo abierto"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ei avattua tiedostoa"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun fichier ouvert"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "אין קובץ פתוח"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई फ़ाइल खुली नहीं"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nema otvorene datoteke"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nincs megnyitott fájl"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada fail dibuka"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen fil åpen"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum ficheiro aberto"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niciun fișier deschis"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Žiadny otvorený súbor"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen fil öppen"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл не відкрито"
           }
         }
       }
     },
-    "The editor service is no longer available." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The editor service is no longer available."
+    "Provides shared source editing and syntax highlighting.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provides shared source editing and syntax highlighting."
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "编辑器服务已不可用。"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供共享的源代码编辑和语法高亮功能。"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器服務已無法使用。"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供共用的原始碼編輯與語法高亮功能。"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器服務已無法使用。"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供共用的原始碼編輯與語法高亮功能。"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "編輯器服務已無法使用。"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供共用的原始碼編輯與語法高亮功能。"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "エディター サービスは利用できなくなりました。"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共有ソース編集と構文ハイライトを提供します。"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "편집기 서비스를 더 이상 사용할 수 없습니다."
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "공유 소스 편집 및 구문 강조 기능을 제공합니다."
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le service éditeur n'est plus disponible."
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fournit une édition de source partagée et une coloration syntaxique."
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Redaktionsdienst ist nicht mehr verfügbar."
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bietet gemeinsame Quellbearbeitung und Syntaxhervorhebung."
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El servicio de edición ya no está disponible."
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proporciona edición de código fuente compartido y resaltado de sintaxis."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il servizio editor non è più disponibile."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fornisce la modifica della fonte condivisa e l'evidenziazione della sintassi."
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "O serviço de edição não está mais disponível."
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fornece edição de código-fonte compartilhada e destaque de sintaxe."
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Служба редактирования больше не доступна."
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обеспечивает редактирование общего исходного кода и подсветку синтаксиса."
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "خدمة المحرر لم تعد متوفرة."
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوفر تحريرًا مشتركًا للمصدر وإبراز بناء الجملة."
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Editör hizmeti artık kullanılamıyor."
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paylaşılan kaynak düzenleme ve sözdizimi vurgulama sağlar."
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "De editorservice is niet langer beschikbaar."
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biedt gedeelde bronbewerking en syntaxisaccentuering."
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Usługa edytora nie jest już dostępna."
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zapewnia współdzieloną edycję źródeł i podświetlanie składni."
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dịch vụ biên tập không còn khả dụng."
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cung cấp tính năng chỉnh sửa nguồn được chia sẻ và đánh dấu cú pháp."
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The editor service is no longer available."
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ให้การแก้ไขแหล่งที่มาที่ใช้ร่วมกันและการเน้นไวยากรณ์"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Layanan editor tidak lagi tersedia."
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menyediakan pengeditan sumber bersama dan penyorotan sintaksis."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ofereix edició de codi compartida i ressaltat de sintaxi."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poskytuje sdílené úpravy zdrojového kódu a zvýrazňování syntaxe."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbyder delt kildekode-redigering og syntaksfremhævning."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Παρέχει κοινή επεξεργασία πηγαίου κώδικα και επισήμανση σύνταξης."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ofrece edición de código fuente compartida y resaltado de sintaxis."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tarjoaa jaetun lähdekoodin muokkauksen ja syntaksikorostuksen."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offre l'édition partagée du code source et la coloration syntaxique."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מספק עריכת קוד מקור משותפת והדגשת תחביר."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "साझा स्रोत संपादन और सिंटैक्स हाइलाइटिंग प्रदान करता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pruža zajedničko uređivanje izvornog koda i isticanje sintakse."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Közös forráskódszerkesztést és szintaxiskiemelést biztosít."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menyediakan penyuntingan kod sumber dikongsi dan penyerlahan sintaks."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbyr delt kildekoderedigering og syntaksutheving."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oferece edição partilhada de código-fonte e realce de sintaxe."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oferă editare partajată a codului sursă și evidențierea sintaxei."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poskytuje zdieľané úpravy zdrojového kódu a zvýrazňovanie syntaxe."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erbjuder delad källkodsredigering och syntaxmarkering."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Надає спільне редагування вихідного коду та підсвічування синтаксису."
+          }
+        }
+      }
+    },
+    "Select a file from the Explorer to begin editing.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select a file from the Explorer to begin editing."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从资源管理器中选择一个文件开始编辑。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從資源管理器中選取檔案以開始編輯。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從資源管理器中選取檔案以開始編輯。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從資源管理器中選取檔案以開始編輯。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エクスプローラーからファイルを選択して編集を開始します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "편집을 시작하려면 탐색기에서 파일을 선택하세요."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un fichier dans l'Explorateur pour commencer l'édition."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wählen Sie im Explorer eine Datei aus, um mit der Bearbeitung zu beginnen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccione un archivo del Explorador para comenzar a editarlo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un file da Explorer per iniziare la modifica."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um arquivo no Explorer para começar a editar."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите файл в Проводнике, чтобы начать редактирование."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدد ملفًا من Explorer لبدء التحرير."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Düzenlemeye başlamak için Explorer'dan bir dosya seçin."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een bestand in de Verkenner om te beginnen met bewerken."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aby rozpocząć edycję, wybierz plik w Eksploratorze."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn một tệp từ Explorer để bắt đầu chỉnh sửa."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกไฟล์จาก Explorer เพื่อเริ่มแก้ไข"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih file dari Explorer untuk mulai mengedit."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un fitxer de l'Explorador per començar a editar."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyberte soubor v Průzkumníku a začněte upravovat."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vælg en fil i Udforskeren for at begynde at redigere."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επιλέξτε ένα αρχείο από την Εξερεύνηση για να ξεκινήσετε την επεξεργασία."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un archivo del Explorador para empezar a editar."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse tiedosto Explorer-paneelista aloittaaksesi muokkaamisen."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un fichier dans l'Explorateur pour commencer à modifier."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "בחרו קובץ מהסייר כדי להתחיל לערוך."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "संपादन शुरू करने के लिए Explorer से कोई फ़ाइल चुनें।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odaberite datoteku u Pregledniku da biste počeli uređivati."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Válasszon fájlt az Intézőből a szerkesztés megkezdéséhez."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih fail daripada Penjelajah untuk mula menyunting."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velg en fil fra Utforskeren for å begynne å redigere."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleciona um ficheiro no Explorador para começares a editar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selectați un fișier din Explorer pentru a începe editarea."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vyberte súbor v Prieskumníkovi a začnite upravovať."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Välj en fil i Utforskaren för att börja redigera."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виберіть файл у Провіднику, щоб почати редагування."
+          }
+        }
+      }
+    },
+    "The editor service is no longer available.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The editor service is no longer available."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编辑器服务已不可用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器服務已無法使用。"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器服務已無法使用。"
+          }
+        },
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器服務已無法使用。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エディター サービスは利用できなくなりました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "편집기 서비스를 더 이상 사용할 수 없습니다."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service éditeur n'est plus disponible."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Redaktionsdienst ist nicht mehr verfügbar."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servicio de edición ya no está disponible."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il servizio editor non è più disponibile."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O serviço de edição não está mais disponível."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Служба редактирования больше не доступна."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خدمة المحرر لم تعد متوفرة."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editör hizmeti artık kullanılamıyor."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De editorservice is niet langer beschikbaar."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usługa edytora nie jest już dostępna."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dịch vụ biên tập không còn khả dụng."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The editor service is no longer available."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layanan editor tidak lagi tersedia."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servei de l'editor ja no està disponible."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Služba editoru již není k dispozici."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor-tjenesten er ikke længere tilgængelig."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η υπηρεσία επεξεργαστή δεν είναι πλέον διαθέσιμη."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El servicio del editor ya no está disponible."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editoripalvelu ei ole enää käytettävissä."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service de l'éditeur n'est plus disponible."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שירות העורך אינו זמין עוד."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "संपादक सेवा अब उपलब्ध नहीं है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usluga uređivača više nije dostupna."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A szerkesztőszolgáltatás már nem érhető el."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perkhidmatan editor tidak lagi tersedia."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editortjenesten er ikke lenger tilgjengelig."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O serviço do editor já não está disponível."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serviciul editorului nu mai este disponibil."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Služba editora už nie je dostupná."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redigerartjänsten är inte längre tillgänglig."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Служба редактора більше недоступна."
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
