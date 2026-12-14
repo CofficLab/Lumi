@@ -246,6 +246,48 @@ public final class ProjectsViewModel: ObservableObject, SuperLog {
         }
     }
 
+    // MARK: - Cleanup
+
+    /// 目录已从磁盘上消失的项目（可从列表中清理）。
+    ///
+    /// 只读 `ProjectStorageDetector` 的缓存，不做同步 I/O。缓存由
+    /// `refreshStorageState()` 在弹层打开、应用回到前台时刷新，探测完成后
+    /// `storageRevision` 自增，视图重绘时才能看到最新判定。
+    public var missingProjects: [ProjectEntry] {
+        projects.filter { ProjectStorageDetector.kind(for: $0.path).isCleanable }
+    }
+
+    /// 从列表中移除所有失效项目，返回移除数量。
+    ///
+    /// 只清理列表记录，磁盘上不删除任何文件。当前项目被清理时切到剩余第一个，
+    /// 没有剩余则关闭项目——与单条 `remove(_:)` 的语义保持一致。
+    @discardableResult
+    public func removeMissingProjects() -> Int {
+        let missingPaths = Set(missingProjects.map(\.path))
+        guard !missingPaths.isEmpty else { return 0 }
+
+        if Self.verbose {
+            Self.logger.info("\(Self.t)清理失效项目: \(missingPaths.count) 个")
+        }
+
+        let removingCurrentProject = projectCapability.currentProject
+            .map { missingPaths.contains($0.path) } ?? false
+        let remaining = projectCapability.projects.filter { !missingPaths.contains($0.path) }
+        projectCapability.synchronizeProjects(remaining)
+
+        if removingCurrentProject {
+            if let first = remaining.first {
+                openProject(at: first.path, reason: .projectRemoved)
+            } else {
+                Task { @MainActor [projectCapability] in
+                    await projectCapability.closeProject(reason: .projectRemoved)
+                }
+            }
+        }
+
+        return missingPaths.count
+    }
+
     /// 设置当前项目路径
     public func setCurrentProjectPath(_ path: String) {
         if Self.verbose {
