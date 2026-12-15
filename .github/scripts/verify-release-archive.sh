@@ -113,14 +113,7 @@ main_binary="${app_path}/Contents/MacOS/Lumi"
 check_exact_arch "Lumi" "${main_binary}"
 
 # ---------------------------------------------------------------------------
-# 2. ACP helper architecture
-# ---------------------------------------------------------------------------
-echo "▶ Checking ACP helper architecture"
-acp_binary="${app_path}/Contents/MacOS/lumi-acp"
-check_exact_arch "lumi-acp" "${acp_binary}"
-
-# ---------------------------------------------------------------------------
-# 3. Finder extension architecture
+# 2. Finder extension architecture
 # ---------------------------------------------------------------------------
 echo "▶ Checking Finder extension architecture"
 finder_appex="$(find "${app_path}/Contents/PlugIns" -name "*.appex" -maxdepth 1 -type d 2>/dev/null | head -1)"
@@ -136,7 +129,7 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# 4. dSYM UUID match
+# 3. dSYM UUID match
 # ---------------------------------------------------------------------------
 echo "▶ Checking dSYM UUID"
 dsym_path="${archive_path}/dSYMs/Lumi.app.dSYM/Contents/Resources/DWARF/Lumi"
@@ -153,7 +146,7 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# 5. Version numbers
+# 4. Version numbers
 # ---------------------------------------------------------------------------
 echo "▶ Checking version numbers"
 info_plist="${app_path}/Contents/Info.plist"
@@ -185,7 +178,7 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# 6. Required release resources and runtime libraries
+# 5. Required release resources and runtime libraries
 # ---------------------------------------------------------------------------
 echo "▶ Checking required release resources"
 required_paths=(
@@ -193,7 +186,6 @@ required_paths=(
   "${app_path}/Contents/Frameworks/vec0.dylib"
   "${app_path}/Contents/MacOS/rg"
   "${app_path}/Contents/Resources/PluginProjectRAG_ProjectRAGEngine.bundle"
-  "${app_path}/Contents/Resources/PluginACP_PluginACP.bundle"
 )
 for required_path in "${required_paths[@]}"; do
   if [ -e "${required_path}" ] || [ -L "${required_path}" ]; then
@@ -206,7 +198,7 @@ check_contains_arch "vec0 runtime" "${app_path}/Contents/Frameworks/vec0.dylib"
 check_contains_arch "ripgrep runtime" "${app_path}/Contents/MacOS/rg"
 
 # ---------------------------------------------------------------------------
-# 7. Bundle symlink integrity
+# 6. Bundle symlink integrity
 # ---------------------------------------------------------------------------
 echo "▶ Checking symlink integrity"
 broken_link="$(find -L "${app_path}" -type l -print -quit 2>/dev/null || true)"

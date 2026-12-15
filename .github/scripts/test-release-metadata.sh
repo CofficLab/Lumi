@@ -11,11 +11,9 @@ trap 'rm -rf "${work}"' EXIT
 
 repo="${work}/repo"
 mkdir -p "${repo}/.github/scripts" "${repo}/LumiApp/Config" \
-  "${repo}/Lumi.xcodeproj/project.xcworkspace/xcshareddata/swiftpm" \
-  "${repo}/Packages/FactoryLumiACP"
+  "${repo}/Lumi.xcodeproj/project.xcworkspace/xcshareddata/swiftpm"
 cp "${metadata_script}" "${inject_script}" "${repo}/.github/scripts/"
 printf '{"pins":[]}\n' > "${repo}/Lumi.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved"
-printf '{"pins":[]}\n' > "${repo}/Packages/FactoryLumiACP/Package.resolved"
 for name in Debug Release; do
   printf 'MARKETING_VERSION = 1.0.0;\nCURRENT_PROJECT_VERSION = 20260101000000;\n' \
     > "${repo}/LumiApp/Config/Lumi-${name}.xcconfig"

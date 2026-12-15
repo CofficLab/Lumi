@@ -130,7 +130,6 @@ create_app() { # app-path
 
   make_macho "${app}/Contents/MacOS/Lumi"
   make_macho "${app}/Contents/MacOS/rg"
-  make_macho "${app}/Contents/MacOS/lumi-acp"
   make_macho "${app}/Contents/Resources/PluginProjectRAG_ProjectRAGEngine.bundle/Contents/Resources/rg"
   make_macho "${app}/Contents/Resources/PluginProjectRAG_ProjectRAGEngine.bundle/Contents/Resources/vec0.dylib"
 

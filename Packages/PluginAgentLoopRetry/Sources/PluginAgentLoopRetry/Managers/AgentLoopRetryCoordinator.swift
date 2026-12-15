@@ -116,7 +116,7 @@ final class AgentLoopRetryCoordinator {
         states[conversationID] != nil
     }
 
-    /// 主动放弃该会话的待执行重试（例如 ACP 收到 `session/cancel`）。
+    /// 主动放弃该会话的待执行重试（例如外部控制器取消回合）。
     ///
     /// 不发送放弃通知：取消的终态由调用方自己决定。
     func cancelRetry(for conversationID: UUID) {

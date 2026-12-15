@@ -58,7 +58,7 @@ def validate_metadata(data: dict) -> None:
         fail("invalid metadata build_number")
     if data["channel"] not in {"stable", "preview"}:
         fail("invalid metadata channel")
-    for key in ("main", "acp"):
+    for key in ("main",):
         if not re.fullmatch(r"[0-9a-f]{64}", str(data["lock_hashes"].get(key, ""))):
             fail(f"invalid metadata lock hash: {key}")
     expected_names = {
@@ -143,8 +143,6 @@ def main() -> int:
             fail(f"wrong manifest architecture for {arch}")
         if manifest.get("archive_root") != f"Lumi-{arch}.xcarchive":
             fail(f"wrong archive root for {arch}")
-        if manifest.get("helper_archs") != [arch]:
-            fail(f"helper architecture mismatch for {arch}: {manifest.get('helper_archs')}")
         if not manifest.get("main_uuid"):
             fail(f"missing main UUID for {arch}")
         if str(manifest.get("actual_xcode_build", "")) not in str(metadata.get("xcode_version", "")):
@@ -164,8 +162,7 @@ def main() -> int:
 
         restored = args.output_dir / expected_root
         main_binary = restored / "Products/Applications/Lumi.app/Contents/MacOS/Lumi"
-        helper = restored / "Products/Applications/Lumi.app/Contents/MacOS/lumi-acp"
-        if not os.access(main_binary, os.X_OK) or not os.access(helper, os.X_OK):
+        if not os.access(main_binary, os.X_OK):
             fail(f"executable permissions were not preserved for {arch}")
 
         subprocess.run(

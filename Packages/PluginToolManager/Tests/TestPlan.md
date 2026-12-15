@@ -61,7 +61,7 @@ PluginToolManager 的实现包，包含 14 个主要类型；当前测试覆盖 
   - **通知写成 `role == .user` 的消息**：Lumi 没有「只给模型看」的标志位，只有反向的 timeline-event 机制。user 消息会触发 `MessageObserver` 起回合，从而唤醒模型。
   - **忙时必须入队而不是直接插入**：回合正在跑时插入消息不会起新回合（`MessageObserver` 因 `isRunning` 直接返回），通知就丢了。忙时入队，由 `turnFinished` 钩子排空。
   - **排空必须延后到回合真正空闲**：`turnFinished` 触发时上一个 `runTurn` 还在退栈，直接起会被判定为并发回合而失败。
-  - **抑制期间暂存而非丢弃**：`isAutoReplySuppressed`（ACP 托管回合）时插入的消息会被 `MessageObserver` 丢弃，因此改为暂存，抑制解除后再投递。
+  - **抑制期间暂存而非丢弃**：`isAutoReplySuppressed`（外部控制器托管回合）时插入的消息会被 `MessageObserver` 丢弃，因此改为暂存，抑制解除后再投递。
 - **卡片与停止**（11 条）：由 `stopsRunningTask`、`missingPayloadDecodesToNil`、`unknownStatusDecodesToNil` 等用例锁定；改动 `StopBackgroundTaskTool` / `BackgroundTaskCardRenderer` 时优先跑 `BackgroundTaskCardAndStopToolTests`。三条易错约定：
   - **停止语义复用进程树终止**：后台命令常带子进程（编译器、测试 runner），只杀直接子进程会留下孤儿。因此 `stop` 走 KitShell 的 SIGTERM → 宽限 → SIGKILL。
   - **停止已结束的任务不算失败**：任务已经自然结束时再调 stop 会返回真实状态（「already completed」），而不是抛一个误导性的错误。

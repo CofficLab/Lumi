@@ -58,9 +58,6 @@ Sources/PluginConversationTitle/
 - **回填无标题会话**：标题生成失败过的会话会永久停在无标题状态（没有新事件触发重试）。
   启动时 `backfillUntitledConversations()` 用**首条用户消息**作为占位标题回填——
   用户自己说过的话一定比通用占位符有用，而且零成本、零延迟，不消耗模型额度。
-- **headless 进程禁用**：`LUMI_ACP_HEADLESS=1` 时自动标题整体关闭。
-  ACP 客户端（编辑器）自行管理会话标题，且该进程无人应答系统对话框，
-  额外的标题请求会与用户回合争抢额度并可能阻塞。
 - **工具写入的是冻结的会话 ID**：工具在后台 detached Task 中执行，期间用户可能切换会话。
   因此写入目标取 `ToolExecutionContext.conversationID`（宿主提交工具时冻结的 ID），
   而不是「当前选中会话」——否则 A 会话的工具调用会把标题写到 B 会话上。

@@ -231,9 +231,9 @@ struct MessageEditEndToEndTests {
         #expect(!timeline.contains { $0.content == "Background work started." })
     }
 
-    @Test("自动回复被抑制的会话（ACP 托管）不可编辑，时间线保持原样")
+    @Test("自动回复被抑制的会话（外部控制器托管）不可编辑，时间线保持原样")
     func autoReplySuppressedConversationIsNotEditable() async throws {
-        let prompt = "A message in an ACP hosted conversation."
+        let prompt = "A message in an externally hosted conversation."
         let ctx = try await makeContext(scripts: [prompt: .text("Never sent.")])
 
         var events: [MessageEditingEvent] = []

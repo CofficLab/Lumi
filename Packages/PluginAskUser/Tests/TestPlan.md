@@ -26,7 +26,7 @@ PluginAskUser 的实现包，包含 5 个主要类型；当前测试覆盖 54 �
 
 - **AskUserInteraction**（11 条）：由 `decodesValidSuspension`、`rejectsOtherKinds`、`rejectsMissingToolCallID` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **AskUserLifecycle**（6 条）：由 `yesNoSuspendThenResume`、`choiceSuspendThenResume`、`freeTextSuspendThenResume` 等用例锁定；改动该模块时优先跑对应测试文件。
-- **AskUserToolArgument**（23 条）：由 `validModes`、`invalidModes`、`yesNoIgnoresOptions` 等用例锁定；改动该模块时优先跑对应测试文件。choice 选项标签必须互异，重复标签抛错而非挂起后崩溃 ACP（**#221**）；纯空白标签必须在参数阶段丢弃，与 UI submit 的 trim 守卫一致，不得渲染出无法提交的空按钮（**#328**）。
+- **AskUserToolArgument**（23 条）：由 `validModes`、`invalidModes`、`yesNoIgnoresOptions` 等用例锁定；改动该模块时优先跑对应测试文件。choice 选项标签必须互异，重复标签抛错而非挂起后崩溃（**#221**）；纯空白标签必须在参数阶段丢弃，与 UI submit 的 trim 守卫一致，不得渲染出无法提交的空按钮（**#328**）。
 - **综合**（11 条）：由 `pendingInteractionVisibility`、`suspensionPayloadDecoding`、`yesNoMode` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **AskUserViewIdentity**（3 条）：由 `sameToolCallIDAcrossConversationsHasDistinctViewIdentity`、`sameConversationAndToolCallIDKeepsStableViewIdentity`、`distinctToolCallIDInSameConversationHasDistinctViewIdentity` 锁定；`AskUserPendingInteraction.viewIdentity` 必须同时含 `conversationID` 与 `toolCallID`，跨会话切换必然改变身份、重建 `AskUserPendingView` 并清零其 `@State`（`answer`/`responded`），否则会话 B 的问题卡片会继承会话 A 的未发送草稿甚至 `responded=true` 而错误禁用输入（**#483**）。
 
@@ -71,7 +71,7 @@ PluginAskUser 的实现包，包含 5 个主要类型；当前测试覆盖 54 �
 | 35 | AskUserToolArgument | 工具身份与调度语义稳定 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `toolIdentity` |
 | 36 | AskUserToolArgument | displayDescription 回显问题文案，缺问题时给出通用文案 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `displayDescription` |
 | 37 | AskUserToolArgument | description 明确要求先选 mode 并警告不要滥用 yes_no | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `descriptionContract` |
-| 38 | AskUserToolArgument | choice 重复标签必须抛出，不得挂起后崩溃 ACP（**#221**） | 无 | 调用 `executeResult` 传重复 label 的 options | 抛出 `ToolExecutionError`，不挂起 | P0 | ✅ 已覆盖 | `rejectsDuplicateChoiceLabels` |
+| 38 | AskUserToolArgument | choice 重复标签必须抛出，不得挂起后崩溃（**#221**） | 无 | 调用 `executeResult` 传重复 label 的 options | 抛出 `ToolExecutionError`，不挂起 | P0 | ✅ 已覆盖 | `rejectsDuplicateChoiceLabels` |
 | 39 | AskUserToolArgument | choice 对象形式的重复标签同样抛出（**#221**） | 无 | 调用 `executeResult` 传重复 label 的对象选项 | 抛出 `ToolExecutionError` | P1 | ✅ 已覆盖 | `rejectsDuplicateChoiceLabelsFromObjects` |
 | 40 | AskUserToolArgument | choice 标签互异时正常挂起（**#221**） | 无 | 调用 `executeResult` 传互异 label 的 options | 返回 awaitingUserResponse，不报错 | P1 | ✅ 已覆盖 | `acceptsDistinctChoiceLabels` |
 | 41 | 综合 | 问题视图始终显示在当前会话的 userInput 挂起问题 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `pendingInteractionVisibility` |
