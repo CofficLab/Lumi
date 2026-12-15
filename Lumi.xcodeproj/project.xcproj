@@ -8,26 +8,43 @@
     "development": "en",
     "supported": [
       "Base",
-      "zh-HK",
-      "zh-Hans",
-      "zh-Hant",
-      "zh-TW",
       "ar",
+      "ca",
+      "cs",
+      "da",
       "de",
-      "en",
+      "el",
       "es",
+      "es-419",
+      "fi",
       "fr",
+      "fr-CA",
+      "he",
+      "hi",
+      "hr",
+      "hu",
       "id",
       "it",
       "ja",
       "ko",
+      "ms",
+      "nb",
       "nl",
       "pl",
       "pt-BR",
+      "pt-PT",
+      "ro",
       "ru",
+      "sk",
+      "sv",
       "th",
       "tr",
+      "uk",
       "vi",
+      "zh-HK",
+      "zh-Hans",
+      "zh-Hant",
+      "zh-TW",
     ],
   },
   "packages": [
@@ -44,7 +61,7 @@
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiProviders.git",
       "version": {
-        "up-to-next-major-version": "1.26.0",
+        "up-to-next-major-version": "1.29.0",
       },
     }, {
       "kind": "remote",
@@ -54,16 +71,622 @@
       },
     }, {
       "kind": "local",
-      "path": "Packages/FactoryLumi",
-    }, {
-      "kind": "local",
       "path": "Packages/PluginAppUpdate",
     }, {
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiFactory.git",
       "version": {
-        "up-to-next-major-version": "1.7.8",
+        "up-to-next-major-version": "1.11.0",
       },
+    }, {
+      "kind": "local",
+      "path": "Packages/KitOpenIn",
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiChat.git",
+      "version": {
+        "up-to-next-major-version": "1.7.3",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiKernel.git",
+      "version": {
+        "up-to-next-major-version": "1.1.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiKitLLM.git",
+      "version": {
+        "up-to-next-major-version": "1.2.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiLocalization.git",
+      "version": {
+        "up-to-next-major-version": "1.0.2",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginAbout.git",
+      "version": {
+        "up-to-next-major-version": "3.0.4",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginActivityBar.git",
+      "version": {
+        "up-to-next-major-version": "1.0.5",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginBookletMaker.git",
+      "version": {
+        "up-to-next-major-version": "2.1.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginCacheManager.git",
+      "version": {
+        "up-to-next-major-version": "1.1.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginCaffeinate.git",
+      "version": {
+        "up-to-next-major-version": "1.2.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginCommand.git",
+      "version": {
+        "up-to-next-major-version": "1.0.2",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginDevice.git",
+      "version": {
+        "up-to-next-major-version": "1.3.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginDiskManager.git",
+      "version": {
+        "up-to-next-major-version": "1.1.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginHydrationReminder.git",
+      "version": {
+        "up-to-next-major-version": "1.1.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginIdleTime.git",
+      "version": {
+        "up-to-next-major-version": "1.0.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginKeyboardCleaner.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginLogos.git",
+      "version": {
+        "up-to-next-major-version": "1.0.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginPluginManager.git",
+      "version": {
+        "up-to-next-major-version": "1.7.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginSettingView.git",
+      "version": {
+        "up-to-next-major-version": "1.0.4",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginStorage.git",
+      "version": {
+        "up-to-next-major-version": "1.2.2",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginThemeManager.git",
+      "version": {
+        "up-to-next-major-version": "1.0.2",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginThemePack.git",
+      "version": {
+        "up-to-next-major-version": "1.2.2",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginToast.git",
+      "version": {
+        "up-to-next-major-version": "1.2.4",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderAgentLoop.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderConversationInputBlock.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderLLMContext.git",
+      "version": {
+        "up-to-next-major-version": "1.1.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderLLMManager.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderMessage.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderMessageRendering.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderMessageSender.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderMessageStreaming.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiProviderToolManager.git",
+      "version": {
+        "up-to-next-major-version": "1.0.2",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiSettings.git",
+      "version": {
+        "up-to-next-major-version": "1.1.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiThemePack.git",
+      "version": {
+        "up-to-next-major-version": "1.2.0",
+      },
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginActivityHeatmap",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAgentLoop",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAgentLoopRetry",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAgentPlanStorage",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAgentRules",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAgentTempStorage",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAgentTurnNotification",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAppIconDesigner",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAppManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAppStoreConnect",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAppStorePromoDesigner",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginAskUser",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginBrewManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginBrowser",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginChatPanel",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginClipboardManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginCodeEditor",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginCodeEditorHost",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginCodeEditorLanguages",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginComputerUse",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginConversationList",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginConversationManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginConversationNew",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginConversationPendingMessage",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginConversationResume",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDatabaseManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDeveloperMode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDeviceChat",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDiskInfo",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDiskSpeedTest",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDisplayControl",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDockerManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDocxRead",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDownload",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginEditorPreview",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginFileLog",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginFinder",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGit",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGitChatToolbar",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGitHubIssue",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGitRepositoryWatch",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGitToolbar",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGitWorkspace",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGithubMCP",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginGoalTask",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginHTMLCanvas",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginHostsManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginImageToPDF",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginInput",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderAiRouter",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderAliyun",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderAnthropic",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderCommandCode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderDeepSeek",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderFeifeimiao",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderFlyMux",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderHappyCode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderHyperAPI",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderKimiCode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderLPgpt",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderMLX",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderMegaLLM",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderMiniMax",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderOpenCode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderOpenRouter",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderStepFun",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderSublyx",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderTencent",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderUITest",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderXiaomi",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderXybbz",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderZhipu",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMCP",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMail",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMemory",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMessageListBrief",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMessageListChatGPT",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMessageListDetailed",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMessageListEmpty",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMessageListStandardNoHeader",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMessageListZCode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMessageManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginMindMapDesigner",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginNetto",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginNetworkManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOcr",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInAntigravity",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInCursor",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInFinder",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInGitHubDesktop",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInGitOK",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInRemote",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInVSCode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginOpenInXcode",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginPortManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginProjectFileTree",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginProjectFiles",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginProjectOverview",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginProjectRAG",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginProjects",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginPrototypeDesigner",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginQuickFileSearch",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginQuickLauncher",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginRClick",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginRailTokenTrend",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginRegistryManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginResumeDesigner",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginRootView",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginScreenRecorder",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginServerManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginSettingGeneral",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginShowImage",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginStoryWriter",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginSubagent",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginSystemBenchmark",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginTerminal",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginTextActions",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginToolLLMProvider",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginToolManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginToolbarSettings",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginVideoConverter",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginWebFetch",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginWebSearch",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginWebServer",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginWhiteNoise",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginXcodeBuild",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginXcodeMCP",
+    }, {
+      "kind": "local",
+      "path": "Packages/ProviderExternalFile",
+    }, {
+      "kind": "local",
+      "path": "Packages/ProviderLegacyData",
+    }, {
+      "kind": "local",
+      "path": "Packages/ProviderMCP",
+    }, {
+      "kind": "local",
+      "path": "Packages/ProviderProjectRAG",
+    }, {
+      "kind": "local",
+      "path": "Packages/ProviderPromptSuggestionExecutor",
+    }, {
+      "kind": "local",
+      "path": "Packages/ProviderWebServer",
     },
   ],
   "files": [
@@ -83,22 +706,6 @@
       ],
     }, {
       "kind": "folder",
-      "path": "LumiACPApp",
-      "target-membership": [
-        "LumiACP",
-      ],
-      "membership-exceptions": [
-        {
-          "target": "LumiACP",
-          "exclusions": [
-            "LumiACP-Debug.xcconfig",
-            "LumiACP-Info.plist",
-            "LumiACP-Release.xcconfig",
-          ],
-        },
-      ],
-    }, {
-      "kind": "folder",
       "path": "Packages/PluginRClick/FinderExtension",
       "target-membership": [
         "LumiFinder",
@@ -113,10 +720,11 @@
       ],
     },
     { "kind": "folder", "path": "LumiUITests", "target-membership": [ "LumiUITests" ] },
+    { "kind": "folder", "path": "LumiAppTests", "target-membership": [ "LumiAppTests" ] },
     { "path": "<PRODUCTS>/Lumi.app", "id": "F53C49142F1A42EC00929321", "type": "wrapper.application", "index": false },
-    { "path": "<PRODUCTS>/LumiACP.app", "id": "AC0000000000000000000002", "type": "wrapper.application", "index": false },
     { "path": "<PRODUCTS>/LumiFinder.appex", "id": "LF000000000000000001", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Lumi/copy/Embed PlugIns", "header-preservation": "remove-on-copy" } ] },
     { "path": "<PRODUCTS>/LumiUITests.xctest", "id": "UT0000000000000000000002", "type": "wrapper.cfbundle", "index": false },
+    { "path": "<PRODUCTS>/LumiAppTests.xctest", "id": "UT0000000000000000000003", "type": "wrapper.cfbundle", "index": false },
     { "kind": "group", "name": "Frameworks" },
     { "path": "LumiApp/Config/Project-Debug.xcconfig", "index": true },
     { "path": "LumiApp/Config/Project-Release.xcconfig", "index": true },
@@ -124,8 +732,6 @@
     { "path": "LumiApp/Config/Lumi-Release.xcconfig", "index": true },
     { "path": "Packages/PluginRClick/FinderExtension/LumiFinder-Debug.xcconfig", "index": true },
     { "path": "Packages/PluginRClick/FinderExtension/LumiFinder-Release.xcconfig", "index": true },
-    { "path": "LumiACPApp/LumiACP-Debug.xcconfig", "index": true },
-    { "path": "LumiACPApp/LumiACP-Release.xcconfig", "index": true },
   ],
   "targets": [
     {
@@ -138,7 +744,6 @@
         { "name": "Release", "file": "Lumi-Release.xcconfig" },
       ],
       "dependencies": [
-        "LumiACP",
         "LumiFinder",
       ],
       "build-phases": [
@@ -252,140 +857,905 @@
             "fi",
             "",
           ],
-        }, {
-          "kind": "script",
-          "name": "Embed ACP Helper",
-          "log-environment-variables": true,
-          "input-paths": [
-            "$(BUILT_PRODUCTS_DIR)/LumiACP.app/Contents/MacOS/LumiACP",
-          ],
-          "output-paths": [
-            "$(TARGET_BUILD_DIR)/$(EXECUTABLE_FOLDER_PATH)/lumi-acp",
-          ],
-          "run-on-every-build": true,
-          "shell": "/bin/zsh",
-          "script": [
-            "set -euo pipefail",
-            "",
-            "SOURCE=\"${BUILT_PRODUCTS_DIR}/LumiACP.app/Contents/MacOS/LumiACP\"",
-            "ACP_RESOURCES=\"${BUILT_PRODUCTS_DIR}/LumiACP.app/Contents/Resources\"",
-            "DEST=\"${TARGET_BUILD_DIR}/${EXECUTABLE_FOLDER_PATH}/lumi-acp\"",
-            "DEST_RESOURCES=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"",
-            "",
-            "if [[ ! -x \"${SOURCE}\" ]]; then",
-            "  echo \"error: LumiACP target did not produce ${SOURCE}\" >&2",
-            "  exit 1",
-            "fi",
-            "",
-            "/bin/mkdir -p \"$(/usr/bin/dirname \"${DEST}\")\" \"${DEST_RESOURCES}\"",
-            "/bin/cp -f \"${SOURCE}\" \"${DEST}\"",
-            "/bin/chmod 755 \"${DEST}\"",
-            "",
-            "# The embedded executable uses Bundle.main, so carry SwiftPM resource bundles",
-            "# into Lumi.app alongside the helper binary.",
-            "for BUNDLE in \"${ACP_RESOURCES}\"/*.bundle; do",
-            "  [[ -d \"${BUNDLE}\" ]] || continue",
-            "  /usr/bin/ditto \"${BUNDLE}\" \"${DEST_RESOURCES}/$(/usr/bin/basename \"${BUNDLE}\")\"",
-            "done",
-            "",
-            "if [[ \"${CODE_SIGNING_ALLOWED:-NO}\" == \"YES\" ]]; then",
-            "  SIGN_IDENTITY=\"${EXPANDED_CODE_SIGN_IDENTITY:-}\"",
-            "  if [[ -z \"${SIGN_IDENTITY}\" ]]; then",
-            "    SIGN_IDENTITY=\"${CODE_SIGN_IDENTITY:-}\"",
-            "  fi",
-            "  if [[ -n \"${SIGN_IDENTITY}\" ]]; then",
-            "    /usr/bin/codesign --force --sign \"${SIGN_IDENTITY}\" --timestamp=none \"${DEST}\"",
-            "  fi",
-            "fi",
-            "",
-          ],
         },
       ],
       "package-product-members": [
         {
-          "package": "FactoryLumi",
-          "product-name": "FactoryLumi",
-          "build-phase": { "build-phase": "frameworks" },
-        }, {
           "package": "KitBootstrapEnvironment",
           "product-name": "KitBootstrapEnvironment",
           "build-phase": { "build-phase": "frameworks" },
         }, {
-          "package": "LumiProviders",
-          "product-name": "MenuBarHostKit",
+          "package": "KitOpenIn",
+          "product-name": "KitOpenIn",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginChatFileAttachment",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginChatScreenshot",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationBehavior",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationCacheHitRate",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationElapsedTime",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationExport",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationFork",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationInput",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationMode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationSpeed",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationState",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationStats",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationTitle",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationTokenUsage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationVerbosity",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginLLMContext",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginLLMProviderOpenAI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginLLMProviderSettings",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginMessageListStandard",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginMessageRenderer",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginMessageSender",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginModelSelector",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginSkill",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginToolActivity",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "LumiFactory",
           "product-name": "LumiFactory",
           "build-phase": { "build-phase": "frameworks" },
         }, {
+          "package": "LumiKernel",
+          "product-name": "KernelCore",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiKitLLM",
+          "product-name": "KitLLM",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiLocalization",
+          "product-name": "LumiLocalizationKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginAbout",
+          "product-name": "PluginAbout",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginActivityBar",
+          "product-name": "PluginActivityBar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginBookletMaker",
+          "product-name": "PluginBookletMaker",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginCacheManager",
+          "product-name": "PluginCacheManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginCaffeinate",
+          "product-name": "PluginCaffeinate",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginCommand",
+          "product-name": "PluginCommand",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginDevice",
+          "product-name": "PluginDevice",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginDevice",
+          "product-name": "PluginDeviceThermalSensors",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginDiskManager",
+          "product-name": "PluginDiskManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginHydrationReminder",
+          "product-name": "PluginHydrationReminder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginIdleTime",
+          "product-name": "PluginIdleTime",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginKeyboardCleaner",
+          "product-name": "PluginKeyboardCleaner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginLogos",
+          "product-name": "PluginLogoCoffic",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginLogos",
+          "product-name": "PluginLogoManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginLogos",
+          "product-name": "PluginLogoSmartLight",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginPluginManager",
+          "product-name": "PluginPluginManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginSettingView",
+          "product-name": "PluginSettingView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginStorage",
+          "product-name": "PluginStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginThemeManager",
+          "product-name": "PluginThemeManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginThemePack",
+          "product-name": "PluginThemePack",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginToast",
+          "product-name": "PluginToast",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderAgentLoop",
+          "product-name": "ProviderAgentLoop",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderConversationInputBlock",
+          "product-name": "ProviderConversationInputBlock",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderLLMContext",
+          "product-name": "ProviderLLMContext",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderLLMManager",
+          "product-name": "ProviderLLMManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderLifecycleHooks",
+          "product-name": "ProviderLifecycleHooks",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessage",
+          "product-name": "ProviderMessage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessageRendering",
+          "product-name": "ProviderMessageRendering",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessageSender",
+          "product-name": "ProviderMessageSender",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessageStreaming",
+          "product-name": "ProviderMessageStreaming",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderToolManager",
+          "product-name": "ProviderToolManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "MenuBarHostKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "PluginToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderActivityBar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderAgentRules",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderChatSection",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderCommand",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderContentView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderConversation",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderConversationInput",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderDiskCache",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderDocsView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderIdleTime",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderLogo",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderMenuBar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderNetwork",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderPluginControl",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderPluginManaging",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderProject",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderPromptSuggestion",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderRailView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderRootView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderSkill",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderTheme",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderToast",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiSettings",
+          "product-name": "ProviderSettingView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiThemePack",
+          "product-name": "LumiThemePack",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiUI",
+          "product-name": "LumiUI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginActivityHeatmap",
+          "product-name": "PluginActivityHeatmap",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentLoop",
+          "product-name": "PluginAgentLoop",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentLoopRetry",
+          "product-name": "PluginAgentLoopRetry",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentPlanStorage",
+          "product-name": "PluginAgentPlanStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentRules",
+          "product-name": "PluginAgentRules",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentTempStorage",
+          "product-name": "PluginAgentTempStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentTurnNotification",
+          "product-name": "PluginAgentTurnNotification",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppIconDesigner",
+          "product-name": "PluginAppIconDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppManager",
+          "product-name": "PluginAppManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppStoreConnect",
+          "product-name": "PluginAppStoreConnect",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppStorePromoDesigner",
+          "product-name": "PluginAppStorePromoDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "PluginAppUpdate",
           "product-name": "AppUpdatePlugin",
           "build-phase": { "build-phase": "frameworks" },
-        },
-      ],
-    }, {
-      "name": "LumiACP",
-      "id": "AC0000000000000000000009",
-      "product": "LumiACP.app",
-      "product-type": "application",
-      "specialized-configurations": [
-        { "name": "Debug", "file": "LumiACP-Debug.xcconfig" },
-        { "name": "Release", "file": "LumiACP-Release.xcconfig" },
-      ],
-      "build-phases": [
-        "compile-sources",
-        "frameworks",
-        "resources",
-        {
-          "kind": "script",
-          "name": "Build ACP Executable",
-          "log-environment-variables": true,
-          "input-paths": [
-            "$(SRCROOT)/.github/scripts/build-acp-helper.sh",
-            "$(SRCROOT)/Packages/FactoryLumiACP/Package.swift",
-            "$(SRCROOT)/Packages/FactoryLumiACP/Package.resolved",
-          ],
-          "run-on-every-build": true,
-          "shell": "/bin/zsh",
-          "script": [
-            "set -euo pipefail",
-            "",
-            "ACP_ARCH=\"${CURRENT_ARCH:-}\"",
-            "case \"${ACP_ARCH}\" in",
-            "  arm64|x86_64) ;;",
-            "  *)",
-            "    ACP_ARCH=\"$(printf '%s\\n' \"${ARCHS:-}\" | awk '{$1=$1; print}')\"",
-            "    case \"${ACP_ARCH}\" in",
-            "      arm64|x86_64) ;;",
-            "      *)",
-            "        echo \"error: Build ACP Executable requires exactly one target architecture; got CURRENT_ARCH='${CURRENT_ARCH:-}' ARCHS='${ARCHS:-}'\" >&2",
-            "        exit 1",
-            "        ;;",
-            "    esac",
-            "    ;;",
-            "esac",
-            "",
-            "BUILD_CONFIG=\"debug\"",
-            "if [[ \"${CONFIGURATION}\" == \"Release\" ]]; then",
-            "  BUILD_CONFIG=\"release\"",
-            "fi",
-            "",
-            "DEST=\"${TARGET_BUILD_DIR}/${EXECUTABLE_PATH}\"",
-            "DEST_DIR=\"$(/usr/bin/dirname \"${DEST}\")\"",
-            "RESOURCES=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"",
-            "SCRATCH_ROOT=\"${ACP_SCRATCH_ROOT:-${SRCROOT}/build/acp}\"",
-            "CACHE_PATH=\"${ACP_CACHE_PATH:-${SRCROOT}/build/acp-cache}\"",
-            "",
-            "\"${SRCROOT}/.github/scripts/build-acp-helper.sh\" \"${ACP_ARCH}\" \"${DEST_DIR}\" \\",
-            "  --config \"${BUILD_CONFIG}\" \\",
-            "  --scratch-path \"${SCRATCH_ROOT}/${ACP_ARCH}\" \\",
-            "  --cache-path \"${CACHE_PATH}\" \\",
-            "  --source-dir \"${SRCROOT}/Packages/FactoryLumiACP\" \\",
-            "  --resources-dir \"${RESOURCES}\" \\",
-            "  --output-name \"$(/usr/bin/basename \"${DEST}\")\"",
-            "",
-          ],
+        }, {
+          "package": "PluginAskUser",
+          "product-name": "PluginAskUser",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginBrewManager",
+          "product-name": "PluginBrewManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginBrowser",
+          "product-name": "PluginBrowser",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginChatPanel",
+          "product-name": "PluginChatPanel",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginClipboardManager",
+          "product-name": "PluginClipboardManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginCodeEditor",
+          "product-name": "PluginCodeEditor",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginCodeEditorHost",
+          "product-name": "PluginCodeEditorHost",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginCodeEditorLanguages",
+          "product-name": "PluginCodeEditorLanguages",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginComputerUse",
+          "product-name": "PluginComputerUse",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationList",
+          "product-name": "PluginConversationList",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationManager",
+          "product-name": "PluginConversationManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationNew",
+          "product-name": "PluginConversationNew",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationPendingMessage",
+          "product-name": "PluginConversationPendingMessage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationResume",
+          "product-name": "PluginConversationResume",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDatabaseManager",
+          "product-name": "PluginDatabaseManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDeveloperMode",
+          "product-name": "PluginDeveloperMode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDeviceChat",
+          "product-name": "PluginDeviceChat",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDiskInfo",
+          "product-name": "PluginDiskInfo",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDiskSpeedTest",
+          "product-name": "PluginDiskSpeedTest",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDisplayControl",
+          "product-name": "PluginDisplayControl",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDockerManager",
+          "product-name": "PluginDockerManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDocxRead",
+          "product-name": "PluginDocxRead",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDownload",
+          "product-name": "PluginDownload",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginEditorPreview",
+          "product-name": "PluginEditorPreview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginFileLog",
+          "product-name": "PluginFileLog",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginFinder",
+          "product-name": "PluginFinder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGit",
+          "product-name": "PluginGit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitChatToolbar",
+          "product-name": "PluginGitChatToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitHubIssue",
+          "product-name": "PluginGitHubIssue",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitRepositoryWatch",
+          "product-name": "PluginGitRepositoryWatch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitToolbar",
+          "product-name": "PluginGitToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitWorkspace",
+          "product-name": "PluginGitWorkspace",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGithubMCP",
+          "product-name": "PluginGithubMCP",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGoalTask",
+          "product-name": "PluginGoalTask",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginHTMLCanvas",
+          "product-name": "PluginHTMLCanvas",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginHostsManager",
+          "product-name": "PluginHostsManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginImageToPDF",
+          "product-name": "PluginImageToPDF",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginInput",
+          "product-name": "PluginInput",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMManager",
+          "product-name": "PluginLLMManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderAiRouter",
+          "product-name": "PluginLLMProviderAiRouter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderAliyun",
+          "product-name": "PluginLLMProviderAliyun",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderAnthropic",
+          "product-name": "PluginLLMProviderAnthropic",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderCommandCode",
+          "product-name": "PluginLLMProviderCommandCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderDeepSeek",
+          "product-name": "PluginLLMProviderDeepSeek",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderFeifeimiao",
+          "product-name": "PluginLLMProviderFeifeimiao",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderFlyMux",
+          "product-name": "PluginLLMProviderFlyMux",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderHappyCode",
+          "product-name": "PluginLLMProviderHappyCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderHyperAPI",
+          "product-name": "PluginLLMProviderHyperAPI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderKimiCode",
+          "product-name": "PluginLLMProviderKimiCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderLPgpt",
+          "product-name": "PluginLLMProviderLPgpt",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderMLX",
+          "product-name": "PluginLLMProviderMLX",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderMegaLLM",
+          "product-name": "PluginLLMProviderMegaLLM",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderMiniMax",
+          "product-name": "PluginLLMProviderMiniMax",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderOpenCode",
+          "product-name": "PluginLLMProviderOpenCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderOpenRouter",
+          "product-name": "PluginLLMProviderOpenRouter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderStepFun",
+          "product-name": "PluginLLMProviderStepFun",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderSublyx",
+          "product-name": "PluginLLMProviderSublyx",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderTencent",
+          "product-name": "PluginLLMProviderTencent",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderUITest",
+          "product-name": "PluginLLMProviderUITest",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderXiaomi",
+          "product-name": "PluginLLMProviderXiaomi",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderXybbz",
+          "product-name": "PluginLLMProviderXybbz",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderZhipu",
+          "product-name": "PluginLLMProviderZhipu",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMCP",
+          "product-name": "PluginMCP",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMail",
+          "product-name": "PluginMail",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMemory",
+          "product-name": "PluginMemory",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListBrief",
+          "product-name": "PluginMessageListBrief",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListChatGPT",
+          "product-name": "PluginMessageListChatGPT",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListDetailed",
+          "product-name": "PluginMessageListDetailed",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListEmpty",
+          "product-name": "PluginMessageListEmpty",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListStandardNoHeader",
+          "product-name": "PluginMessageListStandardNoHeader",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListZCode",
+          "product-name": "PluginMessageListZCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageManager",
+          "product-name": "PluginMessageManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMindMapDesigner",
+          "product-name": "PluginMindMapDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginNetto",
+          "product-name": "PluginNetto",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginNetworkManager",
+          "product-name": "PluginNetworkManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOcr",
+          "product-name": "PluginOcr",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInAntigravity",
+          "product-name": "PluginOpenInAntigravity",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInCursor",
+          "product-name": "PluginOpenInCursor",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInFinder",
+          "product-name": "PluginOpenInFinder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInGitHubDesktop",
+          "product-name": "PluginOpenInGitHubDesktop",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInGitOK",
+          "product-name": "PluginOpenInGitOK",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInRemote",
+          "product-name": "PluginOpenInRemote",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInVSCode",
+          "product-name": "PluginOpenInVSCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInXcode",
+          "product-name": "PluginOpenInXcode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginPortManager",
+          "product-name": "PluginPortManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectFileTree",
+          "product-name": "PluginProjectFileTree",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectFiles",
+          "product-name": "PluginProjectFiles",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectOverview",
+          "product-name": "PluginProjectOverview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectRAG",
+          "product-name": "PluginProjectRAG",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjects",
+          "product-name": "PluginProjects",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginPrototypeDesigner",
+          "product-name": "PluginPrototypeDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginQuickFileSearch",
+          "product-name": "PluginQuickFileSearch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginQuickLauncher",
+          "product-name": "PluginQuickLauncher",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRClick",
+          "product-name": "PluginRClick",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRailTokenTrend",
+          "product-name": "PluginRailTokenTrend",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRegistryManager",
+          "product-name": "PluginRegistryManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginResumeDesigner",
+          "product-name": "PluginResumeDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRootView",
+          "product-name": "PluginRootView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginScreenRecorder",
+          "product-name": "PluginScreenRecorder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginServerManager",
+          "product-name": "PluginServerManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginSettingGeneral",
+          "product-name": "PluginSettingGeneral",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginShowImage",
+          "product-name": "PluginShowImage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginStoryWriter",
+          "product-name": "PluginStoryWriter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginSubagent",
+          "product-name": "PluginSubagent",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginSystemBenchmark",
+          "product-name": "PluginSystemBenchmark",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginTerminal",
+          "product-name": "PluginTerminal",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginTextActions",
+          "product-name": "PluginTextActions",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginToolLLMProvider",
+          "product-name": "PluginToolLLMProvider",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginToolManager",
+          "product-name": "PluginToolManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginToolbarSettings",
+          "product-name": "PluginToolbarSettings",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginVideoConverter",
+          "product-name": "PluginVideoConverter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWebFetch",
+          "product-name": "PluginWebFetch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWebSearch",
+          "product-name": "PluginWebSearch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWebServer",
+          "product-name": "PluginWebServer",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWhiteNoise",
+          "product-name": "PluginWhiteNoise",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginXcodeBuild",
+          "product-name": "PluginXcodeBuild",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginXcodeMCP",
+          "product-name": "PluginXcodeMCP",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderExternalFile",
+          "product-name": "ProviderExternalFile",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderLegacyData",
+          "product-name": "ProviderLegacyData",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderProjectRAG",
+          "product-name": "ProviderProjectRAG",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderPromptSuggestionExecutor",
+          "product-name": "ProviderPromptSuggestionExecutor",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderWebServer",
+          "product-name": "ProviderWebServer",
+          "build-phase": { "build-phase": "frameworks" },
         },
       ],
     }, {
@@ -433,6 +1803,931 @@
         "SWIFT_VERSION": "5.0",
         "TARGETED_DEVICE_FAMILY": "1",
         "TEST_TARGET_NAME": "Lumi",
+      },
+    }, {
+      "name": "LumiAppTests",
+      "id": "UT0000000000000000000003",
+      "product": "LumiAppTests.xctest",
+      "product-type": "bundle.unit-test",
+      "test-host-target": "Lumi",
+      "dependencies": [
+        "Lumi",
+      ],
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources",
+      ],
+      "package-product-members": [
+        {
+          "package": "KitBootstrapEnvironment",
+          "product-name": "KitBootstrapEnvironment",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "KitOpenIn",
+          "product-name": "KitOpenIn",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginChatFileAttachment",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginChatScreenshot",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationBehavior",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationCacheHitRate",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationElapsedTime",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationExport",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationFork",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationInput",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationMode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationSpeed",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationState",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationStats",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationTitle",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationTokenUsage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginConversationVerbosity",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginLLMContext",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginLLMProviderOpenAI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginLLMProviderSettings",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginMessageListStandard",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginMessageRenderer",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginMessageSender",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginModelSelector",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginSkill",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiChat",
+          "product-name": "PluginToolActivity",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiFactory",
+          "product-name": "LumiFactory",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiKernel",
+          "product-name": "KernelCore",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiKitLLM",
+          "product-name": "KitLLM",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiLocalization",
+          "product-name": "LumiLocalizationKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginAbout",
+          "product-name": "PluginAbout",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginActivityBar",
+          "product-name": "PluginActivityBar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginBookletMaker",
+          "product-name": "PluginBookletMaker",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginCacheManager",
+          "product-name": "PluginCacheManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginCaffeinate",
+          "product-name": "PluginCaffeinate",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginCommand",
+          "product-name": "PluginCommand",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginDevice",
+          "product-name": "PluginDevice",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginDevice",
+          "product-name": "PluginDeviceThermalSensors",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginDiskManager",
+          "product-name": "PluginDiskManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginHydrationReminder",
+          "product-name": "PluginHydrationReminder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginIdleTime",
+          "product-name": "PluginIdleTime",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginKeyboardCleaner",
+          "product-name": "PluginKeyboardCleaner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginLogos",
+          "product-name": "PluginLogoCoffic",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginLogos",
+          "product-name": "PluginLogoManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginLogos",
+          "product-name": "PluginLogoSmartLight",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginPluginManager",
+          "product-name": "PluginPluginManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginSettingView",
+          "product-name": "PluginSettingView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginStorage",
+          "product-name": "PluginStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginThemeManager",
+          "product-name": "PluginThemeManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginThemePack",
+          "product-name": "PluginThemePack",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginToast",
+          "product-name": "PluginToast",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderAgentLoop",
+          "product-name": "ProviderAgentLoop",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderConversationInputBlock",
+          "product-name": "ProviderConversationInputBlock",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderLLMContext",
+          "product-name": "ProviderLLMContext",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderLLMManager",
+          "product-name": "ProviderLLMManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderLifecycleHooks",
+          "product-name": "ProviderLifecycleHooks",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessage",
+          "product-name": "ProviderMessage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessageRendering",
+          "product-name": "ProviderMessageRendering",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessageSender",
+          "product-name": "ProviderMessageSender",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderMessageStreaming",
+          "product-name": "ProviderMessageStreaming",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviderToolManager",
+          "product-name": "ProviderToolManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "MenuBarHostKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "PluginToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderActivityBar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderAgentRules",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderChatSection",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderCommand",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderContentView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderConversation",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderConversationInput",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderDiskCache",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderDocsView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderIdleTime",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderLogo",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderMenuBar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderNetwork",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderPluginControl",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderPluginManaging",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderProject",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderPromptSuggestion",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderRailView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderRootView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderSkill",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderTheme",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderToast",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiProviders",
+          "product-name": "ProviderToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiSettings",
+          "product-name": "ProviderSettingView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiThemePack",
+          "product-name": "LumiThemePack",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiUI",
+          "product-name": "LumiUI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginActivityHeatmap",
+          "product-name": "PluginActivityHeatmap",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentLoop",
+          "product-name": "PluginAgentLoop",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentLoopRetry",
+          "product-name": "PluginAgentLoopRetry",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentPlanStorage",
+          "product-name": "PluginAgentPlanStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentRules",
+          "product-name": "PluginAgentRules",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentTempStorage",
+          "product-name": "PluginAgentTempStorage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAgentTurnNotification",
+          "product-name": "PluginAgentTurnNotification",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppIconDesigner",
+          "product-name": "PluginAppIconDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppManager",
+          "product-name": "PluginAppManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppStoreConnect",
+          "product-name": "PluginAppStoreConnect",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppStorePromoDesigner",
+          "product-name": "PluginAppStorePromoDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAppUpdate",
+          "product-name": "AppUpdatePlugin",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginAskUser",
+          "product-name": "PluginAskUser",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginBrewManager",
+          "product-name": "PluginBrewManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginBrowser",
+          "product-name": "PluginBrowser",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginChatPanel",
+          "product-name": "PluginChatPanel",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginClipboardManager",
+          "product-name": "PluginClipboardManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginCodeEditor",
+          "product-name": "PluginCodeEditor",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginCodeEditorHost",
+          "product-name": "PluginCodeEditorHost",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginCodeEditorLanguages",
+          "product-name": "PluginCodeEditorLanguages",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginComputerUse",
+          "product-name": "PluginComputerUse",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationList",
+          "product-name": "PluginConversationList",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationManager",
+          "product-name": "PluginConversationManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationNew",
+          "product-name": "PluginConversationNew",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationPendingMessage",
+          "product-name": "PluginConversationPendingMessage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginConversationResume",
+          "product-name": "PluginConversationResume",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDatabaseManager",
+          "product-name": "PluginDatabaseManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDeveloperMode",
+          "product-name": "PluginDeveloperMode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDeviceChat",
+          "product-name": "PluginDeviceChat",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDiskInfo",
+          "product-name": "PluginDiskInfo",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDiskSpeedTest",
+          "product-name": "PluginDiskSpeedTest",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDisplayControl",
+          "product-name": "PluginDisplayControl",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDockerManager",
+          "product-name": "PluginDockerManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDocxRead",
+          "product-name": "PluginDocxRead",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDownload",
+          "product-name": "PluginDownload",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginEditorPreview",
+          "product-name": "PluginEditorPreview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginFileLog",
+          "product-name": "PluginFileLog",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginFinder",
+          "product-name": "PluginFinder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGit",
+          "product-name": "PluginGit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitChatToolbar",
+          "product-name": "PluginGitChatToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitHubIssue",
+          "product-name": "PluginGitHubIssue",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitRepositoryWatch",
+          "product-name": "PluginGitRepositoryWatch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitToolbar",
+          "product-name": "PluginGitToolbar",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGitWorkspace",
+          "product-name": "PluginGitWorkspace",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGithubMCP",
+          "product-name": "PluginGithubMCP",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginGoalTask",
+          "product-name": "PluginGoalTask",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginHTMLCanvas",
+          "product-name": "PluginHTMLCanvas",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginHostsManager",
+          "product-name": "PluginHostsManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginImageToPDF",
+          "product-name": "PluginImageToPDF",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginInput",
+          "product-name": "PluginInput",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMManager",
+          "product-name": "PluginLLMManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderAiRouter",
+          "product-name": "PluginLLMProviderAiRouter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderAliyun",
+          "product-name": "PluginLLMProviderAliyun",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderAnthropic",
+          "product-name": "PluginLLMProviderAnthropic",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderCommandCode",
+          "product-name": "PluginLLMProviderCommandCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderDeepSeek",
+          "product-name": "PluginLLMProviderDeepSeek",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderFeifeimiao",
+          "product-name": "PluginLLMProviderFeifeimiao",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderFlyMux",
+          "product-name": "PluginLLMProviderFlyMux",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderHappyCode",
+          "product-name": "PluginLLMProviderHappyCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderHyperAPI",
+          "product-name": "PluginLLMProviderHyperAPI",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderKimiCode",
+          "product-name": "PluginLLMProviderKimiCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderLPgpt",
+          "product-name": "PluginLLMProviderLPgpt",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderMLX",
+          "product-name": "PluginLLMProviderMLX",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderMegaLLM",
+          "product-name": "PluginLLMProviderMegaLLM",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderMiniMax",
+          "product-name": "PluginLLMProviderMiniMax",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderOpenCode",
+          "product-name": "PluginLLMProviderOpenCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderOpenRouter",
+          "product-name": "PluginLLMProviderOpenRouter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderStepFun",
+          "product-name": "PluginLLMProviderStepFun",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderSublyx",
+          "product-name": "PluginLLMProviderSublyx",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderTencent",
+          "product-name": "PluginLLMProviderTencent",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderUITest",
+          "product-name": "PluginLLMProviderUITest",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderXiaomi",
+          "product-name": "PluginLLMProviderXiaomi",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderXybbz",
+          "product-name": "PluginLLMProviderXybbz",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderZhipu",
+          "product-name": "PluginLLMProviderZhipu",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMCP",
+          "product-name": "PluginMCP",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMail",
+          "product-name": "PluginMail",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMemory",
+          "product-name": "PluginMemory",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListBrief",
+          "product-name": "PluginMessageListBrief",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListChatGPT",
+          "product-name": "PluginMessageListChatGPT",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListDetailed",
+          "product-name": "PluginMessageListDetailed",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListEmpty",
+          "product-name": "PluginMessageListEmpty",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListStandardNoHeader",
+          "product-name": "PluginMessageListStandardNoHeader",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageListZCode",
+          "product-name": "PluginMessageListZCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMessageManager",
+          "product-name": "PluginMessageManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginMindMapDesigner",
+          "product-name": "PluginMindMapDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginNetto",
+          "product-name": "PluginNetto",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginNetworkManager",
+          "product-name": "PluginNetworkManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOcr",
+          "product-name": "PluginOcr",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInAntigravity",
+          "product-name": "PluginOpenInAntigravity",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInCursor",
+          "product-name": "PluginOpenInCursor",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInFinder",
+          "product-name": "PluginOpenInFinder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInGitHubDesktop",
+          "product-name": "PluginOpenInGitHubDesktop",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInGitOK",
+          "product-name": "PluginOpenInGitOK",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInRemote",
+          "product-name": "PluginOpenInRemote",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInVSCode",
+          "product-name": "PluginOpenInVSCode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginOpenInXcode",
+          "product-name": "PluginOpenInXcode",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginPortManager",
+          "product-name": "PluginPortManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectFileTree",
+          "product-name": "PluginProjectFileTree",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectFiles",
+          "product-name": "PluginProjectFiles",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectOverview",
+          "product-name": "PluginProjectOverview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjectRAG",
+          "product-name": "PluginProjectRAG",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginProjects",
+          "product-name": "PluginProjects",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginPrototypeDesigner",
+          "product-name": "PluginPrototypeDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginQuickFileSearch",
+          "product-name": "PluginQuickFileSearch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginQuickLauncher",
+          "product-name": "PluginQuickLauncher",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRClick",
+          "product-name": "PluginRClick",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRailTokenTrend",
+          "product-name": "PluginRailTokenTrend",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRegistryManager",
+          "product-name": "PluginRegistryManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginResumeDesigner",
+          "product-name": "PluginResumeDesigner",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginRootView",
+          "product-name": "PluginRootView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginScreenRecorder",
+          "product-name": "PluginScreenRecorder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginServerManager",
+          "product-name": "PluginServerManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginSettingGeneral",
+          "product-name": "PluginSettingGeneral",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginShowImage",
+          "product-name": "PluginShowImage",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginStoryWriter",
+          "product-name": "PluginStoryWriter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginSubagent",
+          "product-name": "PluginSubagent",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginSystemBenchmark",
+          "product-name": "PluginSystemBenchmark",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginTerminal",
+          "product-name": "PluginTerminal",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginTextActions",
+          "product-name": "PluginTextActions",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginToolLLMProvider",
+          "product-name": "PluginToolLLMProvider",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginToolManager",
+          "product-name": "PluginToolManager",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginToolbarSettings",
+          "product-name": "PluginToolbarSettings",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginVideoConverter",
+          "product-name": "PluginVideoConverter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWebFetch",
+          "product-name": "PluginWebFetch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWebSearch",
+          "product-name": "PluginWebSearch",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWebServer",
+          "product-name": "PluginWebServer",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginWhiteNoise",
+          "product-name": "PluginWhiteNoise",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginXcodeBuild",
+          "product-name": "PluginXcodeBuild",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginXcodeMCP",
+          "product-name": "PluginXcodeMCP",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderExternalFile",
+          "product-name": "ProviderExternalFile",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderLegacyData",
+          "product-name": "ProviderLegacyData",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderProjectRAG",
+          "product-name": "ProviderProjectRAG",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderPromptSuggestionExecutor",
+          "product-name": "ProviderPromptSuggestionExecutor",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ProviderWebServer",
+          "product-name": "ProviderWebServer",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "BUNDLE_LOADER": "$(TEST_HOST)",
+        "CODE_SIGN_STYLE": "Automatic",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "MACOSX_DEPLOYMENT_TARGET": "14.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.coffic.lumi.tests",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SUPPORTED_PLATFORMS": "macosx",
+        "SWIFT_VERSION": "5.0",
+        "TARGETED_DEVICE_FAMILY": "1",
+        "TEST_HOST": "$(BUILT_PRODUCTS_DIR)/Lumi.app/Contents/MacOS/Lumi",
       },
     },
   ],

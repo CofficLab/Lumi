@@ -177,7 +177,7 @@ final class BackgroundTaskNotificationCoordinator: SuperLog {
             return
         }
 
-        // 自动回复被抑制（ACP 托管回合）时不能插入消息：MessageObserver 会
+        // 自动回复被抑制（外部控制器托管回合）时不能插入消息：MessageObserver 会
         // 直接丢弃，通知就永远丢了。改为暂存，等抑制解除后再投递。
         guard !agentLoop.isAutoReplySuppressed(for: record.conversationID) else {
             suppressedNotifications.append(record)

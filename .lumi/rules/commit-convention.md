@@ -39,7 +39,7 @@ scope 为**模块名或组件名**，使用 PascalCase 或 kebab-case，与代�
 
 | 范围 | scope 示例 |
 |------|-----------|
-| 核心框架 | `FactoryCore`、`KernelLumi`、`FactoryLumi` |
+| 核心框架 | `LumiFactory`、`KernelCore`、`LumiProviders` |
 | UI 组件 | `ActivityBar`、`StatusBar`、`MenuBar` |
 | 插件 | `TextActionsPlugin`、`MindMapPlugin`、`WhiteNoisePlugin` |
 | Package | `KitMarkdown`、`KitWebServer`、`EditorService` |

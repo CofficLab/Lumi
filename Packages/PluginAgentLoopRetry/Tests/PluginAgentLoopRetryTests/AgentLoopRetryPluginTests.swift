@@ -283,7 +283,7 @@ struct AgentLoopRetryPluginTests {
         await yieldUntil { agentLoop.retryCalls.count == 1 }
 
         // 重试再次失败且预算已耗尽：必须发布放弃事件，否则等待重试的
-        // 上层（如 ACP）会永远停在未收尾状态。
+        // 上层会永远停在未收尾状态。
         agentLoop.emit(.failed(conversationID: conversationID, turnID: UUID(), reason: failure.message))
         #expect(events.count == 2)
         #expect(events.last == .gaveUp(conversationID: conversationID, reason: "连接被重置"))

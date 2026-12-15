@@ -15,6 +15,7 @@ let package = Package(
         .target(name: "PluginChatPanel", dependencies: [
             .product(name: "KernelCore", package: "LumiKernel"),
             .product(name: "LumiLocalizationKit", package: "LumiLocalization"),
+            .product(name: "LumiLoggingKit", package: "LumiLogging"),
             .product(name: "ProviderActivityBar", package: "LumiProviders"),
             .product(name: "ProviderToolbar", package: "LumiProviders"),
             .product(name: "ProviderChatSection", package: "LumiProviders"),

@@ -56,7 +56,7 @@ public final class AgentLoopRetryPlugin: SuperPlugin, SuperLog, AgentLoopRetryLi
             }
         )
 
-        // 上层桥接器（如 ACP）通过该 Provider 判断失败是否会被重试接管。
+        // 上层桥接器通过该 Provider 判断失败是否会被重试接管。
         let lifecycleType = (any AgentLoopRetryLifecycleProviding).self
         if !kernel.isProviderRegistered(lifecycleType) {
             try kernel.registerProvider(lifecycleType, self)

@@ -37,7 +37,7 @@
 
 ### 5. 依赖升级
 
-改动 `LumiUI` / `LumiProviders` / `LumiLogging` 等**共享依赖**的版本时，主工程 lock 与 `Packages/FactoryLumiACP/Package.resolved` 必须**同时更新**，并跑通 `verify-package-locks.py`。否则 Release workflow 会在编译前直接失败。细则见 [SPM 依赖锁文件同步规范](./spm-package-lock-sync.md)。
+改动 `LumiUI` / `LumiProviders` / `LumiLogging` 等**共享依赖**的版本时，`Lumi.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved` 必须随 `Package.swift` 一起提交。Release workflow 会在编译前校验该 lock 的哈希，与发布 metadata 不一致会直接失败。
 
 ### 6. 条件编译
 
@@ -52,7 +52,6 @@
 ## 相关规范
 
 - [内核与插件边界](./core-plugin-boundary-rules.md)
-- [SPM 依赖锁文件同步](./spm-package-lock-sync.md)
 - [条件编译 DEBUG / Release](./debug-only-code-guards.md)
 - [项目配置目录](./project-config-directory-rules.md)
 - [数据存储规范](./plugin-storage-rules.md)

@@ -47,8 +47,15 @@ enum ProjectStorageDetector {
     nonisolated(unsafe) static var probe: (String) -> StorageProbeResult = { path in
         let url = URL(fileURLWithPath: path)
 
-        // 路径不存在：目录已被删除或移动。
+        // 路径不存在：可能是目录被删除，也可能是所在卷根本没挂载。
         guard FileManager.default.fileExists(atPath: url.path) else {
+            // 外置盘 / 网络卷被拔出后，挂载点目录会整体消失，
+            // `/Volumes/USB/proj` 与「目录被删除」在文件系统层面无法区分。
+            // 这类路径必须归为「卷不可达」：把未挂载设备上的项目当成失效清理掉，
+            // 用户插回设备后还得重新添加一遍。
+            guard !isUnmountedVolumePath(path) else {
+                return .unreachableVolume
+            }
             return .missingDirectory
         }
 
@@ -64,6 +71,23 @@ enum ProjectStorageDetector {
                 isInternal: values.volumeIsInternal ?? true
             )
         )
+    }
+
+    /// 判断路径是否指向一个「未挂载卷」上的位置。
+    ///
+    /// macOS 把外置盘与网络卷挂在 `/Volumes/<名字>`；卷被拔出后该挂载点
+    /// 目录整体消失，于是 `/Volumes/USB/project` 与「项目目录被删除」在
+    /// `fileExists` 上完全一样。区分方式只看挂载点本身：
+    /// `/Volumes/<名字>` 不存在 ⇒ 这个名字的卷当前没挂载，它不是「目录被删」。
+    ///
+    /// - Note: 挂载在 `/Volumes` 之外的极少数自定义挂载点无法识别，
+    ///   这类路径仍会被判为目录缺失。清理只移除列表记录、不动磁盘文件，
+    ///   用户重新添加即可恢复。
+    nonisolated static func isUnmountedVolumePath(_ path: String) -> Bool {
+        let components = URL(fileURLWithPath: path).pathComponents
+        guard components.count >= 3, components[1] == "Volumes" else { return false }
+        let mountPoint = "/Volumes/\(components[2])"
+        return !FileManager.default.fileExists(atPath: mountPoint)
     }
 
     /// 探测指定路径的存储类型（仅读缓存，不做同步 I/O）。

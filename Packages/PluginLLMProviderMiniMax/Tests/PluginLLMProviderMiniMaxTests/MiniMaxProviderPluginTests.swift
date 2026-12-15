@@ -49,23 +49,27 @@ struct MiniMaxProviderPluginTests {
         let provider = MiniMaxOpenAIProvider()
         let info = provider.providerInfo
 
-        // id 与上游 `GET /v1/models` 逐字一致（2026-11 实测）。
+        // id 与上游 `GET /v1/models` 逐字一致（2026-12，M4 于 2026-12-03 上线）。
         // 官方《模型列表》把 M2 / M2.1 / M2.5 / M2.7 全系列标为「已下线」，
-        // 上游在售的语言模型只剩这两个。
+        // 上游在售的语言模型只剩这三个。
         #expect(info.modelIDs == [
+            "MiniMax-M4",
             "MiniMax-M3.1-Flash",
             "MiniMax-M3",
         ])
-        #expect(info.models.count == 2)
+        #expect(info.models.count == 3)
         #expect(info.contains(model: info.defaultModel))
 
         // 三个协议变体共享同一批模型
-        #expect(MiniMaxVendorModels.all.count == 2)
+        #expect(MiniMaxVendorModels.all.count == 3)
         #expect(MiniMaxVendorModels.all.map(\.id) == info.modelIDs)
 
         // 清单里不得残留上游不存在的 id
         #expect(!info.modelIDs.contains("MiniMax-M3.1-Flash-Preview"))
 
+        let m4 = try #require(info.models.first(where: { $0.id == "MiniMax-M4" }))
+        #expect(m4.contextWindowSize == 1_000_000)
+        #expect(m4.supportsVision == true)
         let flash = try #require(info.models.first(where: { $0.id == "MiniMax-M3.1-Flash" }))
         #expect(flash.contextWindowSize == 1_000_000)
         #expect(flash.supportsVision == true)

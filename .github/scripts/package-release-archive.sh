@@ -47,10 +47,8 @@ archive_sha256="$(shasum -a 256 "${archive_tar}" | awk '{print $1}')"
 
 app="${archive}/Products/Applications/Lumi.app"
 main_binary="${app}/Contents/MacOS/Lumi"
-helper="${app}/Contents/MacOS/lumi-acp"
 main_uuid="$(dwarfdump -u "${main_binary}" 2>/dev/null | awk -v a="${arch}" '$0 ~ "\\(" a "\\)" {print $2; exit}')"
 if [ -z "${main_uuid}" ]; then main_uuid="$(dwarfdump -u "${main_binary}" 2>/dev/null | awk 'NR==1 {print $2}')"; fi
-helper_archs="$(lipo -archs "${helper}" | xargs)"
 actual_xcode_build="$(xcodebuild -version | tail -1 | awk '{print $NF}')"
 sdk_version="$(xcrun --sdk macosx --show-sdk-version)"
 runner_image="${ImageOS:-${RUNNER_IMAGE:-local}}"
@@ -58,7 +56,7 @@ runner_image="${ImageOS:-${RUNNER_IMAGE:-local}}"
 cp "${metadata}" "${output_dir}/release-metadata.json"
 
 ARCHIVE_FILE="${archive_file}" ARCHIVE_SHA256="${archive_sha256}" TARGET_ARCH="${arch}" \
-MAIN_UUID="${main_uuid}" HELPER_ARCHS="${helper_archs}" ACTUAL_XCODE_BUILD="${actual_xcode_build}" \
+MAIN_UUID="${main_uuid}" ACTUAL_XCODE_BUILD="${actual_xcode_build}" \
 SDK_VERSION="${sdk_version}" RUNNER_IMAGE="${runner_image}" METADATA="${metadata}" \
 MANIFEST="${output_dir}/manifest.json" python3 - <<'PY'
 import json, os
@@ -74,7 +72,6 @@ manifest = {
     "sdk_version": os.environ["SDK_VERSION"],
     "runner_image": os.environ["RUNNER_IMAGE"],
     "main_uuid": os.environ["MAIN_UUID"],
-    "helper_archs": os.environ["HELPER_ARCHS"].split(),
 }
 with open(os.environ["MANIFEST"], "w", encoding="utf-8") as handle:
     json.dump(manifest, handle, ensure_ascii=False, indent=2, sort_keys=True)

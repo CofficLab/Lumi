@@ -132,5 +132,4 @@ error: cannot find 'ErrorRetryUITestingSupport' in scope
 ## 相关规范
 
 - [项目开发通用规则](./project-general-rules.md)
-- [SPM 依赖锁文件同步规范](./spm-package-lock-sync.md)
 - [插件包目录结构规范](./plugin-package-structure.md)

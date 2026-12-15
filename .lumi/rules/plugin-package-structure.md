@@ -43,7 +43,7 @@ Packages/<PackageName>/
 | 插件包名 | `Plugin<Feature>` | `PluginConversationList` |
 | 工具包名 | `Kit<Feature>` | `KitLLM` |
 | 提供者包名 | `Provider<Feature>` | `ProviderConversation` |
-| 工厂包名 | `Factory<App>` | `FactoryLumi` |
+| 工厂包名 | — | 装配已收归 `LumiFactory`，App 的装配代码放在 App target 的 `Factory/` 目录，不再有 `Factory<App>` 包 |
 | 测试目录 | `<PackageName>Tests` | `PluginConversationListTests` |
 
 ---

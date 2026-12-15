@@ -33,7 +33,7 @@ enum ASCSubmissionTimeline {
     ///
     /// - Parameters:
     ///   - conversationID: 所属会话。
-    ///   - turnID: 所属回合（可能为空，例如 ACP 链路）。
+    ///   - turnID: 所属回合（可能为空）。
     ///   - preview: 结构化提交快照。
     /// - Returns: 可直接插入消息管理器的时间线消息。
     static func message(

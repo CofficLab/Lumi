@@ -22,7 +22,7 @@ public final class AgentTurnNotificationPlugin: SuperPlugin, SuperLog {
     /// 当前进程是否可以使用 `UNUserNotificationCenter`。
     ///
     /// 判据是存在 bundle identifier：未签名/无 bundle 的可执行文件
-    /// （如 `lumi-acp` 独立调试产物）取不到它，此时系统框架会直接抛异常。
+    /// （如独立调试产物）取不到它，此时系统框架会直接抛异常。
     ///
     /// - Note: 可写是为了让测试能显式声明环境。`swift test` 的 runner 没有
     ///   bundle identifier，按真实环境判定为 false，测试就会在 `onBoot` 的

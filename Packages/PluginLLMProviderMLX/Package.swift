@@ -14,6 +14,7 @@ let package = Package(
         .package(url: "https://github.com/lumi-softworks/LumiKitLLM.git", from: "1.3.0"),
         .package(path: "../KitDownload"),
         .package(url: "https://github.com/ml-explore/mlx-swift-lm.git", exact: "3.32.3"),
+        .package(url: "https://github.com/ml-explore/mlx-swift", from: "0.32.3"),
         .package(
             url: "https://github.com/huggingface/swift-transformers.git",
             exact: "1.4.0"
@@ -30,6 +31,7 @@ let package = Package(
                 .product(name: "ProviderStorage", package: "LumiProviders"),
                 .product(name: "KitLLM", package: "LumiKitLLM"),
                 .product(name: "KitDownload", package: "KitDownload"),
+                .product(name: "MLX", package: "mlx-swift"),
                 .product(name: "MLXLLM", package: "mlx-swift-lm"),
                 .product(name: "MLXLMCommon", package: "mlx-swift-lm"),
                 // 必须链接 MLXVLM：mlx-swift-lm 运行时用

@@ -34,7 +34,7 @@ def metadata() -> dict:
         "previous_tag": "6.0.0",
         "is_prerelease": False,
         "xcode_version": "Xcode 26.3 Build version 17C999",
-        "lock_hashes": {"main": "1" * 64, "acp": "2" * 64},
+        "lock_hashes": {"main": "1" * 64},
         "dmg_filenames": {a: f"Lumi_6.1.0_20260921190000_{a}.dmg" for a in ARCHES},
         "dsym_filenames": {a: f"Lumi_6.1.0_20260921190000_{a}_dSYMs.zip" for a in ARCHES},
         "state_filename": "release-state-20260921190000.json",
@@ -47,10 +47,8 @@ def write_bundle(root: Path, arch: str, executable: bool = True) -> Path:
     (app / "MacOS").mkdir(parents=True)
     (app / "Resources/PluginProjectRAG_ProjectRAGEngine.bundle").mkdir(parents=True)
     (app / "MacOS/Lumi").write_text("main")
-    (app / "MacOS/lumi-acp").write_text("helper")
     mode = 0o755 if executable else 0o644
     os.chmod(app / "MacOS/Lumi", mode)
-    os.chmod(app / "MacOS/lumi-acp", mode)
     os.symlink("Lumi", app / "MacOS/current-main")
     return archive
 
@@ -78,7 +76,6 @@ def make_artifacts(root: Path, data: dict, executable: bool = True) -> None:
             "sdk_version": "26.3",
             "runner_image": "macos-26",
             "main_uuid": f"00000000-0000-0000-0000-00000000000{index}",
-            "helper_archs": [arch],
         }
         (artifact / "release-metadata.json").write_text(json.dumps(data))
         (artifact / "manifest.json").write_text(json.dumps(manifest))
@@ -90,7 +87,6 @@ def verifier(root: Path) -> Path:
     path.write_text("""#!/usr/bin/env bash
 set -e
 test -x "$1/Products/Applications/Lumi.app/Contents/MacOS/Lumi"
-test -x "$1/Products/Applications/Lumi.app/Contents/MacOS/lumi-acp"
 test -d "$1/Products/Applications/Lumi.app/Contents/Resources/PluginProjectRAG_ProjectRAGEngine.bundle"
 """)
     os.chmod(path, 0o755)
@@ -130,9 +126,9 @@ def test_packager() -> None:
         for directory in (
             app / "MacOS", app / "PlugIns/LumiFinder.appex/Contents/MacOS",
             app / "Frameworks/Sparkle.framework", app / "Resources/PluginProjectRAG_ProjectRAGEngine.bundle",
-            app / "Resources/PluginACP_PluginACP.bundle", archive / "dSYMs/Lumi.app.dSYM/Contents/Resources/DWARF",
+            archive / "dSYMs/Lumi.app.dSYM/Contents/Resources/DWARF",
         ): directory.mkdir(parents=True)
-        for binary in (app / "MacOS/Lumi", app / "MacOS/lumi-acp", app / "MacOS/rg",
+        for binary in (app / "MacOS/Lumi", app / "MacOS/rg",
                        app / "PlugIns/LumiFinder.appex/Contents/MacOS/LumiFinder", app / "Frameworks/vec0.dylib"):
             binary.write_text("fake"); os.chmod(binary, 0o755)
         (archive / "dSYMs/Lumi.app.dSYM/Contents/Resources/DWARF/Lumi").write_text("fake")
@@ -154,7 +150,7 @@ def test_packager() -> None:
                                 env=env, text=True, capture_output=True)
         assert result.returncode == 0, result.stdout + result.stderr
         manifest = json.loads((output / "manifest.json").read_text())
-        assert manifest["target_arch"] == "arm64" and manifest["helper_archs"] == ["arm64"]
+        assert manifest["target_arch"] == "arm64" and "helper_archs" not in manifest
         assert (output / manifest["archive_file"]).is_file()
 
 
@@ -171,12 +167,6 @@ def main() -> int:
         data = json.loads(path.read_text()); data["source_sha"] = "b" * 40
         path.write_text(json.dumps(data))
     expect_failure(wrong_sha, "metadata/provenance mismatch")
-
-    def wrong_arch(root: Path) -> None:
-        path = root / "artifacts/arm64/manifest.json"
-        data = json.loads(path.read_text()); data["helper_archs"] = ["x86_64"]
-        path.write_text(json.dumps(data))
-    expect_failure(wrong_arch, "helper architecture mismatch")
 
     expect_failure(lambda _: None, "executable permissions", executable=False)
 

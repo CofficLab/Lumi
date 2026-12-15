@@ -13,6 +13,12 @@ let package = Package(
             name: "EditorTextView",
             targets: ["EditorTextView"]
         ),
+        // ObjC 附加层：KitEditorSource 的 GutterView 直接用它的类型，
+        // 之前只能靠 EditorTextView 传递可见，动态链接时符号找不到。
+        .library(
+            name: "EditorTextViewObjC",
+            targets: ["EditorTextViewObjC"]
+        ),
     ],
     dependencies: [
         // Text mutation, storage helpers
@@ -37,6 +43,7 @@ let package = Package(
             dependencies: [
                 "TextStory",
                 .product(name: "Collections", package: "swift-collections"),
+                .product(name: "DequeModule", package: "swift-collections"),
                 "EditorTextViewObjC",
                 .product(name: "LumiLoggingKit", package: "LumiLogging"),
                 .product(name: "LumiLocalizationKit", package: "LumiLocalization"),

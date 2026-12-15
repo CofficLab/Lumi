@@ -9,16 +9,17 @@ Lumi 编辑器主应用入口。
 
 | 文件 | 说明 |
 |------|------|
-| `LumiApp.swift` | SwiftUI 应用入口（注入清单 + 共享壳场景） |
-| `LumiManifest.swift` | 宿主清单：身份 / 存储 / 主题 / 插件与 Provider 装配钩子 / 深链 |
-| `LumiStatusBarView.swift` | 状态栏图标区的常驻小组件 |
+| `LumiApp.swift` | SwiftUI 应用入口 + `LumiAssembly.makeManifest()`：用 `Factory.app("Lumi")` 链式装配整个 App（身份 / 存储 / 区块 / 插件 / 钩子） |
+| `LumiPlugins.swift` | Lumi 的插件目录（唯一「装哪些插件」的声明） |
+| `LumiExternalPaths.swift` | Finder 深链（`lumi://`）与外部路径分发 |
+| `LumiLoadingBrandMark.swift` | 启动品牌标 |
 | `Config/` | 应用配置 |
 | `Assets.xcassets/` | 应用资源 |
 
 ## 依赖
 
-- `LumiFactory` — 共享宿主壳与装配流水线
-- `FactoryLumi` — Lumi 的 Provider / 插件工厂与区域接线
+- `LumiFactory` — 共享宿主壳、装配流水线与槽位区块桥
+- `LumiProviders` — Provider 契约与默认实现
 - `LumiUI` — UI 组件库
 
 ## 构建

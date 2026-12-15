@@ -195,7 +195,7 @@ struct AskUserToolArgumentTests {
 
     // MARK: - #221 choice 重复标签
 
-    @Test("choice 重复标签必须抛出可处理错误，不得挂起后崩溃 ACP")
+    @Test("choice 重复标签必须抛出可处理错误，不得挂起后崩溃")
     func rejectsDuplicateChoiceLabels() async throws {
         await #expect(throws: ToolExecutionError.self) {
             _ = try await AskUserTool().executeResult(arguments: [

@@ -14,6 +14,7 @@ import KitLLM
 ///
 /// | 家族 | 上下文窗口 | 视觉输入 |
 /// |------|-----------|---------|
+/// | M4.x | 1,000,000 | 支持图片 / 视频 |
 /// | M3.x | 1,000,000 | 支持图片 / 视频 |
 /// | M2.x | 204,800   | 仅文本与工具调用 |
 ///
@@ -32,6 +33,8 @@ import KitLLM
 ///   与「上游是否还在提供」是两个正交的事实——后者由 `isRetired` 表达。
 enum MiniMaxModelFamily: Sendable, Equatable {
 
+    /// M4 系列：1M 上下文，原生多模态。
+    case m4
     /// M3 系列：1M 上下文，原生多模态。
     case m3
     /// M2 系列：204,800 上下文，纯文本。
@@ -41,6 +44,8 @@ enum MiniMaxModelFamily: Sendable, Equatable {
 
     // MARK: - 常量
 
+    /// M4 系列上下文窗口。
+    static let m4ContextWindowSize = 1_000_000
     /// M3 系列上下文窗口。
     static let m3ContextWindowSize = 1_000_000
     /// M2 系列上下文窗口。
@@ -51,11 +56,12 @@ enum MiniMaxModelFamily: Sendable, Equatable {
     /// 按模型 id 推断所属家族。
     ///
     /// 识别 `MiniMax-M<主版本号>` 形式的主版本号：
-    /// `MiniMax-M3.1-Flash` → `.m3`、`MiniMax-M2.7-highspeed` → `.m2`。
-    /// 无法识别时返回 `.unknown`，**不猜测**。
+    /// `MiniMax-M4-Highspeed` → `.m4`、`MiniMax-M3.1-Flash` → `.m3`、
+    /// `MiniMax-M2.7-highspeed` → `.m2`。无法识别时返回 `.unknown`，**不猜测**。
     static func family(for modelID: String) -> MiniMaxModelFamily {
         guard let major = majorVersion(of: modelID) else { return .unknown }
         switch major {
+        case 4: return .m4
         case 3: return .m3
         case 2: return .m2
         default: return .unknown
@@ -65,6 +71,7 @@ enum MiniMaxModelFamily: Sendable, Equatable {
     /// 上下文窗口大小；未知家族返回 `nil`（交由上层按兜底值处理）。
     var contextWindowSize: Int? {
         switch self {
+        case .m4: return Self.m4ContextWindowSize
         case .m3: return Self.m3ContextWindowSize
         case .m2: return Self.m2ContextWindowSize
         case .unknown: return nil
@@ -74,7 +81,7 @@ enum MiniMaxModelFamily: Sendable, Equatable {
     /// 是否支持图片输入。
     var supportsVision: Bool {
         switch self {
-        case .m3: return true
+        case .m4, .m3: return true
         case .m2, .unknown: return false
         }
     }
@@ -94,8 +101,12 @@ enum MiniMaxModelFamily: Sendable, Equatable {
 
     // MARK: - 思考能力
 
-    /// 官方文档给出的思考能力（2026-11）：
+    /// 官方文档给出的思考能力（2026-12）：
     ///
+    /// - **M4 / M4-Highspeed**：强制开启思考，传入 `thinking: {"type": "disabled"}`
+    ///   或 `reasoning_effort: "none"` 都会返回 400；思考深度用
+    ///   `reasoning_effort` 调节（low / medium / high / xhigh / max，省略时
+    ///   默认 `max`）。
     /// - **M3.1-Flash**：强制开启思考，传入 `thinking: {"type": "disabled"}`
     ///   或 `reasoning_effort: "none"` 都会返回 400；思考深度用
     ///   `reasoning_effort` 调节（low / medium / high / xhigh / max，省略时
@@ -108,6 +119,12 @@ enum MiniMaxModelFamily: Sendable, Equatable {
     /// 未知家族不声明能力（返回 `nil`），按通用行为处理。
     static func reasoningCapability(for modelID: String) -> LLMReasoningCapability? {
         switch family(for: modelID) {
+        case .m4:
+            // M4：强制思考，只能降档；关闭 = 最低档位。
+            return LLMReasoningCapability(
+                supportedEfforts: ["low", "medium", "high", "xhigh", "max"],
+                offStrategy: .lowestEffort("low")
+            )
         case .m3:
             guard (minorVersion(of: modelID) ?? 0) >= 1 else {
                 // M3：可关闭，但不支持档位调节。

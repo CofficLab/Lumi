@@ -17,7 +17,7 @@ import Foundation
 ///   `swiftpm-testing-helper`，`Bundle.main` 指向 swiftpm 工具链目录，
 ///   **不是** `.xctest`，也**不注入** `XCTestConfigurationFilePath`。
 ///
-/// 正式 App 的可执行文件名是 `Lumi` / `LumiACP` / `AppIconDesigner` 等，
+/// 正式 App 的可执行文件名是 `Lumi` / `AppIconDesigner` 等，
 /// 与下列判据均不匹配。
 public enum TestProcessDetector {
 

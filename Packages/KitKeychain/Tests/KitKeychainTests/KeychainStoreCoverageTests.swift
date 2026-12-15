@@ -465,7 +465,7 @@ private final class InMemoryKeychainBackend: KeychainBackend, @unchecked Sendabl
 /// 无提示读取（headless / 后台进程）相关测试。
 ///
 /// 背景：未签名或缺少 Data Protection entitlement 的进程读取 file-based
-/// Keychain 时会触发系统授权对话框。若在无界面进程（如 ACP agent）中触发，
+/// Keychain 时会触发系统授权对话框。若在无界面进程（如 headless agent）中触发，
 /// 读取会永久阻塞在无人应答的对话框上。无提示模式通过传
 /// `kSecUseAuthenticationUIFail` 把该情况转为立即失败。
 final class KeychainNoPromptReadTests: XCTestCase {

@@ -1,5 +1,5 @@
 {
-  "originHash" : "6c5e68df32034139ced2ba6a227671f0350a21fbf20a84f3215c1a5b49ad4fc6",
+  "originHash" : "538f6a82bc322212a4b55b36fa0a789ee59e59c80f30ad41502240deee9688f6",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -105,8 +105,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
       "state" : {
-        "revision" : "fa10717650fee6edc1944f7df27e820c0601825a",
-        "version" : "1.7.13"
+        "revision" : "339e55e0aad6e8b1ba1d07c8dd949f6194ad3fd2",
+        "version" : "1.11.0"
       }
     },
     {
@@ -483,8 +483,17 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviders.git",
       "state" : {
-        "revision" : "6f925154206ac54eeb2960e78ab5ff560458855a",
-        "version" : "1.28.4"
+        "revision" : "273cdc4e02f07a3f6ee595a51b10a75a442e47f1",
+        "version" : "1.30.0"
+      }
+    },
+    {
+      "identity" : "lumiproviderslayout",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiProvidersLayout.git",
+      "state" : {
+        "revision" : "0df572d7082397934ac489b3ea83e339b2a2d84b",
+        "version" : "1.1.1"
       }
     },
     {

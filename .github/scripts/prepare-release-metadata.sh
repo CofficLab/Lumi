@@ -66,10 +66,7 @@ if [ -n "${actual_sha}" ] && [ "${actual_sha}" != "${source_sha}" ]; then
 fi
 
 main_lock="Lumi.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved"
-acp_lock="Packages/FactoryLumiACP/Package.resolved"
-for lock in "${main_lock}" "${acp_lock}"; do
-  [ -f "${lock}" ] || { echo "error: required lock missing: ${lock}" >&2; exit 1; }
-done
+[ -f "${main_lock}" ] || { echo "error: required lock missing: ${main_lock}" >&2; exit 1; }
 
 if [ -z "${marketing_version}" ]; then
   marketing_version="$(.github/scripts/calculate-version.sh)"
@@ -151,13 +148,12 @@ if [ -z "${xcode_version}" ]; then
 fi
 
 main_lock_hash="$(shasum -a 256 "${main_lock}" | awk '{print $1}')"
-acp_lock_hash="$(shasum -a 256 "${acp_lock}" | awk '{print $1}')"
 mkdir -p "$(dirname "${output}")"
 
 SOURCE_SHA="${source_sha}" RUN_ID="${run_id}" MARKETING_VERSION="${marketing_version}" \
 BUILD_NUMBER="${build_number}" BUILD_FLOOR="${build_floor}" TAG="${tag}" CHANNEL="${channel}" \
 DOWNLOAD_ROOT="${channel_download_root}" R2_PREFIX="${r2_prefix}" PREVIOUS_TAG="${previous_tag}" \
-XCODE_VERSION="${xcode_version}" MAIN_LOCK_HASH="${main_lock_hash}" ACP_LOCK_HASH="${acp_lock_hash}" \
+XCODE_VERSION="${xcode_version}" MAIN_LOCK_HASH="${main_lock_hash}" \
 IS_PRERELEASE="${is_prerelease}" OUTPUT="${output}" python3 - <<'PY'
 import json, os
 version = os.environ["MARKETING_VERSION"]
@@ -178,7 +174,6 @@ metadata = {
     "xcode_version": os.environ["XCODE_VERSION"],
     "lock_hashes": {
         "main": os.environ["MAIN_LOCK_HASH"],
-        "acp": os.environ["ACP_LOCK_HASH"],
     },
     "dmg_filenames": {
         arch: f"Lumi_{version}_{build}_{arch}.dmg" for arch in ("arm64", "x86_64")
