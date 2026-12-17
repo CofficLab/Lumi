@@ -1,5 +1,5 @@
 {
-  "originHash" : "538f6a82bc322212a4b55b36fa0a789ee59e59c80f30ad41502240deee9688f6",
+  "originHash" : "b5b64cad0691cb78f3a85aba811afcf2298b9dc41c09c0bf2d9171808dd19f7f",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "5c965e1e25dd88fec8c8519927d0e2d918d80558",
-        "version" : "1.7.9"
+        "revision" : "b2543128895e95a2a846c1e7cfe49f9bf98717af",
+        "version" : "1.8.0"
       }
     },
     {
@@ -121,7 +121,7 @@
     {
       "identity" : "lumikitagenttool",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/lumi-softworks/LumiKitAgentTool.git",
+      "location" : "https://github.com/lumi-softworks/KitAgentTool.git",
       "state" : {
         "revision" : "10ee6b1eb97f6479543bf2d55e02abd4939c7a30",
         "version" : "1.0.7"
@@ -312,8 +312,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginKeyboardCleaner.git",
       "state" : {
-        "revision" : "078213ef6826b33c8dd3fbb248beac10a5e70695",
-        "version" : "1.0.1"
+        "revision" : "b6f7cc16c44f222b4bd404a7f797db9e193aff01",
+        "version" : "1.1.0"
       }
     },
     {
@@ -499,7 +499,7 @@
     {
       "identity" : "lumiprovidertoolmanager",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/lumi-softworks/LumiProviderToolManager.git",
+      "location" : "https://github.com/lumi-softworks/ProviderToolManager.git",
       "state" : {
         "revision" : "dbe3c018888904fd83252a5831e55fe98655ffc2",
         "version" : "1.0.5"
@@ -926,15 +926,6 @@
       "state" : {
         "revision" : "08ef81eb8620617b55b08868126707ad72bf754f",
         "version" : "0.25.0"
-      }
-    },
-    {
-      "identity" : "textformation",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/ChimeHQ/TextFormation",
-      "state" : {
-        "revision" : "b1ce9a14bd86042bba4de62236028dc4ce9db6a1",
-        "version" : "0.9.0"
       }
     },
     {

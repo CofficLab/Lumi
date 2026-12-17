@@ -218,8 +218,9 @@ public struct LumiPluginCatalog: PluginFactory {
                     accessibilityIdentifierPrefix: "lumi.caffeinate"
                 )
             ),
-            // 键盘清洁插件（共享包 LumiPluginKeyboardCleaner）。默认关闭：
-            // 会话期间会全局屏蔽键盘，必须由用户在插件管理中显式启用。
+            // 键盘清洁插件（共享包 LumiPluginKeyboardCleaner）。不占菜单栏：
+            // 由 Agent 工具（keyboard_cleaner_start）或设置页按钮触发，默认启用。
+            // 只有用户明确要求清洁时才会全局屏蔽键盘。
             PluginKeyboardCleaner(
                 configuration: KeyboardCleanerConfiguration(
                     pluginID: "com.coffic.lumi.plugin.keyboard-cleaner",
