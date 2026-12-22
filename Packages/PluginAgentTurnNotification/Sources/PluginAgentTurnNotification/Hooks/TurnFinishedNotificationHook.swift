@@ -4,17 +4,21 @@ import ProviderLifecycleHooks
 /// 回合结束系统通知钩子：在 `turnFinished` 时按结束原因发送应用通知。
 ///
 /// - `isActive` 在插件关闭后返回 `false`，钩子不再发送通知；
+/// - `isRetrying` 查询会话当前是否有自动重试已调度或正在执行；
 /// - `notifier` 为通知发送器（测试可注入 no-op），动态读取插件当前值。
 @MainActor
 final class TurnFinishedNotificationHook {
     private let isActive: @MainActor () -> Bool
+    private let isRetrying: @MainActor (UUID) -> Bool
     private let notifier: @MainActor (String, String, UUID) -> Void
 
     init(
         isActive: @escaping @MainActor () -> Bool,
+        isRetrying: @escaping @MainActor (UUID) -> Bool,
         notifier: @escaping @MainActor (String, String, UUID) -> Void
     ) {
         self.isActive = isActive
+        self.isRetrying = isRetrying
         self.notifier = notifier
     }
 
@@ -25,6 +29,11 @@ final class TurnFinishedNotificationHook {
         // 此刻宣称「回合结束」是误报，且恢复后同一回合还会再发一次
         // 真正的终态通知（#787）。
         guard context.endReason != .suspended else { return }
+        // 可重试失败（如网络抖动）的 `.failed` 同样不是终态：重试插件
+        // 已经接管并会重启回合，成功后还会再发一次 `.completed`。
+        // 此刻通知会让「背靠背的每次网络失败」都弹一次系统通知；
+        // 等重试链收敛（成功 / 预算耗尽回落到 `.failed`）再通知。
+        guard !isRetrying(context.conversationID) else { return }
         let (title, body) = Self.presentation(for: context.endReason?.rawValue ?? "completed")
         notifier(title, body, context.conversationID)
     }
