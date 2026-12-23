@@ -111,6 +111,7 @@ import PluginLLMProviderOpenAI
 import PluginLLMProviderOpenCode
 import PluginLLMProviderCommandCode
 import PluginLLMProviderOpenRouter
+import PluginLLMProviderQoder
 import PluginLLMProviderSettings
 import PluginToolLLMProvider
 import PluginLLMProviderStepFun
@@ -419,6 +420,7 @@ public struct LumiPluginCatalog: PluginFactory {
             OpenCodeProviderPlugin(),
             CommandCodeProviderPlugin(),
             OpenRouterProviderPlugin(),
+            QoderProviderPlugin(),
             StepFunProviderPlugin(),
             SublyxProviderPlugin(),
             TencentProviderPlugin(),
