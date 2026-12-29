@@ -90,7 +90,10 @@ import PluginServerManager
 import PluginDocxRead
 import PluginHostsManager
 import PluginIdleTime
+import PluginIconCatppuccin
 import PluginIconMaterial
+import PluginIconSeti
+import PluginIconTabler
 import PluginHydrationReminder
 import PluginKeyboardCleaner
 import PluginActivityHeatmap
@@ -278,6 +281,11 @@ public struct LumiPluginCatalog: PluginFactory {
             // Material 文件图标主题（共享远程包 LumiPluginIconMaterial）：默认启用，
             // 可在插件管理中开关；卸载后自动回退到内置图标主题。
             IconMaterialPlugin(),
+            // Catppuccin / Seti / Tabler 文件图标主题（共享远程包）：默认启用但不抢占当前选中项，
+            // 可在「外观 → 文件图标主题」中预览切换，禁用后回退内置图标。
+            IconCatppuccinPlugin(),
+            IconSetiPlugin(),
+            IconTablerPlugin(),
             VideoConverterPlugin(),
             WhiteNoisePlugin(),
             IdleTimePlugin(),

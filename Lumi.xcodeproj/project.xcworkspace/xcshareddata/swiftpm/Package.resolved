@@ -299,11 +299,38 @@
       }
     },
     {
+      "identity" : "lumipluginiconcatppuccin",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginIconCatppuccin.git",
+      "state" : {
+        "revision" : "af55c3eb7e2565435c1444d3d11f6d1b399da9ff",
+        "version" : "1.0.0"
+      }
+    },
+    {
       "identity" : "lumipluginiconmaterial",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiPluginIconMaterial.git",
       "state" : {
         "revision" : "4130ec804a56b65fd2501158bcd1fce4c33173c8",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "lumipluginiconseti",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginIconSeti.git",
+      "state" : {
+        "revision" : "dff145c12187546917796e91e248ba45e511b8e3",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "lumipluginicontabler",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lumi-softworks/LumiPluginIconTabler.git",
+      "state" : {
+        "revision" : "12a73555dbb0cc8835e32d05259a559bc50746a5",
         "version" : "1.0.0"
       }
     },
