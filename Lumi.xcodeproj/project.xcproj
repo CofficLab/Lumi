@@ -485,6 +485,9 @@
       "path": "Packages/PluginLLMProviderOpenRouter",
     }, {
       "kind": "local",
+      "path": "Packages/PluginLLMProviderQoder",
+    }, {
+      "kind": "local",
       "path": "Packages/PluginLLMProviderStepFun",
     }, {
       "kind": "local",
@@ -1489,6 +1492,10 @@
           "product-name": "PluginLLMProviderOpenRouter",
           "build-phase": { "build-phase": "frameworks" },
         }, {
+          "package": "PluginLLMProviderQoder",
+          "product-name": "PluginLLMProviderQoder",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "PluginLLMProviderStepFun",
           "product-name": "PluginLLMProviderStepFun",
           "build-phase": { "build-phase": "frameworks" },
@@ -2446,6 +2453,10 @@
         }, {
           "package": "PluginLLMProviderOpenRouter",
           "product-name": "PluginLLMProviderOpenRouter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderQoder",
+          "product-name": "PluginLLMProviderQoder",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "PluginLLMProviderStepFun",
