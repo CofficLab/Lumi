@@ -90,6 +90,7 @@ import PluginServerManager
 import PluginDocxRead
 import PluginHostsManager
 import PluginIdleTime
+import PluginIconMaterial
 import PluginHydrationReminder
 import PluginKeyboardCleaner
 import PluginActivityHeatmap
@@ -274,6 +275,9 @@ public struct LumiPluginCatalog: PluginFactory {
             SettingsToolbarPlugin(),
             ThemeManagerPlugin(),
             ThemePackPlugin(),
+            // Material 文件图标主题（共享远程包 LumiPluginIconMaterial）：默认启用，
+            // 可在插件管理中开关；卸载后自动回退到内置图标主题。
+            IconMaterialPlugin(),
             VideoConverterPlugin(),
             WhiteNoisePlugin(),
             IdleTimePlugin(),

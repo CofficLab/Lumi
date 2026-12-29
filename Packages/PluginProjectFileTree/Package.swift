@@ -14,7 +14,7 @@ let package = Package(
         .package(path: "../KitFileSystem"),
         .package(url: "https://github.com/lumi-softworks/LumiLogging.git", from: "1.0.2"),
         .package(url: "https://github.com/lumi-softworks/LumiLocalization.git", from: "1.0.2"),
-        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.18.1"),
+        .package(url: "https://github.com/lumi-softworks/LumiUI.git", from: "1.24.0"),
     ],
     targets: [
         .target(
@@ -42,6 +42,7 @@ let package = Package(
                 .product(name: "ProviderProject", package: "LumiProviders"),
                 .product(name: "ProviderRailView", package: "LumiProviders"),
                 .product(name: "ProviderToast", package: "LumiProviders"),
+                .product(name: "LumiUI", package: "LumiUI"),
             ],
             path: "Tests"
         ),
