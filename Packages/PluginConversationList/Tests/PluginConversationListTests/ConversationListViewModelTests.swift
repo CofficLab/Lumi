@@ -31,7 +31,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: context,
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all,
         localizedString: englishTableLocalizedString
     )
@@ -59,7 +58,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations, project: project),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .currentProject,
         localizedString: englishTableLocalizedString
     )
@@ -87,7 +85,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations, project: project),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .currentProject,
         localizedString: englishTableLocalizedString
     )
@@ -116,7 +113,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations, project: project),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .currentProject,
         localizedString: englishTableLocalizedString
     )
@@ -153,7 +149,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all,
         localizedString: englishTableLocalizedString
     )
@@ -189,7 +184,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let allViewModel = ConversationListViewModel(
         context: context,
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     await allViewModel.loadInitialIfNeeded()
@@ -199,7 +193,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let currentViewModel = ConversationListViewModel(
         context: context,
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .currentProject
     )
     await currentViewModel.loadInitialIfNeeded()
@@ -232,7 +225,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
 
@@ -265,7 +257,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     await viewModel.reload()
@@ -301,7 +292,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
 
@@ -334,7 +324,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     await viewModel.reload()
@@ -379,7 +368,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     attentionStore.markNeedsAttention(conversationID: firstID)
@@ -416,7 +404,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: context,
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     await viewModel.reload()
@@ -463,7 +450,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: context,
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     await viewModel.reload()
@@ -497,7 +483,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let hiddenViewModel = ConversationListViewModel(
         context: context,
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     #expect(conversations.pageRequestCount == 0)
@@ -531,7 +516,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations, project: project),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .currentProject
     )
 
@@ -571,7 +555,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations, project: project),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .currentProject
     )
     await viewModel.reload()
@@ -604,7 +587,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .all
     )
     await viewModel.reload()
@@ -660,7 +642,6 @@ private func englishTableLocalizedString(_ key: String) -> String {
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations, project: project),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(),
         scope: .currentProject
     )
 
@@ -685,41 +666,204 @@ private func englishTableLocalizedString(_ key: String) -> String {
     viewModel.cancel()
 }
 
-/// #800：选中会话必须调用 markViewed 刷新粘性排序锚点，否则刚看过的对话
-/// 在 hold window 内仍按旧 lastMessageAt 排序，被随后刷新的会话顶走。
-@Test @MainActor func selectingConversationRefreshesStickySortAnchor() async throws {
+/// 稳定顺序：选中会话与收到新消息都不再改变已显示行的位置，不受任何时间窗口限制。
+@Test @MainActor func receivingMessagesAndSelectingDoNotReorderVisibleConversations() async throws {
     let project = DefaultProjectProvider()
     try await project.openProject(at: "/workspace/One")
 
     let base = Date()
-    let viewed = ConversationSummary(
-        id: UUID(), title: "Viewed", createdAt: base, updatedAt: base,
+    let older = ConversationSummary(
+        id: UUID(), title: "Older", createdAt: base, updatedAt: base,
         lastMessageAt: base, projectPath: "/workspace/One"
     )
-    let active = ConversationSummary(
-        id: UUID(), title: "Active", createdAt: base, updatedAt: base.addingTimeInterval(90),
+    let newer = ConversationSummary(
+        id: UUID(), title: "Newer", createdAt: base, updatedAt: base.addingTimeInterval(90),
         lastMessageAt: base.addingTimeInterval(90), projectPath: "/workspace/One"
     )
-    let conversations = DelayedConversationManager(summaries: [viewed, active])
-
-    var clock = base.addingTimeInterval(100)
+    let conversations = DelayedConversationManager(summaries: [older, newer])
     let viewModel = ConversationListViewModel(
         context: makeListContext(conversations: conversations, project: project),
         attentionStore: ConversationAttentionStore(),
-        sortStabilizer: ConversationSortStabilizer(holdWindowSeconds: 30, now: { clock }),
         scope: .currentProject
     )
+    defer { viewModel.cancel() }
+
     await viewModel.loadInitialIfNeeded()
-    #expect(viewModel.conversations.map(\.id) == [active.id, viewed.id])
+    #expect(viewModel.conversations.map(\.id) == [newer.id, older.id])
 
-    // 用户在 t=100 查看 Viewed；随后 Active 在 t=110 收到新消息并刷新。
-    viewModel.selectConversation(id: viewed.id)
-    clock = base.addingTimeInterval(110)
-    conversations.bumpLastMessage(at: 1, to: base.addingTimeInterval(110))
+    // 点击底部对话：高亮切换，但位置不动。
+    viewModel.selectConversation(id: older.id)
+    #expect(viewModel.immediateSelectionID == older.id)
+    #expect(viewModel.conversations.map(\.id) == [newer.id, older.id])
+
+    // Older 收到新消息后 lastMessageAt 变成最新，位置仍不浮动，行内容照常更新。
+    conversations.bumpLastMessage(at: 0, to: base.addingTimeInterval(300))
     await viewModel.reload()
+    #expect(viewModel.conversations.map(\.id) == [newer.id, older.id])
+    #expect(viewModel.conversations[1].lastMessageAt == base.addingTimeInterval(300))
+    #expect(viewModel.conversations[1].updatedAt == base.addingTimeInterval(300))
+}
 
-    // Viewed 的锚点已被选中动作刷新到 t=100，排序仍在新锚点（t=90）之前。
-    #expect(viewModel.conversations.map(\.id) == [viewed.id, active.id])
+/// 稳定顺序：第 4 个新建对话插到最前，原有 1/2/3 相对顺序不变；
+/// 之后已有对话再活跃也不动，直到第 5 个新建对话再插到第一。
+@Test @MainActor func newConversationInsertsAtTopWithoutMovingExistingConversations() async throws {
+    let project = DefaultProjectProvider()
+    try await project.openProject(at: "/workspace/One")
+
+    let base = Date()
+    let a = ConversationSummary(
+        id: UUID(), title: "A", createdAt: base, updatedAt: base,
+        lastMessageAt: base, projectPath: "/workspace/One"
+    )
+    let b = ConversationSummary(
+        id: UUID(), title: "B", createdAt: base, updatedAt: base.addingTimeInterval(-60),
+        lastMessageAt: base.addingTimeInterval(-60), projectPath: "/workspace/One"
+    )
+    let c = ConversationSummary(
+        id: UUID(), title: "C", createdAt: base, updatedAt: base.addingTimeInterval(-120),
+        lastMessageAt: base.addingTimeInterval(-120), projectPath: "/workspace/One"
+    )
+    let conversations = DelayedConversationManager(summaries: [a, b, c])
+    let viewModel = ConversationListViewModel(
+        context: makeListContext(conversations: conversations, project: project),
+        attentionStore: ConversationAttentionStore(),
+        scope: .currentProject
+    )
+    defer { viewModel.cancel() }
+
+    await viewModel.loadInitialIfNeeded()
+    #expect(viewModel.conversations.map(\.id) == [a.id, b.id, c.id])
+
+    let d = ConversationSummary(
+        id: UUID(), title: "D", createdAt: base.addingTimeInterval(400),
+        updatedAt: base.addingTimeInterval(400),
+        lastMessageAt: base.addingTimeInterval(400), projectPath: "/workspace/One"
+    )
+    conversations.insertSummary(d)
+    await viewModel.reload()
+    #expect(viewModel.conversations.map(\.id) == [d.id, a.id, b.id, c.id])
+
+    // C 收到新消息（c 在底层 summaries 中的下标为 2），已有行相对顺序不变。
+    conversations.bumpLastMessage(at: 2, to: base.addingTimeInterval(500))
+    await viewModel.reload()
+    #expect(viewModel.conversations.map(\.id) == [d.id, a.id, b.id, c.id])
+
+    let e = ConversationSummary(
+        id: UUID(), title: "E", createdAt: base.addingTimeInterval(600),
+        updatedAt: base.addingTimeInterval(600),
+        lastMessageAt: base.addingTimeInterval(600), projectPath: "/workspace/One"
+    )
+    conversations.insertSummary(e)
+    await viewModel.reload()
+    #expect(viewModel.conversations.map(\.id) == [e.id, d.id, a.id, b.id, c.id])
+}
+
+/// 翻页加载进来的旧对话 ID 必须记入已知集合：它后来收到新消息也不能被当成新建对话顶到第一。
+@Test @MainActor func loadedNextPageItemsAreNotPromotedOnLaterReload() async throws {
+    let base = Date()
+    let many = (0..<45).map { index in
+        // 第二页项创建时间晚于首屏最大 createdAt（创建后安静排在后面），翻页加载后同样不能顶到第一。
+        let createdAt = index < 40 ? base : base.addingTimeInterval(50)
+        return ConversationSummary(
+            id: UUID(),
+            title: "C\(index)",
+            createdAt: createdAt,
+            updatedAt: base.addingTimeInterval(-Double(index) * 60),
+            lastMessageAt: base.addingTimeInterval(-Double(index) * 60),
+            projectPath: nil
+        )
+    }
+    let conversations = DelayedConversationManager(summaries: many)
+    let viewModel = ConversationListViewModel(
+        context: makeListContext(conversations: conversations),
+        attentionStore: ConversationAttentionStore(),
+        scope: .all
+    )
+    defer { viewModel.cancel() }
+
+    await viewModel.reload()
+    await viewModel.loadNextPage()
+    let baselineIDs = many.map(\.id)
+    #expect(viewModel.conversations.map(\.id) == baselineIDs)
+
+    conversations.bumpLastMessage(at: 44, to: base.addingTimeInterval(10_000))
+    await viewModel.reload()
+    #expect(viewModel.conversations.map(\.id) == baselineIDs)
+    #expect(viewModel.conversations.last?.lastMessageAt == base.addingTimeInterval(10_000))
+}
+
+/// 稳定顺序下删除只移除目标行，其余行保持相对位置且不残留幽灵行。
+@Test @MainActor func deletingConversationRemovesRowWithoutMovingOthers() async throws {
+    let base = Date()
+    let a = ConversationSummary(
+        id: UUID(), title: "A", createdAt: base, updatedAt: base, lastMessageAt: base, projectPath: nil
+    )
+    let b = ConversationSummary(
+        id: UUID(), title: "B", createdAt: base.addingTimeInterval(-60),
+        updatedAt: base.addingTimeInterval(-60), lastMessageAt: base.addingTimeInterval(-60), projectPath: nil
+    )
+    let c = ConversationSummary(
+        id: UUID(), title: "C", createdAt: base.addingTimeInterval(-120),
+        updatedAt: base.addingTimeInterval(-120), lastMessageAt: base.addingTimeInterval(-120), projectPath: nil
+    )
+    let conversations = DelayedConversationManager(summaries: [a, b, c])
+    let viewModel = ConversationListViewModel(
+        context: makeListContext(conversations: conversations),
+        attentionStore: ConversationAttentionStore(),
+        scope: .all
+    )
+    defer { viewModel.cancel() }
+
+    await viewModel.reload()
+    conversations.bumpLastMessage(at: 1, to: base.addingTimeInterval(500))
+    await viewModel.reload()
+    #expect(viewModel.conversations.map(\.id) == [a.id, b.id, c.id])
+
+    conversations.removeSummary(at: 0)
+    await viewModel.reload()
+    #expect(viewModel.conversations.map(\.id) == [b.id, c.id])
+}
+
+/// 新建对话把原首屏最后一行挤出当次分页窗口后，后续翻页仍能按原顺序把它加载回来，不丢不重。
+@Test @MainActor func pushedOutBottomRowLoadsOnNextPageWithoutLossOrDuplication() async throws {
+    let base = Date()
+    let many = (0..<45).map { index in
+        ConversationSummary(
+            id: UUID(),
+            title: "C\(index)",
+            createdAt: base.addingTimeInterval(-Double(index)),
+            updatedAt: base.addingTimeInterval(-Double(index) * 60),
+            lastMessageAt: base.addingTimeInterval(-Double(index) * 60),
+            projectPath: nil
+        )
+    }
+    let conversations = DelayedConversationManager(summaries: many)
+    let viewModel = ConversationListViewModel(
+        context: makeListContext(conversations: conversations),
+        attentionStore: ConversationAttentionStore(),
+        scope: .all
+    )
+    defer { viewModel.cancel() }
+
+    await viewModel.reload()
+    #expect(viewModel.conversations.count == 40)
+    #expect(viewModel.hasMore)
+
+    let newChat = ConversationSummary(
+        id: UUID(), title: "New", createdAt: base.addingTimeInterval(1_000),
+        updatedAt: base.addingTimeInterval(1_000), lastMessageAt: base.addingTimeInterval(1_000), projectPath: nil
+    )
+    conversations.insertSummary(newChat)
+    await viewModel.reload()
+    #expect(viewModel.conversations.count == 40)
+    #expect(viewModel.conversations.first?.id == newChat.id)
+    #expect(Array(viewModel.conversations.dropFirst().map(\.id)) == many.prefix(39).map(\.id))
+
+    await viewModel.loadNextPage()
+    #expect(viewModel.conversations.count == 46)
+    #expect(Set(viewModel.conversations.map(\.id)).count == 46)
+    #expect(viewModel.conversations.last?.id == many[44].id)
+    #expect(!viewModel.hasMore)
 }
 
 @MainActor
@@ -780,6 +924,14 @@ private final class DelayedConversationManager: ConversationManaging {
     func setPageDelays(firstPage: Duration?, nextPage: Duration?) {
         firstPageDelay = firstPage
         nextPageDelay = nextPage
+    }
+
+    func insertSummary(_ summary: ConversationSummary) {
+        summaries.append(summary)
+    }
+
+    func removeSummary(at index: Int) {
+        summaries.remove(at: index)
     }
 
     func retitle(_ title: String, at index: Int) {

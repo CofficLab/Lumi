@@ -48,7 +48,7 @@ final class ConversationListViewModel: ObservableObject {
 
     private let context: ConversationListContext
     private let attentionStore: ConversationAttentionStore
-    private let sortStabilizer: ConversationSortStabilizer
+    private var orderKeeper = ConversationStableOrder()
     private var paginationCursor: ConversationPageCursor?
     private var isReloading = false
     private var reloadPending = false
@@ -60,13 +60,11 @@ final class ConversationListViewModel: ObservableObject {
     init(
         context: ConversationListContext,
         attentionStore: ConversationAttentionStore,
-        sortStabilizer: ConversationSortStabilizer,
         scope: Scope,
         localizedString: @escaping (String) -> String = { pluginLocalization.string($0) }
     ) {
         self.context = context
         self.attentionStore = attentionStore
-        self.sortStabilizer = sortStabilizer
         self.scope = scope
         self.localizedString = localizedString
         self.selectedConversationID = context.selectedConversationID
@@ -171,12 +169,9 @@ final class ConversationListViewModel: ObservableObject {
     // MARK: - 用户意图
 
     func selectConversation(id: UUID) {
-        // 先同步写入乐观选中，立刻高亮，不等管理器链路。
+        // 先同步写入乐观选中，立刻高亮，不等管理器链路。选中不改变列表顺序。
         immediateSelectionID = id
         selectedConversationID = id
-        // 用户主动查看会话时刷新粘性排序锚点：否则刚看过的对话仍按旧的
-        // lastMessageAt 排序，随后被新消息顶走（#800）。
-        sortStabilizer.markViewed(conversationID: id)
         Task { @MainActor in
             context.conversations.selectConversation(id: id)
             attentionStore.markRead(conversationID: id)
@@ -230,7 +225,10 @@ final class ConversationListViewModel: ObservableObject {
                   listGeneration == generation else { return }
 
             hasLoadError = false
-            conversations.append(contentsOf: page)
+            let merged = orderKeeper.appendNextPage(page, to: conversations)
+            if merged != conversations {
+                conversations = merged
+            }
             if let last = page.last {
                 paginationCursor = ConversationPageCursor(
                     lastMessageAt: last.lastMessageAt,
@@ -313,23 +311,22 @@ final class ConversationListViewModel: ObservableObject {
         guard effectiveProjectPath == path else { return }
         hasLoadError = false
 
+        // 稳定顺序：已显示行相对位置不动，只有新建对话插到顶部。
+        let merged = orderKeeper.mergeReload(
+            snapshot: snapshot,
+            current: conversations,
+            scopePath: path
+        )
         // 没有实际变化时不触发 SwiftUI 列表替换。
-        if snapshot != conversations {
+        if merged != conversations {
             listGeneration &+= 1
-            // 粘性排序：用 stabilizer 重新计算排序时间，防止高频消息导致列表跳动。
-            let stabilized = snapshot
-                .map { conv -> (ConversationSummary, Date) in
-                    (conv, sortStabilizer.effectiveSortTime(for: conv.id, lastMessageAt: conv.lastMessageAt))
-                }
-                .sorted { $0.1 > $1.1 }
-                .map { $0.0 }
-            conversations = stabilized
-            sortStabilizer.cleanup()
-            paginationCursor = snapshot.last.map {
-                ConversationPageCursor(lastMessageAt: $0.lastMessageAt, id: $0.id)
-            }
-            hasMore = !reachedEnd
+            conversations = merged
         }
+        // Keyset 分页游标必须取存储层顺序（snapshot）末尾，不能用冻结显示顺序的末尾。
+        paginationCursor = snapshot.last.map {
+            ConversationPageCursor(lastMessageAt: $0.lastMessageAt, id: $0.id)
+        }
+        hasMore = !reachedEnd
 
         await refreshProjectVisibilityIfNeeded(path: path)
         await refreshConversationCount(path: path)
