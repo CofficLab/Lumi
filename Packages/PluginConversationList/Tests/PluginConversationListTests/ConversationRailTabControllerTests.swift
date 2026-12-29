@@ -12,13 +12,11 @@ import Testing
     try await project.openProject(at: "/workspace/One")
     let context = makeContext(conversations: conversations, project: project)
     let attentionStore = ConversationAttentionStore()
-    let sortStabilizer = ConversationSortStabilizer()
-    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .all)
-    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .currentProject)
+    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .all)
+    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .currentProject)
     let controller = ConversationRailTabController(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: sortStabilizer,
         chatsViewModel: chatsViewModel,
         projectViewModel: projectViewModel,
         order: 81,
@@ -69,13 +67,11 @@ import Testing
 
     let context = makeContext(conversations: conversations, project: project)
     let attentionStore = ConversationAttentionStore()
-    let sortStabilizer = ConversationSortStabilizer()
-    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .all)
-    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .currentProject)
+    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .all)
+    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .currentProject)
     let controller = ConversationRailTabController(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: sortStabilizer,
         chatsViewModel: chatsViewModel,
         projectViewModel: projectViewModel,
         order: 81,
@@ -97,13 +93,11 @@ import Testing
     let conversations = DefaultConversationManager()
     let context = makeContext(conversations: conversations)
     let attentionStore = ConversationAttentionStore()
-    let sortStabilizer = ConversationSortStabilizer()
-    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .all)
-    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .currentProject)
+    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .all)
+    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .currentProject)
     let controller = ConversationRailTabController(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: sortStabilizer,
         chatsViewModel: chatsViewModel,
         projectViewModel: projectViewModel,
         order: 81,
@@ -138,13 +132,11 @@ import Testing
     let conversations = DefaultConversationManager()
     let context = makeContext(conversations: conversations)
     let attentionStore = ConversationAttentionStore()
-    let sortStabilizer = ConversationSortStabilizer()
-    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .all)
-    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .currentProject)
+    let chatsViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .all)
+    let projectViewModel = makeViewModel(context: context, attentionStore: attentionStore, scope: .currentProject)
     let controller = ConversationRailTabController(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: sortStabilizer,
         chatsViewModel: chatsViewModel,
         projectViewModel: projectViewModel,
         order: 81,
@@ -207,13 +199,11 @@ import Testing
 
     let context = makeContext(conversations: conversations, project: project)
     let attentionStore = ConversationAttentionStore()
-    let sortStabilizer = ConversationSortStabilizer()
     let controller = ConversationRailTabController(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: sortStabilizer,
-        chatsViewModel: makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .all),
-        projectViewModel: makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .currentProject),
+        chatsViewModel: makeViewModel(context: context, attentionStore: attentionStore, scope: .all),
+        projectViewModel: makeViewModel(context: context, attentionStore: attentionStore, scope: .currentProject),
         order: 81,
         pluginID: "test.conversation-list",
         localizedTitle: { key in "localized:\(key)" }
@@ -250,13 +240,11 @@ import Testing
     conversations.gateNextCount = true
     let context = makeContext(conversations: conversations)
     let attentionStore = ConversationAttentionStore()
-    let sortStabilizer = ConversationSortStabilizer()
     let controller = ConversationRailTabController(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: sortStabilizer,
-        chatsViewModel: makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .all),
-        projectViewModel: makeViewModel(context: context, attentionStore: attentionStore, sortStabilizer: sortStabilizer, scope: .currentProject),
+        chatsViewModel: makeViewModel(context: context, attentionStore: attentionStore, scope: .all),
+        projectViewModel: makeViewModel(context: context, attentionStore: attentionStore, scope: .currentProject),
         order: 81,
         pluginID: "test.conversation-list"
     )
@@ -304,13 +292,11 @@ private func makeContext(
 private func makeViewModel(
     context: ConversationListContext,
     attentionStore: ConversationAttentionStore,
-    sortStabilizer: ConversationSortStabilizer,
     scope: ConversationListViewModel.Scope
 ) -> ConversationListViewModel {
     ConversationListViewModel(
         context: context,
         attentionStore: attentionStore,
-        sortStabilizer: sortStabilizer,
         scope: scope
     )
 }

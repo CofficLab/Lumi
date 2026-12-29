@@ -40,6 +40,7 @@ struct FileTreeRowPalette {
 ///
 /// 仅负责视觉渲染，不包含任何交互修饰符。
 /// 所有交互逻辑由 NSCollectionViewDelegate 处理。
+@MainActor
 struct NodeRowView: View {
     let item: FileTreeNodeItem
     let isSelected: Bool
@@ -49,6 +50,27 @@ struct NodeRowView: View {
     let colorScheme: ColorScheme
     /// 当前外观标识，变化时通过 .id 强制 SwiftUI 销毁重建视图树，绕过 diff 缓存
     let appearanceID: String
+    @ObservedObject private var fileIconRegistry: LumiFileIconThemeRegistry
+
+    init(
+        item: FileTreeNodeItem,
+        isSelected: Bool,
+        isHovered: Bool,
+        gitStatus: GitStatus?,
+        palette: FileTreeRowPalette,
+        colorScheme: ColorScheme,
+        appearanceID: String,
+        fileIconRegistry: LumiFileIconThemeRegistry = .shared
+    ) {
+        self.item = item
+        self.isSelected = isSelected
+        self.isHovered = isHovered
+        self.gitStatus = gitStatus
+        self.palette = palette
+        self.colorScheme = colorScheme
+        self.appearanceID = appearanceID
+        _fileIconRegistry = ObservedObject(wrappedValue: fileIconRegistry)
+    }
 
     var body: some View {
         HStack(spacing: 4) {
@@ -65,9 +87,6 @@ struct NodeRowView: View {
 
             // 文件图标
             fileIconView(item)
-                .font(.system(size: 12))
-                .foregroundColor(item.isDirectory ? palette.textPrimary : palette.textSecondary)
-                .frame(width: 16)
 
             // 文件名
             Text(item.fileName)
@@ -95,7 +114,8 @@ struct NodeRowView: View {
         .id(appearanceID)
     }
 
-    private func fileIconView(_ item: FileTreeNodeItem) -> Image {
+    @ViewBuilder
+    private func fileIconView(_ item: FileTreeNodeItem) -> some View {
         let context = LumiFileIconContext(
             url: item.url,
             fileName: item.iconMetadata.fileName,
@@ -103,16 +123,21 @@ struct NodeRowView: View {
             isDirectory: item.iconMetadata.isDirectory,
             isExpanded: item.isExpanded,
             isSwiftPackageDirectory: item.iconMetadata.isSwiftPackageDirectory,
-            projectRootPath: ""
+            projectRootPath: item.url.deletingLastPathComponent().path
         )
-        let icon = LumiDefaultFileIconThemeContributor().icon(for: context)
-        switch icon {
+        switch fileIconRegistry.icon(for: context) {
         case .systemImage(let name):
-            return Image(systemName: name)
-        case .assetImage(let name, _):
-            return Image(name)
-        case nil:
-            return Image(systemName: item.isDirectory ? "folder" : "doc")
+            Image(systemName: name)
+                .font(.system(size: 12))
+                .foregroundColor(item.isDirectory ? palette.textPrimary : palette.textSecondary)
+                .frame(width: 16, height: 16)
+        case .assetImage(let name, let bundle):
+            Image(name, bundle: bundle)
+                .renderingMode(.original)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 14, height: 14)
+                .frame(width: 16, height: 16)
         }
     }
 
@@ -141,6 +166,7 @@ struct NodeRowView: View {
     }
 }
 
+@MainActor
 extension NodeRowView {
     static var placeholder: Self {
         let placeholderURL = URL(fileURLWithPath: "/placeholder")
