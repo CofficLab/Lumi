@@ -158,6 +158,7 @@ import PluginProjectFiles
 import PluginCodeEditorHost
 import PluginCodeEditorLanguages
 import PluginCodeEditor
+import PluginDatabasePreview
 import PluginEditorPreview
 import PluginProjectRAG
 import PluginResumeDesigner
@@ -235,6 +236,9 @@ public struct LumiPluginCatalog: PluginFactory {
             PanelBottomPlugin(),
             CodeEditorHostPlugin(),
             EditorPreviewPlugin(),
+            // 编辑器内 .sqlite/.sqlite3/.db 只读预览（order 84）：只写 EditorFileSurfaceRegistry，
+            // 不碰 ExternalFileOpening / ContentViewProviding，不影响 DatabaseManager 工作区与外部打开。
+            DatabasePreviewPlugin(),
             CodeEditorLanguagesPlugin(),
             ProjectsPlugin(),
             // 原 LumiApp 显式注入的项目 RAG：保留旧索引数据库和 search_code 工具。

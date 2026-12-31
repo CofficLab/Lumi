@@ -58,6 +58,9 @@
       "kind": "local",
       "path": "Packages/KitBootstrapEnvironment",
     }, {
+      "kind": "local",
+      "path": "Packages/KitDatabaseViewer",
+    }, {
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiProviders.git",
       "version": {
@@ -363,6 +366,9 @@
     }, {
       "kind": "local",
       "path": "Packages/PluginDatabaseManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDatabasePreview",
     }, {
       "kind": "local",
       "path": "Packages/PluginDeveloperMode",
@@ -1368,6 +1374,14 @@
           "product-name": "PluginEditorPreview",
           "build-phase": { "build-phase": "frameworks" },
         }, {
+          "package": "PluginDatabasePreview",
+          "product-name": "PluginDatabasePreview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "KitDatabaseViewer",
+          "product-name": "KitDatabaseViewer",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "PluginFileLog",
           "product-name": "PluginFileLog",
           "build-phase": { "build-phase": "frameworks" },
@@ -2329,6 +2343,14 @@
         }, {
           "package": "PluginEditorPreview",
           "product-name": "PluginEditorPreview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginDatabasePreview",
+          "product-name": "PluginDatabasePreview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "KitDatabaseViewer",
+          "product-name": "KitDatabaseViewer",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "PluginFileLog",
