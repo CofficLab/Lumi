@@ -160,27 +160,47 @@ enum QoderCLIRunner {
             box.terminate(timeout: true)
         }
 
+        // 管道读取与行消费解耦：onStdoutLine（含 MainActor 流式 UI 回调）慢时不反压 pipe 读端，
+        // 避免子进程 libuv stdout 写队列积压扩大、退出时丢弃末尾 result 帧；消费侧单 Task 保证严格 FIFO。
+        let (lineStream, lineContinuation) = AsyncStream<String>.makeStream(bufferingPolicy: .unbounded)
+        let consumerTask = Task {
+            for await line in lineStream {
+                if Task.isCancelled { break }
+                if let onStdoutLine {
+                    await onStdoutLine(line)
+                }
+            }
+        }
+
         let exitStatus: Int32 = try await withTaskCancellationHandler {
             do {
                 for try await line in stdoutHandle.bytes.lines {
                     if Task.isCancelled || box.didTimeOut { break }
                     let text = String(line)
                     stdoutBuffer.append(text + "\n")
-                    if let onStdoutLine {
-                        await onStdoutLine(text)
-                    }
+                    lineContinuation.yield(text)
                 }
             } catch {
+                lineContinuation.finish()
+                consumerTask.cancel()
                 box.terminate(timeout: false)
                 timeoutTask.cancel()
                 if Task.isCancelled { throw CancellationError() }
                 throw QoderProviderError.upstreamFailure("读取输出流失败：\(error.localizedDescription)")
+            }
+            lineContinuation.finish()
+            if box.didTimeOut {
+                consumerTask.cancel()
+            } else {
+                await consumerTask.value
             }
             let status = await box.waitExit()
             timeoutTask.cancel()
             _ = await stderrTask.value
             return status
         } onCancel: {
+            lineContinuation.finish()
+            consumerTask.cancel()
             box.terminate(timeout: false)
         }
 

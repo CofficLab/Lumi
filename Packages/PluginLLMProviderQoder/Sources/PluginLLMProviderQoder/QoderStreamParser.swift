@@ -103,27 +103,56 @@ struct QoderStreamParser {
         }
     }
 
-    func finalResponse(model: String?, exitStatus: Int32, stderr: String) throws -> LLMResponse {
+    func finalResponse(
+        model: String?,
+        exitStatus: Int32,
+        stderr: String,
+        stdout: String = ""
+    ) throws -> LLMResponse {
         if resultIsError || (didReceiveResult && resultSubtype != nil && resultSubtype != "success") {
-            throw QoderProviderError.upstreamFailure(Self.cleanErrorSummary(resultText ?? stderr))
+            let detail: String
+            if let resultText, !resultText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                detail = Self.cleanErrorSummary(resultText)
+            } else {
+                detail = Self.failureDetail(stderr: stderr, stdout: stdout)
+            }
+            throw QoderProviderError.upstreamFailure(detail)
         }
         guard exitStatus == 0 else {
             if Self.looksLikeAuthFailure(stderr) {
                 throw QoderProviderError.authenticationFailed
             }
-            throw QoderProviderError.cliExited(status: exitStatus, detail: Self.cleanErrorSummary(stderr))
+            throw QoderProviderError.cliExited(
+                status: exitStatus,
+                detail: Self.failureDetail(stderr: stderr, stdout: stdout)
+            )
         }
         if !didReceiveResult {
             if Self.looksLikeAuthFailure(stderr) {
                 throw QoderProviderError.authenticationFailed
             }
-            throw QoderProviderError.missingResult(detail: Self.cleanErrorSummary(stderr))
+            // CLI 在 process.exit(0) 前不等 stdout 异步写 flush，长会话下最后的 result 帧可能被丢弃；
+            // 若正文 delta（或全量 assistant 兜底）已完整送达，直接复用已流式输出的正文判为成功，
+            // 避免把已执行完的工具操作误报失败并诱导用户重跑，同时保留 sessionID 供下一轮 resume。
+            let recovered = !textContent.isEmpty
+                ? textContent
+                : (fallbackAssistantText.isEmpty ? nil : fallbackAssistantText)
+            if let recovered {
+                return makeResponse(content: recovered, model: model)
+            }
+            throw QoderProviderError.missingResult(
+                detail: Self.missingResultDetail(stderr: stderr, stdout: stdout)
+            )
         }
 
         let content: String = !textContent.isEmpty
             ? textContent
             : (resultText.flatMap { $0.isEmpty ? nil : $0 } ?? fallbackAssistantText)
-        return LLMResponse(
+        return makeResponse(content: content, model: model)
+    }
+
+    private func makeResponse(content: String, model: String?) -> LLMResponse {
+        LLMResponse(
             content: content,
             model: model,
             toolCalls: nil,
@@ -138,6 +167,52 @@ struct QoderStreamParser {
             stopReason: stopReason ?? "end_turn",
             images: nil
         )
+    }
+
+    private static func failureDetail(stderr: String, stdout: String) -> String {
+        let hasStderr = !stderr.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+        let tail = summarizeStdoutTail(stdout)
+        var parts: [String] = []
+        if hasStderr {
+            parts.append(cleanErrorSummary(stderr))
+        }
+        if !tail.isEmpty {
+            parts.append("stdout 尾部：\(tail)")
+        }
+        let joined = parts.isEmpty ? "stderr 与 stdout 均无错误输出" : parts.joined(separator: "；")
+        return String(joined.prefix(800))
+    }
+
+    private static func missingResultDetail(stderr: String, stdout: String) -> String {
+        let hasStderr = !stderr.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+        let tail = summarizeStdoutTail(stdout)
+        var parts: [String] = []
+        if hasStderr {
+            parts.append(cleanErrorSummary(stderr))
+        }
+        if !tail.isEmpty {
+            parts.append("stdout 尾部：\(tail)")
+        }
+        guard !parts.isEmpty else {
+            return "进程退出码为 0，但 stdout 与 stderr 均未产生任何输出。"
+        }
+        return String(parts.joined(separator: "；").prefix(800))
+    }
+
+    private static func summarizeStdoutTail(
+        _ stdout: String,
+        maxLines: Int = 3,
+        lineLimit: Int = 160
+    ) -> String {
+        let lines = stdout
+            .split(whereSeparator: \.isNewline)
+            .map { $0.replacingOccurrences(of: "\r", with: " ").trimmingCharacters(in: .whitespaces) }
+            .filter { !$0.isEmpty }
+            .suffix(max(1, min(20, maxLines)))
+        let rendered = lines.map { line -> String in
+            line.count > lineLimit ? String(line.prefix(lineLimit)) + "…" : line
+        }
+        return rendered.joined(separator: " | ")
     }
 
     static func looksLikeAuthFailure(_ text: String) -> Bool {

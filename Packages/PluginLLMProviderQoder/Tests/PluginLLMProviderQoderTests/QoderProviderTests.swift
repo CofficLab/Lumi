@@ -115,17 +115,37 @@ struct QoderProviderTests {
         }
     }
 
-    @Test("进程正常退出但缺少 result 事件视为失败而非空回复")
-    func parserRejectsMissingResult() {
+    @Test("退出码 0 但缺 result 且无已收正文时仍抛 missingResult 并附带 stdout 尾部诊断")
+    func parserRejectsMissingResult() throws {
         let parser = QoderStreamParser()
         do {
             _ = try parser.finalResponse(model: "Auto", exitStatus: 0, stderr: "boom")
-            #expect(Bool(false), "预期抛出缺少结果错误")
+            Issue.record("预期抛出缺少结果错误")
         } catch let error as QoderProviderError {
             guard case .missingResult = error else {
                 Issue.record("期望 missingResult，实际 \(error)")
                 return
             }
+        } catch {
+            Issue.record("错误类型不符：\(error)")
+        }
+
+        var withStdout = QoderStreamParser()
+        _ = withStdout.ingest(line: "{\"type\":\"system\",\"subtype\":\"init\",\"session_id\":\"s-x\"}")
+        let truncatedTail = "{\"type\":\"result\",\"subtype\":\"suc"
+        do {
+            _ = try withStdout.finalResponse(
+                model: "Auto",
+                exitStatus: 0,
+                stderr: "",
+                stdout: "{\"type\":\"system\",\"subtype\":\"init\"}\n\(truncatedTail)\n"
+            )
+            Issue.record("预期抛出缺少结果错误")
+        } catch let error as QoderProviderError {
+            let message = try #require(error.errorDescription)
+            #expect(message.contains("stdout 尾部"), "缺少 result 错误须包含 stdout 尾部诊断，实际：\(message)")
+            #expect(message.contains("{\"type\":\"result\""), "诊断须展示被截断的尾部行，实际：\(message)")
+            #expect(!message.contains("未知错误（无错误输出）"))
         } catch {
             Issue.record("错误类型不符：\(error)")
         }
@@ -558,5 +578,207 @@ struct QoderProviderTests {
         #expect(throws: (any Error).self) {
             try provider.resolveAPIKey()
         }
+    }
+
+    // MARK: - result 尾帧丢失兜底与诊断（回归：已执行 git pull 成功却误报 Error）
+
+    @Test("尾帧 result 丢失但退出码为 0 且已有流式正文时必须兜底成功返回防误报重跑")
+    func parserRecoversStreamedTextWhenResultFrameLostOnExitZero() throws {
+        var parser = QoderStreamParser()
+        let session = "8b785021-01b5-4d5b-a946-2bfea40e5bde"
+        let lines = [
+            "{\"type\":\"system\",\"subtype\":\"init\",\"session_id\":\"\(session)\"}",
+            "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"先看分支\"}},\"session_id\":\"\(session)\"}",
+            "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"拉取完成 ✅\"}},\"session_id\":\"\(session)\"}",
+            "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"index\":1,\"delta\":{\"type\":\"text_delta\",\"text\":\"，已是最新 dev\"}},\"session_id\":\"\(session)\"}",
+            "{\"type\":\"assistant\",\"message\":{\"content\":[{\"type\":\"text\",\"text\":\"拉取完成 ✅，已是最新 dev\"}]},\"session_id\":\"\(session)\"}",
+            "{\"type\":\"stream_event\",\"event\":{\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\"},\"usage\":{\"credits\":0.12}},\"session_id\":\"\(session)\"}",
+        ]
+        for line in lines {
+            _ = parser.ingest(line: line)
+        }
+
+        let response = try parser.finalResponse(model: "MiniMax-M4", exitStatus: 0, stderr: "", stdout: lines.joined(separator: "\n"))
+        #expect(response.content == "拉取完成 ✅，已是最新 dev")
+        #expect(response.reasoningContent == "先看分支")
+        #expect(response.stopReason == "end_turn")
+        #expect(response.responseID == session)
+        #expect(response.toolCalls == nil)
+    }
+
+    @Test("无增量 delta 时 result 帧丢失可由全量 assistant 正文兜底恢复")
+    func parserRecoversAssistantTextWhenResultFrameLostAndNoDeltas() throws {
+        var parser = QoderStreamParser()
+        _ = parser.ingest(line: "{\"type\":\"assistant\",\"message\":{\"content\":[{\"type\":\"text\",\"text\":\"只读查询结果\"}]},\"session_id\":\"s-asst\"}")
+        let response = try parser.finalResponse(model: "Auto", exitStatus: 0, stderr: "")
+        #expect(response.content == "只读查询结果")
+        #expect(response.responseID == "s-asst")
+    }
+
+    @Test("部分正文不得掩盖认证失败与非零退出码且错误详情须带诊断")
+    func parserDoesNotMaskAuthOrExitFailureWithPartialText() {
+        var authParser = QoderStreamParser()
+        _ = authParser.ingest(line: "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"半截输出\"}},\"session_id\":\"s1\"}")
+        do {
+            _ = try authParser.finalResponse(
+                model: "Auto",
+                exitStatus: 0,
+                stderr: "Failed to authenticate: The QODERCN_PERSONAL_ACCESS_TOKEN token was rejected."
+            )
+            Issue.record("认证失败不得被部分正文掩盖为成功")
+        } catch let error as QoderProviderError {
+            guard case .authenticationFailed = error else {
+                Issue.record("期望 authenticationFailed，实际 \(error)")
+                return
+            }
+        } catch {
+            Issue.record("错误类型不符：\(error)")
+        }
+
+        var exitParser = QoderStreamParser()
+        _ = exitParser.ingest(line: "{\"type\":\"stream_event\",\"event\":{\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"半截输出\"}},\"session_id\":\"s1\"}")
+        do {
+            _ = try exitParser.finalResponse(model: "Auto", exitStatus: 1, stderr: "", stdout: "fatal: some upstream detail\n")
+            Issue.record("非零退出码不得被部分正文掩盖为成功")
+        } catch let error as QoderProviderError {
+            guard case .cliExited(let status, let detail) = error else {
+                Issue.record("期望 cliExited，实际 \(error)")
+                return
+            }
+            #expect(status == 1)
+            #expect(detail.contains("fatal: some upstream detail"))
+        } catch {
+            Issue.record("错误类型不符：\(error)")
+        }
+    }
+
+    #if os(macOS)
+    @Test("慢速行消费不阻塞管道读取且全部行严格 FIFO 不丢失", .timeLimit(.minutes(1)))
+    func cliRunnerDeliversAllLinesInOrderWithSlowConsumer() async throws {
+        let dir = FileManager.default.temporaryDirectory.appendingPathComponent("QoderRunnerTests-\(UUID().uuidString)")
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        let script = dir.appendingPathComponent("burst.sh")
+        let scriptBody = "#!/bin/sh\ni=1\nwhile [ \"$i\" -le 4000 ]; do\n  echo \"line-$i\"\n  i=$((i+1))\ndone\n"
+        try scriptBody.write(to: script, atomically: true, encoding: .utf8)
+        try FileManager.default.setAttributes([.posixPermissions: 0o755], ofItemAtPath: script.path)
+
+        let collector = LockedLinesCollector()
+        let result = try await QoderCLIRunner.run(
+            executablePath: script.path,
+            arguments: [],
+            environment: ["PATH": "/usr/bin:/bin"],
+            workingDirectory: dir,
+            timeoutSeconds: 30
+        ) { line in
+            collector.append(line)
+            try? await Task.sleep(nanoseconds: 200_000)
+        }
+
+        #expect(result.exitStatus == 0)
+        let lines = collector.lines
+        #expect(lines.count == 4000, "onStdoutLine 应收满 4000 行，实际 \(lines.count)")
+        #expect(lines.first == "line-1")
+        #expect(lines.last == "line-4000")
+        #expect(lines == (1...4000).map { "line-\($0)" }, "消费侧必须严格保持 FIFO 顺序")
+        #expect(result.stdout.split(separator: "\n").count == 4000, "stdout 缓冲不应因慢消费丢行")
+    }
+
+    @Test("端到端模拟 result 尾帧丢失：首轮不误报失败且次轮 resume 不重发旧命令", .timeLimit(.minutes(1)))
+    func providerStreamCompleteRecoversMissingResultAndResumesNextTurn() async throws {
+        let previousService = VendorAPIKeyTools.keychainService
+        VendorAPIKeyTools.keychainService = "com.coffic.lumi.test.qoder.recover.\(UUID().uuidString)"
+        defer { VendorAPIKeyTools.keychainService = previousService }
+
+        let dir = FileManager.default.temporaryDirectory.appendingPathComponent("QoderE2ERecover-\(UUID().uuidString)")
+        try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: dir) }
+
+        let script = dir.appendingPathComponent("qoderclicn")
+        let scriptBody = """
+        #!/bin/sh
+        for arg in "$@"; do printf '%s\\n' "$arg"; done >> "$ARGV_LOG_FILE"
+        printf '%s\\n' '---ARGV-END---' >> "$ARGV_LOG_FILE"
+        cat <<'QODER_EOF'
+        {"type":"stream_event","event":{"type":"content_block_delta","index":0,"delta":{"type":"text_delta","text":"拉取完成 "}},"session_id":"sess-e2e-1"}
+        {"type":"stream_event","event":{"type":"content_block_delta","index":0,"delta":{"type":"text_delta","text":"✅"}},"session_id":"sess-e2e-1"}
+        {"type":"assistant","message":{"content":[{"type":"text","text":"拉取完成 ✅"}]},"session_id":"sess-e2e-1"}
+        {"type":"stream_event","event":{"type":"message_delta","delta":{"stop_reason":"end_turn"},"usage":{"credits":0.01}},"session_id":"sess-e2e-1"}
+        QODER_EOF
+        exit 0
+
+        """
+        try scriptBody.write(to: script, atomically: true, encoding: .utf8)
+        try FileManager.default.setAttributes([.posixPermissions: 0o755], ofItemAtPath: script.path)
+
+        let suite = "QoderRecoverTests.\(UUID().uuidString)"
+        let defaults = try #require(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let settingsStore = QoderSettingsStore(defaults: defaults)
+        settingsStore.customCLIPath = script.path
+
+        let argvLog = dir.appendingPathComponent("argv.log")
+        let provider = QoderProvider(
+            settingsStore: settingsStore,
+            environmentOverride: ["ARGV_LOG_FILE": argvLog.path, "PATH": "/usr/bin:/bin"]
+        )
+        provider.setApiKey("unit-test-fake-pat")
+        defer { provider.removeApiKey() }
+
+        let conversationID = UUID()
+        let first = try await provider.streamComplete(
+            LLMRequest(
+                conversationID: conversationID,
+                messages: [LLMMessage(role: .user, content: "pull")],
+                model: "MiniMax-M4"
+            )
+        ) { _ in }
+        #expect(first.content == "拉取完成 ✅")
+        #expect(first.responseID == "sess-e2e-1")
+        #expect(first.stopReason == "end_turn")
+
+        let second = try await provider.streamComplete(
+            LLMRequest(
+                conversationID: conversationID,
+                messages: [
+                    LLMMessage(role: .user, content: "pull"),
+                    LLMMessage(role: .assistant, content: "拉取完成 ✅"),
+                    LLMMessage(role: .user, content: "再看看 status"),
+                ],
+                model: "MiniMax-M4"
+            )
+        ) { _ in }
+        #expect(second.content == "拉取完成 ✅")
+
+        let rawLog = try String(contentsOf: argvLog, encoding: .utf8)
+        let invocations = rawLog
+            .components(separatedBy: "---ARGV-END---\n")
+            .map { $0.split(separator: "\n").map(String.init) }
+            .filter { !$0.isEmpty }
+        #expect(invocations.count == 2)
+        let secondArgs = try #require(invocations.last)
+        let resumeIdx = try #require(secondArgs.firstIndex(of: "--resume"))
+        #expect(secondArgs[resumeIdx + 1] == "sess-e2e-1")
+        let promptIdx = try #require(secondArgs.firstIndex(of: "-p"))
+        #expect(secondArgs[promptIdx + 1] == "再看看 status")
+    }
+    #endif
+}
+
+private final class LockedLinesCollector: @unchecked Sendable {
+    private let lock = NSLock()
+    private var storage: [String] = []
+
+    func append(_ line: String) {
+        lock.lock()
+        storage.append(line)
+        lock.unlock()
+    }
+
+    var lines: [String] {
+        lock.lock()
+        defer { lock.unlock() }
+        return storage
     }
 }

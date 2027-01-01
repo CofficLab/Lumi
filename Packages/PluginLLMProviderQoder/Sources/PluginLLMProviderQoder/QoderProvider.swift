@@ -247,7 +247,8 @@ public final class QoderProvider: SuperLLMProvider, LLMStreamingProviding {
         return try holder.parser.finalResponse(
             model: model,
             exitStatus: runResult.exitStatus,
-            stderr: runResult.stderr
+            stderr: runResult.stderr,
+            stdout: runResult.stdout
         )
     }
 
