@@ -46,6 +46,7 @@
 - **存储可降级**：缺少 `StorageProviding` 时供应商使用记录不持久化（仅内存），插件仍可用。
 - **列表策略**：模型数量较多时才显示搜索栏；本地模型按 `ModelDownloadStatus` 展示下载进度；被标记为「工具模型」的条目有专门徽标。
 - **自定义模型**：通过 `UserModelListProviding` 增删用户自定义模型，并支持重置回供应商默认列表。
+- **模型速度**：弹窗每次打开时通过 `MessageManaging.modelSpeedStats(since:)` 聚合最近 30 天跨会话的 token 加权平均速度；有样本的模型在列表中显示 `tok/s` 标签（与 Chat 工具栏速度统计同口径，剔除一次性下发的不可信样本），无样本不显示。
 - **可卸载**：`onShutdown` 取消视图模型订阅、移除 Action Bar 条目。
 
 ### 目录结构
