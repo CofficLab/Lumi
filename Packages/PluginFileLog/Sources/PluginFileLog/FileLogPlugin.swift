@@ -16,7 +16,7 @@ import os
 /// 插件启动时从 `StorageProviding` 获取日志目录，并启动 `FileLogCoordinator`。
 /// 插件关闭时停止协调器。
 @MainActor
-public final class FileLogPlugin: SuperPlugin, PluginDataMigrating, SuperLog {
+public final class FileLogPlugin: SuperPlugin, AsyncSuperPlugin, PluginDataMigrating, SuperLog {
     nonisolated public static let pluginID = "com.coffic.lumi.plugin.file-log"
     nonisolated static let logger = Logger(subsystem: "com.coffic.lumi.plugin.file-log", category: "FileLog")
     public let id = FileLogPlugin.pluginID
@@ -54,7 +54,10 @@ public final class FileLogPlugin: SuperPlugin, PluginDataMigrating, SuperLog {
             object: nil,
             queue: nil
         ) { _ in
-            FileLogCoordinator.shared.stopAndWait()
+            // 通知发送线程可能是主线程：投递异步收尾立即返回，避免卸载遮罩被信号量卡住。
+            Task { @MainActor in
+                await FileLogCoordinator.shared.stopAndWaitAsync()
+            }
         }
         kernel.unregisterProvider((any DiagnosticsProviding).self)
         try kernel.registerProvider((any DiagnosticsProviding).self, FileLogCoordinator.shared)
@@ -65,8 +68,17 @@ public final class FileLogPlugin: SuperPlugin, PluginDataMigrating, SuperLog {
             NotificationCenter.default.removeObserver(uninstallObserver)
             self.uninstallObserver = nil
         }
-        // 必须等收尾完成：异步 stop 会在进程退出前丢掉最后一窗日志（#472）。
         FileLogCoordinator.shared.stopAndWait()
+    }
+
+    public func onShutdownAsync(kernel: KernelCoreContainer) async throws {
+        if let uninstallObserver {
+            NotificationCenter.default.removeObserver(uninstallObserver)
+            self.uninstallObserver = nil
+        }
+        // 必须等收尾完成：异步 stop 会在进程退出前丢掉最后一窗日志（#472）；
+        // 用 async 等待而不是信号量，主线程在关停期间仍能渲染窗口/卸载遮罩。
+        await FileLogCoordinator.shared.stopAndWaitAsync()
     }
 }
 

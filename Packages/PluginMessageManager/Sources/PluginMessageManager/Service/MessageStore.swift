@@ -521,7 +521,11 @@ public final class MessageStore: SuperLog, @unchecked Sendable {
 
     /// Whether there are earlier messages before the given message.
     ///
-    /// Delegates to `fetchMessagePage`, which already serializes through the lock.
+    /// 只回答布尔值，不走 `fetchMessagePage` 的 `.toMessage()`（避免为一个布尔值
+    /// 物化 11 条完整消息并逐条解码 metadata/toolCalls JSON、读取大正文列）：
+    /// - 无游标：纯 SQL `fetchCount`（`COUNT(*)`），不物化任何 `MessageModel`；
+    /// - 有游标：pivot 只投影 `createdAt` 列，候选只投影 `id` 列且 `fetchLimit = 1`。
+    /// 写入口径保证 `id`/`conversationId`/`role` 恒可还原，结果与原分页空判一致。
     func hasEarlierMessages(
         conversationId: UUID,
         beforeMessageID: UUID? = nil,
@@ -529,21 +533,49 @@ public final class MessageStore: SuperLog, @unchecked Sendable {
     ) -> Bool {
         let pageSize = 10
 
-        if beforeMessageID != nil {
-            return !fetchMessagePage(
-                conversationId: conversationId,
-                limit: 1,
-                beforeMessageID: beforeMessageID,
-                includesToolMessages: includesToolMessages
-            ).isEmpty
-        }
+        return locked {
+            let context = ModelContext(container)
+            let conversationIdString = conversationId.uuidString
 
-        return fetchMessagePage(
-            conversationId: conversationId,
-            limit: pageSize + 1,
-            beforeMessageID: nil,
-            includesToolMessages: includesToolMessages
-        ).count > pageSize
+            if let beforeMessageID {
+                let pivotID = beforeMessageID.uuidString
+                var pivotDescriptor = FetchDescriptor<MessageModel>(
+                    predicate: #Predicate<MessageModel> { $0.id == pivotID }
+                )
+                pivotDescriptor.fetchLimit = 1
+                pivotDescriptor.propertiesToFetch = [\.createdAt]
+                let pivotModels = (try? context.fetch(pivotDescriptor)) ?? []
+                guard let pivotCreatedAt = pivotModels.first?.createdAt else { return false }
+
+                var descriptor = FetchDescriptor<MessageModel>(
+                    predicate: #Predicate<MessageModel> {
+                        $0.conversationId == conversationIdString &&
+                        (
+                            $0.createdAt < pivotCreatedAt ||
+                            ($0.createdAt == pivotCreatedAt && $0.id < pivotID)
+                        ) &&
+                        (includesToolMessages || $0.role != "tool")
+                    },
+                    sortBy: [
+                        SortDescriptor(\.createdAt, order: .reverse),
+                        SortDescriptor(\.id, order: .reverse),
+                    ]
+                )
+                descriptor.fetchLimit = 1
+                descriptor.propertiesToFetch = [\.id]
+                let models = (try? context.fetch(descriptor)) ?? []
+                return !models.isEmpty
+            }
+
+            let descriptor = FetchDescriptor<MessageModel>(
+                predicate: #Predicate<MessageModel> {
+                    $0.conversationId == conversationIdString &&
+                    (includesToolMessages || $0.role != "tool")
+                }
+            )
+            let count = (try? context.fetchCount(descriptor)) ?? 0
+            return count > pageSize
+        }
     }
 
     /// Count messages for a conversation without materializing message bodies.

@@ -5,7 +5,7 @@
 PluginProjectRAG 的实现包（插件适配层 PluginProjectRAG + 检索引擎 ProjectRAGEngine）；当前测试覆盖 244 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 47 个，用例总数: 244
+测试文件: 48 个，用例总数: 248
 
 核心组件（源码目录）:
 - PluginProjectRAG: `Hooks/` `Navigation/` `Observers/` `Providers/` `Support/` `Tools/`
@@ -307,6 +307,10 @@ PluginProjectRAG 的实现包（插件适配层 PluginProjectRAG + 检索引擎 
 | 242 | RAGChunkerBoundary | 块中间的空行保留真实行号（**回归 #606** 护栏） | 内容 `"func a() {}\\n\\n\\nfunc b() {}"` | 调用 `chunk` | 1 块，lineRange 为 1...4 | P2 | ✅ 已覆盖 | `interiorBlankLinesKeepTheirLineNumbers` |
 | 243 | RAGChunkerBoundary | 字符窗口分支同样跳过 segment 首尾空白行（**回归 #606**） | 内容 `\\n\\n` + 120 个 `x`，maxChars=50 | 调用 `chunk` | 3 块，每块 lineRange 均为 3...3 | P1 | ✅ 已覆盖 | `charWindowLineRangeSkipsTrimmedBlankLines` |
 | 244 | ProjectRAGIndexingPause | Provider 把后台索引暂停状态转发给 RAGService | 未暂停的 RAGService | 调用 `provider.setIndexingPaused(true)` 后回读 | provider 与 service 状态一致 | P1 | ✅ 已覆盖 | `providerForwardsPauseState` |
+| 245 | RAGWriteCoalescing | 内容哈希与 mtime 都未变化的文件不产生任何文件状态写入 | 3 个已索引文件 | 连续执行两次增量索引 | 第二次 `indexedFiles=0` 且 `upsertFileStateOnly`/`upsertFileStatesBatch`/`replaceFileChunks` 调用均为 0 | P1 | ✅ 已覆盖 | `unchangedFilesPerformZeroStateWrites` |
+| 246 | RAGWriteCoalescing | 仅 mtime 变化时哈希不变且只触发一次批量刷新 | 首轮已索引 3 个文件 | touch 其中 2 个文件 mtime（不改内容）后再跑增量索引 | `upsertFileStatesBatch` 恰好调用 1 次共 2 条，单行 upsert 为 0，不重建 chunk 且新 mtime 落库 | P1 | ✅ 已覆盖 | `touchedMTimeUsesSingleBatchFlush` |
+| 247 | RAGWriteCoalescing | 删除文件走 `removeFileIndexesBatch` 协议入口一次提交（验证动态分派） | 首轮已索引 3 个文件 | 磁盘删除其中 2 个文件后跑增量索引 | `removeFileIndexesBatch` 恰好调用 1 次携带 2 个路径，单条 `deleteFileState` 调用为 0，剩余状态正确 | P0 | ✅ 已覆盖 | `removedFilesUseBatchDeletionRequirement` |
+| 248 | RAGWriteCoalescing | SQLite 启用 WAL、相同状态 upsert 零行变更且批量增删分块生效 | 临时目录真实 `RAGSQLiteStore` | 查询 journal_mode，重复幂等 upsert，跨 200 条分块边界批写 250 条与批量删除 | journal_mode 为 `wal`，相同状态重复 upsert `sqlite3_total_changes` 不增长，批量删除与 250 条批写全部正确落库 | P0 | ✅ 已覆盖 | `sqliteStoreWALAndConditionalUpsertAvoidDirtyRewrites` |
 
 > 说明：全部 **244 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
@@ -318,10 +322,10 @@ PluginProjectRAG 的实现包（插件适配层 PluginProjectRAG + 检索引擎 
 
 ## 覆盖率统计
 
-- P0: 已覆盖 63 / 63
-- P1: 已覆盖 166 / 166
+- P0: 已覆盖 65 / 65
+- P1: 已覆盖 168 / 168
 - P2: 已覆盖 15 / 15
-- **合计: 244 / 244**（仅表示清单场景，非源码覆盖率）
+- **合计: 248 / 248**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
@@ -332,7 +336,7 @@ PluginProjectRAG 的实现包（插件适配层 PluginProjectRAG + 检索引擎 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 245 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 248 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆盖 98 条用例。
+PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆盖 101 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 20 个，用例总数: 98
+测试文件: 21 个，用例总数: 101
 
 核心组件（源码目录）:
 - `Errors/`
@@ -158,27 +158,30 @@ PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆�
 | 96 | MessageStore 模型速度聚合 | 排除 id 的消息不计入磁盘侧统计 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `excludingIDsAreSkipped` |
 | 97 | MessageStore 模型速度聚合 | 空库返回空统计 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `emptyStoreReturnsEmpty` |
 | 98 | MessageManager 模型速度统计 | 写入的消息进入统计且不重复 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `insertedMessagesCountExactlyOnce` |
+| 99 | MessageStore 分页边界探测 | hasEarlierMessages 跨游标与工具过滤与分页结果完全一致 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `hasEarlierProbeMatchesLegacyFetchAcrossCursorsAndToolFilter` |
+| 100 | MessageStore 分页边界探测 | hasEarlierMessages 在 10/11 条边界与纯工具消息过滤下结果正确 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `hasEarlierProbeTenElevenBoundaryAndToolOnlyExclusion` |
+| 101 | MessageStore 分页边界探测 | hasEarlierMessages 仍与存储写操作互斥持锁不丢更新 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `hasEarlierProbeStillSerializesThroughStoreLock` |
 
-> 说明：全部 **98 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **101 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 34 / 34
-- P1: 已覆盖 60 / 60
+- P0: 已覆盖 36 / 36
+- P1: 已覆盖 61 / 61
 - P2: 已覆盖 4 / 4
-- **合计: 98 / 98**（仅表示清单场景，非源码覆盖率）
+- **合计: 101 / 101**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（34 条）
-- **P1**: 其余功能性用例（60 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（36 条）
+- **P1**: 其余功能性用例（61 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（4 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 98 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 101 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

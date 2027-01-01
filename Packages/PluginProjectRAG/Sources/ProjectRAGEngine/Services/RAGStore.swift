@@ -21,6 +21,11 @@ protocol RAGStore: Sendable {
         modifiedTime: Double,
         contentHash: String
     ) throws
+    func removeFileIndexesBatch(projectPath: String, filePaths: [String]) throws
+    func upsertFileStatesBatch(
+        projectPath: String,
+        updates: [(filePath: String, modifiedTime: Double, contentHash: String)]
+    ) throws
     func upsertProjectIndexState(
         projectPath: String,
         fileCount: Int,
@@ -40,6 +45,29 @@ protocol RAGStore: Sendable {
     func countProjectFiles(projectPath: String) throws -> Int
     func countProjectChunks(projectPath: String) throws -> Int
     func searchNearestVectors(queryEmbedding: [Float], limit: Int) throws -> [RAGVectorMatch]?
+}
+
+extension RAGStore {
+    func removeFileIndexesBatch(projectPath: String, filePaths: [String]) throws {
+        for filePath in filePaths {
+            try deleteChunks(projectPath: projectPath, filePath: filePath)
+            try deleteFileState(projectPath: projectPath, filePath: filePath)
+        }
+    }
+
+    func upsertFileStatesBatch(
+        projectPath: String,
+        updates: [(filePath: String, modifiedTime: Double, contentHash: String)]
+    ) throws {
+        for update in updates {
+            try upsertFileStateOnly(
+                projectPath: projectPath,
+                filePath: update.filePath,
+                modifiedTime: update.modifiedTime,
+                contentHash: update.contentHash
+            )
+        }
+    }
 }
 
 /// 确认 RAGSQLiteStore 满足 RAGStore 协议

@@ -5,7 +5,7 @@
 DatabaseManagerPlugin Manage SQLite, MySQL, PostgreSQL, and Redis
 
 平台: macOS 14+, iOS 17+
-测试文件: 23 个，用例总数: 188
+测试文件: 24 个，用例总数: 192
 
 核心组件（源码目录）:
 - `Agent/`
@@ -68,6 +68,7 @@ DatabaseManagerPlugin Manage SQLite, MySQL, PostgreSQL, and Redis
 - **连接凭据持久化的失败传播**（#569，7 条）：`DatabaseConnectionStore.saveConfigs` 必须先完成全部密码的 Keychain 写入（`setReportingErrors`，失败抛出 `KeychainStoreError`），最后才把脱敏配置写入 `UserDefaults`；不得用吞错的 `set` 无论成败都落盘——否则 Keychain 写入失败（如锁定的 `errSecInteractionNotAllowed`）被静默忽略，界面把「密码已丢失」的配置呈现为保存成功，重启后 `loadConfigs` 无法恢复凭据。`DatabaseViewModel.addConfig`/`updateConfig`/`removeConfig` 改为 `throws` 且持久化成功才更新内存 `configs`，表单据此保留输入并报错；`KeychainStore` 可注入以便测试替换后端。由 `DatabaseConnectionCredentialPersistenceTests` 锁定；改动 `saveConfigs` 的落盘时机或视图模型的凭据保存链路时优先跑对应测试文件。
 - **工具栏语句计数的 memo 与发布门禁**（#1254，9 条）：`MainView.toolbar` 不得在每次 body 求值时同步 `SQLStatementParser.split(queryText).count`——普通编辑与无关的 ViewModel 发布（`isLoading`/`queryResult`/`errorMessage`）都会在主线程重复整段词法解析，长脚本下卡顿。修复为 `StatementCountCache` 按文本 memo（文本不变命中缓存、不重复解析，文本变化才重算），`DatabaseViewModel.queryText` 的 `didSet` 经 `refreshStatementCount()` 更新存储值 `statementCount`（仅当计数变化才发布），init 手动 seeding 一次；工具栏读取 O(1) 的 `viewModel.statementCount`。由 `StatementCountCacheTests`（缓存语义）与 `DatabaseViewModelStatementCountTests`（VM 集成）锁定；改动 `StatementCountCache`、`queryText` 的 `didSet` 或工具栏计数来源时优先跑对应测试文件。
 - **MySQL 重复列名按位置解码**（#585，4 条）：`MySQLConnection.query` 解码结果行时必须按 `columnDefinitions` 与 `values` 的位置对应逐列构造 `MySQLData`（`decodeRow`），不得对每个列定义调用 mysql-nio 的 `row.column(name)`——SQL 允许重复列名（`SELECT a.id, b.id`、多表 JOIN），而 `row.column(name)` 按名字返回**首个**匹配列，会让后面的同名列错显首列的值，界面静默展示错误数据；NULL 列也须按位置解码为 `.null`，不得回填首列值。唯一列名的正常路径行为须保持。由 `MySQLDuplicateColumnDecodingTests` 用手工拼装的 `ColumnDefinition41` 协议包构造重复列名 `MySQLRow` 锁定；改动 `decodeRow` 或结果行解码循环时优先跑对应测试文件。
+- **初始配置后台加载与插件懒创建**（4 条）：`DatabaseViewModel(loadSavedConfigs: true)` 不再在 MainActor 同步 `loadConfigs()`（Keychain `SecItemCopyMatching` 可阻塞主线程并弹授权框），先立即给出内存 demo 配置，再由 `Task.detached` 后台调用 `loadConfigs(keychain:allowInteraction: false, defaults:)`（`stringWithoutPrompt` 免交互读）回填已存配置；代际 `initialLoadGeneration` 保证加载期间发生 `addConfig`/`updateConfig`/`removeConfig` 时丢弃晚到的旧快照（AGENTS.md 异步写回身份校验）；`lastSelectedConfigID` 与 `saveConfigs` 均跟随注入的 `defaults`，侧边栏 `onAppear` 改为 `autoConnectAfterInitialLoadIfNeeded()` 等加载完再自动重连。`DatabaseManagerPlugin` 默认禁用（`.disabledByDefault`）但会在启动目录装配时实例化，`viewModel` 改为 `viewModelStorage` 按需懒创建，`onShutdown`/`onDisable` 只清已存在实例，避免未启用插件构造 ViewModel。由 `DatabaseInitialLoadOffMainTests` 用门闩 Keychain 后端锁定；改动初始加载、`autoConnect` 入口或插件生命周期属性时优先跑对应测试文件。
 
 ## 测试用例清单
 
@@ -362,8 +363,12 @@ DatabaseManagerPlugin Manage SQLite, MySQL, PostgreSQL, and Redis
 | 186 | MySQL 索引自省 | describeTable 必须用 SHOW INDEX 还原全部已有索引（回归 #584） | 5 行 SHOW INDEX 采样（PRIMARY / idx_name×2 / idx_email / ft_body） | 调用 `MySQLIntrospector.describeTable` | indexes 名为 `PRIMARY/idx_name/idx_email/ft_body`，复合列序按 Seq_in_index，唯一性与 Index_type 正确 | P1 | ✅ 已覆盖 | `describeTablePopulatesIndexesFromShowIndex` |
 | 187 | MySQL 索引自省 | 基于真实索引集，新增同名索引被本地重名校验拒绝（回归 #584） | 自省返回含 idx_name 的索引集 | 构造 `SchemaChangeManager` 后 `stageAddIndex(idx_name)` | 抛出 `duplicateIndex("idx_name")`，不再漏检 | P1 | ✅ 已覆盖 | `existingIndexNameBlocksAddIndex` |
 | 188 | MySQL 索引自省 | 已有索引可暂存删除，主键索引仍受保护（回归 #584） | 自省返回含 PRIMARY 与 idx_name 的索引集 | `stageDropIndex(idx_name)` 与 `stageDropIndex(PRIMARY)` | idx_name 进入暂存，PRIMARY 抛出 `protectedIndex` | P2 | ✅ 已覆盖 | `existingIndexCanBeDroppedWhilePrimaryIsProtected` |
+| 189 | 初始配置后台加载 | 初始加载立即返回，后台免交互读 Keychain 且不占主线程 | 门闩锁住假 Keychain 读取并预置已存配置 | 构造 `loadSavedConfigs: true` 的 ViewModel → 断言立即返回 → 放开门闩并等待加载完成 | init 在 500ms 内返回且先给 demo 配置；读取全部 `allowInteraction == false` 且不在主线程；加载后恢复密码 | P0 | ✅ 已覆盖 | `initialLoadReturnsImmediatelyAndReadsKeychainOffMainWithoutPrompt` |
+| 190 | 初始配置后台加载 | 初始加载未完成时新增配置，晚到的旧加载结果不得覆盖用户修改 | 门闩锁住初始 Keychain 读取 | 加载挂起时 `addConfig` → 放开门闩让旧快照晚到 → 等待加载结束 | 用户新增配置保留，旧快照配置不混入列表 | P0 | ✅ 已覆盖 | `staleInitialLoadDoesNotOverwriteUserConfigAddedWhileLoading` |
+| 191 | 初始配置后台加载 | `allowInteraction=false` 走免弹窗读取且只写指定 UserDefaults | 隔离 `UserDefaults` 套件并预置 2 个连接密码 | 分别用 `allowInteraction` false/true 调 `loadConfigs` | false 全部传给后端 `allowInteraction == false`，true 全为 true，互不污染 `.standard` | P1 | ✅ 已覆盖 | `loadConfigsWithoutInteractionAvoidsPromptAndIsolatesDefaults` |
+| 192 | 插件懒创建 | 默认禁用插件实例化时不提前创建 `DatabaseViewModel` | 插件策略为 `.disabledByDefault` | `DatabaseManagerPlugin()` 构造后立即检查观察点 | `hasCreatedViewModelForTesting == false` | P1 | ✅ 已覆盖 | `disabledPluginConstructionDoesNotCreateViewModelEagerly` |
 
-> 说明：全部 **188 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **192 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 >
 > 变异验证（#559）：M1 将 `loadSchemas` 的写目标还原为 `databasesByConfig[config.id] = result` → `loadSchemasDoesNotOverwriteDatabaseCache`、`loadSchemasPopulatesSchemaCache` 转红（数据库缓存被 schema 覆盖、schema 缓存恒空）；M2 删除 `loadSchemas` 的 `schemasByConfig[config.id] = result` 写入 → `loadSchemasPopulatesSchemaCache` 转红（schema 缓存恒空）；M3 将 `loadDatabases` 的写目标改为 `schemasByConfig[config.id] = result` → `loadDatabasesPopulatesDatabaseCacheOnly`、`databaseCacheHitDoesNotRequeryAfterSchemaLoad`、`loadSchemasDoesNotOverwriteDatabaseCache` 转红（数据库缓存写错位置且缓存失效重新查询）。三处变异均单独施加并确认转红后还原，最终 103 条全绿。
@@ -395,21 +400,21 @@ DatabaseManagerPlugin Manage SQLite, MySQL, PostgreSQL, and Redis
 
 ## 覆盖率统计
 
-- P0: 已覆盖 92 / 92
-- P1: 已覆盖 92 / 92
+- P0: 已覆盖 94 / 94
+- P1: 已覆盖 94 / 94
 - P2: 已覆盖 4 / 4
-- **合计: 188 / 188**（仅表示清单场景，非源码覆盖率）
+- **合计: 192 / 192**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（92 条）
-- **P1**: 其余功能性用例（90 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（94 条）
+- **P1**: 其余功能性用例（94 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（4 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 185 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 192 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

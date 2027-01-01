@@ -40,6 +40,10 @@ public final class LSPService: ObservableObject, SuperLog {
 
     // 测试注入点：避免单测启动真实 LSP 进程。
     var ensureServerOverrideForTesting: (@MainActor (_ languageId: String, _ projectPath: String) async -> LanguageServer?)? = nil
+    var diagnosticsFilterComputeForTesting: (@Sendable (
+        _ diagnostics: [Diagnostic],
+        _ readyBuildServerPath: String?
+    ) async -> [Diagnostic])? = nil
     var serverFactoryForTesting: (@MainActor (
         _ languageId: String,
         _ config: LSPConfig.ServerConfig,
@@ -54,6 +58,8 @@ public final class LSPService: ObservableObject, SuperLog {
     private var pendingChanges: [LanguageServer.DocumentChange] = []
     private var latestDocumentSnapshot: String?
     private var diagnosticsStabilizationDeadline: Date?
+    private var diagnosticsFilterSequence: UInt64 = 0
+    private var diagnosticsFilterTask: Task<Void, Never>?
     
     public var onHover: ((String?) -> Void)?
     
@@ -411,6 +417,7 @@ public final class LSPService: ObservableObject, SuperLog {
         currentVersion = version
         latestDocumentSnapshot = text
         pendingChanges.removeAll()
+        invalidateDiagnosticsFilter()
         currentDiagnostics = []
 
         do {
@@ -1104,6 +1111,7 @@ public final class LSPService: ObservableObject, SuperLog {
         _ = await ensureServer(for: languageId, projectPath: root)
         guard lifecycleGeneration == refreshGeneration, !Task.isCancelled, let server else { return }
 
+        invalidateDiagnosticsFilter()
         currentDiagnostics = []
         pendingChanges.removeAll()
         diagnosticsStabilizationDeadline = nil
@@ -1228,6 +1236,7 @@ public final class LSPService: ObservableObject, SuperLog {
         server = nil
         currentURI = nil
         currentVersion = 0
+        invalidateDiagnosticsFilter()
         currentDiagnostics = []
         activeLanguageId = nil
         isAvailable = false
@@ -1247,6 +1256,7 @@ public final class LSPService: ObservableObject, SuperLog {
         changeDebounceTask = nil
         currentURI = nil
         currentVersion = 0
+        invalidateDiagnosticsFilter()
         currentDiagnostics = []
         latestDocumentSnapshot = nil
         pendingChanges.removeAll()
@@ -1352,7 +1362,13 @@ public final class LSPService: ObservableObject, SuperLog {
         return FileManager.default.fileExists(atPath: compileDatabasePath) ? buildServerPath : nil
     }
 
-    private func handlePublishDiagnostics(_ params: PublishDiagnosticsParams) {
+    private func invalidateDiagnosticsFilter() {
+        diagnosticsFilterSequence &+= 1
+        diagnosticsFilterTask?.cancel()
+        diagnosticsFilterTask = nil
+    }
+
+    func handlePublishDiagnostics(_ params: PublishDiagnosticsParams) {
         guard let currentURI else { return }
         guard params.uri == currentURI else { return }
         if let deadline = diagnosticsStabilizationDeadline,
@@ -1363,19 +1379,46 @@ public final class LSPService: ObservableObject, SuperLog {
         }
         diagnosticsStabilizationDeadline = nil
         let readyBuildServerPath = readyBuildServerPathForDiagnostics()
-        let knownModuleNames = readyBuildServerPath.map {
-            LSPDiagnosticBuildContextPolicy.knownModuleNames(inCompileDatabaseForBuildServerPath: $0)
-        } ?? []
-        currentDiagnostics = LSPDiagnosticBuildContextPolicy.filteredDiagnostics(
-            params.diagnostics,
-            buildServerPathAvailable: readyBuildServerPath != nil,
-            knownModuleNames: knownModuleNames
-        )
+        let uri = currentURI
+        let openGeneration = documentOpenGeneration
+        let diagnostics = params.diagnostics
+        let computeOverride = diagnosticsFilterComputeForTesting
+
+        invalidateDiagnosticsFilter()
+        let sequence = diagnosticsFilterSequence
+        let computeTask = Task.detached(priority: .userInitiated) {
+            if let computeOverride {
+                return await computeOverride(diagnostics, readyBuildServerPath)
+            }
+            return LSPDiagnosticBuildContextPolicy.filteredDiagnostics(
+                diagnostics,
+                readyBuildServerPath: readyBuildServerPath
+            )
+        }
+        diagnosticsFilterTask = Task { @MainActor [weak self] in
+            let filtered = await computeTask.value
+            guard let self, !Task.isCancelled else { return }
+            guard self.diagnosticsFilterSequence == sequence,
+                  self.currentURI == uri,
+                  self.documentOpenGeneration == openGeneration else { return }
+            self.currentDiagnostics = filtered
+        }
     }
 }
 
 extension LSPService {
     var currentURIForTesting: String? { currentURI }
+
+    func setDocumentContextForTesting(uri: String?, generation: UInt64) {
+        invalidateDiagnosticsFilter()
+        currentURI = uri
+        documentOpenGeneration = generation
+        currentDiagnostics = []
+    }
+
+    func waitForDiagnosticsFilterForTesting() async {
+        await diagnosticsFilterTask?.value
+    }
     var serverForTesting: LanguageServer? { server }
     var inFlightOpenURIForTesting: String? { inFlightOpenURI }
     var pendingChangesCountForTesting: Int { pendingChanges.count }

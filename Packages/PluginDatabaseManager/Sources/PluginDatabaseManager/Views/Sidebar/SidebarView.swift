@@ -60,7 +60,7 @@ public struct SidebarView: View {
             }
         }
         .onAppear {
-            viewModel.autoConnectIfNeeded()
+            Task { await viewModel.autoConnectAfterInitialLoadIfNeeded() }
         }
     }
 

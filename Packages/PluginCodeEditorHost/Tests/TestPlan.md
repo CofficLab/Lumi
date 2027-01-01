@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginCodeEditorHost 的实现包，包含 14 个主要类型；当前测试覆盖 257 条用例。
+PluginCodeEditorHost 的实现包，包含 14 个主要类型；当前测试覆盖 261 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 29 个，用例总数: 258
+测试文件: 29 个，用例总数: 262
 
 核心组件（源码目录）:
 - `Editor/`
@@ -334,8 +334,14 @@ PluginCodeEditorHost 的实现包，包含 14 个主要类型；当前测试覆�
 | 255 | EditorSessionCloseRestoration | 左侧关闭吃掉活跃 Tab 后必须恢复参考 Tab（**回归 #588**） | A、B、C 打开，活动为 B | closeToLeft(of: C) | 活动/currentFileURL/正文均为 C，tabs 只剩 C | P0 | ✅ 已覆盖 | `testCloseToLeftRestoresReferenceTab` |
 | 256 | EditorSessionCloseRestoration | 右侧关闭吃掉活跃 Tab 后必须恢复参考 Tab（**回归 #588**） | A、B、C 打开，活动为 C | closeToRight(of: A) | 活动/currentFileURL/正文均为 A，tabs 只剩 A，加载已收尾 | P0 | ✅ 已覆盖 | `testCloseToRightRestoresReferenceTab` |
 | 257 | EditorSessionCloseRestoration | 在途加载期间关闭该 Tab，晚到结果不得写回 buffer（**回归 #588 / #206**） | A 已加载，B 的加载仍在飞行中 | 立即关闭 B 并等待 | 活动/currentFileURL/正文均为 A，B 的晚到加载不污染 buffer | P0 | ✅ 已覆盖 | `testCloseDuringInFlightLoadDoesNotResurrectClosedDocument` |
+| 258 | LSPDiagnosticsFilter | 后台过滤结果与原同步过滤等价且 `.compile` mtime 变化使缓存失效 | 临时目录写入 `.compile` 模块列表 | 分别用无 buildServer / 有 buildServer / 改 mtime 后调用新入口 | 与旧 `filteredDiagnostics` 结果逐条一致，无 `"no such module"` 时零 IO 直通 | P1 | ✅ 已覆盖 | `testOffMainFilterMatchesLegacyFilterAndInvalidatesCacheByMtime` |
+| 259 | LSPDiagnosticsFilter | 后台并发读 `.compile` 缓存与并发重写不得产生跨代撕裂的模块集合 | 原子重写 `.compile` 写 2 元素模块对并递增 mtime | 16 个读任务并发读缓存+过滤，20 个写任务并发更新文件 | 每次读到的都是完整代际集合，不出现跨代拼接或越界结果 | P1 | ✅ 已覆盖 | `testKnownModuleNamesConcurrentAccessNeverReturnsMixedGenerationSets` |
+| 260 | LSPDiagnosticsFilter | 同一文档先发的慢过滤晚到不得覆盖后发的过滤结果 | 用门闩锁住第 1 次后台过滤计算 | 先发慢请求，再发快请求并等其完成，最后放行慢请求 | `currentDiagnostics` 始终保留快请求的结果，慢结果丢弃 | P0 | ✅ 已覆盖 | `testLSPServiceOutOfOrderFilterResultsOnlyNewestWritesBack` |
+| 261 | LSPDiagnosticsFilter | 文档代际变化后旧过滤晚到不得写回；真实后台过滤结果正常发布 | 同一 URI 先启动挂起过滤再把代际从 10 切到 11；另起实例跑真实过滤 | 放开门闩并等待；再用含 `No such module` 与普通错误的参数触发真实后台过滤 | 代际切换后列表保持空不被旧结果污染；真实过滤正确抑制无构建上下文时的缺模块提示、保留普通错误 | P0 | ✅ 已覆盖 | `testLSPServiceStaleFilterDroppedAfterGenerationChangeAndRealFilterWritesBack` |
 
-> 说明：全部 **257 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：258–261 为本次追加的 LSP diagnostics 后台过滤回归用例；上方 257 条统计、重复 ID 207 与未登记清单为既有状态，本次未改动。
+
+> 说明：全部 **261 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 > 变异验证（**#588**，`EditorSessionService.restoreAfterClose` + V2 `sessions.close`）：
@@ -350,21 +356,21 @@ PluginCodeEditorHost 的实现包，包含 14 个主要类型；当前测试覆�
 
 ## 覆盖率统计
 
-- P0: 已覆盖 36 / 36
-- P1: 已覆盖 202 / 202
+- P0: 已覆盖 38 / 38
+- P1: 已覆盖 205 / 205
 - P2: 已覆盖 19 / 19
-- **合计: 257 / 257**（仅表示清单场景，非源码覆盖率）
+- **合计: 261 / 261**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（36 条）
-- **P1**: 其余功能性用例（202 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（38 条）
+- **P1**: 其余功能性用例（205 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（19 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 257 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 261 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginConversationList 的实现包，包含 15 个主要类型；当前测试覆盖 93 条用例。
+PluginConversationList 的实现包，包含 15 个主要类型；当前测试覆盖 97 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 15 个，用例总数: 93
+测试文件: 15 个，用例总数: 97
 
 核心组件（源码目录）:
 - `Helpers/`
@@ -152,8 +152,12 @@ PluginConversationList 的实现包，包含 15 个主要类型；当前测试�
 | 91 | ConversationStableOrder | 新建项插顶而未见的更早创建项留底 | 已有 A、B 两行已加载 | 同次快照含新项与创建时间早于水位线的未见项 | [新项, A, B, 更早未见项] | P1 | ✅ 已覆盖 | `newItemInsertsAtTopWhileUnseenOlderItemStaysAtBottom` |
 | 92 | ConversationListViewModel | 删除会话只移除该行，其余相对位置不变且不得残留幽灵行 | A/B/C 已加载且 B 收到新消息不浮动 | 从管理器移除 A 后 reload | 列表变为 [B, C] | P0 | ✅ 已覆盖 | `deletingConversationRemovesRowWithoutMovingOthers` |
 | 93 | ConversationListViewModel | 新建项挤出首屏底部行后翻页不得丢失或重复 | 45 条对话首屏 40 条，新建 1 条把第 40 条挤出首屏 | reload 后再 loadNextPage | 首屏为 [新项 + 前 39 条]，翻页后共 46 条且无重复、含被挤出项 | P0 | ✅ 已覆盖 | `pushedOutBottomRowLoadsOnNextPageWithoutLossOrDuplication` |
+| 94 | ConversationListFooterMode | 分页页脚只在真正翻页时转圈，空闲用触发器、失败给重试入口 | 任意 hasMore/isLoadingMore/hasLoadError 组合 | 调用 mode 纯函数 | 仅 isLoadingMore 时返回 loading，失败且 hasMore 返回 retry | P1 | ✅ 已覆盖 | `footerModeNeverShowsSpinnerWhenIdleOrFailed` |
+| 95 | ConversationListFooterMode | 翻页失败后页脚状态与真实加载/重试状态机一致 | 45 条会话首屏 40 条，注入分页读取失败 | loadNextPage 失败后清除故障再重试 | 失败时映射 retry 而非转圈，恢复后 45 条全加载且 hasMore 关闭 | P1 | ✅ 已覆盖 | `footerModeTracksRealLoadNextPageFailureAndRetry` |
+| 96 | ConversationListViewModel | 连续结构变更突发不得背靠背全量重读列表 | 首屏 5 条已加载，节流窗口 0.25s | 同步连发 30 次 conversationsChanged，随后改标题 | 窗口内合并为少量分页请求且首刷不吞，孤立改标题及时反映 | P0 | ✅ 已覆盖 | `eventReloadBurstCoalescesIntoFewReloadsInsteadOfOnePerEvent` |
+| 97 | ConversationListViewModel | 列表取消订阅后挂起的尾刷不得再发起分页读取 | 首刷完成且进入节流窗口，排入尾刷任务 | 立即调用 cancel 并等待超过节流窗口 | 分页请求计数保持不变，无残留尾刷执行 | P0 | ✅ 已覆盖 | `cancelStopsPendingTrailingReload` |
 
-> 说明：全部 **93 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **97 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 >
 > 变异验证（#637）：移除 `.selectedConversationChanged` 分支里的 `attentionStore.markRead` → `externalSelectionChangeMarksConversationAsRead` 转红（外部选中后绿点残留），列表行点击的 markRead 既有用例仍绿。变异确认转红后还原，最终 81 条全绿。
@@ -163,21 +167,21 @@ PluginConversationList 的实现包，包含 15 个主要类型；当前测试�
 
 ## 覆盖率统计
 
-- P0: 已覆盖 20 / 20
-- P1: 已覆盖 62 / 62
+- P0: 已覆盖 22 / 22
+- P1: 已覆盖 64 / 64
 - P2: 已覆盖 11 / 11
-- **合计: 93 / 93**（仅表示清单场景，非源码覆盖率）
+- **合计: 97 / 97**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
 - **P0**: 核心位置/数据安全与失效类行为（20 条）
-- **P1**: 其余功能性用例（62 条）
+- **P1**: 其余功能性用例（64 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（11 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 93 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 97 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "bf48730c7c28703c6767a415c1c7d69774fbe161",
-        "version" : "1.11.1"
+        "revision" : "6d7b5c42c6495c9ec9351f64175f7aa9c480f658",
+        "version" : "1.11.2"
       }
     },
     {
@@ -150,8 +150,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiKitMarkdown.git",
       "state" : {
-        "revision" : "78b57d475d96f0a681a097dfd151056b1d8a7848",
-        "version" : "1.0.2"
+        "revision" : "e14cc3e401f6ceb8ee9019bca3722f64c887c4eb",
+        "version" : "1.0.3"
       }
     },
     {
@@ -528,8 +528,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProvidersLayout.git",
       "state" : {
-        "revision" : "0df572d7082397934ac489b3ea83e339b2a2d84b",
-        "version" : "1.1.1"
+        "revision" : "6a3098bb8b4996703d743f00df784427d8fc403e",
+        "version" : "1.1.3"
       }
     },
     {
@@ -537,8 +537,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/ProviderToolManager.git",
       "state" : {
-        "revision" : "dbe3c018888904fd83252a5831e55fe98655ffc2",
-        "version" : "1.0.5"
+        "revision" : "ff469af4d2c70594e70ec9de9a4a4e9f97e7891c",
+        "version" : "1.0.6"
       }
     },
     {

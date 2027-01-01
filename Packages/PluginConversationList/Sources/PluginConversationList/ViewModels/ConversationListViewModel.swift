@@ -56,17 +56,22 @@ final class ConversationListViewModel: ObservableObject {
     private var contextObserverHandle: (any ConversationListContext.ObserverHandle)?
     private var attentionObserverHandle: (any ConversationAttentionStore.ObserverHandle)?
     private var projectObserverHandle: (any ProjectProvidingObserverHandle)?
+    private let eventReloadThrottleInterval: TimeInterval
+    private var lastEventReloadStartedAt: Date = .distantPast
+    private var eventReloadFlushTask: Task<Void, Never>?
 
     init(
         context: ConversationListContext,
         attentionStore: ConversationAttentionStore,
         scope: Scope,
-        localizedString: @escaping (String) -> String = { pluginLocalization.string($0) }
+        localizedString: @escaping (String) -> String = { pluginLocalization.string($0) },
+        eventReloadThrottleInterval: TimeInterval = 0.4
     ) {
         self.context = context
         self.attentionStore = attentionStore
         self.scope = scope
         self.localizedString = localizedString
+        self.eventReloadThrottleInterval = max(0, eventReloadThrottleInterval)
         self.selectedConversationID = context.selectedConversationID
         self.immediateSelectionID = context.selectedConversationID
         self.resolvedProjectPath = effectiveProjectPath
@@ -112,6 +117,8 @@ final class ConversationListViewModel: ObservableObject {
         attentionObserverHandle = nil
         projectObserverHandle?.cancel()
         projectObserverHandle = nil
+        eventReloadFlushTask?.cancel()
+        eventReloadFlushTask = nil
     }
 
     // MARK: - Derived
@@ -334,12 +341,36 @@ final class ConversationListViewModel: ObservableObject {
 
     // MARK: - Private
 
+    /// 事件触发的刷新做「立即首刷 + 窗口内合并尾刷」节流：
+    /// 单个结构事件延迟与原先一致；`.markedActive` / `.updated` 突发时，
+    /// 不会背靠背连续全量重读列表，而是每个节流窗口最多合并为一次尾刷。
     private func scheduleReload() {
         if isReloading {
             reloadPending = true
-        } else {
-            Task { @MainActor in
-                await reload()
+            return
+        }
+
+        let now = Date()
+        let elapsed = now.timeIntervalSince(lastEventReloadStartedAt)
+        if eventReloadFlushTask == nil, elapsed >= eventReloadThrottleInterval {
+            lastEventReloadStartedAt = now
+            Task { @MainActor [weak self] in
+                await self?.reload()
+            }
+            return
+        }
+
+        guard eventReloadFlushTask == nil else { return }
+        let delay = max(0.01, eventReloadThrottleInterval - elapsed)
+        eventReloadFlushTask = Task { @MainActor [weak self] in
+            try? await Task.sleep(nanoseconds: UInt64(delay * 1_000_000_000))
+            guard let self, !Task.isCancelled else { return }
+            self.eventReloadFlushTask = nil
+            if self.isReloading {
+                self.reloadPending = true
+            } else {
+                self.lastEventReloadStartedAt = Date()
+                await self.reload()
             }
         }
     }

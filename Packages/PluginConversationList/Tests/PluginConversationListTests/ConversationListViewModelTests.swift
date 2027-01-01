@@ -1148,3 +1148,127 @@ private final class StubConversationStateProvider: ConversationStateProviding {
         }
     }
 }
+
+// MARK: - 分页页脚转圈收敛与事件刷新节流
+
+@Test @MainActor func footerModeNeverShowsSpinnerWhenIdleOrFailed() {
+    #expect(ConversationListFooterMode.mode(hasMore: false, isLoadingMore: false, hasLoadError: false) == .hidden)
+    #expect(ConversationListFooterMode.mode(hasMore: false, isLoadingMore: true, hasLoadError: false) == .hidden)
+    #expect(ConversationListFooterMode.mode(hasMore: true, isLoadingMore: true, hasLoadError: false) == .loading)
+    #expect(ConversationListFooterMode.mode(hasMore: true, isLoadingMore: false, hasLoadError: false) == .loadTrigger)
+    #expect(ConversationListFooterMode.mode(hasMore: true, isLoadingMore: false, hasLoadError: true) == .retry)
+}
+
+@Test @MainActor func footerModeTracksRealLoadNextPageFailureAndRetry() async {
+    let base = Date()
+    let many = (0..<45).map { index in
+        ConversationSummary(
+            id: UUID(), title: "C\(index)", createdAt: base,
+            updatedAt: base.addingTimeInterval(-Double(index) * 60), projectPath: nil
+        )
+    }
+    let conversations = DelayedConversationManager(summaries: many)
+    let viewModel = ConversationListViewModel(
+        context: makeListContext(conversations: conversations),
+        attentionStore: ConversationAttentionStore(),
+        scope: .all
+    )
+    await viewModel.reload()
+    #expect(viewModel.conversations.count == 40)
+    #expect(ConversationListFooterMode.mode(
+        hasMore: viewModel.hasMore,
+        isLoadingMore: viewModel.isLoadingMore,
+        hasLoadError: viewModel.hasLoadError
+    ) == .loadTrigger)
+
+    conversations.setPageLoadError(TestPageLoadError())
+    await viewModel.loadNextPage()
+    #expect(viewModel.hasLoadError)
+    #expect(!viewModel.isLoadingMore)
+    #expect(ConversationListFooterMode.mode(
+        hasMore: viewModel.hasMore,
+        isLoadingMore: viewModel.isLoadingMore,
+        hasLoadError: viewModel.hasLoadError
+    ) == .retry)
+
+    conversations.setPageLoadError(nil)
+    await viewModel.loadNextPage()
+    #expect(viewModel.conversations.count == 45)
+    #expect(!viewModel.hasMore)
+    #expect(ConversationListFooterMode.mode(
+        hasMore: viewModel.hasMore,
+        isLoadingMore: viewModel.isLoadingMore,
+        hasLoadError: viewModel.hasLoadError
+    ) == .hidden)
+    viewModel.cancel()
+}
+
+@Test @MainActor func eventReloadBurstCoalescesIntoFewReloadsInsteadOfOnePerEvent() async throws {
+    let base = Date()
+    let initial = (0..<5).map { index in
+        ConversationSummary(
+            id: UUID(), title: "C\(index)", createdAt: base,
+            updatedAt: base.addingTimeInterval(-Double(index) * 60), projectPath: nil
+        )
+    }
+    let conversations = DelayedConversationManager(summaries: initial)
+    let context = makeListContext(conversations: conversations)
+    let viewModel = ConversationListViewModel(
+        context: context,
+        attentionStore: ConversationAttentionStore(),
+        scope: .all,
+        localizedString: englishTableLocalizedString,
+        eventReloadThrottleInterval: 0.25
+    )
+    await viewModel.reload()
+    let baseline = conversations.pageRequestCount
+    #expect(baseline > 0)
+
+    for _ in 0..<30 {
+        context.markConversationsChanged()
+    }
+    try? await Task.sleep(for: .milliseconds(600))
+    let delta = conversations.pageRequestCount - baseline
+    #expect(delta >= 1, "节流不得把刷新彻底吞掉")
+    #expect(delta <= 4, "30 次连续变更事件不得背靠背全量重读列表，实际请求页数增量 \(delta)")
+
+    conversations.retitle("Renamed", at: 0)
+    context.markConversationsChanged()
+    let sawRename = await waitUntil {
+        viewModel.conversations.contains(where: { $0.title == "Renamed" })
+    }
+    #expect(sawRename, "节流窗口外的孤立事件仍应及时完成刷新")
+    viewModel.cancel()
+}
+
+@Test @MainActor func cancelStopsPendingTrailingReload() async throws {
+    let base = Date()
+    let initial = (0..<3).map { index in
+        ConversationSummary(
+            id: UUID(), title: "C\(index)", createdAt: base,
+            updatedAt: base.addingTimeInterval(-Double(index) * 60), projectPath: nil
+        )
+    }
+    let conversations = DelayedConversationManager(summaries: initial)
+    let context = makeListContext(conversations: conversations)
+    let viewModel = ConversationListViewModel(
+        context: context,
+        attentionStore: ConversationAttentionStore(),
+        scope: .all,
+        localizedString: englishTableLocalizedString,
+        eventReloadThrottleInterval: 0.3
+    )
+    await viewModel.reload()
+    context.markConversationsChanged()
+    let settled = await waitUntil { conversations.pageRequestCount >= 2 }
+    #expect(settled)
+    try? await Task.sleep(for: .milliseconds(50))
+
+    let baseline = conversations.pageRequestCount
+    context.markConversationsChanged()
+    context.markConversationsChanged()
+    viewModel.cancel()
+
+    try? await Task.sleep(for: .milliseconds(450))
+    #expect(conversations.pageRequestCount == baseline, "cancel 后挂起的尾刷不得再发起分页读取")
+}

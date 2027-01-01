@@ -16,7 +16,7 @@ import SwiftUI
 
 /// 工具管理插件。
 @MainActor
-public final class PluginToolManager: SuperPlugin, PluginDataMigrating, SuperLog {
+public final class PluginToolManager: SuperPlugin, AsyncSuperPlugin, PluginDataMigrating, SuperLog {
     nonisolated static let logger = Logger(subsystem: "com.coffic.lumi.plugin.tool-manager", category: "Plugin")
     public nonisolated static let emoji = "🔧"
     nonisolated static let verbose = false
@@ -175,6 +175,40 @@ public final class PluginToolManager: SuperPlugin, PluginDataMigrating, SuperLog
                 semaphore.signal()
             }
             semaphore.wait()
+        }
+        service = nil
+        // 内核会按插件归属自动撤回 onBoot 注册的 Provider。
+    }
+
+    /// 异步关闭：后台任务停止、Job 持久化合并队列排空、调用记录缓冲冲刷全部用 `await`
+    /// 完成，不用信号量阻塞 MainActor（`AsyncSuperPlugin` 由内核优先调用，并自带超时保护）。
+    public func onShutdownAsync(kernel: KernelCoreContainer) async throws {
+        agentLoopToolCallsObserver?.cancel()
+        agentLoopToolCallsObserver = nil
+        if let settings = kernel.resolveProvider((any SettingViewProviding).self) {
+            settings.removeEntries(ids: [settingsEntryID])
+        }
+        kernel.resolveProvider((any MessageRenderingProviding).self)?
+            .unregister(id: BackgroundTaskNotification.rendererID)
+
+        backgroundTaskNotificationCoordinator = nil
+        if let registry = backgroundTaskRegistry {
+            if let observerID = backgroundTaskObserverID {
+                await registry.removeObserver(observerID)
+            }
+            let stopped = await registry.stopAll()
+            if stopped > 0 {
+                Self.logger.info("\(Self.t)stopped \(stopped) background task(s) on shutdown")
+            }
+        }
+        backgroundTaskObserverID = nil
+        backgroundTaskRegistry = nil
+
+        if let executionManager = service?.toolExecutionManager {
+            await executionManager.drainPersistenceAsync()
+        }
+        if let recordStore = service?.recordStore {
+            await recordStore.stopFlushTask()
         }
         service = nil
         // 内核会按插件归属自动撤回 onBoot 注册的 Provider。

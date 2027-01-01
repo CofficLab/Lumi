@@ -33,11 +33,21 @@ class FindPanelViewModel: ObservableObject {
 
     @Published var findMethod: FindMethod = .contains {
         didSet {
-            if !findText.isEmpty {
+            if isShowingFindPanel, !findText.isEmpty {
                 find()
             }
         }
     }
+
+    /// 正则缓存键：查找词、查找方式与大小写任一变化才重新编译 `NSRegularExpression`。
+    struct FindRegexCacheKey: Equatable {
+        let findText: String
+        let findMethod: FindMethod
+        let matchCase: Bool
+    }
+
+    var cachedRegexKey: FindRegexCacheKey?
+    var cachedRegex: NSRegularExpression?
 
     @Published var isFocused: Bool = false
 
@@ -89,10 +99,9 @@ class FindPanelViewModel: ObservableObject {
 
     /// Find target's text content changed, we need to re-search the contents and emphasize results.
     @objc private func textDidChange() {
-        // Only update if we have find text
-        if !findText.isEmpty {
-            find()
-        }
+        // 查找面板关闭时保留 findText 供下次打开使用，但打字不应触发全文正则扫描。
+        guard isShowingFindPanel, !findText.isEmpty else { return }
+        find()
     }
 
     /// The contents of the find search field changed, trigger related events.

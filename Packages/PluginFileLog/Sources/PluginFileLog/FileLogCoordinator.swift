@@ -77,10 +77,16 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
     private var persistedHighWatermark = Date.distantPast
 
     private var pollInFlight = false
+    private var tailDrainInFlight = false
+    private let queueSpecificKey = DispatchSpecificKey<UInt8>()
+
+    /// 测试观察：判断当前是否在协调器串行写队列上。
+    var isOnCoordinatorQueue: Bool {
+        DispatchQueue.getSpecific(key: queueSpecificKey) != nil
+    }
 
     /// stop 已发起但仍在等待在途轮询结果落盘（#472）。
     private var isStopping = false
-    private var stopWaitSemaphore: DispatchSemaphore?
 
     /// 读取 OSLog 的实现；测试可替换为假数据，避免依赖真实 logd。
     var logRecordReader: (String, Date) -> [LogRecord]? = { subsystem, sinceDate in
@@ -129,6 +135,7 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
         self.maxRetentionDays = maxRetentionDays
         self.pollInterval = pollInterval
         self.writeDelay = writeDelay
+        queue.setSpecific(key: queueSpecificKey, value: 1)
     }
 
     /// 启动磁盘日志收集
@@ -163,17 +170,35 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
     ///
     /// 在途轮询的结果也要等落盘后才返回（#472），因此不能在 `queue` 上
     /// 同步等待回调——用信号量在调用线程上等收尾完成。
+    private var stopWaitSemaphores: [DispatchSemaphore] = []
+    private var stopWaitContinuations: [CheckedContinuation<Void, Never>] = []
+
+    /// 异步等待停止收尾：不阻塞 MainActor（供 `AsyncSuperPlugin` / 卸载通知使用）。
+    func stopAndWaitAsync() async {
+        await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
+            queue.async { [self] in
+                guard self.isRunning || self.isStopping || self.tailDrainInFlight else {
+                    continuation.resume()
+                    return
+                }
+                self.stopWaitContinuations.append(continuation)
+                self.stopOnQueue()
+            }
+        }
+    }
+
     func stopAndWait() {
         let semaphore = DispatchSemaphore(value: 0)
         queue.async { [self] in
-            guard self.isRunning else {
+            guard self.isRunning || self.isStopping || self.tailDrainInFlight else {
                 semaphore.signal()
                 return
             }
-            self.stopWaitSemaphore = semaphore
+            self.stopWaitSemaphores.append(semaphore)
             self.stopOnQueue()
         }
-        semaphore.wait()
+        // 有界等待：OSLog/logd 异常缓慢时也不让调用线程（可能是主线程）永久挂死。
+        _ = semaphore.wait(timeout: .now() + 15)
     }
 
     private func stopOnQueue() {
@@ -182,24 +207,55 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
         pollTimer?.cancel()
         pollTimer = nil
         if pollInFlight {
-            // 在途读取的结果必须落盘后再关文件，交由轮询回调收尾（#472）。
+            // 在途读取的结果必须落盘后再关文件，交由轮询回调触发停止补读（#472）。
             isStopping = true
             return
         }
-        finalizeStopOnQueue()
+        startTailDrainOnQueue()
     }
 
-    /// 停止收尾：补最后一次 OSLog 读取，把「已产生但还没等到下一轮轮询」
-    /// 的窗口也纳入，再 flush 并关闭文件（#472）。运行在 `queue` 上。
-    private func finalizeStopOnQueue() {
+    /// 停止收尾第一步：把最后一次 OSLog 读取放到 `pollQueue`，避免 2~3 秒的
+    /// `getEntries` 阻塞串行 `queue`（否则期间所有状态/写盘调度都排在它后面）。
+    private func startTailDrainOnQueue() {
+        guard !tailDrainInFlight else { return }
+        guard !isFileLoggingDisabled else {
+            finishStopOnQueue()
+            return
+        }
+        tailDrainInFlight = true
+        isStopping = true
+        let startDate = lastPolledDate
+        let subsystem = self.subsystem
+        let readRecords = self.logRecordReader
+
+        pollQueue.async { [self] in
+            let records = readRecords(subsystem, startDate)
+            self.queue.async { [self] in
+                self.tailDrainInFlight = false
+                if let records, !self.isFileLoggingDisabled {
+                    _ = self.ingest(records, upTo: .distantFuture)
+                }
+                self.finishStopOnQueue()
+            }
+        }
+    }
+
+    /// 停止收尾第二步：所有补读与在途轮询结果已 ingest，写盘并在关闭文件时 fsync。
+    /// 运行在 `queue` 上。
+    private func finishStopOnQueue() {
         isStopping = false
-        drainLogRecordsOnQueue()
+        tailDrainInFlight = false
         writePendingRecords(upTo: .distantFuture)
-        flushCurrentFile()
         closeCurrentFile()
-        if let semaphore = stopWaitSemaphore {
-            stopWaitSemaphore = nil
+        let semaphores = stopWaitSemaphores
+        stopWaitSemaphores.removeAll()
+        for semaphore in semaphores {
             semaphore.signal()
+        }
+        let continuations = stopWaitContinuations
+        stopWaitContinuations.removeAll()
+        for continuation in continuations {
+            continuation.resume()
         }
     }
 
@@ -317,7 +373,7 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
                     if let records, !self.isFileLoggingDisabled {
                         _ = self.ingest(records, upTo: .distantFuture)
                     }
-                    self.finalizeStopOnQueue()
+                    self.startTailDrainOnQueue()
                     return
                 }
                 guard self.isRunning, !self.isFileLoggingDisabled else { return }
@@ -405,24 +461,31 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
         let formatter = DateFormatter()
         formatter.dateFormat = "HH:mm:ss.SSS"
 
-        let records = entries.map { entry in
-            LogRecord(
-                date: entry.date,
-                key: Self.recordKey(for: entry),
-                line: Self.formatEntry(entry, formatter: formatter)
-            )
+        // `getEntries(at:)` 实际返回自启动以来的累计全量日志（position 不裁剪范围）。
+        // 必须先按日期过滤再求值 composedMessage / 格式化——否则每 15 秒会把整个
+        // 进程历史日志全部格式化两遍（line 和 key 各一次）再靠去重集合丢弃。
+        var records: [LogRecord] = []
+        for entry in entries where entry.date >= date {
+            let message = entry.composedMessage
+            let key = Self.recordKey(for: entry, message: message)
+            let line = Self.formatEntry(entry, message: message, formatter: formatter)
+            records.append(LogRecord(date: entry.date, key: key, line: line))
         }
 
         return records
     }
 
-    private static func formatEntry(_ entry: OSLogEntry, formatter: DateFormatter) -> String {
+    private static func formatEntry(
+        _ entry: OSLogEntry,
+        message: String,
+        formatter: DateFormatter
+    ) -> String {
         let time = formatter.string(from: entry.date)
         if let logEntry = entry as? OSLogEntryLog {
             let level = logEntry.level.stringValue
-            return "[\(time)] [\(level)] [\(logEntry.category)] \(entry.composedMessage)\n"
+            return "[\(time)] [\(level)] [\(logEntry.category)] \(message)\n"
         }
-        return "[\(time)] \(entry.composedMessage)\n"
+        return "[\(time)] \(message)\n"
     }
 
     struct LogRecord {
@@ -463,9 +526,9 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
         return (ready, pending)
     }
 
-    static func recordKey(for entry: OSLogEntry) -> String {
+    static func recordKey(for entry: OSLogEntry, message: String) -> String {
         let category = (entry as? OSLogEntryLog)?.category ?? ""
-        return "\(entry.date.timeIntervalSinceReferenceDate)|\(category)|\(entry.composedMessage)"
+        return "\(entry.date.timeIntervalSinceReferenceDate)|\(category)|\(message)"
     }
 
     static func subsystemPredicate(for rootSubsystem: String) -> NSPredicate {
@@ -522,12 +585,9 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
     }
 
     private func flushCurrentFile() {
-        guard let handle = currentFileHandle, !isFileLoggingDisabled else { return }
-        do {
-            try handle.synchronize()
-        } catch {
-            handleFileWriteFailure(error)
-        }
+        // FileHandle.write(contentsOf:) 直接执行 POSIX write 写入内核页缓存，没有用户态
+        // 缓冲需要 flush；这里再调 synchronize() 只是每轮多一次 fsync 落盘（融合进
+        // closeCurrentFile 的关闭 fsync，由内核统一回写脏页，避免周期性 I/O 尖刺）。
     }
 
     private func handleFileWriteFailure(_: Error) {
@@ -643,33 +703,39 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
     func makeDiagnosticsArchive() async throws -> DiagnosticsArchive {
         try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<DiagnosticsArchive, Error>) in
             queue.async { [self] in
-                do {
-                    drainLogRecordsBeforeExport()
-                    _ = writePendingRecords(upTo: .distantFuture)
-                    flushCurrentFile()
-                    let archive = try makeDiagnosticsArchiveOnQueue()
-                    continuation.resume(returning: archive)
-                } catch {
-                    continuation.resume(throwing: error)
+                let buildArchive: () -> Void = { [self] in
+                    self.queue.async { [self] in
+                        _ = self.writePendingRecords(upTo: .distantFuture)
+                        // 文件暂存与 ditto 压缩放到全局并发队列，不占用协调器串行队列。
+                        DispatchQueue.global(qos: .utility).async { [self] in
+                            do {
+                                let archive = try self.makeDiagnosticsArchiveOnQueue()
+                                continuation.resume(returning: archive)
+                            } catch {
+                                continuation.resume(throwing: error)
+                            }
+                        }
+                    }
+                }
+                guard self.isRunning, !self.isFileLoggingDisabled else {
+                    buildArchive()
+                    return
+                }
+                // OSLog 补读放在 `pollQueue`，完成后回到 `queue` 串行 ingest 再归档。
+                let startDate = self.lastPolledDate
+                let subsystem = self.subsystem
+                let readRecords = self.logRecordReader
+                self.pollQueue.async { [self] in
+                    let records = readRecords(subsystem, startDate)
+                    self.queue.async { [self] in
+                        if let records, !self.isFileLoggingDisabled {
+                            _ = self.ingest(records, upTo: .distantFuture)
+                        }
+                        buildArchive()
+                    }
                 }
             }
         }
-    }
-
-    /// 导出诊断前同步补一次 OSLog 读取，把「已产生但还没等到下一轮轮询」的日志
-    /// 也纳入归档。运行在 `queue` 上，与在途轮询结果的回写天然串行，不会丢条目；
-    /// 去重集合与日期高水位共同保证不会重复写入。
-    private func drainLogRecordsBeforeExport() {
-        guard isRunning, !isFileLoggingDisabled else { return }
-        drainLogRecordsOnQueue()
-    }
-
-    /// 同步补一次 OSLog 读取并落盘。运行在 `queue` 上；停止收尾时
-    /// `isRunning` 已为 false，故这里只检查写盘是否被禁用。
-    private func drainLogRecordsOnQueue() {
-        guard !isFileLoggingDisabled else { return }
-        guard let records = logRecordReader(subsystem, lastPolledDate) else { return }
-        _ = ingest(records, upTo: .distantFuture)
     }
 
     private func makeDiagnosticsArchiveOnQueue() throws -> DiagnosticsArchive {
@@ -714,15 +780,31 @@ final class FileLogCoordinator: @unchecked Sendable, SuperLog, DiagnosticsProvid
         process.arguments = ["-c", "-k", "--sequesterRsrc", "--keepParent", source.path, destination.path]
         let errorPipe = Pipe()
         process.standardError = errorPipe
-        try process.run()
-        process.waitUntilExit()
-        // 确定性回收管道 fd：本方法会在诊断导出时反复调用，不能依赖 autorelease pool。
+        // 先并发排空 stderr 再 waitUntilExit，避免错误输出填满 64KB 管道缓冲后子进程卡死。
+        let stderrBox = LockedData()
+        let drainGroup = DispatchGroup()
+        drainGroup.enter()
+        DispatchQueue.global(qos: .utility).async {
+            let data = errorPipe.fileHandleForReading.readDataToEndOfFile()
+            stderrBox.store(data)
+            drainGroup.leave()
+        }
         defer {
             try? errorPipe.fileHandleForReading.close()
             try? errorPipe.fileHandleForWriting.close()
         }
+        do {
+            try process.run()
+        } catch {
+            // 子进程未拉起时也要先关掉管道写端让后台读循环读到 EOF，只由读者 leave 一次。
+            try? errorPipe.fileHandleForWriting.close()
+            drainGroup.wait()
+            throw error
+        }
+        process.waitUntilExit()
+        drainGroup.wait()
         guard process.terminationStatus == 0 else {
-            let error = String(data: errorPipe.fileHandleForReading.readDataToEndOfFile(), encoding: .utf8)
+            let error = String(data: stderrBox.value(), encoding: .utf8)
                 ?? "ditto exited with status \(process.terminationStatus)"
             throw FileLogError.archiveCreationFailed(error.trimmingCharacters(in: .whitespacesAndNewlines))
         }
@@ -789,5 +871,22 @@ extension OSLogEntryLog.Level {
         case .fault:        return "FAULT"
         @unknown default:   return "UNKNOWN"
         }
+    }
+}
+
+private final class LockedData: @unchecked Sendable {
+    private let lock = NSLock()
+    private var data = Data()
+
+    func store(_ newValue: Data) {
+        lock.lock()
+        data = newValue
+        lock.unlock()
+    }
+
+    func value() -> Data {
+        lock.lock()
+        defer { lock.unlock() }
+        return data
     }
 }

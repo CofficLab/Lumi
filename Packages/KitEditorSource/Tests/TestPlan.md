@@ -5,7 +5,7 @@
 KitEditorSource 维护中的 CodeEdit 源码编辑器包（源自 CodeEditApp 的 `CodeEditSourceEditor`）。提供编辑器 UI 与文本编辑能力（语法高亮、Tree-sitter、查找替换等）。 ## 全局技术架构 Lumi 代码编辑器采用分层 + 插件扩展架构。完整说明见 [docs/plans/2026-06-13-editor-architecture.md](../../../docs/plans/2026-06-13-editor-architecture.md)。 ```text 应用装配层 (LumiApp) ↓ 插件扩展层 (Packages/Plugin*) ↓ Host 内部服务 target (EditorService) ↓ ↓ 视图层 (EditorSource) 内核逻辑层 (EditorKernel) ↑ 本 Package ↓ 渲染基础层 (EditorTextView, EditorLanguages, EditorSymbols) ``` ## 本 Package 的位置 | 属性 | 值 | |------|-----| | **层级** | 视图层 | | **职责** | `SourceEditor` SwiftUI 组件；Tree-sitter 语法高亮管线；缩进与文本格式化规则 | | **上游依赖** | `EditorTextView`、`EditorLanguages`、`EditorSymbols`、`TextFormation` | | **下游消费者** | `EditorService`（`SourceEditorAdapter` 绑定）、`E
 
 平台: macOS 14+, iOS 17+
-测试文件: 15 个，用例总数: 71
+测试文件: 17 个，用例总数: 75
 
 核心组件（源码目录）:
 - `EditorSource/`
@@ -39,6 +39,8 @@ KitEditorSource 维护中的 CodeEdit 源码编辑器包（源自 CodeEditApp �
 - **CodeEditSymbols**（15 条）：由 `testAllImageStaticProperties`、`testImageInitWithSymbol`、`testImageInitWithFillVariants` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **Smoke**（1 条）：由 `testCanConstructImages` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **LineFoldCalculatorCrashRepro**（2 条）：由 `testBuildFoldsIgnoresOutOfBoundsFoldAndDoesNotCrash`、`testBuildFoldsIgnoresReverseRangeWhenClosingFold` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **FindPanelLifecycle**（2 条）：由 `testTextDidChangeSkipsScanWhenFindPanelHidden`、`testRegexCacheReusedForSameKeyAndInvalidatedOnOptionChange` 锁定；查找面板隐藏时打字不扫描、相同查询条件复用正则。
+- **LineFoldCoalescing**（2 条）：由 `testRapidBurstEditsCoalesceIntoFewRebuildPasses`、`testSingleEditAfterBurstStillEmitsCompleteFoldStorage` 锁定；连续编辑尾随防抖合并折叠计算且仍产出完整折叠。
 - **MarkdownHighlightOverlap**（5 条）：由 `testStyledRangeContainerWithConflictingCaptures`、`testHighlightRangeOverlapDetection`、`testMultipleOverlappingHighlights` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **SourceEditorCore**（13 条）：由 `testFindMethodDisplayNames`、`testFindPanelModeDisplayNames`、`testFindPanelClearsStaleCurrentMatchIndex` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **StyledRangeContainerExport**（6 条）：由 `testExportHighlightRangesReturnsOnlyNonEmptyCaptures`、`testExportHighlightRangesForUnknownProviderIsEmpty`、`testExportHighlightRangesAfterStorageUpdateShiftsRanges` 等用例锁定；改动该模块时优先跑对应测试文件。
@@ -123,27 +125,31 @@ KitEditorSource 维护中的 CodeEdit 源码编辑器包（源自 CodeEditApp �
 | 69 | FindMethodPickerSubview | 子视图数量不足时不会越界并返回 nil | 空容器或仅含 popup 的容器 | 以序号 1/2 调用 `Subviews.imageView(at:in:)` | 返回 nil，不崩溃 | P0 | ✅ 已覆盖 | `missingSubviewsReturnNil` |
 | 70 | FindMethodPickerSubview | 序号在范围内时返回对应图片视图 | popup + 图标 + chevron | 以序号 1/2/3/-1 调用 | 返回对应 `NSImageView`，越界返回 nil | P1 | ✅ 已覆盖 | `existingSubviewsAreResolved` |
 | 71 | FindMethodPickerSubview | 序号指向非图片视图时返回 nil | popup + 普通 `NSView` | 以序号 0/1 调用 | 均返回 nil | P1 | ✅ 已覆盖 | `nonImageViewReturnsNil` |
+| 72 | FindPanelLifecycle | 查找面板隐藏时文档变化与切换匹配方式不触发全文扫描 | `findText` 非空，`isShowingFindPanel = false` | 触发 `textDidChange` 与 `findMethod` 变更 | `findMatches` 保持空；打开面板后收到文本通知正常命中 2 处；再次关闭后不扫描 | P1 | ✅ 已覆盖 | `testTextDidChangeSkipsScanWhenFindPanelHidden` |
+| 73 | FindPanelLifecycle | 相同条件复用已编译正则并在选项变化时失效，非法正则不污染缓存 | `findText = alpha`，文档含大小写两例 | 连续两次 `find()` 后改 `matchCase`，再试非法正则与合法正则 | 首次缓存实例复用，改 `matchCase` 后重编译且大小写敏感命中 1 处，非法正则后合法查询正常恢复 | P1 | ✅ 已覆盖 | `testRegexCacheReusedForSameKeyAndInvalidatedOnOptionChange` |
+| 74 | LineFoldCoalescing | 25 次连续编辑合并为少量折叠重算而非每次按键全量重算（卡顿回归） | 4 行文档与计行 `LineFoldProvider` | 连续 yield 25 次编辑事件并等待 450ms | 防抖后完成至少一次重算，行级计算次数不超过 3 趟（旧实现约 25 趟） | P0 | ✅ 已覆盖 | `testRapidBurstEditsCoalesceIntoFewRebuildPasses` |
+| 75 | LineFoldCoalescing | 突发编辑合并后仍产出完整有效折叠存储 | 3 行含嵌套行文档 | 连发 10 次编辑事件并读取首个输出 | 输出非空且包含有效折叠区间 | P1 | ✅ 已覆盖 | `testSingleEditAfterBurstStillEmitsCompleteFoldStorage` |
 
 > 说明：全部 **71 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 8 / 8
-- P1: 已覆盖 60 / 60
+- P0: 已覆盖 9 / 9
+- P1: 已覆盖 63 / 63
 - P2: 已覆盖 3 / 3
-- **合计: 71 / 71**（仅表示清单场景，非源码覆盖率）
+- **合计: 75 / 75**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（8 条）
-- **P1**: 其余功能性用例（60 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（9 条）
+- **P1**: 其余功能性用例（63 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 71 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 75 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

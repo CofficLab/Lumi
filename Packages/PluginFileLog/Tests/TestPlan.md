@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginFileLog 的实现包，包含 2 个主要类型；当前测试覆盖 29 条用例。
+PluginFileLog 的实现包，包含 2 个主要类型；当前测试覆盖 33 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 4 个，用例总数: 29
+测试文件: 5 个，用例总数: 33
 
 ## 公开 API
 
@@ -21,6 +21,7 @@ PluginFileLog 的实现包，包含 2 个主要类型；当前测试覆盖 29 �
 - **FileLogCoordinator**（12 条）：由 `preparesLogDirectory`、`matchesLumiAndKitLLMSubsystems`、`recordsReadyToWriteAreChronologicalStableAndRespectCutoff` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **FileLogDeduplicationWatermark**（4 条）：由 `evictedKeysAreNotRewrittenByCumulativeReads`、`boundaryTimestampRecordsAreDedupedAcrossPolls` 等用例锁定；用日期高水位兜底累计读取，保证每条 OSLog 记录最多持久化一次。
 - **FileLogStopDrain**（3 条）：由 `stopDrainsUnpolledWindowBeforeClosing`、`stopAndWaitIngestsInFlightPollResults` 等用例锁定；停止必须补最后一次 OSLog 读取并等在途轮询结果落盘后才关文件，`stopAndWait` 必须等收尾完成，补读不得重复写入已持久化记录（#472）。
+- **FileLogDrainThread**（4 条）：由 `stopTailDrainRunsOffCoordinatorQueue`、`concurrentStopAndWaitCallersAllWake` 等用例锁定；停止补读与诊断导出补读必须在协调器队列与主线程之外执行，并发停止与异步停止都能安全收尾且不重复落盘。
 
 ## 测试用例清单
 
@@ -55,6 +56,10 @@ PluginFileLog 的实现包，包含 2 个主要类型；当前测试覆盖 29 �
 | 27 | FileLogStopDrain | 停止前补最后一次读取，未轮询到的日志不丢失（**回归 #472**） | 假读取器返回一条「上一轮之后产生」的日志，长轮询间隔 | 启动后 `stopAndWait` | 日志文件包含该条记录 | P0 | ✅ 已覆盖 | `stopDrainsUnpolledWindowBeforeClosing` |
 | 28 | FileLogStopDrain | stopAndWait 等在途轮询结果落盘后才关闭文件（**回归 #472**） | 首轮读取被门闩卡住，停止发生在读取在途时 | 释放门闩并等 `stopAndWait` 返回 | 在途记录与收尾补读记录都已落盘 | P0 | ✅ 已覆盖 | `stopAndWaitIngestsInFlightPollResults` |
 | 29 | FileLogStopDrain | 停止时的补读不重复写入已持久化的记录 | 累计读取器反复返回同一条已写入记录 | ingest 一轮后 `stopAndWait` | 该记录在文件中只出现一次 | P1 | ✅ 已覆盖 | `stopDrainDoesNotDuplicatePersistedRecords` |
+| 30 | FileLogDrainThread | 停止补读在协调器队列之外执行且记录不丢失（UI 流畅回归） | 替换读取器记录 `isOnCoordinatorQueue`，长轮询间隔 | `start()` 后 `await stopAndWaitAsync()` | 所有读取调用 `isOnCoordinatorQueue == false`，补读记录写入日志文件 | P0 | ✅ 已覆盖 | `stopTailDrainRunsOffCoordinatorQueue` |
+| 31 | FileLogDrainThread | 并发多次 stopAndWait 全部唤醒且收尾记录只写一次 | 4 个并发 `stopAndWait` 调用与 5s 超时竞速 | 同时触发并发停止 | 5s 内完成（不抛超时），补读行在文件中只出现 1 次 | P0 | ✅ 已覆盖 | `concurrentStopAndWaitCallersAllWake` |
+| 32 | FileLogDrainThread | stopAndWaitAsync 可从主线程等待且补读不在主线程执行 | 读取器模拟 50ms 慢读取并记录线程 | 从 `@MainActor` 调 `await stopAndWaitAsync()` | 调用正常返回，读取全部发生在非主线程且非协调器队列，收尾落盘 | P1 | ✅ 已覆盖 | `stopAndWaitAsyncFromMainActorDoesNotBlockMainThread` |
+| 33 | FileLogDrainThread | 诊断导出补读不在协调器队列或主线程且归档完整 | 替换读取器记录队列与主线程标记 | 从 `@MainActor` 调 `makeDiagnosticsArchive()` 并解压 | 读取不在主线程或协调器队列，解压后 `logs/` 包含补读记录 | P0 | ✅ 已覆盖 | `diagnosticsExportDrainRunsOffCoordinatorAndMainThread` |
 
 > 说明：全部 **29 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
@@ -65,21 +70,21 @@ PluginFileLog 的实现包，包含 2 个主要类型；当前测试覆盖 29 �
 
 ## 覆盖率统计
 
-- P0: 已覆盖 10 / 10
-- P1: 已覆盖 16 / 16
+- P0: 已覆盖 13 / 13
+- P1: 已覆盖 17 / 17
 - P2: 已覆盖 3 / 3
-- **合计: 29 / 29**（仅表示清单场景，非源码覆盖率）
+- **合计: 33 / 33**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（10 条）
-- **P1**: 其余功能性用例（16 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（13 条）
+- **P1**: 其余功能性用例（17 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 29 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 33 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

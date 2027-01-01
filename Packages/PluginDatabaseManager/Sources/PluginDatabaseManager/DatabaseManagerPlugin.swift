@@ -35,7 +35,19 @@ public final class DatabaseManagerPlugin: SuperPlugin, SuperLog {
 
     public static let railTabID = "com.coffic.lumi.plugin.database-manager.sidebar"
 
-    private let viewModel = DatabaseViewModel()
+    /// 默认禁用（`.disabledByDefault`）的插件会在启动目录装配时被实例化，
+    /// 视图模型按需懒创建，避免未启用插件在启动路径构造 ViewModel。
+    private var viewModelStorage: DatabaseViewModel?
+
+    private var viewModel: DatabaseViewModel {
+        if let viewModelStorage { return viewModelStorage }
+        let created = DatabaseViewModel()
+        viewModelStorage = created
+        return created
+    }
+
+    /// 测试观察点：尚未真正启用插件时保持 nil，证明未提前构造重对象。
+    var hasCreatedViewModelForTesting: Bool { viewModelStorage != nil }
 
     public init() {}
 
@@ -147,7 +159,7 @@ public final class DatabaseManagerPlugin: SuperPlugin, SuperLog {
         tools?.remove(id: DatabaseDescribeSchemaV2Tool.toolName)
         tools?.remove(id: DatabaseReadonlyQueryV2Tool.toolName)
         tools?.remove(id: DatabaseSampleTableV2Tool.toolName)
-        viewModel.embeddedEditorProvider = nil
+        viewModelStorage?.embeddedEditorProvider = nil
     }
 
     public func onEnable(kernel: KernelCoreContainer) async throws {
@@ -157,7 +169,7 @@ public final class DatabaseManagerPlugin: SuperPlugin, SuperLog {
 
     public func onDisable(kernel: KernelCoreContainer) async throws {
         try withdrawEditorContributions(kernel: kernel)
-        viewModel.embeddedEditorProvider = nil
+        viewModelStorage?.embeddedEditorProvider = nil
     }
 
     public func onUnregister(kernel: KernelCoreContainer) throws {

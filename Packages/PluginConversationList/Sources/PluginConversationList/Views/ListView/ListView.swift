@@ -9,6 +9,21 @@ import SwiftUI
 /// - 对话变化（增删/标题/项目迁移）由 ViewModel 内部观察并自动刷新。
 ///
 /// View 只依赖 `ConversationListViewModel`，不持有任何 Provider / Observer。
+/// 列表底部分页区形态：只在真正翻页时显示转圈，空闲用透明触发器，失败给重试按钮。
+enum ConversationListFooterMode: Equatable {
+    case loading
+    case retry
+    case loadTrigger
+    case hidden
+
+    static func mode(hasMore: Bool, isLoadingMore: Bool, hasLoadError: Bool) -> Self {
+        guard hasMore else { return .hidden }
+        if isLoadingMore { return .loading }
+        if hasLoadError { return .retry }
+        return .loadTrigger
+    }
+}
+
 struct ListView: View {
     /// 相对时间的周期性 tick：列表空闲时也要驱动重算，否则「刚刚」等
     /// 文本会一直停留在上一次无关重绘的值（#638）。static 保证所有
@@ -82,14 +97,33 @@ struct ListView: View {
                         )
                     }
 
-                    if viewModel.hasMore {
+                    switch ConversationListFooterMode.mode(
+                        hasMore: viewModel.hasMore,
+                        isLoadingMore: viewModel.isLoadingMore,
+                        hasLoadError: viewModel.hasLoadError
+                    ) {
+                    case .loading:
                         ProgressView()
                             .controlSize(.small)
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 8)
+                    case .retry:
+                        Button(pluginLocalization.string("Retry")) {
+                            Task { await viewModel.loadNextPage() }
+                        }
+                        .font(.caption)
+                        .buttonStyle(.borderless)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 8)
+                    case .loadTrigger:
+                        Color.clear
+                            .frame(maxWidth: .infinity)
+                            .frame(height: 4)
                             .onAppear {
                                 Task { await viewModel.loadNextPage() }
                             }
+                    case .hidden:
+                        EmptyView()
                     }
                 }
                 .padding(.horizontal, 8)

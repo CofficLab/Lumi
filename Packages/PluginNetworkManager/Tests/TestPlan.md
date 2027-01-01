@@ -5,7 +5,7 @@
 PluginNetworkManager Network monitoring and HTTP exchange management plugin for Lumi. Migrated from the legacy `Plugins/NetworkManagerPlugin` (KernelLumi / LumiPlugin architecture) to the new KernelCore / SuperPlugin architecture.
 
 平台: macOS 14+, iOS 17+
-测试文件: 27 个，用例总数: 153
+测试文件: 32 个，用例总数: 161
 
 核心组件（源码目录）:
 - `Extensions/`
@@ -228,6 +228,10 @@ PluginNetworkManager Network monitoring and HTTP exchange management plugin for 
 | 155 | NetworkHistoryDownsample | 极端尖峰与深谷在降采样后不得丢失且纵轴峰值不变（回归 30d 卡顿） | 30,000 条平直线中埋入单点下行尖峰、单点上行尖峰与深谷 | 降采样后用 `ChartGeometry(points:maxValue:)` 计算纵轴 | 下行峰值、上行峰值、深谷与对应原始时间戳均在结果中；`maxValue` 与全量计算一致，上下行数组长度与降采样后点数一致 | P0 | ✅ 已覆盖 | `downsamplePreservesGlobalExtremaAndIsolatedSpike` |
 | 156 | NetworkHistoryDownsample | 短范围点数不超过上限时原样返回不降采样 | 1 / 60 / 240 / 912 / 2400 条历史点 | 以 maxCount=2400 调用 `downsampledForRendering` | 输出点数与每个元素的时间戳、上下行速率完全等于输入 | P1 | ✅ 已覆盖 | `shortRangesAreNotDownsampled` |
 | 157 | NetworkHistoryDownsample | 降采样后时间位置仍按真实时间戳映射且全量悬停命中不受影响 | 含 5 天采样空档的 21,600 个样本 | 对降采样结果求 `timeFractions`，并在全量点上做 `nearestIndex` 二分查找 | 时间比例首尾为 0/1、长度匹配且单调不减；悬停命中时间戳与目标时间戳误差不超过 1 秒 | P1 | ✅ 已覆盖 | `downsampledPointsKeepTimeFractionsAndHoverAccuracy` |
+| 158 | SSEEventFramer | 混合分隔符与多字节字符在任意字节边界切分下结果与旧切分器一致 | 含 CRLF/CR/LF 混用、空行连击与无尾空行尾块的输入 | 按 11 种 chunkSize 与逐字节喂入切分器 | 输出事件序列与旧实现逐字节参照完全相等且无空事件 | P1 | ✅ 已覆盖 | `framerMatchesLegacyAcrossArbitraryByteBoundaries` |
+| 159 | SSEEventFramer | 跨多次缓冲压缩后 5 万条事件不得丢失或错位 | 连续 5 万条编号 SSE 事件 | 逐字节喂入并抽样核对首尾与跨压缩点事件 | 事件总数 50000，抽样内容精确相等，无尾部残留 | P0 | ✅ 已覆盖 | `framerCompactionKeepsLargeStreamExact` |
+| 160 | SSEEventFramer | emitSSEEvents 混合分隔输入保持早停与尾块契约 | 含三种分隔符与未闭合尾块的混合文本 | 分别测试全量回调与第 2 条返回 false | 全量切出正确事件，早停恰停在第 2 条且返回 false | P1 | ✅ 已覆盖 | `emitSSEEventsPreservesEarlyStopAndTailContracts` |
+| 161 | SSEEventFramer | 真实 stream 未压缩路径跨网络块切分不得丢失 SSE 事件 | URLProtocol 桩按 5 字节块投递含 CRLF 与中文的 SSE | 调用 NetworkProvider.stream 全量与首条早停 | 完整切出 3 个事件含中文与 DONE，早停只回调第 1 条 | P0 | ✅ 已覆盖 | `uncompressedStreamSplitsAcrossNetworkChunksAndStopsEarly` |
 
 > 说明：全部 **157 条场景**已在本包 `swift test` 中实跑通过。
 > ID 119–124 为此前已实跑通过、但漏登记到清单的既有图表几何量用例
@@ -322,21 +326,21 @@ PluginNetworkManager Network monitoring and HTTP exchange management plugin for 
 
 ## 覆盖率统计
 
-- P0: 已覆盖 72 / 72
-- P1: 已覆盖 77 / 77
+- P0: 已覆盖 74 / 74
+- P1: 已覆盖 79 / 79
 - P2: 已覆盖 8 / 8
-- **合计: 157 / 157**（仅表示清单场景，非源码覆盖率）
+- **合计: 161 / 161**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（72 条）
-- **P1**: 其余功能性用例（77 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（74 条）
+- **P1**: 其余功能性用例（79 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（8 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 157 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 161 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
