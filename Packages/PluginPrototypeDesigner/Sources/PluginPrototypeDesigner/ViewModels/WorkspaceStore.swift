@@ -1,3 +1,4 @@
+import AppKit
 import Foundation
 import KitPrototype
 
@@ -133,6 +134,36 @@ final class WorkspaceStore: ObservableObject {
     func selectHotspotTarget(_ target: String, in project: PrototypeProject) {
         guard project.screen(id: target) != nil else { return }
         select(projectID: project.id, screenID: target)
+    }
+
+    // MARK: - 浏览器打开
+
+    /// 起始屏的 HTML 文件 URL；没有打开项目或项目没有屏幕时为 `nil`。
+    func startScreenURL(for project: PrototypeProject) -> URL? {
+        guard !projectStoragePath.isEmpty,
+              let screen = project.resolvedStartScreen else {
+            return nil
+        }
+        do {
+            let directory = try documentStore.screenDirectoryURL(
+                storagePath: projectStoragePath,
+                projectSlug: project.id,
+                screenSlug: screen.id
+            )
+            return directory.appendingPathComponent(PrototypeDocumentStore.htmlFileName)
+        } catch {
+            return nil
+        }
+    }
+
+    /// 用默认浏览器打开该原型的起始屏。
+    func openInBrowser(project: PrototypeProject) {
+        guard let url = startScreenURL(for: project) else { return }
+        guard FileManager.default.fileExists(atPath: url.path) else {
+            setError(PrototypeStoreError.notFound(url.path))
+            return
+        }
+        NSWorkspace.shared.open(url)
     }
 
     // MARK: - 变更

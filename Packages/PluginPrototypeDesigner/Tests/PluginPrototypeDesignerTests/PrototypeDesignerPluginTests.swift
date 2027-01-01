@@ -593,6 +593,88 @@ struct PrototypeDesignerPluginTests {
         try kernel.stop()
     }
 
+    // MARK: - Chat Toolbar
+
+    @Test func chatToolbarRegistersAndWithdrawsWithPluginLifecycle() async throws {
+        PrototypeDesignerRuntime.reset()
+        let kernel = KernelCoreContainer()
+        let chat = DefaultChatSectionProviding()
+
+        try kernel.registerProvider((any ActivityBarProviding).self, DefaultActivityBarProviding())
+        try kernel.registerProvider((any ChatSectionProviding).self, chat)
+        try kernel.registerProvider((any ContentViewProviding).self, DefaultContentViewProviding())
+        try kernel.registerProvider((any RailViewProviding).self, DefaultRailViewProviding())
+        try kernel.registerProvider((any RootViewProviding).self, DefaultRootViewProviding())
+        try kernel.registerProvider((any ToolbarProviding).self, DefaultToolbarProviding())
+        try kernel.registerProvider((any ToolManagerProviding).self, DefaultToolManagerProviding())
+        try kernel.registerProvider((any SkillProviding).self, DefaultSkillProvider())
+        try kernel.registerProvider((any AgentRuleProviding).self, DefaultAgentRuleProvider())
+
+        let pluginID = PrototypeDesignerPlugin().id
+        let itemID = "\(pluginID).toolbar"
+
+        try kernel.start(plugins: [PrototypeDesignerPlugin()])
+        try await kernel.enablePlugin(id: pluginID)
+
+        let item = try #require(chat.barItems.first { $0.id == itemID })
+        #expect(item.order == 82)
+        if case .toolbarTrailing = item.placement {
+            // 期望位置：chat toolbar 右侧。
+        } else {
+            Issue.record("chat toolbar item must be placed at toolbarTrailing")
+        }
+
+        try await kernel.disablePlugin(id: pluginID)
+        #expect(!chat.barItems.contains { $0.id == itemID }, "禁用插件必须撤回 chat toolbar 按钮")
+
+        try await kernel.enablePlugin(id: pluginID)
+        #expect(chat.barItems.contains { $0.id == itemID })
+
+        try kernel.stop()
+        #expect(!chat.barItems.contains { $0.id == itemID })
+    }
+
+    @Test func startScreenURLResolvesResolvedStartScreenHTML() async throws {
+        try await withProjectStorage { _ in
+            _ = try await CreatePrototypeProjectTool().execute(arguments: [
+                "slug": ToolArgument("flow"),
+                "title": ToolArgument("Flow"),
+                "style": ToolArgument("wireframe"),
+                "deviceKind": ToolArgument("iPhone15Pro"),
+            ])
+            for screenID in ["01-home", "02-detail"] {
+                _ = try await AddPrototypeScreenTool().execute(arguments: [
+                    "projectId": ToolArgument("flow"),
+                    "screenId": ToolArgument(screenID),
+                    "title": ToolArgument(screenID),
+                ])
+            }
+            _ = try await SetPrototypeStartScreenTool().execute(arguments: [
+                "projectId": ToolArgument("flow"),
+                "screenId": ToolArgument("02-detail"),
+            ])
+
+            let project = try #require(WorkspaceStore.shared.projects.first { $0.id == "flow" })
+            let url = try #require(WorkspaceStore.shared.startScreenURL(for: project))
+            #expect(url.path.hasSuffix("/tasks/flow/02-detail/index.html"))
+            #expect(FileManager.default.fileExists(atPath: url.path))
+        }
+    }
+
+    @Test func startScreenURLIsNilWhenProjectHasNoScreens() async throws {
+        try await withProjectStorage { _ in
+            _ = try await CreatePrototypeProjectTool().execute(arguments: [
+                "slug": ToolArgument("empty-flow"),
+                "title": ToolArgument("Empty Flow"),
+                "style": ToolArgument("wireframe"),
+                "deviceKind": ToolArgument("iPhone15Pro"),
+            ])
+
+            let project = try #require(WorkspaceStore.shared.projects.first { $0.id == "empty-flow" })
+            #expect(WorkspaceStore.shared.startScreenURL(for: project) == nil)
+        }
+    }
+
     // MARK: - 测试辅助
 
     /// 在唯一临时目录内建立项目存储并执行测试体。
