@@ -35,6 +35,18 @@ public final class LSPService: ObservableObject, SuperLog {
     private var serverStartTask: Task<LanguageServer?, Never>?
     private var serverStartSignature: String?
     private var lifecycleGeneration: UInt64 = 0
+    private var documentOpenGeneration: UInt64 = 0
+    private var inFlightOpenURI: String?
+
+    // 测试注入点：避免单测启动真实 LSP 进程。
+    var ensureServerOverrideForTesting: (@MainActor (_ languageId: String, _ projectPath: String) async -> LanguageServer?)? = nil
+    var serverFactoryForTesting: (@MainActor (
+        _ languageId: String,
+        _ config: LSPConfig.ServerConfig,
+        _ projectPath: String,
+        _ workspaceFolders: [LanguageServerProtocol.WorkspaceFolder]?,
+        _ initializationOptions: LanguageServerProtocol.LSPAny?
+    ) async throws -> LanguageServer)? = nil
     private var activeBuildServerPath: String?
     private var activeBuildServerKind: String?
     
@@ -100,6 +112,9 @@ public final class LSPService: ObservableObject, SuperLog {
     }
 
     private func ensureServer(for languageId: String, projectPath: String) async -> LanguageServer? {
+        if let ensureServerOverrideForTesting {
+            return await ensureServerOverrideForTesting(languageId, projectPath)
+        }
         let requestedBuildServerPath = Self.currentBuildServerPath(for: languageId, projectPath: projectPath)
         let requestedBuildServerKind = Self.currentBuildServerKind(for: languageId, projectPath: projectPath)
         if LSPServerLifecyclePolicy.canReuseExistingServer(
@@ -122,12 +137,19 @@ public final class LSPService: ObservableObject, SuperLog {
             buildServerPath: requestedBuildServerPath,
             buildServerKind: requestedBuildServerKind
         )
-        if let serverStartTask, serverStartSignature == signature {
-            return await serverStartTask.value
-        }
 
-        if let serverStartTask {
-            _ = await serverStartTask.value
+        let lifecycleAtEntry = lifecycleGeneration
+        while let existingTask = serverStartTask {
+            let matchesSignature = serverStartSignature == signature
+            _ = await existingTask.value
+            if serverStartTask == existingTask {
+                serverStartTask = nil
+                serverStartSignature = nil
+            }
+            guard lifecycleGeneration == lifecycleAtEntry, !Task.isCancelled else { return nil }
+            if matchesSignature {
+                return server
+            }
         }
 
         let generation = lifecycleGeneration
@@ -142,9 +164,12 @@ public final class LSPService: ObservableObject, SuperLog {
         serverStartTask = task
         serverStartSignature = signature
         let startedServer = await task.value
-        if lifecycleGeneration == generation, serverStartSignature == signature {
+        if let currentTask = serverStartTask, currentTask == task {
             serverStartTask = nil
             serverStartSignature = nil
+        }
+        guard lifecycleGeneration == generation, !Task.isCancelled else {
+            return nil
         }
         return startedServer
     }
@@ -159,11 +184,10 @@ public final class LSPService: ObservableObject, SuperLog {
         // 和 buildServer.json 生成。
         if let existing = server {
             if Self.verbose {
-                if Self.verbose {
-                                    Self.logger.info("\(Self.t)正在停止现有服务器")
-                }
+                Self.logger.info("\(Self.t)正在停止现有服务器")
             }
             try? await existing.shutdown()
+            guard lifecycleGeneration == generation, !Task.isCancelled else { return nil }
             server = nil
         }
         
@@ -193,16 +217,28 @@ public final class LSPService: ObservableObject, SuperLog {
         activeBuildServerKind = Self.buildServerKind(from: initializationOptions)
         
         do {
-            let newServer = try await LanguageServer.create(
-                languageId: languageId,
-                config: config,
-                workspacePath: projectPath,
-                workspaceFolders: workspaceFolders,
-                initializationOptions: initializationOptions
-            )
-            newServer.onPublishDiagnostics = { [weak self] params in
-                Task { @MainActor [weak self] in
-                    self?.handlePublishDiagnostics(params)
+            let newServer: LanguageServer
+            if let serverFactoryForTesting {
+                newServer = try await serverFactoryForTesting(
+                    languageId,
+                    config,
+                    projectPath,
+                    workspaceFolders,
+                    initializationOptions
+                )
+            } else {
+                newServer = try await LanguageServer.create(
+                    languageId: languageId,
+                    config: config,
+                    workspacePath: projectPath,
+                    workspaceFolders: workspaceFolders,
+                    initializationOptions: initializationOptions
+                )
+            }
+            newServer.onPublishDiagnostics = { [weak self, weak newServer] params in
+                Task { @MainActor [weak self, weak newServer] in
+                    guard let self, let newServer, self.server === newServer else { return }
+                    self.handlePublishDiagnostics(params)
                 }
             }
             newServer.onProgressUpdate = { [weak self] token, value in
@@ -228,8 +264,9 @@ public final class LSPService: ObservableObject, SuperLog {
             return newServer
         } catch {
             if Self.verbose {
-                            Self.logger.error("\(Self.t)启动服务器失败: \(error.localizedDescription)")
+                Self.logger.error("\(Self.t)启动服务器失败: \(error.localizedDescription)")
             }
+            guard lifecycleGeneration == generation, !Task.isCancelled else { return nil }
             isInitializing = false
             activeLanguageId = nil
             return nil
@@ -316,54 +353,81 @@ public final class LSPService: ObservableObject, SuperLog {
     }
     
     public func openDocument(uri: String, languageId: String, text: String, version: Int = 0) async {
+        documentOpenGeneration &+= 1
+        let openGeneration = documentOpenGeneration
+        inFlightOpenURI = uri
         checkAvailability(for: languageId)
         if Self.verbose {
-            if Self.verbose {
-                            Self.logger.info(
-                                "\(Self.t)openDocument: uri=\(uri, privacy: .public), languageId=\(languageId, privacy: .public), version=\(version), projectRoot=\(self.projectRootPath ?? "<nil>", privacy: .public), existingServerLanguage=\(self.activeLanguageId ?? "<nil>", privacy: .public), hasServer=\(self.server != nil)"
-                            )
-            }
+            Self.logger.info(
+                "\(Self.t)openDocument: uri=\(uri, privacy: .public), languageId=\(languageId, privacy: .public), version=\(version)"
+            )
         }
 
-        let previousURI = currentURI
-        let canClosePreviousOnCurrentServer = previousURI != nil
-            && previousURI != uri
-            && server != nil
-            && activeLanguageId == languageId
-
         guard let root = projectRootPath else {
+            if documentOpenGeneration == openGeneration {
+                inFlightOpenURI = nil
+            }
             if Self.verbose {
                 Self.logger.warning("\(Self.t)无项目根目录")
             }
             return
         }
 
-        _ = await ensureServer(for: languageId, projectPath: root)
-        guard let server else { return }
+        let startedServer = await ensureServer(for: languageId, projectPath: root)
+        guard documentOpenGeneration == openGeneration, !Task.isCancelled, self.server === startedServer, let server = startedServer else {
+            if documentOpenGeneration == openGeneration {
+                inFlightOpenURI = nil
+            }
+            return
+        }
+
+        let previousURI = currentURI
+        let canClosePreviousOnCurrentServer = previousURI != nil
+            && previousURI != uri
+            && activeLanguageId == languageId
 
         if let previousURI, previousURI != uri {
             if canClosePreviousOnCurrentServer {
                 await closeDocumentOnServer(uri: previousURI, server: server)
+                guard documentOpenGeneration == openGeneration, !Task.isCancelled, self.server === server else {
+                    if documentOpenGeneration == openGeneration, inFlightOpenURI == uri {
+                        inFlightOpenURI = nil
+                    }
+                    return
+                }
             }
             clearLocalDocumentState(matching: previousURI)
         }
-        
+
+        guard documentOpenGeneration == openGeneration, !Task.isCancelled, self.server === server else {
+            if documentOpenGeneration == openGeneration, inFlightOpenURI == uri {
+                inFlightOpenURI = nil
+            }
+            return
+        }
+
+        inFlightOpenURI = nil
         currentURI = uri
         currentVersion = version
         latestDocumentSnapshot = text
         pendingChanges.removeAll()
         currentDiagnostics = []
-        
+
         do {
             try await server.openDocument(uri: uri, languageId: languageId, text: text, version: version)
         } catch {
+            guard documentOpenGeneration == openGeneration, self.server === server, currentURI == uri else { return }
             if Self.verbose {
-                            Self.logger.error("\(Self.t)打开文档失败: \(error)")
+                Self.logger.error("\(Self.t)打开文档失败: \(error)")
             }
         }
     }
-    
+
     public func closeDocument(uri: String) {
+        if currentURI == uri || inFlightOpenURI == uri {
+            documentOpenGeneration &+= 1
+            inFlightOpenURI = nil
+        }
         let server = server
         clearLocalDocumentState(matching: uri)
         guard let server else { return }
@@ -372,7 +436,7 @@ public final class LSPService: ObservableObject, SuperLog {
                 try await server.closeDocument(uri: uri)
             } catch {
                 if Self.verbose {
-                                    Self.logger.error("\(Self.t)关闭文档失败: \(error)")
+                    Self.logger.error("\(Self.t)关闭文档失败: \(error)")
                 }
             }
         }
@@ -407,11 +471,14 @@ public final class LSPService: ObservableObject, SuperLog {
     }
     
     private func flushChange(uri: String) async {
-        guard let server, !pendingChanges.isEmpty else { return }
+        guard let server, uri == currentURI, !pendingChanges.isEmpty else { return }
+        let openGeneration = documentOpenGeneration
         let changes = pendingChanges
         let snapshot = latestDocumentSnapshot
+        let version = currentVersion
         do {
-            try await server.documentDidChange(uri: uri, changes: changes, fullText: snapshot, version: currentVersion)
+            try await server.documentDidChange(uri: uri, changes: changes, fullText: snapshot, version: version)
+            guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return }
             // 只移除已发送的条目：await 期间可能又有新编辑入队，removeAll 会把它们静默丢掉
             if pendingChanges.count >= changes.count {
                 pendingChanges.removeFirst(changes.count)
@@ -419,6 +486,7 @@ public final class LSPService: ObservableObject, SuperLog {
                 pendingChanges.removeAll()
             }
         } catch {
+            guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration else { return }
             if Self.verbose {
                             Self.logger.error("\(Self.t)发送变更失败: \(error)")
             }
@@ -545,7 +613,9 @@ public final class LSPService: ObservableObject, SuperLog {
     
     public func requestDefinition(uri: String, line: Int, character: Int) async -> Location? {
         guard let server else { return nil }
+        let openGeneration = documentOpenGeneration
         await flushPendingChangesIfNeeded(uri: uri, operation: "definition")
+        guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
         if Self.verbose {
             if Self.verbose {
                             Self.logger.info(
@@ -555,6 +625,7 @@ public final class LSPService: ObservableObject, SuperLog {
         }
         do {
             let response: DefinitionResponse = try await server.definition(uri: uri, line: line, character: character)
+            guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
             if Self.verbose {
                 if Self.verbose {
                                     Self.logger.info(
@@ -578,19 +649,25 @@ public final class LSPService: ObservableObject, SuperLog {
             }
             return parsed
         } catch {
+            guard self.server === server, uri == currentURI else { return nil }
             if Self.verbose {
                             Self.logger.error("\(Self.t)定义跳转失败: \(error)")
             }
             return nil
         }
     }
-    
+
     public func requestReferences(uri: String, line: Int, character: Int) async -> [Location] {
         guard let server else { return [] }
+        let openGeneration = documentOpenGeneration
         await flushPendingChangesIfNeeded(uri: uri, operation: "references")
+        guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return [] }
         do {
-            return try await server.references(uri: uri, line: line, character: character)
+            let locations = try await server.references(uri: uri, line: line, character: character)
+            guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return [] }
+            return locations
         } catch {
+            guard self.server === server, uri == currentURI else { return [] }
             if Self.verbose {
                             Self.logger.error("\(Self.t)引用查找失败: \(error)")
             }
@@ -749,38 +826,53 @@ public final class LSPService: ObservableObject, SuperLog {
     public func requestDeclaration(uri: String, line: Int, character: Int) async -> DeclarationResponse {
         guard let server else { return nil }
         guard server.capabilities.declarationProvider != nil else { return nil }
+        let openGeneration = documentOpenGeneration
         await flushPendingChangesIfNeeded(uri: uri, operation: "declaration")
+        guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
         do {
-            return try await server.declaration(uri: uri, line: line, character: character)
+            let response = try await server.declaration(uri: uri, line: line, character: character)
+            guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
+            return response
         } catch {
+            guard self.server === server, uri == currentURI else { return nil }
             if Self.verbose {
                             Self.logger.error("\(Self.t)声明跳转失败: \(error)")
             }
             return nil
         }
     }
-    
+
     public func requestTypeDefinition(uri: String, line: Int, character: Int) async -> TypeDefinitionResponse {
         guard let server else { return nil }
         guard server.capabilities.typeDefinitionProvider != nil else { return nil }
+        let openGeneration = documentOpenGeneration
         await flushPendingChangesIfNeeded(uri: uri, operation: "typeDefinition")
+        guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
         do {
-            return try await server.typeDefinition(uri: uri, line: line, character: character)
+            let response = try await server.typeDefinition(uri: uri, line: line, character: character)
+            guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
+            return response
         } catch {
+            guard self.server === server, uri == currentURI else { return nil }
             if Self.verbose {
                             Self.logger.error("\(Self.t)类型定义跳转失败: \(error)")
             }
             return nil
         }
     }
-    
+
     public func requestImplementation(uri: String, line: Int, character: Int) async -> ImplementationResponse {
         guard let server else { return nil }
         guard server.capabilities.implementationProvider != nil else { return nil }
+        let openGeneration = documentOpenGeneration
         await flushPendingChangesIfNeeded(uri: uri, operation: "implementation")
+        guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
         do {
-            return try await server.implementation(uri: uri, line: line, character: character)
+            let response = try await server.implementation(uri: uri, line: line, character: character)
+            guard self.server === server, uri == currentURI, documentOpenGeneration == openGeneration, !Task.isCancelled else { return nil }
+            return response
         } catch {
+            guard self.server === server, uri == currentURI else { return nil }
             if Self.verbose {
                             Self.logger.error("\(Self.t)实现查找失败: \(error)")
             }
@@ -999,15 +1091,18 @@ public final class LSPService: ObservableObject, SuperLog {
         if requestedBuildServerPath != activeBuildServerPath
             || requestedBuildServerKind != activeBuildServerKind,
            server != nil {
-            lifecycleGeneration += 1
+            lifecycleGeneration &+= 1
+            let refreshGeneration = lifecycleGeneration
             try? await server?.shutdown()
+            guard lifecycleGeneration == refreshGeneration, !Task.isCancelled else { return }
             server = nil
             activeBuildServerPath = nil
             activeBuildServerKind = nil
         }
 
+        let refreshGeneration = lifecycleGeneration
         _ = await ensureServer(for: languageId, projectPath: root)
-        guard let server else { return }
+        guard lifecycleGeneration == refreshGeneration, !Task.isCancelled, let server else { return }
 
         currentDiagnostics = []
         pendingChanges.removeAll()
@@ -1015,6 +1110,7 @@ public final class LSPService: ObservableObject, SuperLog {
 
         do {
             try? await server.closeDocument(uri: uri)
+            guard lifecycleGeneration == refreshGeneration, !Task.isCancelled else { return }
             try await server.openDocument(
                 uri: uri,
                 languageId: languageId,
@@ -1061,8 +1157,9 @@ public final class LSPService: ObservableObject, SuperLog {
             }
         }
 
+        let recoveryGeneration = lifecycleGeneration
         _ = await ensureServer(for: languageId, projectPath: projectRootPath)
-        guard let restartedServer = server else {
+        guard lifecycleGeneration == recoveryGeneration, !Task.isCancelled, let restartedServer = server else {
             if Self.verbose {
                             Self.logger.error("\(Self.t)LSP 自动恢复失败：重启后服务器为空")
             }
@@ -1078,13 +1175,18 @@ public final class LSPService: ObservableObject, SuperLog {
             return true
         }
 
+        let uriAtRecovery = currentURI
         do {
             try await restartedServer.openDocument(
-                uri: currentURI,
+                uri: uriAtRecovery,
                 languageId: languageId,
                 text: latestDocumentSnapshot,
                 version: currentVersion
             )
+            guard lifecycleGeneration == recoveryGeneration,
+                  self.server === restartedServer,
+                  currentURI == uriAtRecovery,
+                  !Task.isCancelled else { return false }
             pendingChanges.removeAll()
             if Self.verbose {
                 if Self.verbose {
@@ -1093,6 +1195,7 @@ public final class LSPService: ObservableObject, SuperLog {
             }
             return true
         } catch {
+            guard lifecycleGeneration == recoveryGeneration, self.server === restartedServer else { return false }
             if Self.verbose {
                             Self.logger.error("\(Self.t)LSP 自动恢复后打开文档失败: \(error)")
             }
@@ -1111,6 +1214,8 @@ public final class LSPService: ObservableObject, SuperLog {
     
     public func stopAll() {
         lifecycleGeneration &+= 1
+        documentOpenGeneration &+= 1
+        inFlightOpenURI = nil
         changeDebounceTask?.cancel()
         changeDebounceTask = nil
         serverStartTask?.cancel()
@@ -1267,4 +1372,11 @@ public final class LSPService: ObservableObject, SuperLog {
             knownModuleNames: knownModuleNames
         )
     }
+}
+
+extension LSPService {
+    var currentURIForTesting: String? { currentURI }
+    var serverForTesting: LanguageServer? { server }
+    var inFlightOpenURIForTesting: String? { inFlightOpenURI }
+    var pendingChangesCountForTesting: Int { pendingChanges.count }
 }

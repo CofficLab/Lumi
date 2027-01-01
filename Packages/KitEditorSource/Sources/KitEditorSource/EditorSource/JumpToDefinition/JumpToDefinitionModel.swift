@@ -45,13 +45,14 @@ final class JumpToDefinitionModel {
     /// - Parameter location: The current cursor location.
     /// - Returns: A range that contains a potential identifier to look up.
     private func findDefinitionRange(at location: Int) async -> NSRange? {
-        guard let nodes = try? await treeSitterClient?.nodesAt(location: location),
-              let node = nodes.first(where: { $0.node.nodeType?.contains("identifier") == true }) else {
-            cancelHover()
-            return nil
+        if let nodes = try? await treeSitterClient?.nodesAt(location: location),
+           let node = nodes.first(where: { $0.node.nodeType?.contains("identifier") == true }),
+           !Task.isCancelled {
+            return node.node.range
         }
-        guard !Task.isCancelled else { return nil }
-        return node.node.range
+        guard !Task.isCancelled, let string = textView?.string else { return nil }
+        let wordRange = CursorPosition.wordRange(at: location, in: string)
+        return wordRange.length > 0 ? wordRange : nil
     }
 
     // MARK: - Jump Action
@@ -59,32 +60,41 @@ final class JumpToDefinitionModel {
     /// Performs the jump action.
     /// - Parameter location: The location to query the delegate for.
     func performJump(at location: NSRange) {
+        guard location != .notFound, location.location >= 0,
+              let textLength = textView?.textStorage?.length,
+              location.location <= textLength,
+              location.length <= textLength - location.location else {
+            return
+        }
         jumpRequestTask?.cancel()
-        jumpRequestTask = Task {
-            currentLinks = nil
-            guard let controller,
-                  let links = await delegate?.queryLinks(forRange: location, textView: controller),
+        jumpRequestTask = Task { [weak self] in
+            guard let self else { return }
+            self.currentLinks = nil
+            guard let controller = self.controller else { return }
+            let delegate = self.delegate
+            guard let links = await delegate?.queryLinks(forRange: location, textView: controller),
+                  !Task.isCancelled,
                   !links.isEmpty else {
+                guard !Task.isCancelled else { return }
                 NSSound.beep()
-                if let textView {
+                if let textView = self.textView {
                     BezelNotification.show(symbolName: "questionmark", over: textView)
                 }
                 return
             }
+            guard !Task.isCancelled else { return }
             if links.count == 1 {
                 let link = links[0]
                 if link.url != nil {
                     delegate?.openLink(link: link)
-                } else {
-                    textView?.selectionManager.setSelectedRange(link.targetRange.range)
+                } else if delegate?.openLocalLink(link: link, textView: controller) != true {
+                    self.openLocalLink(link: link)
                 }
-
-                textView?.scrollSelectionToVisible()
             } else {
-                presentLinkPopover(on: location, links: links)
+                self.presentLinkPopover(on: location, links: links)
             }
 
-            cancelHover()
+            self.cancelHover()
         }
     }
 
@@ -109,11 +119,56 @@ final class JumpToDefinitionModel {
     // MARK: - Local Link
 
     private func openLocalLink(link: JumpToDefinitionLink) {
-        guard let controller = controller, let range = controller.resolveCursorPosition(link.targetRange) else {
-            return
+        guard let controller = controller, let textView = controller.textView else { return }
+        let text = textView.textStorage?.string ?? ""
+        guard let range = CursorPosition.resolvedNSRange(for: link.targetRange, in: text) else { return }
+        textView.selectionManager.setSelectedRanges([range])
+        textView.scrollSelectionToVisible()
+    }
+
+    // MARK: - Range Resolution
+
+    /// Resolves the identifier range for a mouse click, falling back to the word under the pointer
+    /// even when hover emphasis has not produced `hoveredRange` yet.
+    func rangeForClick(windowCoordinates: CGPoint) -> NSRange? {
+        guard let textView else { return nil }
+        let textViewCoords = textView.convert(windowCoordinates, from: nil)
+        guard let location = textView.layoutManager.textOffsetAtPoint(textViewCoords) else {
+            return nil
         }
-        controller.textView.selectionManager.setSelectedRange(range.range)
-        controller.textView.scrollSelectionToVisible()
+        return rangeForOffset(location)
+    }
+
+    /// Resolves the identifier range for keyboard-driven jumps from the primary cursor selection.
+    func currentCursorOrWordRange() -> NSRange? {
+        guard let controller, let textView else { return nil }
+        let string = textView.textStorage?.string ?? ""
+        let selection = textView.selectionManager.textSelections.first?.range
+            ?? cursorPositionRange(in: controller, string: string)
+        guard let selection else { return nil }
+        let location = min(max(selection.location, 0), (string as NSString).length)
+        let wordRange = CursorPosition.wordRange(at: location, in: string)
+        return wordRange.length > 0 ? wordRange : NSRange(location: location, length: 0)
+    }
+
+    private func cursorPositionRange(in controller: TextViewController, string: String) -> NSRange? {
+        guard let position = controller.cursorPositions.first else { return nil }
+        return CursorPosition.resolvedNSRange(for: position, in: string)
+    }
+
+    private func rangeForOffset(_ location: Int) -> NSRange? {
+        guard let textView else { return nil }
+        let string = textView.textStorage?.string ?? ""
+        let length = (string as NSString).length
+        guard location >= 0, location <= length else { return nil }
+        if let hoveredRange,
+           hoveredRange.location >= 0,
+           hoveredRange.max <= length,
+           hoveredRange.contains(location) || (location == hoveredRange.max && hoveredRange.length > 0) {
+            return hoveredRange
+        }
+        let wordRange = CursorPosition.wordRange(at: location, in: string)
+        return wordRange.length > 0 ? wordRange : NSRange(location: location, length: 0)
     }
 
     // MARK: - Mouse Interaction
@@ -190,7 +245,7 @@ extension JumpToDefinitionModel: CodeSuggestionDelegate {
         guard let link = item as? JumpToDefinitionLink else { return }
         if link.url != nil {
             delegate?.openLink(link: link)
-        } else {
+        } else if delegate?.openLocalLink(link: link, textView: textView) != true {
             openLocalLink(link: link)
         }
     }

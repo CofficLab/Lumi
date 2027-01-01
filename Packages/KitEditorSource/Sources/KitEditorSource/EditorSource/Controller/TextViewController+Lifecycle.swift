@@ -232,7 +232,8 @@ extension TextViewController {
             self.jumpToDefinitionModel?.mouseHovered(windowCoordinates: event.locationInWindow)
             return event
         case .leftMouseUp:
-            if let range = jumpToDefinitionModel?.hoveredRange {
+            if modifierFlags.contains(.command),
+               let range = jumpToDefinitionModel?.rangeForClick(windowCoordinates: event.locationInWindow) {
                 self.jumpToDefinitionModel?.performJump(at: range)
                 return nil
             }
@@ -245,6 +246,37 @@ extension TextViewController {
     func handleCommand(event: NSEvent, modifierFlags: NSEvent.ModifierFlags) -> NSEvent? {
         let commandKey = NSEvent.ModifierFlags.command
         let controlKey = NSEvent.ModifierFlags.control
+
+        let navModifiers = modifierFlags.intersection([.command, .control, .option, .shift])
+        let isF12Key = event.keyCode == 0x6F || event.charactersIgnoringModifiers == "\u{F70F}"
+        if navModifiers.isEmpty, isF12Key {
+            if let range = jumpToDefinitionModel?.currentCursorOrWordRange() {
+                jumpToDefinitionModel?.performJump(at: range)
+            }
+            return nil
+        }
+
+        if navModifiers == [commandKey], isF12Key {
+            if jumpToDefinitionModel?.delegate?.handleNavigationShortcut(.goToImplementation, textView: self) == true {
+                return nil
+            }
+            return event
+        }
+
+        if navModifiers == [controlKey, .shift],
+           event.charactersIgnoringModifiers == "-" || event.charactersIgnoringModifiers == "_" {
+            if jumpToDefinitionModel?.delegate?.handleNavigationShortcut(.goForward, textView: self) == true {
+                return nil
+            }
+            return event
+        }
+
+        if navModifiers == [controlKey], event.charactersIgnoringModifiers == "-" {
+            if jumpToDefinitionModel?.delegate?.handleNavigationShortcut(.goBack, textView: self) == true {
+                return nil
+            }
+            return event
+        }
 
         switch (modifierFlags, event.charactersIgnoringModifiers) {
         case (commandKey, "/"):
@@ -270,10 +302,9 @@ extension TextViewController {
         case (controlKey, " "):
             return handleShowCompletions(event)
         case ([NSEvent.ModifierFlags.command, NSEvent.ModifierFlags.control], "j"):
-            guard let cursor = cursorPositions.first else {
-                return event
+            if let range = jumpToDefinitionModel?.currentCursorOrWordRange() {
+                jumpToDefinitionModel?.performJump(at: range)
             }
-            jumpToDefinitionModel?.performJump(at: cursor.range)
             return nil
         case (_, _):
             return event

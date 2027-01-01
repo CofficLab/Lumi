@@ -1,5 +1,6 @@
 import AppKit
 import ProviderEditor
+import ProviderProject
 import ProviderStorage
 import EditorLanguageRuntime
 import EditorService
@@ -35,6 +36,11 @@ public final class CodeEditorHostPlugin: SuperPlugin, SuperLog {
     private var editorService: EditorService?
     private var editorAdapter: EditorProvidingV2Adapter?
     private var embeddedEditorProvider: EmbeddedEditorSurfaceProvider?
+    private var lspCoordinator: LSPCoordinator?
+    private var lspService: LSPService?
+
+    var editorServiceForTesting: EditorService? { editorService }
+    var lspCoordinatorForTesting: LSPCoordinator? { lspCoordinator }
 
     public func onBoot(kernel: KernelCoreContainer) throws {
         // 存储路径注入必须早于任何 EditorService / Store 的首次访问：
@@ -46,7 +52,19 @@ public final class CodeEditorHostPlugin: SuperPlugin, SuperLog {
         }
 
         let registry = EditorExtensionRegistry()
+        LSPBuiltInServerRegistration.registerBuiltInServers()
+        let lspService = LSPService.shared
+        lspService.configureRegistry(registry)
+        let lspCoordinator = LSPCoordinator(lspService: lspService)
+        registry.registerSuperEditorLSPClient(lspCoordinator)
+
         let service = EditorService(editorExtensionRegistry: registry)
+        service.state.openExternalFileHandler = { [weak kernel] url in
+            guard let kernel else { return }
+            kernel.resolveProvider((any ProjectProviding).self)?.pinFile(url)
+        }
+        self.lspCoordinator = lspCoordinator
+        self.lspService = lspService
         let contributions = EditorContributionRegistry(registry: registry)
         let adapter = EditorProvidingV2Adapter(service: service, extensions: contributions)
         adapter.surfaceBox.makeView = { [weak service] in
@@ -68,6 +86,11 @@ public final class CodeEditorHostPlugin: SuperPlugin, SuperLog {
     }
 
     public func onShutdown(kernel: KernelCoreContainer) throws {
+        editorService?.state.openExternalFileHandler = nil
+        lspCoordinator?.closeFile()
+        lspService?.stopAll()
+        lspCoordinator = nil
+        lspService = nil
         editorService?.cleanupForTeardown()
         kernel.unregisterProvider(EditorEmbeddedEditorProviding.self)
         kernel.unregisterProvider(EditorSurfaceProviding.self)

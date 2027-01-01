@@ -115,7 +115,7 @@ public struct SourceEditor: NSViewControllerRepresentable {
             controller.loadView()
         }
         if !(state.cursorPositions?.isEmpty ?? true) {
-            controller.setCursorPositions(state.cursorPositions ?? [])
+            controller.setCursorPositions(state.cursorPositions ?? [], scrollToVisible: true)
         }
 
         controller.completionDelegate = completionDelegate
@@ -161,8 +161,14 @@ public struct SourceEditor: NSViewControllerRepresentable {
     }
 
     private func updateControllerWithState(_ state: SourceEditorState, controller: TextViewController) {
-        if let cursorPositions = state.cursorPositions, cursorPositions != state.cursorPositions {
-            controller.setCursorPositions(cursorPositions)
+        if let cursorPositions = state.cursorPositions,
+           !cursorPositions.isEmpty,
+           !CursorPosition.positionsMatch(
+               cursorPositions,
+               controller.cursorPositions,
+               in: controller.textView?.string ?? ""
+           ) {
+            controller.setCursorPositions(cursorPositions, scrollToVisible: true)
         }
 
         let scrollView = controller.scrollView

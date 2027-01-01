@@ -13,33 +13,80 @@ public final class LanguageServer: @unchecked Sendable, SuperLog {
 
     public let languageId: String
     public let config: LSPConfig.ServerConfig
-    private(set) var server: InitializingServer
-    public var capabilities: ServerCapabilities
+    private(set) var server: ManagedLSPConnection
+    public var capabilities: ServerCapabilities { server.capabilities }
     private(set) var pid: pid_t
+    private let processHandle: LSPProcessHandle?
     private(set) var rootPath: URL
     private(set) var openDocuments: [String: Int] = [:]
     private(set) var documentContents: [String: String] = [:]
-    private(set) var semanticTokenMap: SemanticTokenMap?
+    private var semanticTokenMapCache: (capabilities: ServerCapabilities, map: SemanticTokenMap)?
+    private var semanticTokenMapLock = NSLock()
+    var semanticTokenMap: SemanticTokenMap? {
+        semanticTokenMapLock.lock()
+        defer { semanticTokenMapLock.unlock() }
+        if let cached = semanticTokenMapCache, cached.capabilities == capabilities {
+            return cached.map
+        }
+        let map = SemanticTokenMap(semanticCapability: capabilities.semanticTokensProvider)
+        semanticTokenMapCache = (capabilities, map)
+        return map
+    }
     private var eventTask: Task<Void, Never>?
     private let documentStateLock = NSLock()
     public var onPublishDiagnostics: ((PublishDiagnosticsParams) -> Void)?
     public var onProgressUpdate: ((String, LanguageServerProtocol.LSPAny?) -> Void)?
-    
-    private init(
+
+    init(
         languageId: String,
         config: LSPConfig.ServerConfig,
-        server: InitializingServer,
-        pid: pid_t,
-        capabilities: ServerCapabilities,
+        server: ManagedLSPConnection,
+        processHandle: LSPProcessHandle?,
         rootPath: URL
     ) {
         self.languageId = languageId
         self.config = config
         self.server = server
-        self.pid = pid
-        self.capabilities = capabilities
+        self.processHandle = processHandle
+        self.pid = processHandle?.pid ?? 0
         self.rootPath = rootPath
-        self.semanticTokenMap = SemanticTokenMap(semanticCapability: capabilities.semanticTokensProvider)
+        startListeningToEvents()
+    }
+
+    static func mergedProcessEnvironment(
+        overrides: [String: String],
+        base: [String: String] = ProcessInfo.processInfo.environment,
+        homeDirectory: String = NSHomeDirectory()
+    ) -> [String: String] {
+        var env = base
+        for (key, value) in overrides {
+            env[key] = value
+        }
+        if env["HOME"] == nil || env["HOME"]?.isEmpty == true {
+            env["HOME"] = homeDirectory
+        }
+
+        let standardPaths = [
+            "/opt/homebrew/bin",
+            "/usr/local/bin",
+            (homeDirectory as NSString).appendingPathComponent(".local/bin"),
+            (homeDirectory as NSString).appendingPathComponent(".cargo/bin"),
+            (homeDirectory as NSString).appendingPathComponent("go/bin"),
+            (homeDirectory as NSString).appendingPathComponent(".volta/bin"),
+            "/usr/bin",
+            "/bin",
+            "/usr/sbin",
+            "/sbin",
+        ]
+        var pathEntries = (env["PATH"] ?? "")
+            .split(separator: ":")
+            .map(String.init)
+            .filter { !$0.isEmpty }
+        for entry in standardPaths where !pathEntries.contains(entry) {
+            pathEntries.append(entry)
+        }
+        env["PATH"] = pathEntries.joined(separator: ":")
+        return env
     }
     
     public static func create(
@@ -60,58 +107,74 @@ public final class LanguageServer: @unchecked Sendable, SuperLog {
         let execParams = Process.ExecutionParameters(
             path: config.execPath,
             arguments: config.arguments,
-            environment: config.env.isEmpty ? nil : config.env
+            environment: mergedProcessEnvironment(overrides: config.env),
+            currentDirectoryURL: URL(fileURLWithPath: workspacePath, isDirectory: true)
         )
-        
+
         let (channel, process) = try DataChannel.localProcessChannel(
             parameters: execParams,
             terminationHandler: {
                 if LSPService.verbose {
-                                    LSPService.logger.error("\(LanguageServer.t)数据通道意外终止")
+                    LSPService.logger.error("\(LanguageServer.t)数据通道意外终止")
                 }
             }
         )
-        
+        let processHandle = LSPProcessHandle(process: process)
+
         let connection = JSONRPCServerConnection(dataChannel: channel)
-        let initServer = InitializingServer(
-            server: connection,
+        let resolvedFolders = workspaceFolders ?? [
+            LanguageServerProtocol.WorkspaceFolder(
+                uri: URL(fileURLWithPath: workspacePath, isDirectory: true).absoluteString,
+                name: URL(filePath: workspacePath).lastPathComponent
+            )
+        ]
+        let initServer = ManagedLSPConnection(
+            channel: connection,
             initializeParamsProvider: Self.makeInitParams(
                 workspacePath: workspacePath,
                 workspaceFolders: workspaceFolders,
-                initializationOptions: initializationOptions
-            )
+                initializationOptions: initializationOptions,
+                processId: Int(process.processIdentifier)
+            ),
+            workspaceFolders: resolvedFolders
         )
-        
-        let initResult = try await initServer.initializeIfNeeded()
-        
-        if LSPService.verbose {
-            if LSPService.verbose {
-                            LSPService.logger.info(
-                                "\(Self.t)服务器已初始化，PID: \(process.processIdentifier), rootUri=file://\(workspacePath, privacy: .public), workspaceFolders=\(workspaceFolders?.count ?? 0), definitionProvider=\(String(describing: initResult.capabilities.definitionProvider), privacy: .public)"
-                            )
-            }
+
+        let initResult: InitializationResponse
+        do {
+            initResult = try await initServer.initializeIfNeeded()
+        } catch {
+            processHandle.terminateIfRunning()
+            throw error
         }
-        
-        let languageServer = LanguageServer(
+
+        if LSPService.verbose {
+            LSPService.logger.info(
+                "\(Self.t)服务器已初始化，PID: \(process.processIdentifier), rootUri=file://\(workspacePath, privacy: .public), workspaceFolders=\(workspaceFolders?.count ?? 0), definitionProvider=\(String(describing: initResult.capabilities.definitionProvider), privacy: .public)"
+            )
+        }
+
+        return LanguageServer(
             languageId: languageId,
             config: config,
             server: initServer,
-            pid: process.processIdentifier,
-            capabilities: initResult.capabilities,
+            processHandle: processHandle,
             rootPath: URL(filePath: workspacePath)
         )
-        languageServer.startListeningToEvents()
-        return languageServer
     }
-    
-    // MARK: - Init Params (简化版，参考 CodeEdit 的核心能力)
-    
+
+    // MARK: - Init Params
+
     public static func makeInitParams(
         workspacePath: String,
         workspaceFolders: [LanguageServerProtocol.WorkspaceFolder]? = nil,
-        initializationOptions: LanguageServerProtocol.LSPAny? = nil
-    ) -> InitializingServer.InitializeParamsProvider {
+        initializationOptions: LanguageServerProtocol.LSPAny? = nil,
+        processId: Int? = nil
+    ) -> @Sendable () async throws -> InitializeParams {
         {
+            let navigationLinkCaps = DynamicRegistrationLinkSupportClientCapabilities(
+                dynamicRegistration: false,
+                linkSupport: true
+            )
             let textDocumentCaps = TextDocumentClientCapabilities(
                 completion: CompletionClientCapabilities(
                     dynamicRegistration: false,
@@ -133,6 +196,15 @@ public final class LanguageServer: @unchecked Sendable, SuperLog {
                     contextSupport: true,
                     insertTextMode: InsertTextMode.asIs,
                     completionList: nil
+                ),
+                declaration: navigationLinkCaps,
+                definition: navigationLinkCaps,
+                typeDefinition: navigationLinkCaps,
+                implementation: navigationLinkCaps,
+                references: DynamicRegistrationClientCapabilities(dynamicRegistration: false),
+                documentSymbol: DocumentSymbolClientCapabilities(
+                    dynamicRegistration: false,
+                    hierarchicalDocumentSymbolSupport: true
                 ),
                 codeAction: CodeActionClientCapabilities(
                     dynamicRegistration: false,
@@ -200,18 +272,17 @@ public final class LanguageServer: @unchecked Sendable, SuperLog {
                 experimental: nil
             )
             
-            // Phase 4: workspaceFolders 不再为 nil，而是由调用方传入
-            let folders = workspaceFolders ?? [LanguageServerProtocol.WorkspaceFolder(uri: "file://" + workspacePath, name: URL(filePath: workspacePath).lastPathComponent)]
-            
+
+            let resolvedRootURL = URL(fileURLWithPath: workspacePath, isDirectory: true)
             return InitializeParams(
-                processId: nil,
+                processId: processId,
                 locale: nil,
                 rootPath: nil,
-                rootUri: "file://" + workspacePath,
+                rootUri: resolvedRootURL.absoluteString,
                 initializationOptions: initializationOptions,
                 capabilities: capabilities,
                 trace: nil,
-                workspaceFolders: folders
+                workspaceFolders: workspaceFolders ?? [LanguageServerProtocol.WorkspaceFolder(uri: resolvedRootURL.absoluteString, name: resolvedRootURL.lastPathComponent)]
             )
         }
     }
@@ -418,8 +489,21 @@ public final class LanguageServer: @unchecked Sendable, SuperLog {
     
     public func documentSymbols(uri: String) async throws -> [DocumentSymbol] {
         let params = DocumentSymbolParams(textDocument: TextDocumentIdentifier(uri: uri))
-        guard case .optionA(let symbols) = try await server.documentSymbol(params) else { return [] }
-        return symbols
+        guard let response = try await server.documentSymbol(params) else { return [] }
+        switch response {
+        case .optionA(let symbols):
+            return symbols
+        case .optionB(let infos):
+            return infos.map {
+                DocumentSymbol(
+                    name: $0.name,
+                    kind: $0.kind,
+                    deprecated: $0.deprecated,
+                    range: $0.location.range,
+                    selectionRange: $0.location.range
+                )
+            }
+        }
     }
     
     public func rename(uri: String, line: Int, character: Int, newName: String) async throws -> WorkspaceEdit? {
@@ -608,22 +692,20 @@ public final class LanguageServer: @unchecked Sendable, SuperLog {
     
     public func shutdown() async throws {
         if LSPService.verbose {
-            if LSPService.verbose {
-                            LSPService.logger.info("\(Self.t)正在关闭 \(self.languageId) 服务器")
-            }
+            LSPService.logger.info("\(Self.t)正在关闭 \(self.languageId) 服务器")
         }
         eventTask?.cancel()
         eventTask = nil
+        defer { processHandle?.terminateIfRunning() }
         try await server.shutdownAndExit()
         if LSPService.verbose {
-            if LSPService.verbose {
-                            LSPService.logger.info("\(Self.t)服务器已关闭")
-            }
+            LSPService.logger.info("\(Self.t)服务器已关闭")
         }
     }
-    
+
     deinit {
         eventTask?.cancel()
+        processHandle?.terminateIfRunning()
     }
     
     // MARK: - Event Listening

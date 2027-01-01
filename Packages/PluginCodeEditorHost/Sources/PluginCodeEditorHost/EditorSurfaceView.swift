@@ -44,7 +44,8 @@ struct EditorSurfaceView: View {
                         completionTriggerCharacters: state.lspClient.completionTriggerCharacters()
                     ),
                     state: sourceEditorBinding,
-                    coordinators: activeCoordinators
+                    coordinators: activeCoordinators,
+                    jumpToDefinitionDelegate: state.jumpDelegate
                 )
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else if state.isFileLoadInProgress {
@@ -63,10 +64,9 @@ struct EditorSurfaceView: View {
 
     private func initializeCoordinators() {
         if textCoordinator == nil {
-            let coordinator = EditorCoordinator(state: state)
-            coordinator.jumpDelegate = state.jumpDelegate
-            textCoordinator = coordinator
+            textCoordinator = EditorCoordinator(state: state)
         }
+        textCoordinator?.jumpDelegate = state.jumpDelegate
         if cursorCoordinator == nil { cursorCoordinator = CursorCoordinator(state: state) }
         if scrollCoordinator == nil { scrollCoordinator = ScrollCoordinator(state: state) }
         if contextMenuCoordinator == nil { contextMenuCoordinator = ContextMenuCoordinator(state: state) }

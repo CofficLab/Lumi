@@ -52,9 +52,12 @@ public struct LSPConfig: SuperLog {
     ) {
         registryLock.lock()
         _providers[languageId] = provider
-        // 清除该语言的缓存，以便下次查询时重新发现
-        _pathCache[languageId] = nil
         registryLock.unlock()
+
+        // 清除该语言的缓存，以便下次查询时重新发现
+        pathCacheLock.lock()
+        _pathCache[languageId] = nil
+        pathCacheLock.unlock()
     }
 
     /// 注册语言服务器配置（静态版本，用于已知路径的场景）
@@ -152,6 +155,7 @@ public struct LSPConfig: SuperLog {
         _pathCache.removeAll()
         _fullScanCompleted = false
         pathCacheLock.unlock()
+        LSPBuiltInServerRegistration.resetExecutableCache()
     }
 
     /// 重置注册表和缓存（用于测试）

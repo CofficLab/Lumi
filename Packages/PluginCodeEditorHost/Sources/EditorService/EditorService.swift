@@ -56,6 +56,10 @@ public final class EditorService: ObservableObject {
         installNestedObservableForwarding()
         installActiveSessionSyncBridge()
         state.installDocumentHighlightPrewarmScheduler(sessionStore: sessionStore)
+        state.internalLocationFileOpener = { [weak self] url in
+            self?.sessions.open(at: url)
+        }
+        editorExtensionRegistry.registerContextMenuContributor(EditorNavigationContextMenuContributor())
     }
 
     public convenience init(editorExtensionRegistry: EditorExtensionRegistry) {

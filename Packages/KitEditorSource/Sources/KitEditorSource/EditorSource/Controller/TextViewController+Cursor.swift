@@ -13,38 +13,19 @@ extension TextViewController {
     /// - Parameter positions: The positions to set. Lines and columns are 1-indexed.
     public func setCursorPositions(_ positions: [CursorPosition], scrollToVisible: Bool = false) {
         if isPostingCursorNotification { return }
+        guard let textView else { return }
+        let text = textView.textStorage?.string ?? ""
         var newSelectedRanges: [NSRange] = []
         for position in positions {
-            guard (position.start.isPositive && position.end?.isPositive ?? true)
-                    || (position.range != .notFound) else {
-                continue
-            }
-
-            if position.range == .notFound {
-                if textView.textStorage.length == 0 {
-                    // If the file is blank, automatically place the cursor in the first index.
-                    newSelectedRanges.append(NSRange(location: 0, length: 0))
-                } else if let linePosition = textView.layoutManager.textLineForIndex(position.start.line - 1) {
-                    // If this is a valid line, set the new position
-                    let startCharacter = linePosition.range.lowerBound + min(
-                        linePosition.range.upperBound - linePosition.range.lowerBound,
-                        position.start.column - 1
-                    )
-                    if let end = position.end, let endLine = textView.layoutManager.textLineForIndex(end.line - 1) {
-                        let endCharacter = endLine.range.lowerBound + min(
-                            endLine.range.upperBound - endLine.range.lowerBound,
-                            end.column - 1
-                        )
-                        newSelectedRanges.append(NSRange(start: startCharacter, end: endCharacter))
-                    } else {
-                        newSelectedRanges.append(NSRange(location: startCharacter, length: 0))
-                    }
-                }
-            } else {
-                newSelectedRanges.append(position.range)
+            if let resolved = CursorPosition.resolvedNSRange(for: position, in: text) {
+                newSelectedRanges.append(resolved)
             }
         }
         textView.selectionManager.setSelectedRanges(newSelectedRanges)
+        let selectedRanges = textView.selectionManager.textSelections.map(\.range)
+        if cursorPositions.map(\.range) != selectedRanges {
+            updateCursorPosition()
+        }
 
         if scrollToVisible {
             textView.scrollSelectionToVisible()
