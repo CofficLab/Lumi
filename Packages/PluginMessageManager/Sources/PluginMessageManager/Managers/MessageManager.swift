@@ -390,6 +390,33 @@ public final class MessageManager: MessageManaging, SuperLog {
         }.value
     }
 
+    /// 按模型聚合的生成速度统计（跨会话、token 加权平均）。
+    ///
+    /// 口径对齐 `mergeDailyAggregate`：磁盘侧排除窗口内的 pending 消息 id、
+    /// pending 侧全部补计——两侧快照先后顺序无关，每条消息恰好计一次。
+    /// 速度口径与速度工具栏插件一致（见 `Message.speedTokensPerSecond`）。
+    public func modelSpeedStats(since: Date) async -> [ModelSpeedStat] {
+        let store = self.store
+        // 与日统计同理由：pending 快照必须发生在 detach 之前。
+        let pendingSnapshot = pending.snapshotAll()
+        return await Task.detached(priority: .utility) {
+            // pending 侧：直接用 Message 的速度派生（含 metadata 兜底与可信度过滤）。
+            let pendingStats = ModelSpeedStat.stats(from: pendingSnapshot, since: since)
+            guard let store else { return pendingStats }
+
+            // 磁盘侧排除 pending 里窗口内的消息 id（口径对齐日统计的
+            // 「pending 只计一次」约定；速度统计只关心 assistant 样本，
+            // 但排除集覆盖全部 eligible 消息，避免任何一条被两侧重复计入）。
+            let excludingIDs = Set(
+                pendingSnapshot
+                    .filter { $0.createdAt >= since }
+                    .map { $0.id.uuidString }
+            )
+            let diskStats = store.modelSpeedStats(since: since, excludingIDs: excludingIDs)
+            return ModelSpeedStat.merging(diskStats + pendingStats)
+        }.value
+    }
+
 
     public func messagePage(
         for conversationID: UUID,
