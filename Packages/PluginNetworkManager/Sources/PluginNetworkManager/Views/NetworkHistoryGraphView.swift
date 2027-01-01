@@ -18,7 +18,7 @@ struct ChartGeometry {
     /// 每个点在图表中的水平位置（0...1）。
     let timeFractions: [Double]?
 
-    init(points: [NetworkDataPoint]) {
+    init(points: [NetworkDataPoint], maxValue: Double? = nil) {
         var download: [Double] = []
         var upload: [Double] = []
         download.reserveCapacity(points.count)
@@ -31,7 +31,7 @@ struct ChartGeometry {
 
         self.downloadValues = download
         self.uploadValues = upload
-        self.maxValue = Self.maxValue(of: points)
+        self.maxValue = maxValue ?? Self.maxValue(of: points)
         self.timeFractions = NetworkHistoryGraphView.timeFractions(for: points)
     }
 
@@ -51,9 +51,6 @@ public struct NetworkHistoryGraphView: View {
     public let dataPoints: [NetworkDataPoint]
     public let timeRange: TimeRange
 
-    @State private var hoverLocation: CGPoint?
-    @State private var hoverDataPoint: NetworkDataPoint?
-
     private let yAxisWidth: CGFloat = 50
     private let xAxisHeight: CGFloat = 30
 
@@ -66,23 +63,11 @@ public struct NetworkHistoryGraphView: View {
                     .frame(width: yAxisWidth)
 
                 // 主图表
-                GeometryReader { proxy in
-                    NetworkHistoryPlot(dataPoints: dataPoints)
-                        .overlay {
-                            hoverOverlay(in: proxy.size)
-                        }
-                        .background(Color.white.opacity(0.01))
-                        .onContinuousHover { phase in
-                            switch phase {
-                            case let .active(location):
-                                hoverLocation = location
-                                updateHoverDataPoint(at: location.x, width: proxy.size.width)
-                            case .ended:
-                                hoverLocation = nil
-                                hoverDataPoint = nil
-                            }
-                        }
-                }
+                NetworkHistoryPlot(dataPoints: dataPoints)
+                    .background(Color.white.opacity(0.01))
+                    .overlay {
+                        NetworkHistoryHoverOverlay(dataPoints: dataPoints, timeRange: timeRange)
+                    }
             }
 
             // X 轴
@@ -92,32 +77,46 @@ public struct NetworkHistoryGraphView: View {
         .padding()
     }
 
-    // MARK: - Hover Overlay
+    /// 绘图前降采样：按连续时间桶抽取上下行极值点，总点数不超过 `maxCount`。
+    ///
+    /// 30 天有约 2.7 万条分钟样本，全量喂给 4 个 Shape 后单次软件光栅化超过 1 秒，
+    /// 切换档位或鼠标移动重绘都会卡住主线程。首末点固定保留（X 轴首尾标签不变），
+    /// 桶内保留 min/max 使尖峰不丢；点数不超过上限的范围原样返回。
+    static func downsampledForRendering(_ points: [NetworkDataPoint], maxCount: Int = 2400) -> [NetworkDataPoint] {
+        let limit = max(4, maxCount)
+        guard points.count > limit else { return points }
 
-    @ViewBuilder
-    private func hoverOverlay(in size: CGSize) -> some View {
-        if let hoverLocation, let point = hoverDataPoint {
-            // Vertical Line
-            Path { path in
-                path.move(to: CGPoint(x: hoverLocation.x, y: 0))
-                path.addLine(to: CGPoint(x: hoverLocation.x, y: size.height))
+        let lastIndex = points.count - 1
+        let bucketCount = max(1, (limit - 2) / 4)
+        var result: [NetworkDataPoint] = []
+        result.reserveCapacity(limit)
+        result.append(points[0])
+        var lastAppended = 0
+
+        for bucket in 0..<bucketCount {
+            let lower = bucket * lastIndex / bucketCount
+            let upper = min(lastIndex, (bucket + 1) * lastIndex / bucketCount)
+            guard upper > lower else { continue }
+
+            var minDown = lower
+            var maxDown = lower
+            var minUp = lower
+            var maxUp = lower
+            for i in (lower + 1)..<upper {
+                let point = points[i]
+                if point.downloadSpeed < points[minDown].downloadSpeed { minDown = i }
+                if point.downloadSpeed > points[maxDown].downloadSpeed { maxDown = i }
+                if point.uploadSpeed < points[minUp].uploadSpeed { minUp = i }
+                if point.uploadSpeed > points[maxUp].uploadSpeed { maxUp = i }
             }
-            .stroke(Color.primary.opacity(0.3), style: StrokeStyle(lineWidth: 1, dash: [4, 4]))
-
-            // Info Tooltip
-            TooltipView(point: point, timeRange: timeRange)
-                .position(x: clampedX(hoverLocation.x, width: size.width), y: 40)
+            for index in [minDown, maxDown, minUp, maxUp].sorted() where index > lastAppended {
+                result.append(points[index])
+                lastAppended = index
+            }
         }
-    }
 
-    // MARK: - Formatting Helpers
-
-    private func updateHoverDataPoint(at x: CGFloat, width: CGFloat) {
-        guard !dataPoints.isEmpty, width > 0 else { return }
-        let fraction = Double(min(max(x / width, 0), 1))
-        if let index = Self.nearestIndex(forXFraction: fraction, in: dataPoints) {
-            hoverDataPoint = dataPoints[index]
-        }
+        result.append(points[lastIndex])
+        return result
     }
 
     /// 每个点在图表中的水平位置（0...1），按真实时间戳线性映射。
@@ -167,6 +166,57 @@ public struct NetworkHistoryGraphView: View {
         }
         return low
     }
+}
+
+/// 悬浮十字线与提示卡片。
+///
+/// hover 状态只存在于这个子视图内，鼠标移动不会唤醒 `NetworkHistoryGraphView`
+/// 或 `NetworkHistoryPlot` 的 body；提示点仍从全量 `dataPoints` 二分查找。
+private struct NetworkHistoryHoverOverlay: View {
+    let dataPoints: [NetworkDataPoint]
+    let timeRange: TimeRange
+
+    @State private var hoverLocation: CGPoint?
+    @State private var hoverDataPoint: NetworkDataPoint?
+
+    var body: some View {
+        GeometryReader { proxy in
+            ZStack(alignment: .topLeading) {
+                if let hoverLocation, let point = hoverDataPoint {
+                    // Vertical Line
+                    Path { path in
+                        path.move(to: CGPoint(x: hoverLocation.x, y: 0))
+                        path.addLine(to: CGPoint(x: hoverLocation.x, y: proxy.size.height))
+                    }
+                    .stroke(Color.primary.opacity(0.3), style: StrokeStyle(lineWidth: 1, dash: [4, 4]))
+
+                    // Info Tooltip
+                    TooltipView(point: point, timeRange: timeRange)
+                        .position(x: clampedX(hoverLocation.x, width: proxy.size.width), y: 40)
+                }
+            }
+            .frame(width: proxy.size.width, height: proxy.size.height, alignment: .topLeading)
+            .contentShape(Rectangle())
+            .onContinuousHover { phase in
+                switch phase {
+                case let .active(location):
+                    hoverLocation = location
+                    updateHoverDataPoint(at: location.x, width: proxy.size.width)
+                case .ended:
+                    hoverLocation = nil
+                    hoverDataPoint = nil
+                }
+            }
+        }
+    }
+
+    private func updateHoverDataPoint(at x: CGFloat, width: CGFloat) {
+        guard !dataPoints.isEmpty, width > 0 else { return }
+        let fraction = Double(min(max(x / width, 0), 1))
+        if let index = NetworkHistoryGraphView.nearestIndex(forXFraction: fraction, in: dataPoints) {
+            hoverDataPoint = dataPoints[index]
+        }
+    }
 
     private func clampedX(_ x: CGFloat, width: CGFloat) -> CGFloat {
         // Tooltip width is approx 140?
@@ -183,13 +233,14 @@ private struct NetworkHistoryYAxis: View {
 
     var body: some View {
         GeometryReader { geometry in
+            let maxValue = ChartGeometry.maxValue(of: dataPoints)
             VStack(spacing: 0) {
                 Spacer()
 
                 // Y 轴标签（从上到下，5 个刻度）
                 ForEach(0..<5, id: \.self) { index in
                     if index > 0 {
-                        Text(formatYValue(for: index))
+                        Text(formatYValue(for: index, maxValue: maxValue))
                             .font(.system(size: 9))
                             .foregroundColor(.secondary)
                             .frame(height: geometry.size.height / 5, alignment: .trailing)
@@ -205,8 +256,8 @@ private struct NetworkHistoryYAxis: View {
         }
     }
 
-    private func formatYValue(for index: Int) -> String {
-        let value = ChartGeometry.maxValue(of: dataPoints) * (1.0 - Double(index) / 5.0)
+    private func formatYValue(for index: Int, maxValue: Double) -> String {
+        let value = maxValue * (1.0 - Double(index) / 5.0)
         if value >= 1024 * 1024 * 1024 {
             return String(format: "%.1fG", value / (1024 * 1024 * 1024))
         } else if value >= 1024 * 1024 {
@@ -227,7 +278,11 @@ private struct NetworkHistoryPlot: View {
 
     var body: some View {
         GeometryReader { proxy in
-            let geometry = ChartGeometry(points: dataPoints)
+            let renderedPoints = NetworkHistoryGraphView.downsampledForRendering(dataPoints)
+            let geometry = ChartGeometry(
+                points: renderedPoints,
+                maxValue: ChartGeometry.maxValue(of: dataPoints)
+            )
 
             ZStack(alignment: .topLeading) {
                 gridLines(for: proxy.size)
@@ -334,16 +389,21 @@ private struct NetworkHistoryXAxis: View {
         }
     }
 
+    private static let timeOnlyFormatter: DateFormatter = {
+        let formatter = DateFormatter()
+        formatter.dateFormat = "HH:mm"
+        return formatter
+    }()
+
+    private static let monthDayFormatter: DateFormatter = {
+        let formatter = DateFormatter()
+        formatter.dateFormat = "MM-dd"
+        return formatter
+    }()
+
     private func formatXAxisDate(_ timestamp: TimeInterval) -> String {
         let date = Date(timeIntervalSince1970: timestamp)
-        let formatter = DateFormatter()
-        if timeRange == .hour1 {
-            formatter.dateFormat = "HH:mm"
-        } else if timeRange == .hour4 {
-            formatter.dateFormat = "HH:mm"
-        } else {
-            formatter.dateFormat = "MM-dd"
-        }
+        let formatter = timeRange == .hour1 || timeRange == .hour4 ? Self.timeOnlyFormatter : Self.monthDayFormatter
         return formatter.string(from: date)
     }
 }
@@ -380,14 +440,23 @@ public struct TooltipView: View {
         .shadow(radius: 2)
     }
 
+    private static let hourMinuteSecondFormatter: DateFormatter = {
+        let formatter = DateFormatter()
+        formatter.dateFormat = "HH:mm:ss"
+        return formatter
+    }()
+
+    private static let monthDayHourMinuteFormatter: DateFormatter = {
+        let formatter = DateFormatter()
+        formatter.dateFormat = "MM-dd HH:mm"
+        return formatter
+    }()
+
     private func formatDate(_ timestamp: TimeInterval) -> String {
         let date = Date(timeIntervalSince1970: timestamp)
-        let formatter = DateFormatter()
-        if timeRange == .hour1 || timeRange == .hour4 {
-            formatter.dateFormat = "HH:mm:ss"
-        } else {
-            formatter.dateFormat = "MM-dd HH:mm"
-        }
+        let formatter = timeRange == .hour1 || timeRange == .hour4
+            ? Self.hourMinuteSecondFormatter
+            : Self.monthDayHourMinuteFormatter
         return formatter.string(from: date)
     }
 }
