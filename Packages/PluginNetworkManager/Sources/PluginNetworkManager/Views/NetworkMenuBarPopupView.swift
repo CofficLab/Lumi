@@ -8,6 +8,7 @@ public struct NetworkMenuBarPopupView: View {
 
     @ObservedObject private var viewModel: NetworkManagerViewModel
     @ObservedObject private var historyViewModel: NetworkHistoryViewModel
+    @LumiTheme private var theme
 
     init(viewModel: NetworkManagerViewModel, historyViewModel: NetworkHistoryViewModel) {
         self.viewModel = viewModel
@@ -19,14 +20,15 @@ public struct NetworkMenuBarPopupView: View {
     // MARK: - Body
 
     public var body: some View {
-        HoverableContainerView(detailView: NetworkHistoryDetailView(viewModel: viewModel, historyViewModel: historyViewModel)) {
+        // 显式稳定 id，避免 1Hz 刷新重建视图时 HoverableContainerView 默认 UUID 变化导致弹层残留。
+        // 区块之间的分隔线由宿主统一绘制，行内不再重复插 Divider（与 CPU / 内存一致）。
+        HoverableContainerView(
+            detailView: NetworkHistoryDetailView(viewModel: viewModel, historyViewModel: historyViewModel),
+            id: "lumi.network.popup"
+        ) {
             VStack(spacing: 0) {
-                // Real-time speed display
                 liveSpeedView
 
-                Divider()
-
-                // Top network processes (inline, same presentation as the CPU block)
                 TopNetworkProcessesView(viewModel: viewModel)
             }
         }
@@ -35,41 +37,45 @@ public struct NetworkMenuBarPopupView: View {
     // MARK: - Live Speed View
 
     private var liveSpeedView: some View {
-        HStack(spacing: 16) {
-            // Download speed
-            HStack(spacing: 6) {
-                Image(systemName: "arrow.down.circle.fill")
-                    .font(.appMicro)
-                    .foregroundColor(.green)
+        VStack(alignment: .leading, spacing: 8) {
+            MonitorSectionHeader(
+                title: pluginLocalization.string("Network Speed"),
+                systemImage: "network"
+            )
 
-                Text(SpeedFormatter.formatForStatusBar(viewModel.networkState.downloadSpeed))
-                    .font(.appBodyEmphasized)
-                    .foregroundColor(.primary)
-                    .frame(alignment: .leading)
+            HStack(spacing: 12) {
+                speedItem(
+                    systemImage: "arrow.down.circle.fill",
+                    iconColor: .green,
+                    text: SpeedFormatter.formatForStatusBar(viewModel.networkState.downloadSpeed)
+                )
+
+                speedItem(
+                    systemImage: "arrow.up.circle.fill",
+                    iconColor: .red,
+                    text: SpeedFormatter.formatForStatusBar(viewModel.networkState.uploadSpeed)
+                )
             }
-            .frame(alignment: .leading)
-
-            Spacer()
-
-            Divider()
-                .frame(height: 24)
-
-            Spacer()
-
-            // Upload speed
-            HStack(spacing: 6) {
-                Image(systemName: "arrow.up.circle.fill")
-                    .font(.appMicro)
-                    .foregroundColor(.red)
-
-                Text(SpeedFormatter.formatForStatusBar(viewModel.networkState.uploadSpeed))
-                    .font(.appBodyEmphasized)
-                    .foregroundColor(.primary)
-                    .frame(alignment: .leading)
-            }
-            .frame(alignment: .leading)
         }
-        .padding(10)
+        .padding(.horizontal, 12)
+        .padding(.top, 10)
+        .padding(.bottom, 8)
+    }
+
+    private func speedItem(systemImage: String, iconColor: Color, text: String) -> some View {
+        HStack(spacing: 6) {
+            Image(systemName: systemImage)
+                .font(.appCaptionEmphasized)
+                .foregroundStyle(iconColor)
+                .frame(width: 16, alignment: .center)
+
+            Text(text)
+                .font(.appBodyEmphasized)
+                .monospacedDigit()
+                .foregroundStyle(theme.textPrimary)
+                .lineLimit(1)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
@@ -77,6 +83,5 @@ public struct NetworkMenuBarPopupView: View {
 
 #Preview("Network Status Bar Popup") {
     NetworkMenuBarPopupView()
-        .frame(width: 400)
-        .frame(height: 400)
+        .frame(width: 280)
 }

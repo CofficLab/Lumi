@@ -19,10 +19,10 @@ public enum TimeRange: String, CaseIterable, Identifiable {
 
     public var localizedName: String {
         switch self {
-        case .hour1: return "1h"
-        case .hour4: return "4h"
-        case .hour24: return "24h"
-        case .month1: return "30d"
+        case .hour1: return pluginLocalization.string("1h")
+        case .hour4: return pluginLocalization.string("4h")
+        case .hour24: return pluginLocalization.string("24h")
+        case .month1: return pluginLocalization.string("30d")
         }
     }
     

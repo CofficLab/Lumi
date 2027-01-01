@@ -51,7 +51,7 @@ public struct NetworkHistoryGraphView: View {
     public let dataPoints: [NetworkDataPoint]
     public let timeRange: TimeRange
 
-    private let yAxisWidth: CGFloat = 50
+    private let yAxisWidth: CGFloat = MonitorLayout.yAxisWidth
     private let xAxisHeight: CGFloat = 30
 
     public var body: some View {
@@ -173,6 +173,8 @@ public struct NetworkHistoryGraphView: View {
 /// hover 状态只存在于这个子视图内，鼠标移动不会唤醒 `NetworkHistoryGraphView`
 /// 或 `NetworkHistoryPlot` 的 body；提示点仍从全量 `dataPoints` 二分查找。
 private struct NetworkHistoryHoverOverlay: View {
+    @LumiTheme private var theme
+
     let dataPoints: [NetworkDataPoint]
     let timeRange: TimeRange
 
@@ -188,7 +190,7 @@ private struct NetworkHistoryHoverOverlay: View {
                         path.move(to: CGPoint(x: hoverLocation.x, y: 0))
                         path.addLine(to: CGPoint(x: hoverLocation.x, y: proxy.size.height))
                     }
-                    .stroke(Color.primary.opacity(0.3), style: StrokeStyle(lineWidth: 1, dash: [4, 4]))
+                    .stroke(theme.textPrimary.opacity(0.3), style: StrokeStyle(lineWidth: 1, dash: [4, 4]))
 
                     // Info Tooltip
                     TooltipView(point: point, timeRange: timeRange)
@@ -200,7 +202,6 @@ private struct NetworkHistoryHoverOverlay: View {
             .onContinuousHover { phase in
                 switch phase {
                 case let .active(location):
-                    hoverLocation = location
                     updateHoverDataPoint(at: location.x, width: proxy.size.width)
                 case .ended:
                     hoverLocation = nil
@@ -213,15 +214,26 @@ private struct NetworkHistoryHoverOverlay: View {
     private func updateHoverDataPoint(at x: CGFloat, width: CGFloat) {
         guard !dataPoints.isEmpty, width > 0 else { return }
         let fraction = Double(min(max(x / width, 0), 1))
-        if let index = NetworkHistoryGraphView.nearestIndex(forXFraction: fraction, in: dataPoints) {
-            hoverDataPoint = dataPoints[index]
+        guard let index = NetworkHistoryGraphView.nearestIndex(forXFraction: fraction, in: dataPoints) else { return }
+        let point = dataPoints[index]
+        hoverDataPoint = point
+
+        // 十字线吸附到选中样本点（与 CPU / 内存一致），不再停在原始鼠标位置偏离选中数据。
+        let snappedX: CGFloat
+        if dataPoints.count > 1,
+           let first = dataPoints.first?.timestamp,
+           let last = dataPoints.last?.timestamp,
+           last > first {
+            snappedX = CGFloat((point.timestamp - first) / (last - first)) * width
+        } else {
+            snappedX = CGFloat(index) / CGFloat(max(dataPoints.count - 1, 1)) * width
         }
+        hoverLocation = CGPoint(x: min(max(snappedX, 0), width), y: 0)
     }
 
     private func clampedX(_ x: CGFloat, width: CGFloat) -> CGFloat {
-        // Tooltip width is approx 140?
-        // Let's keep it inside bounds
-        return min(max(x, 70), width - 70)
+        guard width > 190 else { return width / 2 }
+        return min(max(x, 95), width - 95)
     }
 }
 
@@ -229,6 +241,8 @@ private struct NetworkHistoryHoverOverlay: View {
 ///
 /// hover 状态变化时 SwiftUI 跳过其更新，纵轴最大值的全量扫描不再重跑（#1211）。
 private struct NetworkHistoryYAxis: View {
+    @LumiTheme private var theme
+
     let dataPoints: [NetworkDataPoint]
 
     var body: some View {
@@ -241,16 +255,16 @@ private struct NetworkHistoryYAxis: View {
                 ForEach(0..<5, id: \.self) { index in
                     if index > 0 {
                         Text(formatYValue(for: index, maxValue: maxValue))
-                            .font(.system(size: 9))
-                            .foregroundColor(.secondary)
+                            .font(.appMicro)
+                            .foregroundStyle(theme.textSecondary)
                             .frame(height: geometry.size.height / 5, alignment: .trailing)
                     }
                 }
 
                 // 底部 0 标签
                 Text(verbatim: pluginLocalization.string("0"))
-                    .font(.system(size: 9))
-                    .foregroundColor(.secondary)
+                    .font(.appMicro)
+                    .foregroundStyle(theme.textSecondary)
             }
             .padding(.trailing, 4)
         }
@@ -274,6 +288,8 @@ private struct NetworkHistoryYAxis: View {
 ///
 /// hover 状态变化时 SwiftUI 跳过其更新，几何量与路径不再重建（#1211）。
 private struct NetworkHistoryPlot: View {
+    @LumiTheme private var theme
+
     let dataPoints: [NetworkDataPoint]
 
     var body: some View {
@@ -331,8 +347,8 @@ private struct NetworkHistoryPlot: View {
                         .stroke(.red, lineWidth: 1.5)
                 } else {
                     Text(pluginLocalization.string("Collecting data..."))
-                        .font(.caption)
-                        .foregroundColor(.secondary)
+                        .font(.appCaption)
+                        .foregroundStyle(theme.textSecondary)
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                 }
             }
@@ -348,7 +364,7 @@ private struct NetworkHistoryPlot: View {
                     path.move(to: CGPoint(x: 0, y: y))
                     path.addLine(to: CGPoint(x: size.width, y: y))
                 }
-                .stroke(Color.secondary.opacity(0.2), lineWidth: 0.5)
+                .stroke(theme.textSecondary.opacity(0.15), lineWidth: 0.5)
             }
         }
     }
@@ -358,6 +374,8 @@ private struct NetworkHistoryPlot: View {
 ///
 /// hover 状态变化时 SwiftUI 跳过其更新，日期格式化不再重跑（#1211）。
 private struct NetworkHistoryXAxis: View {
+    @LumiTheme private var theme
+
     let dataPoints: [NetworkDataPoint]
     let timeRange: TimeRange
     let yAxisWidth: CGFloat
@@ -371,8 +389,8 @@ private struct NetworkHistoryXAxis: View {
                     // 左边界时间
                     if let firstPoint = dataPoints.first {
                         Text(formatXAxisDate(firstPoint.timestamp))
-                            .font(.system(size: 9))
-                            .foregroundColor(.secondary)
+                            .font(.appMicro)
+                            .foregroundStyle(theme.textSecondary)
                     }
 
                     Spacer()
@@ -380,8 +398,8 @@ private struct NetworkHistoryXAxis: View {
                     // 右边界时间
                     if let lastPoint = dataPoints.last {
                         Text(formatXAxisDate(lastPoint.timestamp))
-                            .font(.system(size: 9))
-                            .foregroundColor(.secondary)
+                            .font(.appMicro)
+                            .foregroundStyle(theme.textSecondary)
                     }
                 }
                 .padding(.horizontal, 8)
@@ -413,31 +431,10 @@ public struct TooltipView: View {
     public let timeRange: TimeRange
 
     public var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(formatDate(point.timestamp))
-                .font(.system(size: 10, weight: .medium))
-                .foregroundColor(.secondary)
-
-            HStack(spacing: 8) {
-                HStack(spacing: 4) {
-                    Circle().fill(.green).frame(width: 6, height: 6)
-                    Text(point.downloadSpeed.formattedNetworkSpeed())
-                        .font(.system(size: 11, weight: .bold))
-                        .monospacedDigit()
-                }
-
-                HStack(spacing: 4) {
-                    Circle().fill(.red).frame(width: 6, height: 6)
-                    Text(point.uploadSpeed.formattedNetworkSpeed())
-                        .font(.system(size: 11, weight: .bold))
-                        .monospacedDigit()
-                }
-            }
+        MonitorTooltipCard(dateText: formatDate(point.timestamp)) {
+            MonitorTooltipValue(color: .green, text: point.downloadSpeed.formattedNetworkSpeed())
+            MonitorTooltipValue(color: .red, text: point.uploadSpeed.formattedNetworkSpeed())
         }
-        .padding(8)
-        .background(Material.regularMaterial)
-        .cornerRadius(6)
-        .shadow(radius: 2)
     }
 
     private static let hourMinuteSecondFormatter: DateFormatter = {
