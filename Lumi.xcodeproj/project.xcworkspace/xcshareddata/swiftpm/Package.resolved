@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "34f947b5b5ae482bba1c88fcafdd5d9b9057bb21",
-        "version" : "1.9.2"
+        "revision" : "85a85709428d6c94f691f231f92731ade4b8a2fc",
+        "version" : "1.10.0"
       }
     },
     {
