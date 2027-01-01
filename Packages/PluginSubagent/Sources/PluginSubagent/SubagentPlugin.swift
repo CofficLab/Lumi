@@ -195,7 +195,8 @@ public final class SubagentPlugin: SuperPlugin {
             ChatSectionBarItem(
                 id: itemID,
                 order: order,
-                placement: .toolbarTrailing
+                placement: .toolbarTrailing,
+                requiresNativeAgent: true
             ) { [weak viewModel] in
                 if let viewModel {
                     SubagentActivityToolbarButton(viewModel: viewModel)

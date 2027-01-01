@@ -5,7 +5,7 @@
 PluginAgentLoop 自定义 AgentLoop 插件,替换默认的 `DefaultAgentLoopProvider`。
 
 平台: macOS 14+, iOS 17+
-测试文件: 22 个，用例总数: 173
+测试文件: 22 个，用例总数: 175
 
 核心组件（源码目录）:
 - `Managers/`
@@ -35,7 +35,7 @@ PluginAgentLoop 自定义 AgentLoop 插件,替换默认的 `DefaultAgentLoopProv
 - **AgentLoopContextProviderResolution**（2 条）：由 `laterRegisteredProviderIsUsed`、`fallsBackToStartupSnapshot` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **AgentLoopGeneratedImage**（2 条）：由 `imageOnlyResponseIsNotFailure`、`generatedImagesArePersisted` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **AgentLoopMessageAndLifecycle**（24 条）：由 `insertsToolResultMessage`、`appendsPlainError`、`appendsRenderedError` 等用例锁定；改动该模块时优先跑对应测试文件。
-- **AgentLoopModelToolCapability**（2 条）：由 `requestOmitsToolsWhenModelDoesNotSupportThem`、`requestKeepsToolsWhenModelSupportsThem` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **AgentLoopModelToolCapability**（4 条）：由 `requestOmitsToolsWhenModelDoesNotSupportThem`、`requestKeepsToolsWhenModelSupportsThem` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **AgentLoopModelVisionCapability**（2 条）：由 `requestOmitsImagesWhenModelDoesNotSupportVision`、`requestKeepsImagesWhenModelSupportsVision` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **CancelTurnAndWait**（5 条）：由 `waitsForLateLLMResponse`、`suspendedTurnIsSettledBeforeReturning`、`idleConversationReturnsImmediately` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **FailedTurnRetryVisibility**（6 条）：由 `failedTurnKeepsCurrentTurnID`、`failedTurnIsRetryable`、`staleTurnIsNotRetryable` 等用例锁定；改动该模块时优先跑对应测试文件。
@@ -231,27 +231,29 @@ PluginAgentLoop 自定义 AgentLoop 插件,替换默认的 `DefaultAgentLoopProv
 | 171 | ToolSchemaBuilding | 离主线程组装的 schema 与逐个组装完全一致 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `offMainActorSchemasMatchSequentialBuild` |
 | 172 | 流式阶段 | 纯阶段 chunk 转发为流式阶段文案，正文到达后清除 | — | 流式回调先发纯阶段 chunk 再发正文 | 观察者收到阶段文案，其后全部为空 | P1 | ✅ 已覆盖 | `testAgentLoopForwardsProviderPhaseChunks` |
 | 173 | 流式阶段 | 带正文或工具调用的 chunk 不上报阶段文案 | — | 流式回调发带 eventTitle 的正文 chunk | 全程无阶段文案 | P1 | ✅ 已覆盖 | `testAgentLoopIgnoresPhaseOnOutputChunks` |
+| 174 | AgentLoopModelToolCapability | 供应商为外部 Agent 托管模式时请求不带 Lumi 工具 Schema | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `requestOmitsToolsWhenProviderUsesExternalAgent` |
+| 175 | AgentLoopModelToolCapability | willSendToLLM 上下文携带供应商外部托管模式 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `willSendContextCarriesExternalAgentExecutionMode` |
 
-> 说明：全部 **173 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **175 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
 - P0: 已覆盖 28 / 28
-- P1: 已覆盖 139 / 139
+- P1: 已覆盖 141 / 141
 - P2: 已覆盖 6 / 6
-- **合计: 173 / 173**（仅表示清单场景，非源码覆盖率）
+- **合计: 175 / 175**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
 - **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（28 条）
-- **P1**: 其余功能性用例（137 条）
+- **P1**: 其余功能性用例（141 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（6 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 171 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 175 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

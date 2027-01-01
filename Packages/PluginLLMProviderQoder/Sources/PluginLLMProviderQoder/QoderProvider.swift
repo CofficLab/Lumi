@@ -51,7 +51,8 @@ public final class QoderProvider: SuperLLMProvider, LLMStreamingProviding {
             providerType: .cloudService,
             apiFormat: .openAI,
             apiKeyStorageKey: Self.apiKeyStorageKeyValue,
-            recommendedUtilityModel: "Qwen3.8-Flash"
+            recommendedUtilityModel: "Qwen3.8-Flash",
+            executionMode: .externalAgent
         )
     }
 
@@ -345,7 +346,10 @@ public final class QoderProvider: SuperLLMProvider, LLMStreamingProviding {
             supportsStreaming: true,
             supportsVision: false,
             supportsTools: false,
-            reasoning: LLMReasoningCapability(supportedEfforts: [], offStrategy: .disableThinkingParameter)
+            reasoning: LLMReasoningCapability(
+                supportedEfforts: ["low", "medium", "high", "xhigh", "max"],
+                offStrategy: .disableThinkingParameter
+            )
         )
     }
 

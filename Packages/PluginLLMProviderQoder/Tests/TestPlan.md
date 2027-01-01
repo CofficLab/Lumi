@@ -5,7 +5,7 @@
 PluginLLMProviderQoder 把 Qoder 中国版 CLI（`qoderclicn`）包装成 Lumi 标准 LLM 供应商（`SuperLLMProvider` + `LLMStreamingProviding`），复用用户在 Qoder 中国站购买的订阅额度。默认是纯聊天供应商（体验与 DeepSeek 等一致），也可在设置页按「受控路线 A」开启只读或完整 Agent 工具档位。 ## 使用方式 1. 本机已安装 `qoderclicn`（官方安装命令：`curl -fsSL https://static.qoder.com.cn/qoder-cli-cn/install.sh | bash`）。注意中国版二进制名为 `qoderclicn` / `qodercn`，与国际版 `qodercli` 配置目录、域名和额度均不互通。 2. 在聊天界面模型选择器中选择 `Qoder` 下的模型后，聊天工具栏右侧（`ChatSectionProviding` 的 `.toolbarTrailing`）会出现「Qoder」胶囊按钮（带 PAT 状态圆点：绿已保存 / 橙未配置）。当前供应商不是 Qoder 时按钮自动隐藏，**不向 Lumi 系统设置页注入配置项**。 - 当前供应商判定：优先取 `ConversationManaging.providerID(for: selectedConversationID)`，会话未绑定时回退 `LLMManaging.selectedProviderID`；通过会话选择/模型变更观察与 `LLMManaging`
 
 平台: macOS 14+, iOS 17+
-测试文件: 1 个，用例总数: 25
+测试文件: 1 个，用例总数: 27
 
 核心组件（源码目录）:
 - `Views/`
@@ -31,7 +31,7 @@ PluginLLMProviderQoder 把 Qoder 中国版 CLI（`qoderclicn`）包装成 Lumi �
 
 按测试模块归纳，改动对应模块时须保持既有断言成立:
 
-- **QoderProvider**（25 条）：由 `parserStreamsWithoutDuplication`、`parserFallsBackToResultOrAssistantText`、`parserIgnoresNoise` 等用例锁定；改动该模块时优先跑对应测试文件。
+- **QoderProvider**（27 条）：由 `parserStreamsWithoutDuplication`、`parserFallsBackToResultOrAssistantText`、`parserIgnoresNoise` 等用例锁定；改动该模块时优先跑对应测试文件。
 
 ## 测试用例清单
 
@@ -62,27 +62,29 @@ PluginLLMProviderQoder 把 Qoder 中国版 CLI（`qoderclicn`）包装成 Lumi �
 | 23 | QoderProvider | 部分正文不得掩盖认证失败与非零退出码且错误详情须带诊断 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `parserDoesNotMaskAuthOrExitFailureWithPartialText` |
 | 24 | QoderProvider | 慢速行消费不阻塞管道读取且全部行严格 FIFO 不丢失（macOS） | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `cliRunnerDeliversAllLinesInOrderWithSlowConsumer` |
 | 25 | QoderProvider | 端到端模拟 result 尾帧丢失：首轮不误报失败且次轮 resume 不重发旧命令（macOS） | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `providerStreamCompleteRecoversMissingResultAndResumesNextTurn` |
+| 26 | QoderProvider | Qoder 声明外部 Agent 托管模式以让内核收敛原生专属功能 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `providerDeclaresExternalAgentExecutionMode` |
+| 27 | QoderProvider | Qoder 模型声明 CLI 支持的全部推理档位且支持关闭思考 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `modelInfoDeclaresSupportedReasoningEfforts` |
 
-> 说明：全部 **25 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **27 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
 - P0: 已覆盖 9 / 9
-- P1: 已覆盖 15 / 15
+- P1: 已覆盖 17 / 17
 - P2: 已覆盖 1 / 1
-- **合计: 25 / 25**（仅表示清单场景，非源码覆盖率）
+- **合计: 27 / 27**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
 - **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（9 条）
-- **P1**: 其余功能性用例（15 条）
+- **P1**: 其余功能性用例（17 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（1 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 25 条用例位于 `Tests/`（其中 ID 24、25 依赖子进程，以 `#if os(macOS)` 限定在 macOS 执行），需在目标平台执行 `swift test`
+- 27 条用例位于 `Tests/`（其中 ID 24、25 依赖子进程，以 `#if os(macOS)` 限定在 macOS 执行），需在目标平台执行 `swift test`
 
 ## 测试执行
 

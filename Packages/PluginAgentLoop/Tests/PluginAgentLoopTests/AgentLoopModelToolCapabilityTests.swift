@@ -4,6 +4,7 @@ import KitAgentTool
 import KitLLM
 import ProviderConversation
 import ProviderLLMContext
+import ProviderLifecycleHooks
 import ProviderLLMManager
 import ProviderMessage
 import ProviderMessageStreaming
@@ -72,13 +73,14 @@ struct AgentLoopModelToolCapabilityTests {
     private final class ToolCapabilityProvider: SuperLLMProvider {
         let providerInfo: LLMProviderInfo
 
-        init(modelID: String, supportsTools: Bool) {
+        init(modelID: String, supportsTools: Bool, executionMode: LLMProviderExecutionMode = .native) {
             providerInfo = LLMProviderInfo(
                 id: "tool-capability-provider",
                 displayName: "Tool Capability Provider",
                 defaultModel: modelID,
                 models: [LLMModelInfo(id: modelID, supportsTools: supportsTools)],
-                isLocal: true
+                isLocal: true,
+                executionMode: executionMode
             )
         }
 
@@ -139,6 +141,52 @@ struct AgentLoopModelToolCapabilityTests {
             "支持工具的模型应正常收到工具 Schema，实际 \(request.tools?.map(\.name) ?? [])"
         )
     }
+
+    @Test("供应商为外部 Agent 托管模式时请求不带 Lumi 工具 Schema")
+    func requestOmitsToolsWhenProviderUsesExternalAgent() async throws {
+        let provider = ToolCapabilityProvider(
+            modelID: "external-agent",
+            supportsTools: true,
+            executionMode: .externalAgent
+        )
+        let llmManager = ToolRecordingLLMManager(provider: provider)
+        let manager = makeManager(llmManager: llmManager)
+
+        let conversationID = UUID()
+        _ = try await manager.runTurn(in: conversationID)
+
+        let request = try #require(llmManager.requests.first, "本轮应发出过一次 LLM 请求")
+        #expect(
+            request.tools == nil || request.tools?.isEmpty == true,
+            "外部托管模式下不应下发 Lumi 工具 Schema，实际 \(request.tools?.map(\.name) ?? [])"
+        )
+    }
+
+    @Test("willSendToLLM 上下文携带供应商外部托管模式")
+    func willSendContextCarriesExternalAgentExecutionMode() async throws {
+        let provider = ToolCapabilityProvider(
+            modelID: "external-agent",
+            supportsTools: true,
+            executionMode: .externalAgent
+        )
+        let llmManager = ToolRecordingLLMManager(provider: provider)
+        let manager = makeManager(llmManager: llmManager)
+        let hooks = DefaultLifecycleHooksProvider()
+        let box = ExecutionModeBox()
+        hooks.addWillSendToLLMHook { context in
+            box.modes.append(context.executionMode)
+            return context
+        }
+        manager.setLifecycleHooks(hooks)
+
+        _ = try await manager.runTurn(in: UUID())
+
+        #expect(box.modes == [.externalAgent])
+    }
+}
+
+private final class ExecutionModeBox: @unchecked Sendable {
+    var modes: [LLMProviderExecutionMode] = []
 }
 
 /// 测试用工具：只提供名称与最小 Schema。

@@ -764,6 +764,27 @@ struct QoderProviderTests {
         #expect(secondArgs[promptIdx + 1] == "再看看 status")
     }
     #endif
+
+    // MARK: - 执行托管模式与推理档位契约
+
+    @Test("Qoder 声明外部 Agent 托管模式以让内核收敛原生专属功能")
+    func providerDeclaresExternalAgentExecutionMode() {
+        let provider = QoderProvider()
+        #expect(provider.providerInfo.executionMode == .externalAgent)
+        #expect(provider.providerInfo.models.allSatisfy { $0.supportsTools == false })
+    }
+
+    @Test("Qoder 模型声明 CLI 支持的全部推理档位且支持关闭思考")
+    func modelInfoDeclaresSupportedReasoningEfforts() {
+        let provider = QoderProvider()
+        // qoderclicn --reasoning-effort 原生接受 low/medium/high/xhigh/max；
+        // supportedEfforts 留空会让 ReasoningMenuOptions 只剩「关闭」一项。
+        let expected = ["low", "medium", "high", "xhigh", "max"]
+        for model in provider.providerInfo.models {
+            #expect(model.reasoning?.supportedEfforts == expected)
+            #expect(model.reasoning?.offStrategy == .disableThinkingParameter)
+        }
+    }
 }
 
 private final class LockedLinesCollector: @unchecked Sendable {

@@ -96,8 +96,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "6d7b5c42c6495c9ec9351f64175f7aa9c480f658",
-        "version" : "1.11.2"
+        "revision" : "870043387fe5bd7068a699821e0580aa604a2d5b",
+        "version" : "1.12.0"
       }
     },
     {
@@ -105,8 +105,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
       "state" : {
-        "revision" : "339e55e0aad6e8b1ba1d07c8dd949f6194ad3fd2",
-        "version" : "1.11.0"
+        "revision" : "ad7e510520c11d95f03a5c21df7a969c27b8d6d9",
+        "version" : "1.12.0"
       }
     },
     {
@@ -141,8 +141,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiKitLLM.git",
       "state" : {
-        "revision" : "31fbecddc4cb4a526868027b0129271c10d74adc",
-        "version" : "1.4.0"
+        "revision" : "6944d9b525d52d3dfaa18e24ac32bcea7a1cfa20",
+        "version" : "1.5.0"
       }
     },
     {
@@ -429,8 +429,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviderAgentLoop.git",
       "state" : {
-        "revision" : "9f0788db42c60bdd938672b75decc801c462c46a",
-        "version" : "1.0.1"
+        "revision" : "095cfef5a429092dec5ea899345aaedf8ea6e08f",
+        "version" : "1.0.2"
       }
     },
     {
@@ -456,8 +456,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviderLifecycleHooks.git",
       "state" : {
-        "revision" : "f1c4fdc46a8879e0ae51f4c688cd9eb96dd7fdef",
-        "version" : "1.0.0"
+        "revision" : "4316c98fb0cf463ec9ad43895ee1e4fc9af4f06b",
+        "version" : "1.1.0"
       }
     },
     {
@@ -519,8 +519,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviders.git",
       "state" : {
-        "revision" : "273cdc4e02f07a3f6ee595a51b10a75a442e47f1",
-        "version" : "1.30.0"
+        "revision" : "0bec7aa73764acd4807c49729cdb8bfb1667174f",
+        "version" : "1.31.0"
       }
     },
     {

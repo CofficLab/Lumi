@@ -681,6 +681,7 @@ extension AgentLoopManager {
         let routingProviderID = modelRoute?.providerID
         let modelName = modelRoute?.modelName
         let modelInfo = modelRoute?.modelInfo
+        let executionMode = modelRoute?.providerInfo.executionMode ?? .native
 
         // 模型能力过滤：明确声明「不支持工具」的模型不得收到工具 Schema。
         //
@@ -689,9 +690,10 @@ extension AgentLoopManager {
         // 模型这类 `supportsTools: false` 的模型收到全部工具定义：既让模型
         // 生成它声明不支持的工具调用，又白白消耗工具 Schema 的上下文预算，
         // 上游还可能直接报协议错误。
-        if modelInfo?.supportsTools == false {
+        // 外部 Agent 托管模式（如 Qoder）由外部 Agent 自行决定工具，不下发 Lumi 工具 Schema。
+        if executionMode != .native || modelInfo?.supportsTools == false {
             if Self.verbose {
-                Self.logger.info("\(Self.t)模型不支持工具，省略工具 Schema model=\(modelName ?? "unknown")")
+                Self.logger.info("\(Self.t)省略工具 Schema model=\(modelName ?? "unknown") mode=\(executionMode.rawValue)")
             }
             tools = []
         }
@@ -755,7 +757,8 @@ extension AgentLoopManager {
                 injectedContentTokenBudget: injectedContentTokenBudget(
                     inputTokenLimit: contextRequest.budget.inputTokenLimit,
                     preparedHistory: history
-                )
+                ),
+                executionMode: executionMode
             )
             let result = await lifecycleHooks.runWillSendToLLM(context)
             preparedMessages = result.messages
