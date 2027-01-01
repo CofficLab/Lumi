@@ -1,6 +1,7 @@
 import Foundation
 import Testing
 import KernelCore
+import ProviderAgentLoop
 import ProviderConversation
 import ProviderLifecycleHooks
 
@@ -192,6 +193,7 @@ struct AgentTurnNotificationPluginTests {
         var notified: [(String, String)] = []
         let hook = TurnFinishedNotificationHook(
             isActive: { true },
+            isRetrying: { _ in false },
             notifier: { title, body, _ in notified.append((title, body)) }
         )
         let conversationID = UUID()
@@ -207,6 +209,57 @@ struct AgentTurnNotificationPluginTests {
         ))
         #expect(notified.count == 1)
         #expect(notified[0].0 == pluginLocalization.string("Task Cancelled"))
+    }
+
+    /// 回归：网络抖动等可重试失败会由重试插件接管并重启回合。
+    /// 重试进行中的 `.failed` 不是终态，不得弹通知；只有重试链收敛
+    /// （成功 / 预算耗尽放弃）后的终态才通知一次。
+    @Test("自动重试进行中的失败不通知，重试链收敛后才通知")
+    func retryingFailureDoesNotNotify() {
+        var notified: [String] = []
+        var retrying = true
+        let hook = TurnFinishedNotificationHook(
+            isActive: { true },
+            isRetrying: { _ in retrying },
+            notifier: { title, _, _ in notified.append(title) }
+        )
+        let conversationID = UUID()
+        let turnID = UUID()
+
+        // 首次可重试失败：重试已调度，通知被跳过。
+        hook.apply(to: TurnLifecycleContext(
+            conversationID: conversationID, turnID: turnID, endReason: .failed
+        ))
+        #expect(notified.isEmpty, "重试进行中的失败不是终态，不应发送通知")
+
+        // 重试链收敛（预算耗尽 / 不可重试）后的真实终态：通知照常发送一次。
+        retrying = false
+        hook.apply(to: TurnLifecycleContext(
+            conversationID: conversationID, turnID: UUID(), endReason: .failed
+        ))
+        #expect(notified == [pluginLocalization.string("Task Failed")])
+    }
+
+    @Test("重试中跳过通知按会话隔离")
+    func retryingSkipIsPerConversation() {
+        var notified: [UUID] = []
+        let retryingConversationID = UUID()
+        let hook = TurnFinishedNotificationHook(
+            isActive: { true },
+            isRetrying: { $0 == retryingConversationID },
+            notifier: { _, _, conversationID in notified.append(conversationID) }
+        )
+
+        hook.apply(to: TurnLifecycleContext(
+            conversationID: retryingConversationID, turnID: UUID(), endReason: .failed
+        ))
+        #expect(notified.isEmpty)
+
+        let otherConversationID = UUID()
+        hook.apply(to: TurnLifecycleContext(
+            conversationID: otherConversationID, turnID: UUID(), endReason: .completed
+        ))
+        #expect(notified == [otherConversationID], "其他会话的终态通知不受重试跳过影响")
     }
 
     @Test("通知请求携带来源会话 ID")
@@ -337,4 +390,66 @@ struct AgentTurnNotificationPluginTests {
         #expect(activations == 0)
         #expect(selectedID == nil)
     }
+
+    /// 端到端：`onBoot` 必须把内核的重试状态注入钩子——重试进行中跳过通知，
+    /// 重试链收敛后的同类 `.failed` 才真正通知（回归：网络失败每次都弹通知）。
+    @Test("onBoot 注入重试状态：重试中不通知，收敛后通知")
+    func onBootSkipsNotificationsWhileRetrying() async throws {
+        let originalAvailability = AgentTurnNotificationPlugin.isNotificationDeliveryAvailable
+        AgentTurnNotificationPlugin.isNotificationDeliveryAvailable = true
+        defer { AgentTurnNotificationPlugin.isNotificationDeliveryAvailable = originalAvailability }
+
+        let kernel = KernelCoreContainer()
+        let hooks = DefaultLifecycleHooksProvider()
+        try kernel.registerProvider((any LifecycleHooksProviding).self, hooks)
+        let retryLifecycle = StubRetryLifecycle()
+        try kernel.registerProvider((any AgentLoopRetryLifecycleProviding).self, retryLifecycle)
+
+        let plugin = AgentTurnNotificationPlugin()
+        var notified: [String] = []
+        plugin.notifier = { title, _, _ in notified.append(title) }
+        plugin.installTapHandler = { _ in }
+        plugin.uninstallTapHandler = { _ in }
+        try plugin.onBoot(kernel: kernel)
+
+        let conversationID = UUID()
+        retryLifecycle.retryingConversationIDs.insert(conversationID)
+        await hooks.notifyTurnFinished(
+            TurnLifecycleContext(conversationID: conversationID, turnID: UUID(), endReason: .failed)
+        )
+        #expect(notified.isEmpty, "重试进行中的失败不是终态，不应发送通知")
+
+        retryLifecycle.retryingConversationIDs.remove(conversationID)
+        await hooks.notifyTurnFinished(
+            TurnLifecycleContext(conversationID: conversationID, turnID: UUID(), endReason: .failed)
+        )
+        #expect(notified == [pluginLocalization.string("Task Failed")])
+
+        try plugin.onShutdown(kernel: kernel)
+    }
+}
+
+/// 可注入的 `AgentLoopRetryLifecycleProviding` 替身。
+@MainActor
+private final class StubRetryLifecycle: AgentLoopRetryLifecycleProviding {
+    var retryingConversationIDs: Set<UUID> = []
+
+    func isRetrying(conversationID: UUID) -> Bool {
+        retryingConversationIDs.contains(conversationID)
+    }
+
+    func cancelRetry(for conversationID: UUID) {
+        retryingConversationIDs.remove(conversationID)
+    }
+
+    func addRetryLifecycleObserver(
+        _ callback: @escaping (AgentLoopRetryLifecycleEvent) -> Void
+    ) -> any AgentLoopRetryLifecycleObserverHandle {
+        StubRetryLifecycleHandle()
+    }
+}
+
+@MainActor
+private final class StubRetryLifecycleHandle: AgentLoopRetryLifecycleObserverHandle {
+    func cancel() {}
 }

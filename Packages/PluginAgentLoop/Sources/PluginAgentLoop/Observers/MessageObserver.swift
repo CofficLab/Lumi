@@ -37,7 +37,7 @@ final class MessageObserver: SuperLog {
             Self.logger.error("\(Self.emoji)无法处理用户消息事件：AgentLoopProvider 已释放")
             return
         }
-        // 外部控制器（如 ACP）托管回合时会抑制自动回复，避免双回合竞争。
+        // 外部控制器托管回合时会抑制自动回复，避免双回合竞争。
         if agentLoop.isAutoReplySuppressed(for: conversationID) {
             return
         }

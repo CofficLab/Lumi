@@ -57,7 +57,7 @@
 
 - **执行顺序**：`order = 6`，必须早于消费工具的插件（`PluginAgentLoop` `order = 8`、`PluginSubagent` `order = 9`）的 `onBoot`。
 - **持久化**：`ToolCallRecordStore`（调用记录）与 `ToolJobRecordStore`（作业记录）都落在插件数据目录；`recordStore` / `jobRecordStore` 由插件注入到 `ToolManager`。
-- **退出保数据**：`onShutdown` 先 `drainPersistenceOnShutdown()` 等待作业持久化链落盘（否则快速重启会把已成功的 Job 恢复成 failed，回归 #1164），再同步冲刷调用记录缓冲（不足一批的记录会永久丢失，回归 #1163）。
+- **退出保数据**：`onShutdownAsync`（`AsyncSuperPlugin`，不阻塞 MainActor）先 `await drainPersistenceAsync()` 等待作业持久化合并队列落盘（否则快速重启会把已成功的 Job 恢复成 failed，回归 #1164），再 `await` 冲刷调用记录缓冲（不足一批的记录会永久丢失，回归 #1163）。`onShutdown` 保留同步 `drainPersistenceOnShutdown()` 兼容回退。
 - **后台任务清理**：退出时 `registry.stopAll()` 终止仍在运行的后台任务，避免留下孤儿进程。
 - **事件接线**：`onReady` 中建立 AgentLoop → ToolManager 的工具调用订阅（`ToolCallsObserver`），并把后台任务完成事件接到通知协调器；回合结束（`endReason == .completed`）时排空排队中的通知（忙路径）。
 - **并发与屏障**：工具执行由 `ToolExecutionManager` 调度，只读作业按作用域并发执行，屏障语义保证需要串行的作业等待更早的未完成作业。

@@ -1,0 +1,50 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Database Preview": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Database Preview"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据库预览"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "資料庫預覽"
+          }
+        }
+      }
+    },
+    "Browse SQLite databases as read-only tables with schema details and a SQL console.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse SQLite databases as read-only tables with schema details and a SQL console."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以只读表格浏览 SQLite 数据库，查看表结构并执行 SQL 查询。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以唯讀表格瀏覽 SQLite 資料庫，檢視表結構並執行 SQL 查詢。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

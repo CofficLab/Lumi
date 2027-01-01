@@ -1,7 +1,6 @@
 import Foundation
 import KernelCore
 import LumiFactory
-import PluginACP
 import PluginAgentRules
 import PluginAgentTempStorage
 import PluginAgentPlanStorage
@@ -91,6 +90,10 @@ import PluginServerManager
 import PluginDocxRead
 import PluginHostsManager
 import PluginIdleTime
+import PluginIconCatppuccin
+import PluginIconMaterial
+import PluginIconSeti
+import PluginIconTabler
 import PluginHydrationReminder
 import PluginKeyboardCleaner
 import PluginActivityHeatmap
@@ -112,6 +115,7 @@ import PluginLLMProviderOpenAI
 import PluginLLMProviderOpenCode
 import PluginLLMProviderCommandCode
 import PluginLLMProviderOpenRouter
+import PluginLLMProviderQoder
 import PluginLLMProviderSettings
 import PluginToolLLMProvider
 import PluginLLMProviderStepFun
@@ -158,6 +162,7 @@ import PluginProjectFiles
 import PluginCodeEditorHost
 import PluginCodeEditorLanguages
 import PluginCodeEditor
+import PluginDatabasePreview
 import PluginEditorPreview
 import PluginProjectRAG
 import PluginResumeDesigner
@@ -219,8 +224,9 @@ public struct LumiPluginCatalog: PluginFactory {
                     accessibilityIdentifierPrefix: "lumi.caffeinate"
                 )
             ),
-            // 键盘清洁插件（共享包 LumiPluginKeyboardCleaner）。默认关闭：
-            // 会话期间会全局屏蔽键盘，必须由用户在插件管理中显式启用。
+            // 键盘清洁插件（共享包 LumiPluginKeyboardCleaner）。不占菜单栏：
+            // 由 Agent 工具（keyboard_cleaner_start）或设置页按钮触发，默认启用。
+            // 只有用户明确要求清洁时才会全局屏蔽键盘。
             PluginKeyboardCleaner(
                 configuration: KeyboardCleanerConfiguration(
                     pluginID: "com.coffic.lumi.plugin.keyboard-cleaner",
@@ -234,6 +240,9 @@ public struct LumiPluginCatalog: PluginFactory {
             PanelBottomPlugin(),
             CodeEditorHostPlugin(),
             EditorPreviewPlugin(),
+            // 编辑器内 .sqlite/.sqlite3/.db 只读预览（order 84）：只写 EditorFileSurfaceRegistry，
+            // 不碰 ExternalFileOpening / ContentViewProviding，不影响 DatabaseManager 工作区与外部打开。
+            DatabasePreviewPlugin(),
             CodeEditorLanguagesPlugin(),
             ProjectsPlugin(),
             // 原 LumiApp 显式注入的项目 RAG：保留旧索引数据库和 search_code 工具。
@@ -273,6 +282,14 @@ public struct LumiPluginCatalog: PluginFactory {
             SettingsToolbarPlugin(),
             ThemeManagerPlugin(),
             ThemePackPlugin(),
+            // Material 文件图标主题（共享远程包 LumiPluginIconMaterial）：默认启用，
+            // 可在插件管理中开关；卸载后自动回退到内置图标主题。
+            IconMaterialPlugin(),
+            // Catppuccin / Seti / Tabler 文件图标主题（共享远程包）：默认启用但不抢占当前选中项，
+            // 可在「外观 → 文件图标主题」中预览切换，禁用后回退内置图标。
+            IconCatppuccinPlugin(),
+            IconSetiPlugin(),
+            IconTablerPlugin(),
             VideoConverterPlugin(),
             WhiteNoisePlugin(),
             IdleTimePlugin(),
@@ -315,9 +332,6 @@ public struct LumiPluginCatalog: PluginFactory {
             OpenInGitOKPlugin(),
             OpenInRemotePlugin(),
             AgentTurnNotificationPlugin(),
-            // ACP Agent 端：GUI 下仅注册、不自启 stdio 服务（autoStartsServer=false），
-            // 由 headless 入口（lumi-acp）解析该实例后显式启动。
-            PluginACP(),
             DeveloperModePlugin(),
             FileLogPlugin(),
             ShowImagePlugin(),
@@ -422,6 +436,7 @@ public struct LumiPluginCatalog: PluginFactory {
             OpenCodeProviderPlugin(),
             CommandCodeProviderPlugin(),
             OpenRouterProviderPlugin(),
+            QoderProviderPlugin(),
             StepFunProviderPlugin(),
             SublyxProviderPlugin(),
             TencentProviderPlugin(),

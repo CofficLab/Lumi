@@ -360,8 +360,16 @@ public final class EditorState: ObservableObject, SuperLog {
     /// 诊断数据流提供者
     private(set) var diagnosticsProvider: any SuperEditorLSPDiagnosticsProvider
     
-    /// 跳转定义代理（右键和 Cmd+Click 共享）
-    public weak var jumpDelegate: EditorJumpToDefinitionDelegate?
+    /// 跳转定义代理（右键、F12、Cmd+Click 共享）
+    public var jumpDelegate: EditorJumpToDefinitionDelegate? {
+        didSet { configureJumpDelegate() }
+    }
+
+    public let locationHistory: EditorLocationHistory
+    let locationNavigationCoordinator: EditorLocationNavigationCoordinator
+    public var openExternalFileHandler: (@MainActor (URL) -> Void)? = nil
+    var internalLocationFileOpener: (@MainActor (URL) -> Void)? = nil
+    var locationNavigationTask: Task<Void, Never>? = nil
 
     /// 当前获得焦点的 `TextView`（Code Action、Inlay 可见范围等）
     public weak var focusedTextView: TextView?
@@ -1254,6 +1262,9 @@ public final class EditorState: ObservableObject, SuperLog {
         self.foldingRangeProvider = NullFoldingRangeProvider()
         self.diagnosticsProvider = NullDiagnosticsProvider()
         self.lspClient = NullLSPClient()
+        self.locationHistory = EditorLocationHistory()
+        self.locationNavigationCoordinator = EditorLocationNavigationCoordinator()
+        self.jumpDelegate = EditorJumpToDefinitionDelegate()
 
         applyExtensionProvidersFromRegistry(rebindCurrentDocument: false)
         commandController.refreshCoreCommandRegistrations(in: self)
@@ -1305,10 +1316,7 @@ public final class EditorState: ObservableObject, SuperLog {
         foldingRangeProvider = registry.foldingRangeProvider ?? NullFoldingRangeProvider()
         diagnosticsProvider = registry.diagnosticsProvider ?? NullDiagnosticsProvider()
         bindDiagnostics()
-        jumpDelegate?.lspClient = lspClient
-        jumpDelegate?.lspClientProvider = { [weak self] in
-            self?.lspClient
-        }
+        configureJumpDelegate()
 
         guard rebindCurrentDocument else { return }
         syncCurrentDocumentWithLSPClientIfNeeded()
@@ -3982,4 +3990,14 @@ private enum EditorSemanticReadinessState: Equatable {
     case needsResync
     case unavailable
     case ready
+}
+
+extension EditorState {
+    func completeFileLoadForTesting(url: URL, text: String) {
+        withoutSessionSync {
+            currentFileURL = url.standardizedFileURL
+            content = NSTextStorage(string: text)
+            isFileLoadInProgress = false
+        }
+    }
 }

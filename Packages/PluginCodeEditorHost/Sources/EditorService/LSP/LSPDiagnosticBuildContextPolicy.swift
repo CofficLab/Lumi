@@ -5,22 +5,40 @@ import LanguageServerProtocol
 enum LSPDiagnosticBuildContextPolicy {
     // MARK: - 缓存
 
-    /// 按 buildServerPath + mtime 缓存已解析的 module_names
-    nonisolated(unsafe)
-    private static var moduleNamesCache: [String: (mtime: TimeInterval, modules: Set<String>)] = [:]
-
-    /// 获取缓存的 module names（带 mtime 检查）
-    private static func getCachedModuleNames(for compileDatabasePath: String, currentMtime: TimeInterval) -> Set<String>? {
-        guard let cached = moduleNamesCache[compileDatabasePath],
-              cached.mtime == currentMtime else {
-            return nil
-        }
-        return cached.modules
+    /// `moduleNamesCache` 可能被后台并发读取（diagnostics 过滤已移到非主线程），
+    /// 用锁保护字典访问；缓存条数有上限，避免打开多项目后无限增长。
+    private final class ModuleNamesCacheBox: @unchecked Sendable {
+        let lock = NSLock()
+        var entries: [String: (mtime: TimeInterval, modules: Set<String>)] = [:]
+        var insertionOrder: [String] = []
+        let maxEntries = 8
     }
 
-    /// 设置缓存
+    private static let cacheBox = ModuleNamesCacheBox()
+
+    private static func getCachedModuleNames(for compileDatabasePath: String, currentMtime: TimeInterval) -> Set<String>? {
+        cacheBox.lock.withLock {
+            guard let cached = cacheBox.entries[compileDatabasePath],
+                  cached.mtime == currentMtime else {
+                return nil
+            }
+            return cached.modules
+        }
+    }
+
     private static func setCachedModuleNames(_ modules: Set<String>, for compileDatabasePath: String, mtime: TimeInterval) {
-        moduleNamesCache[compileDatabasePath] = (mtime: mtime, modules: modules)
+        cacheBox.lock.withLock {
+            if cacheBox.entries[compileDatabasePath] == nil {
+                cacheBox.insertionOrder.append(compileDatabasePath)
+            }
+            cacheBox.entries[compileDatabasePath] = (mtime: mtime, modules: modules)
+            while cacheBox.insertionOrder.count > cacheBox.maxEntries {
+                let evicted = cacheBox.insertionOrder.removeFirst()
+                if evicted != compileDatabasePath {
+                    cacheBox.entries.removeValue(forKey: evicted)
+                }
+            }
+        }
     }
     static func isNoSuchModuleDiagnostic(_ message: String) -> Bool {
         message.localizedCaseInsensitiveContains("no such module")
@@ -93,9 +111,32 @@ enum LSPDiagnosticBuildContextPolicy {
             (entry["module_name"] as? String)?.trimmingCharacters(in: .whitespacesAndNewlines)
         }.filter { !$0.isEmpty })
 
-        // 更新缓存
-        setCachedModuleNames(modules, for: compileDatabasePath, mtime: mtimeInterval)
+        // 读完复核 mtime：若构建服务器在读取途中重写了 `.compile`，不缓存可能混写的快照。
+        let mtimeAfterRead = (try? FileManager.default.attributesOfItem(atPath: compileDatabasePath))?[.modificationDate] as? Date
+        if mtimeAfterRead?.timeIntervalSince1970 == mtimeInterval {
+            setCachedModuleNames(modules, for: compileDatabasePath, mtime: mtimeInterval)
+        }
 
         return modules
+    }
+
+    /// 后台线程入口：多数 diagnostics 不包含 `"no such module"`，此时
+    /// `shouldPublishDiagnostic` 恒为 `true`，直接原样返回，连 `.compile` 的 stat/解析都省掉。
+    static func filteredDiagnostics(
+        _ diagnostics: [Diagnostic],
+        readyBuildServerPath buildServerPath: String?
+    ) -> [Diagnostic] {
+        guard diagnostics.contains(where: { isNoSuchModuleDiagnostic($0.message) }) else {
+            return diagnostics
+        }
+        guard let buildServerPath else {
+            return filteredDiagnostics(diagnostics, buildServerPathAvailable: false)
+        }
+        let known = knownModuleNames(inCompileDatabaseForBuildServerPath: buildServerPath)
+        return filteredDiagnostics(
+            diagnostics,
+            buildServerPathAvailable: true,
+            knownModuleNames: known
+        )
     }
 }

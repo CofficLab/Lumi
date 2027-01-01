@@ -521,7 +521,11 @@ public final class MessageStore: SuperLog, @unchecked Sendable {
 
     /// Whether there are earlier messages before the given message.
     ///
-    /// Delegates to `fetchMessagePage`, which already serializes through the lock.
+    /// 只回答布尔值，不走 `fetchMessagePage` 的 `.toMessage()`（避免为一个布尔值
+    /// 物化 11 条完整消息并逐条解码 metadata/toolCalls JSON、读取大正文列）：
+    /// - 无游标：纯 SQL `fetchCount`（`COUNT(*)`），不物化任何 `MessageModel`；
+    /// - 有游标：pivot 只投影 `createdAt` 列，候选只投影 `id` 列且 `fetchLimit = 1`。
+    /// 写入口径保证 `id`/`conversationId`/`role` 恒可还原，结果与原分页空判一致。
     func hasEarlierMessages(
         conversationId: UUID,
         beforeMessageID: UUID? = nil,
@@ -529,21 +533,49 @@ public final class MessageStore: SuperLog, @unchecked Sendable {
     ) -> Bool {
         let pageSize = 10
 
-        if beforeMessageID != nil {
-            return !fetchMessagePage(
-                conversationId: conversationId,
-                limit: 1,
-                beforeMessageID: beforeMessageID,
-                includesToolMessages: includesToolMessages
-            ).isEmpty
-        }
+        return locked {
+            let context = ModelContext(container)
+            let conversationIdString = conversationId.uuidString
 
-        return fetchMessagePage(
-            conversationId: conversationId,
-            limit: pageSize + 1,
-            beforeMessageID: nil,
-            includesToolMessages: includesToolMessages
-        ).count > pageSize
+            if let beforeMessageID {
+                let pivotID = beforeMessageID.uuidString
+                var pivotDescriptor = FetchDescriptor<MessageModel>(
+                    predicate: #Predicate<MessageModel> { $0.id == pivotID }
+                )
+                pivotDescriptor.fetchLimit = 1
+                pivotDescriptor.propertiesToFetch = [\.createdAt]
+                let pivotModels = (try? context.fetch(pivotDescriptor)) ?? []
+                guard let pivotCreatedAt = pivotModels.first?.createdAt else { return false }
+
+                var descriptor = FetchDescriptor<MessageModel>(
+                    predicate: #Predicate<MessageModel> {
+                        $0.conversationId == conversationIdString &&
+                        (
+                            $0.createdAt < pivotCreatedAt ||
+                            ($0.createdAt == pivotCreatedAt && $0.id < pivotID)
+                        ) &&
+                        (includesToolMessages || $0.role != "tool")
+                    },
+                    sortBy: [
+                        SortDescriptor(\.createdAt, order: .reverse),
+                        SortDescriptor(\.id, order: .reverse),
+                    ]
+                )
+                descriptor.fetchLimit = 1
+                descriptor.propertiesToFetch = [\.id]
+                let models = (try? context.fetch(descriptor)) ?? []
+                return !models.isEmpty
+            }
+
+            let descriptor = FetchDescriptor<MessageModel>(
+                predicate: #Predicate<MessageModel> {
+                    $0.conversationId == conversationIdString &&
+                    (includesToolMessages || $0.role != "tool")
+                }
+            )
+            let count = (try? context.fetchCount(descriptor)) ?? 0
+            return count > pageSize
+        }
     }
 
     /// Count messages for a conversation without materializing message bodies.
@@ -840,6 +872,347 @@ public final class MessageStore: SuperLog, @unchecked Sendable {
             return false
         }
         return String(cString: text).lowercased() == "wal"
+    }
+
+    // MARK: - Model Speed Stats
+
+    /// 速度聚合的原始样本行：只搬运聚合需要的轻量列。
+    ///
+    /// `durationMs` 已完成「streaming 优先、latency 回退（含旧版 metadata 兜底）」
+    /// 的选择；可信度过滤（>1000 tps 剔除）在聚合时统一执行。
+    private struct SpeedSampleRow {
+        var providerID: String?
+        var modelName: String?
+        var outputTokens: Int
+        var durationMs: Double
+        var createdAt: Date
+    }
+
+    /// 按模型聚合的生成速度统计（跨会话）。
+    ///
+    /// 与 `dailyAggregate` 同模式：优先走原生 SQL 快路径（WAL + busy timeout，
+    /// 不持存储锁），不可用（库结构变化 / 连接失败 / 排除集合超限）时回退
+    /// SwiftData 口径。`excludingIDs` 用于 pending 缓冲去重。
+    func modelSpeedStats(since: Date, excludingIDs: Set<String>) -> [ModelSpeedStat] {
+        if let stats = modelSpeedStatsViaSQL(since: since, excludingIDs: excludingIDs) {
+            return stats
+        }
+        return modelSpeedStatsViaCoreData(since: since, excludingIDs: excludingIDs)
+    }
+
+    /// 原生 SQL 快路径；失败返回 nil 供调用方回退。
+    private func modelSpeedStatsViaSQL(
+        since: Date,
+        excludingIDs: Set<String>
+    ) -> [ModelSpeedStat]? {
+        guard excludingIDs.count <= Self.maxExcludedIDsForSQL else { return nil }
+
+        var database: OpaquePointer?
+        let openResult = sqlite3_open_v2(
+            databaseURL.path,
+            &database,
+            SQLITE_OPEN_READWRITE,
+            nil
+        )
+        guard openResult == SQLITE_OK, let database else {
+            if let database { sqlite3_close(database) }
+            return nil
+        }
+        defer { sqlite3_close(database) }
+        sqlite3_busy_timeout(database, 2000)
+        guard Self.isWALMode(database) else { return nil }
+
+        // 主查询只取强类型列。旧版把计时写进 metadata（#1029），那批历史样本
+        // 由随后的补齐查询单独覆盖——metadata JSON 列较重，不能进主查询。
+        guard let rows = Self.runModelSpeedQuery(
+            database: database,
+            since: since,
+            excludingIDs: excludingIDs
+        ) else { return nil }
+
+        // 存在「有 token 数但两个时长列都无效」的行时，补一次 metadata 兜底查询。
+        var allRows = rows
+        if Self.hasRowsMissingTypedDuration(database: database, since: since) {
+            guard let legacyRows = Self.runLegacyTimingQuery(
+                database: database,
+                since: since,
+                excludingIDs: excludingIDs
+            ) else { return nil }
+            allRows.append(contentsOf: legacyRows)
+        }
+
+        return Self.aggregateSpeedRows(allRows)
+    }
+
+    /// 主查询：assistant 消息的强类型速度列。
+    private static func runModelSpeedQuery(
+        database: OpaquePointer,
+        since: Date,
+        excludingIDs: Set<String>
+    ) -> [SpeedSampleRow]? {
+        var sql = """
+        SELECT ZPROVIDERID, ZMODELNAME, ZOUTPUTTOKENCOUNT, ZSTREAMINGDURATIONMS, ZLATENCYMS, ZCREATEDAT
+        FROM ZMESSAGEMODEL
+        WHERE ZROLE = 'assistant' AND ZCREATEDAT >= ?
+        """
+        if excludingIDs.count > 0 {
+            let placeholders = Array(repeating: "?", count: excludingIDs.count).joined(separator: ",")
+            sql += " AND ZID NOT IN (\(placeholders))"
+        }
+
+        var statement: OpaquePointer?
+        guard sqlite3_prepare_v2(database, sql, -1, &statement, nil) == SQLITE_OK else {
+            return nil
+        }
+        defer { sqlite3_finalize(statement) }
+
+        var index: Int32 = 1
+        sqlite3_bind_double(statement, index, since.timeIntervalSince1970)
+        index += 1
+        for identifier in excludingIDs.sorted() {
+            sqlite3_bind_text(statement, index, identifier, -1, sqliteTransient)
+            index += 1
+        }
+
+        var rows: [SpeedSampleRow] = []
+        var stepResult = sqlite3_step(statement)
+        while stepResult == SQLITE_ROW {
+            let tokens = sqlite3_column_int64(statement, 2)
+            // 时长选择与 Message.speedDurationMs 同口径：streaming 有效直接用，
+            // 否则回退 latency；都不有效时该行留给 metadata 兜底查询。
+            let streamingNull = sqlite3_column_type(statement, 3) == SQLITE_NULL
+            let latencyNull = sqlite3_column_type(statement, 4) == SQLITE_NULL
+            let streaming = streamingNull ? 0 : sqlite3_column_double(statement, 3)
+            let latency = latencyNull ? 0 : sqlite3_column_double(statement, 4)
+            let durationMs: Double?
+            if !streamingNull, streaming > 0 {
+                durationMs = streaming
+            } else if !latencyNull, latency > 0 {
+                durationMs = latency
+            } else {
+                durationMs = nil
+            }
+
+            if durationMs != nil, tokens > 0 {
+                rows.append(SpeedSampleRow(
+                    providerID: sqlite3_column_text(statement, 0).map { String(cString: $0) },
+                    modelName: sqlite3_column_text(statement, 1).map { String(cString: $0) },
+                    outputTokens: Int(tokens),
+                    durationMs: durationMs ?? 0,
+                    createdAt: Date(timeIntervalSince1970: sqlite3_column_double(statement, 5))
+                ))
+            }
+            stepResult = sqlite3_step(statement)
+        }
+        // 中途失败（BUSY / IOERR）时结果是残缺的，必须回退而不是返回半份统计。
+        guard stepResult == SQLITE_DONE else { return nil }
+        return rows
+    }
+
+    /// 是否存在「有 token 数但强类型时长都无效」的行（旧版 metadata 计时样本）。
+    private static func hasRowsMissingTypedDuration(
+        database: OpaquePointer,
+        since: Date
+    ) -> Bool {
+        let sql = """
+        SELECT COUNT(*)
+        FROM ZMESSAGEMODEL
+        WHERE ZROLE = 'assistant' AND ZCREATEDAT >= ? AND ZOUTPUTTOKENCOUNT > 0
+          AND (ZSTREAMINGDURATIONMS IS NULL OR ZSTREAMINGDURATIONMS <= 0)
+          AND (ZLATENCYMS IS NULL OR ZLATENCYMS <= 0)
+        """
+        var statement: OpaquePointer?
+        guard sqlite3_prepare_v2(database, sql, -1, &statement, nil) == SQLITE_OK else {
+            return false
+        }
+        defer { sqlite3_finalize(statement) }
+        sqlite3_bind_double(statement, 1, since.timeIntervalSince1970)
+        guard sqlite3_step(statement) == SQLITE_ROW else { return false }
+        return sqlite3_column_int64(statement, 0) > 0
+    }
+
+    /// metadata 兜底查询：旧版把计时写进 metadata JSON（#1029），
+    /// 强类型列齐全的历史响应不应被整体丢弃。
+    private static func runLegacyTimingQuery(
+        database: OpaquePointer,
+        since: Date,
+        excludingIDs: Set<String>
+    ) -> [SpeedSampleRow]? {
+        var sql = """
+        SELECT ZPROVIDERID, ZMODELNAME, ZOUTPUTTOKENCOUNT, ZMETADATAJSON, ZCREATEDAT
+        FROM ZMESSAGEMODEL
+        WHERE ZROLE = 'assistant' AND ZCREATEDAT >= ? AND ZOUTPUTTOKENCOUNT > 0
+          AND (ZSTREAMINGDURATIONMS IS NULL OR ZSTREAMINGDURATIONMS <= 0)
+          AND (ZLATENCYMS IS NULL OR ZLATENCYMS <= 0)
+        """
+        if excludingIDs.count > 0 {
+            let placeholders = Array(repeating: "?", count: excludingIDs.count).joined(separator: ",")
+            sql += " AND ZID NOT IN (\(placeholders))"
+        }
+
+        var statement: OpaquePointer?
+        guard sqlite3_prepare_v2(database, sql, -1, &statement, nil) == SQLITE_OK else {
+            return nil
+        }
+        defer { sqlite3_finalize(statement) }
+
+        var index: Int32 = 1
+        sqlite3_bind_double(statement, index, since.timeIntervalSince1970)
+        index += 1
+        for identifier in excludingIDs.sorted() {
+            sqlite3_bind_text(statement, index, identifier, -1, sqliteTransient)
+            index += 1
+        }
+
+        var rows: [SpeedSampleRow] = []
+        var stepResult = sqlite3_step(statement)
+        while stepResult == SQLITE_ROW {
+            let tokens = sqlite3_column_int64(statement, 2)
+            let metadataJSON = sqlite3_column_text(statement, 3).map { String(cString: $0) }
+            let createdAt = Date(timeIntervalSince1970: sqlite3_column_double(statement, 4))
+            // 只认旧版写进 metadata 的两个计时键，取值口径与
+            // Message.speedDurationMs 的 legacy 兜底一致：streaming 优先。
+            let streaming = Self.legacyTimingValue(metadataJSON, key: "streamingDurationMs")
+            let latency = Self.legacyTimingValue(metadataJSON, key: "latencyMs")
+            let durationMs: Double?
+            if let s = streaming, s > 0 {
+                durationMs = s
+            } else if let l = latency, l > 0 {
+                durationMs = l
+            } else {
+                durationMs = nil
+            }
+
+            if let durationMs, tokens > 0 {
+                rows.append(SpeedSampleRow(
+                    providerID: sqlite3_column_text(statement, 0).map { String(cString: $0) },
+                    modelName: sqlite3_column_text(statement, 1).map { String(cString: $0) },
+                    outputTokens: Int(tokens),
+                    durationMs: durationMs,
+                    createdAt: createdAt
+                ))
+            }
+            stepResult = sqlite3_step(statement)
+        }
+        guard stepResult == SQLITE_DONE else { return nil }
+        return rows
+    }
+
+    /// 从 metadata JSON 文本中读取旧版计时键（毫秒）。
+    private static func legacyTimingValue(_ json: String?, key: String) -> Double? {
+        guard let data = json?.data(using: .utf8),
+              let dict = try? JSONDecoder().decode([String: String].self, from: data),
+              let raw = dict[key] else { return nil }
+        return Double(raw)
+    }
+
+    /// SwiftData 回退路径：原生 SQL 不可用时使用，慢但口径一致。
+    ///
+    /// 回退路径直接带上 metadataJson（本来就是慢路径，避免两段式查询）。
+    private func modelSpeedStatsViaCoreData(
+        since: Date,
+        excludingIDs: Set<String>
+    ) -> [ModelSpeedStat] {
+        locked {
+            let context = ModelContext(container)
+            let timestamp = since.timeIntervalSince1970
+            var descriptor = FetchDescriptor<MessageModel>(
+                predicate: #Predicate<MessageModel> { $0.role == "assistant" && $0.createdAt >= timestamp }
+            )
+            descriptor.propertiesToFetch = [
+                \.id, \.providerId, \.modelName, \.outputTokenCount,
+                \.streamingDurationMs, \.latencyMs, \.metadataJson, \.createdAt,
+            ]
+
+            guard let models = try? context.fetch(descriptor) else { return [] }
+
+            var rows: [SpeedSampleRow] = []
+            for model in models {
+                if excludingIDs.contains(model.id) { continue }
+                guard let tokens = model.outputTokenCount, tokens > 0 else { continue }
+
+                // 时长选择与 Message.speedDurationMs 完全同口径（含 metadata 兜底）。
+                let streaming = model.streamingDurationMs
+                let latency = model.latencyMs
+                let legacyStreaming = Self.legacyTimingValue(model.metadataJson, key: "streamingDurationMs")
+                let legacyLatency = Self.legacyTimingValue(model.metadataJson, key: "latencyMs")
+
+                let durationMs: Double?
+                switch (streaming, latency) {
+                case let (s?, _) where s > 0:
+                    durationMs = s
+                case let (_, l?) where l > 0:
+                    durationMs = l
+                case let (nil, nil):
+                    if let s = legacyStreaming, s > 0 {
+                        durationMs = s
+                    } else if let l = legacyLatency, l > 0 {
+                        durationMs = l
+                    } else {
+                        durationMs = nil
+                    }
+                default:
+                    // 强类型列存在但非正数（<=0）：同样回退 metadata。
+                    if let s = legacyStreaming, s > 0 {
+                        durationMs = s
+                    } else if let l = legacyLatency, l > 0 {
+                        durationMs = l
+                    } else {
+                        durationMs = nil
+                    }
+                }
+
+                guard let durationMs else { continue }
+                rows.append(SpeedSampleRow(
+                    providerID: model.providerId,
+                    modelName: model.modelName,
+                    outputTokens: tokens,
+                    durationMs: durationMs,
+                    createdAt: Date(timeIntervalSince1970: model.createdAt)
+                ))
+            }
+            return Self.aggregateSpeedRows(rows)
+        }
+    }
+
+    /// 桶聚合 + 可信度过滤：按 (providerID, modelName) 产出 token 加权平均。
+    ///
+    /// 可信度上限与 `Message.maxPlausibleGenerationTokensPerSecond` 一致：
+    /// 反推速度超限说明时长没有覆盖生成区间（一次性下发），剔除该样本。
+    private static func aggregateSpeedRows(_ rows: [SpeedSampleRow]) -> [ModelSpeedStat] {
+        let plausibleCap = Message.maxPlausibleGenerationTokensPerSecond
+        var buckets: [String: (providerID: String?, modelName: String?, totalTokens: Int, totalDurationMs: Double, count: Int, lastUsedAt: Date?)] = [:]
+
+        for row in rows {
+            let tokensPerSecond = Double(row.outputTokens) / (row.durationMs / 1000.0)
+            guard tokensPerSecond <= plausibleCap else { continue }
+
+            let key = "\(row.providerID ?? "")·\(row.modelName ?? "")"
+            var bucket = buckets[key] ?? (row.providerID, row.modelName, 0, 0, 0, nil)
+            bucket.totalTokens += row.outputTokens
+            bucket.totalDurationMs += row.durationMs
+            bucket.count += 1
+            bucket.lastUsedAt = max(bucket.lastUsedAt ?? .distantPast, row.createdAt)
+            buckets[key] = bucket
+        }
+
+        return buckets.values
+            .compactMap { bucket -> ModelSpeedStat? in
+                guard bucket.totalDurationMs > 0 else { return nil }
+                return ModelSpeedStat(
+                    providerID: bucket.providerID,
+                    modelName: bucket.modelName,
+                    averageTokensPerSecond: Double(bucket.totalTokens) / (bucket.totalDurationMs / 1000.0),
+                    sampleCount: bucket.count,
+                    lastUsedAt: bucket.lastUsedAt,
+                    totalOutputTokens: bucket.totalTokens,
+                    totalDurationMs: bucket.totalDurationMs
+                )
+            }
+            .sorted { lhs, rhs in
+                if lhs.sampleCount != rhs.sampleCount { return lhs.sampleCount > rhs.sampleCount }
+                return lhs.id < rhs.id
+            }
     }
 
     /// 单次聚合查询允许绑定的排除 id 个数（留足余量给 SQLite 的变量上限）。

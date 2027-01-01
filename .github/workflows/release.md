@@ -62,7 +62,7 @@ Lumi_<marketing-version>_<build-number>_<arch>_dSYMs.zip
 
 公开顺序固定为：本地验收 → 保存恢复包 → 两个 DMG → 下载校验公开字节 → GitHub Release 草稿及完整 assets → 两个架构 feed → legacy/default feed → preview fallback 提交 → 开放 GitHub Release。feed 逐文件更新不是跨服务原子事务，但每份可见 feed 都只会指向已经验证可下载的 DMG。
 
-若 artifacts 已过期或 provenance 不一致，应创建新的正常 build，而不是跨 run 拼接或覆盖旧文件。回退并行流程时，回到保留双 lock、正确 ACP 架构和严格归档门禁的串行版本，不能回到可能嵌入宿主架构 helper 的旧路径。
+若 artifacts 已过期或 provenance 不一致，应创建新的正常 build，而不是跨 run 拼接或覆盖旧文件。回退并行流程时，回到保留单 lock 与严格归档门禁的串行版本。
 
 ## 二、需要准备的东西
 

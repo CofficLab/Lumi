@@ -111,7 +111,6 @@ create_fake_archive() {
   mkdir -p "${archive}/Products/Applications/Lumi.app/Contents/PlugIns/LumiFinder.appex/Contents/MacOS"
   mkdir -p "${archive}/Products/Applications/Lumi.app/Contents/Frameworks/Sparkle.framework"
   mkdir -p "${archive}/Products/Applications/Lumi.app/Contents/Resources/PluginProjectRAG_ProjectRAGEngine.bundle"
-  mkdir -p "${archive}/Products/Applications/Lumi.app/Contents/Resources/PluginACP_PluginACP.bundle"
   mkdir -p "${archive}/dSYMs/Lumi.app.dSYM/Contents/Resources/DWARF"
 
   # Main binary
@@ -119,11 +118,6 @@ create_fake_archive() {
   chmod +x "${archive}/Products/Applications/Lumi.app/Contents/MacOS/Lumi"
   echo "${arch}" > "${archive}/Products/Applications/Lumi.app/Contents/MacOS/Lumi.actual_arch"
   echo "${uuid}" > "${archive}/Products/Applications/Lumi.app/Contents/MacOS/Lumi.uuid"
-
-  # ACP helper
-  echo "fake" > "${archive}/Products/Applications/Lumi.app/Contents/MacOS/lumi-acp"
-  chmod +x "${archive}/Products/Applications/Lumi.app/Contents/MacOS/lumi-acp"
-  echo "${arch}" > "${archive}/Products/Applications/Lumi.app/Contents/MacOS/lumi-acp.actual_arch"
 
   # Bundled ripgrep
   echo "fake" > "${archive}/Products/Applications/Lumi.app/Contents/MacOS/rg"
@@ -198,7 +192,7 @@ bash "${SCRIPT}" "${archive}" "arm64" \
   --expected-version "6.0.0" \
   --expected-build "20260920120000" > "${WORK}/out-ok.txt" 2>&1
 expect_eq "0" "$?" "valid archive exits 0"
-expect_contains "$(cat "${WORK}/out-ok.txt")" "14 checks passed" "reports all release checks passed"
+expect_contains "$(cat "${WORK}/out-ok.txt")" "12 checks passed" "reports all release checks passed"
 
 # ---------------------------------------------------------------------------
 # 3. Architecture mismatch on main binary
@@ -214,20 +208,7 @@ expect_eq "1" "$?" "arch mismatch exits 1"
 expect_contains "$(cat "${WORK}/out-arch.txt")" "Lumi architecture mismatch" "reports main binary mismatch"
 
 # ---------------------------------------------------------------------------
-# 4. ACP helper architecture mismatch
-# ---------------------------------------------------------------------------
-echo "▶ ACP helper architecture mismatch"
-
-archive="${WORK}/archive-acp"
-create_fake_archive "${archive}" "arm64"
-echo "arm64" > "${archive}/Products/Applications/Lumi.app/Contents/MacOS/lumi-acp.actual_arch"
-
-bash "${SCRIPT}" "${archive}" "x86_64" > "${WORK}/out-acp.txt" 2>&1
-expect_eq "1" "$?" "acp arch mismatch exits 1"
-expect_contains "$(cat "${WORK}/out-acp.txt")" "lumi-acp architecture mismatch" "reports ACP mismatch"
-
-# ---------------------------------------------------------------------------
-# 5. dSYM UUID mismatch
+# 4. dSYM UUID mismatch
 # ---------------------------------------------------------------------------
 echo "▶ dSYM UUID mismatch"
 
@@ -240,7 +221,7 @@ expect_eq "1" "$?" "uuid mismatch exits 1"
 expect_contains "$(cat "${WORK}/out-uuid.txt")" "dSYM UUID mismatch" "reports UUID mismatch"
 
 # ---------------------------------------------------------------------------
-# 6. Missing release resource
+# 5. Missing release resource
 # ---------------------------------------------------------------------------
 echo "▶ missing required resource"
 
@@ -252,7 +233,7 @@ expect_eq "1" "$?" "missing release resource exits 1"
 expect_contains "$(cat "${WORK}/out-resource.txt")" "PluginProjectRAG_ProjectRAGEngine.bundle" "reports missing RAG resource"
 
 # ---------------------------------------------------------------------------
-# 7. Version mismatch
+# 6. Version mismatch
 # ---------------------------------------------------------------------------
 echo "▶ version mismatch"
 

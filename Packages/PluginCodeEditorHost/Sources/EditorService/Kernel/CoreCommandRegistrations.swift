@@ -80,6 +80,29 @@ enum CoreCommandRegistrations {
     // MARK: - Navigation
 
     private static func registerNavigationCommands(state: EditorState) {
+        for descriptor in EditorNavigationCommands.descriptors {
+            CommandRegistry.shared.register(KernelEditorCommand.command(
+                id: descriptor.id,
+                title: descriptor.title,
+                icon: descriptor.icon,
+                shortcut: descriptor.binding.map { resolveShortcut($0, for: descriptor.id) },
+                category: EditorCommandCategory.navigation.rawValue,
+                order: descriptor.order,
+                enablement: .custom { _ in
+                    switch descriptor.id {
+                    case EditorNavigationCommands.goBack:
+                        return state.locationHistory.canGoBack
+                    case EditorNavigationCommands.goForward:
+                        return state.locationHistory.canGoForward
+                    default:
+                        return state.content != nil
+                    }
+                }
+            ) {
+                _ = state.performEditorNavigationCommand(id: descriptor.id)
+            })
+        }
+
         CommandRegistry.shared.register(KernelEditorCommand.command(
             id: "builtin.open-editors-panel",
             title: String(localized: "Open Editors", bundle: .module),

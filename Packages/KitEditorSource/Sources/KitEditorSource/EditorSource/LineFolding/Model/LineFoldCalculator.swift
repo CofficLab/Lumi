@@ -20,6 +20,8 @@ actor LineFoldCalculator {
 
     private var valueStreamContinuation: AsyncStream<LineFoldStorage>.Continuation
     private var textChangedTask: Task<Void, Never>?
+    private var rebuildTask: Task<Void, Never>?
+    private static let rebuildDebounceNanoseconds: UInt64 = 120_000_000
 
     /// Builds a safe fold range clamped to current document length.
     /// Returns nil if the resulting range is invalid.
@@ -48,21 +50,41 @@ actor LineFoldCalculator {
         // This could be grabbed from the controller, but Swift 6 doesn't like that (concurrency safety)
         self.foldProvider = foldProvider
         self.controller = controller
-        (valueStream, valueStreamContinuation) = AsyncStream<LineFoldStorage>.makeStream()
-        Task { await listenToTextChanges(textChangedStream: textChangedStream) }
+        (valueStream, valueStreamContinuation) = AsyncStream<LineFoldStorage>.makeStream(
+            bufferingPolicy: .bufferingNewest(1)
+        )
+        listenToTextChanges(textChangedStream: textChangedStream)
     }
 
     deinit {
         textChangedTask?.cancel()
+        rebuildTask?.cancel()
     }
 
     /// Sets up an attached task to listen to values on a stream of text changes.
-    /// - Parameter textChangedStream: A stream of text changes.
+    ///
+    /// 尾随防抖 120ms：连续打字期间每次按键只重置计时器，停顿后才重算折叠，
+    /// 避免 N 次按键排队 N 趟全文档折叠计算（旧实现无取消、无合并）。
     private func listenToTextChanges(textChangedStream: AsyncStream<Void>) {
-        textChangedTask = Task {
+        textChangedTask = Task { [weak self] in
             for await _ in textChangedStream {
-                await buildFoldsForDocument()
+                guard !Task.isCancelled else { break }
+                await self?.scheduleRebuild()
             }
+        }
+    }
+
+    private func scheduleRebuild() {
+        rebuildTask?.cancel()
+        rebuildTask = Task { [weak self] in
+            guard let self else { return }
+            do {
+                try await Task.sleep(nanoseconds: Self.rebuildDebounceNanoseconds)
+            } catch {
+                return
+            }
+            guard !Task.isCancelled else { return }
+            await self.buildFoldsForDocument()
         }
     }
 
@@ -71,7 +93,9 @@ actor LineFoldCalculator {
     /// For each line in the document, find the indentation level using the ``levelProvider``. At each line, if the
     /// indent increases from the previous line, we start a new fold. If it decreases we end the fold we were in.
     private func buildFoldsForDocument() async {
+        guard !Task.isCancelled else { return }
         guard let controller = self.controller, let foldProvider = self.foldProvider else { return }
+        let documentLength = await controller.textView.documentRange.length
         var foldCache: [LineFoldStorage.RawFold] = []
         // Depth: Open range
         var openFolds: [Int: LineFoldStorage.RawFold] = [:]
@@ -83,6 +107,7 @@ actor LineFoldCalculator {
         )
 
         for await lineChunk in lineIterator {
+            guard !Task.isCancelled else { return }
             for lineInfo in lineChunk {
                 // Start a new fold, going deeper to a new depth.
                 if lineInfo.depth > currentDepth {
@@ -99,7 +124,7 @@ actor LineFoldCalculator {
                             depth: openFold.depth,
                             lowerBound: openFold.range.lowerBound,
                             upperBound: lineInfo.rangeIndice,
-                            documentLength: await controller.textView.documentRange.length
+                            documentLength: documentLength
                         ) {
                             foldCache.append(safeFold)
                         }
@@ -110,6 +135,7 @@ actor LineFoldCalculator {
             }
         }
 
+        guard !Task.isCancelled else { return }
         // Clean up any hanging folds.
         let finalDocumentLength = await controller.textView.documentRange.length
         for fold in openFolds.values {
@@ -185,6 +211,7 @@ actor LineFoldCalculator {
         }
 
         mutating func next() -> [LineFoldProviderLineInfo]? {
+            if Task.isCancelled { return nil }
             var results: [LineFoldProviderLineInfo] = []
             var count = 0
             var previousDepth: Int = previousDepth

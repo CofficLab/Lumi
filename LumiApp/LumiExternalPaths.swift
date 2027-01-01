@@ -40,21 +40,43 @@ enum LumiExternalPaths {
             return false
         }
 
-        let defaults = Process()
-        defaults.executableURL = URL(fileURLWithPath: "/usr/bin/defaults")
-        defaults.arguments = [
-            "write", "com.apple.finder", "AppleShowAllFiles", "-bool",
-            showHiddenFiles ? "true" : "false",
-        ]
-        try? defaults.run()
-        defaults.waitUntilExit()
-        guard defaults.terminationStatus == 0 else { return true }
-
-        let restart = Process()
-        restart.executableURL = URL(fileURLWithPath: "/usr/bin/killall")
-        restart.arguments = ["Finder"]
-        try? restart.run()
+        // `/usr/bin/defaults` 走 cfprefsd XPC，耗时不确定；放到后台等退出再重启 Finder，
+        // 不在 MainActor 上 `waitUntilExit()` 阻塞界面。
+        Task.detached(priority: .userInitiated) {
+            await applyShowHiddenPreference(showHiddenFiles)
+        }
         return true
+    }
+
+    private nonisolated static func applyShowHiddenPreference(_ showHiddenFiles: Bool) async {
+        let status = await runProcessUntilExit(
+            "/usr/bin/defaults",
+            arguments: [
+                "write", "com.apple.finder", "AppleShowAllFiles", "-bool",
+                showHiddenFiles ? "true" : "false",
+            ]
+        )
+        guard status == 0 else { return }
+        _ = await runProcessUntilExit("/usr/bin/killall", arguments: ["Finder"])
+    }
+
+    private nonisolated static func runProcessUntilExit(
+        _ executablePath: String,
+        arguments: [String]
+    ) async -> Int32? {
+        await withCheckedContinuation { (continuation: CheckedContinuation<Int32?, Never>) in
+            let process = Process()
+            process.executableURL = URL(fileURLWithPath: executablePath)
+            process.arguments = arguments
+            process.terminationHandler = { finished in
+                continuation.resume(returning: finished.terminationStatus)
+            }
+            do {
+                try process.run()
+            } catch {
+                continuation.resume(returning: nil)
+            }
+        }
     }
 
     /// 处理 `lumi://finder/open-project?path=<文件夹绝对路径>`。

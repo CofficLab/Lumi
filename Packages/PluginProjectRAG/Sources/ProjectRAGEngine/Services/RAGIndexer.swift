@@ -43,9 +43,11 @@ public struct RAGIndexer: SuperLog, Sendable {
             Self.logger.info("\(Self.t)全量重建开始 files=\(files.count) oldIndexedFiles=\(indexedStates.count)")
         }
 
-        for state in indexedStates.values {
-            try store.deleteChunks(projectPath: projectPath, filePath: state.filePath)
-            try store.deleteFileState(projectPath: projectPath, filePath: state.filePath)
+        if !indexedStates.isEmpty {
+            try store.removeFileIndexesBatch(
+                projectPath: projectPath,
+                filePaths: indexedStates.values.map(\.filePath)
+            )
         }
 
         var stats = try await indexFiles(files, projectPath: projectPath, background: background, shouldContinue: shouldContinue)
@@ -82,9 +84,12 @@ public struct RAGIndexer: SuperLog, Sendable {
         // 删除已被移除的文件索引
         let existing = try store.fetchIndexedFileStates(projectPath: projectPath)
         let currentSet = Set(files)
-        for state in existing.values where !currentSet.contains(state.filePath) {
-            try store.deleteChunks(projectPath: projectPath, filePath: state.filePath)
-            try store.deleteFileState(projectPath: projectPath, filePath: state.filePath)
+        let removedPaths = existing.values.compactMap { currentSet.contains($0.filePath) ? nil : $0.filePath }
+        if !removedPaths.isEmpty {
+            try store.removeFileIndexesBatch(
+                projectPath: projectPath,
+                filePaths: removedPaths
+            )
         }
 
         let fileCount = try store.countProjectFiles(projectPath: projectPath)
@@ -115,6 +120,14 @@ public struct RAGIndexer: SuperLog, Sendable {
     ) async throws -> RAGIndexStats {
         let existingStates = try store.fetchIndexedFileStates(projectPath: projectPath)
         var stats = RAGIndexStats()
+        var pendingStateUpdates: [(filePath: String, modifiedTime: Double, contentHash: String)] = []
+
+        func flushStateUpdates() throws {
+            guard !pendingStateUpdates.isEmpty else { return }
+            let batch = pendingStateUpdates
+            pendingStateUpdates.removeAll(keepingCapacity: true)
+            try store.upsertFileStatesBatch(projectPath: projectPath, updates: batch)
+        }
 
         for filePath in files {
             try Task.checkCancellation()
@@ -142,6 +155,7 @@ public struct RAGIndexer: SuperLog, Sendable {
                 // 空文件没有可索引内容：清掉历史 chunks/向量与文件状态（issue #341），
                 // 否则文件仍在扫描集合里，删除清理不会兜底，检索会继续返回已删正文。
                 if existingStates[filePath] != nil {
+                    try flushStateUpdates()
                     try store.deleteChunks(projectPath: projectPath, filePath: filePath)
                     try store.deleteFileState(projectPath: projectPath, filePath: filePath)
                 }
@@ -152,12 +166,13 @@ public struct RAGIndexer: SuperLog, Sendable {
 
             let contentHash = RAGSQLiteStore.contentHash(content)
             if let indexed = existingStates[filePath], indexed.contentHash == contentHash {
-                try store.upsertFileStateOnly(
-                    projectPath: projectPath,
-                    filePath: filePath,
-                    modifiedTime: modifiedTime,
-                    contentHash: contentHash
-                )
+                // mtime 与哈希都没变时不产生任何 SQLite 写；仅 touch 过 mtime 的攒批写。
+                if indexed.modifiedTime != modifiedTime {
+                    pendingStateUpdates.append((filePath, modifiedTime, contentHash))
+                    if pendingStateUpdates.count >= 128 {
+                        try flushStateUpdates()
+                    }
+                }
                 stats.skippedFiles += 1
                 logProgressIfNeeded(stats: stats, total: files.count, currentFilePath: filePath, projectPath: projectPath)
                 continue
@@ -173,6 +188,7 @@ public struct RAGIndexer: SuperLog, Sendable {
                 guard shouldContinue() else { throw CancellationError() }
                 try Task.checkCancellation()
             }
+            try flushStateUpdates()
             try store.replaceFileChunks(
                 projectPath: projectPath,
                 filePath: filePath,
@@ -193,6 +209,7 @@ public struct RAGIndexer: SuperLog, Sendable {
             await Task.yield()
         }
 
+        try flushStateUpdates()
         return stats
     }
 

@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆盖 93 条用例。
+PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆盖 101 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 19 个，用例总数: 93
+测试文件: 21 个，用例总数: 101
 
 核心组件（源码目录）:
 - `Errors/`
@@ -40,6 +40,8 @@ PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆�
 - **MessageStore 日统计聚合**（4 条）：由 `dailyAggregationDoesNotRequireStoreLock`、`dailyAggregationMatchesRowByRowReference`、`dailyAggregationStaysBoundedAtScale` 锁定——日统计聚合只取「创建时间 + token 数」，不得物化整表、不得占用存储层写锁，且口径与逐条读取一致。
 
 - **MessageStore 项目维度日统计**（4 条）：由 `filtersByConversation`、`emptyConversationSetMeansEmpty`、`nilConversationSetMeansUnrestricted`、`chunksLargeConversationSets` 锁定——「本项目近 30 天」这类统计靠一组会话 ID 过滤消息；空集合必须意味着空结果（不得退化成全量），`nil` 意味着不限会话，会话数超过 SQLite 变量上限时按块查询再合并。改动按会话过滤的聚合路径时必须优先跑该文件。
+- **MessageStore 模型速度聚合**（4 条）：由 `speedAggregationMatchesRowByRowReference`、`legacyMetadataTimingFallback`、`excludingIDsAreSkipped`、`emptyStoreReturnsEmpty` 锁定——按 `(providerID, modelName)` 聚合 token 加权平均速度 `Σ outputTokens / Σ durationMs`，与 `Message.speedTokensPerSecond` 的 streaming 优先、metadata 兜底和可信度上限口径一致；排除集合中的消息不计入；空库返回空数组。
+- **MessageManager 模型速度统计**（1 条）：由 `insertedMessagesCountExactlyOnce` 锁定——磁盘侧排除窗口内 pending 消息 id、pending 侧补计，两侧任意落盘时序下每条消息恰好计一次，重复调用为纯读结果稳定。
 - **MessageStore 全量物化路径基准**（2 条）：由 `fullPathTakesEverythingWhilePagingTakesOnePage`、`fullPathScalesWithConversationLength` 锁定——全量路径的物化量应随会话长度线性增长，作为「分页必须只取一页」的对照基线。
 - **MessageManager 会话隔离**（9 条）：由 `snapshotIsConversationScoped`、`llmReadIsConversationScoped`、`syncReadIsConversationScoped`、`pendingWindowIsConversationScoped`、`concurrentInsertsDoNotLeak`、`mismatchedConversationIDIsRebuiltToTarget`、`updateIsConversationScoped`、`deleteIsConversationScoped`、`snapshotReflectsAllStreamsWrittenToSameConversation` 锁定——所有读路径（同步/快照/LLM/落盘前 pending 窗口）与写路径（更新/删除/并发插入）都必须按会话隔离，不得跨会话泄漏；`conversationID` 不一致的消息被重建到目标会话。
 - **首条用户消息跳过空白附件**（3 条）：由 `persistedQuerySkipsBlankAttachmentMessage`、`reopenedManagerReadsFirstNonBlankFromDisk`、`persistedQuerySkipsWhitespaceOnlyMessage` 锁定——`fetchFirstUserMessage` / `firstUserMessage` 必须返回第一条**非空白**用户消息（纯附件或纯空白正文的消息要跳过），与默认 Provider 及内存实现口径一致，供自动标题使用（#838）。
@@ -151,27 +153,35 @@ PluginMessageManager 的实现包，包含 8 个主要类型；当前测试覆�
 | 91 | 消息截断：write-behind | 目标只在 pending 里时同样可截断 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `targetStillInPendingIsTruncated` |
 | 92 | 消息截断：write-behind | 截断后插入新消息，新消息排在保留的前缀之后 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `insertAfterTruncationLandsAfterPrefix` |
 | 93 | 消息截断：write-behind | 截断同时移除被删消息的工具结果补丁 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `truncationDropsToolResultPatchesOfRemovedMessages` |
+| 94 | MessageStore 模型速度聚合 | 速度聚合口径必须与逐条读取一致 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `speedAggregationMatchesRowByRowReference` |
+| 95 | MessageStore 模型速度聚合 | 旧版 metadata 计时兜底 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `legacyMetadataTimingFallback` |
+| 96 | MessageStore 模型速度聚合 | 排除 id 的消息不计入磁盘侧统计 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `excludingIDsAreSkipped` |
+| 97 | MessageStore 模型速度聚合 | 空库返回空统计 | — | 执行该用例 | 断言成立 | P2 | ✅ 已覆盖 | `emptyStoreReturnsEmpty` |
+| 98 | MessageManager 模型速度统计 | 写入的消息进入统计且不重复 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `insertedMessagesCountExactlyOnce` |
+| 99 | MessageStore 分页边界探测 | hasEarlierMessages 跨游标与工具过滤与分页结果完全一致 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `hasEarlierProbeMatchesLegacyFetchAcrossCursorsAndToolFilter` |
+| 100 | MessageStore 分页边界探测 | hasEarlierMessages 在 10/11 条边界与纯工具消息过滤下结果正确 | — | 执行该用例 | 断言成立 | P1 | ✅ 已覆盖 | `hasEarlierProbeTenElevenBoundaryAndToolOnlyExclusion` |
+| 101 | MessageStore 分页边界探测 | hasEarlierMessages 仍与存储写操作互斥持锁不丢更新 | — | 执行该用例 | 断言成立 | P0 | ✅ 已覆盖 | `hasEarlierProbeStillSerializesThroughStoreLock` |
 
-> 说明：全部 **93 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **101 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 32 / 32
-- P1: 已覆盖 58 / 58
-- P2: 已覆盖 3 / 3
-- **合计: 93 / 93**（仅表示清单场景，非源码覆盖率）
+- P0: 已覆盖 36 / 36
+- P1: 已覆盖 61 / 61
+- P2: 已覆盖 4 / 4
+- **合计: 101 / 101**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（32 条）
-- **P1**: 其余功能性用例（58 条）
-- **P2**: 稳定常量、占位、文案、空集合等边界用例（3 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（36 条）
+- **P1**: 其余功能性用例（61 条）
+- **P2**: 稳定常量、占位、文案、空集合等边界用例（4 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 93 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 101 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 

@@ -77,7 +77,9 @@ enum RAGSQL {
     ON CONFLICT(project_path, file_path) DO UPDATE SET
       mtime = excluded.mtime,
       content_hash = excluded.content_hash,
-      updated_at = excluded.updated_at;
+      updated_at = excluded.updated_at
+    WHERE rag_files.mtime != excluded.mtime
+       OR rag_files.content_hash != excluded.content_hash;
     """
 
     static let deleteFileState = "DELETE FROM rag_files WHERE project_path = ? AND file_path = ?;"
@@ -138,6 +140,6 @@ enum RAGSQL {
     WHERE embedding MATCH ? AND k = ?;
     """
 
-    static let upsertVectorIndex = "INSERT OR REPLACE INTO rag_vec_chunks(rowid, embedding) VALUES (?, ?);"
+    static let upsertVectorIndex = "INSERT INTO rag_vec_chunks(rowid, embedding) VALUES (?, ?);"
     static let rebuildVectorFromChunks = "SELECT id, embedding FROM rag_chunks;"
 }

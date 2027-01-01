@@ -101,17 +101,27 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
     private var connectionGeneration: Int = 0
     /// 是否已尝试过自动重连（每次启动只自动连一次）。
     private var didAutoConnect = false
+    private let defaults: UserDefaults
+    private var initialLoadTask: Task<Void, Never>?
+    private var initialLoadGeneration: Int = 0
 
     public convenience init() {
         self.init(loadSavedConfigs: true)
     }
 
-    /// 测试专用初始化：`loadSavedConfigs == false` 时跳过从 UserDefaults 读取已存配置，
-    /// 始终使用一份独立的内存 demo 连接，避免并行测试共享进程级 UserDefaults 串扰。
+    /// 初始化：`loadSavedConfigs == true` 时先立即给出内存 demo 连接，再在后台线程
+    /// 以免弹窗方式读取 UserDefaults 与 Keychain 已存配置（避免启动/打开面板卡在主线程）。
+    /// `loadSavedConfigs == false` 保持同步 demo 初始化，供测试隔离使用。
     /// `manager` 可注入，用于构造可控延迟的驱动复现连接竞态。
-    public init(loadSavedConfigs: Bool, manager: DatabaseManagerCore = .shared, keychain: KeychainStore? = nil) {
+    public init(
+        loadSavedConfigs: Bool,
+        manager: DatabaseManagerCore = .shared,
+        keychain: KeychainStore? = nil,
+        defaults: UserDefaults = .standard
+    ) {
         self.manager = manager
         self.keychain = keychain ?? DatabaseConnectionStore.keychain
+        self.defaults = defaults
         Task {
             await DatabaseDriverBootstrap.registerBuiltinsIfNeeded(on: manager)
         }
@@ -120,21 +130,67 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
                             DatabaseManagerPluginSupport.logger.info("\(Self.t)初始化数据库视图模型")
             }
         }
-        // 恢复上次保存的连接；首次使用时保留一个内存 demo 连接
-        let savedConfigs = loadSavedConfigs ? DatabaseConnectionStore.loadConfigs() : []
-        if savedConfigs.isEmpty {
-            let demoConfig = DatabaseConfig(name: "Demo SQLite", type: .sqlite, database: ":memory:")
-            configs = [demoConfig]
+        let demoConfig = DatabaseConfig(name: "Demo SQLite", type: .sqlite, database: ":memory:")
+        configs = [demoConfig]
+        if loadSavedConfigs {
+            startInitialConfigLoad(fallbackDemo: demoConfig)
         } else {
-            configs = savedConfigs
-        }
-        for config in configs {
-            Task {
-                await DatabaseAgentConnectionRegistry.shared.upsert(config)
+            for config in configs {
+                Task {
+                    await DatabaseAgentConnectionRegistry.shared.upsert(config)
+                }
             }
         }
         // didSet 不会在默认值初始化时触发，这里手动 seeding 一次（#1254）。
         refreshStatementCount()
+    }
+
+    private func startInitialConfigLoad(fallbackDemo: DatabaseConfig) {
+        let generation = initialLoadGeneration
+        let keychainStore = keychain
+        let configsData = self.defaults.data(forKey: DatabaseConnectionStore.configsStorageKey)
+        initialLoadTask = Task { @MainActor [weak self] in
+            let saved = await Task.detached(priority: .userInitiated) {
+                DatabaseConnectionStore.loadConfigs(
+                    data: configsData,
+                    keychain: keychainStore,
+                    allowInteraction: false
+                )
+            }.value
+            self?.applyInitialLoadedConfigs(
+                saved,
+                generation: generation,
+                fallbackDemo: fallbackDemo
+            )
+        }
+    }
+
+    private func applyInitialLoadedConfigs(
+        _ saved: [DatabaseConfig],
+        generation: Int,
+        fallbackDemo: DatabaseConfig
+    ) {
+        guard initialLoadGeneration == generation else { return }
+        let resolved = saved.isEmpty ? [fallbackDemo] : saved
+        configs = resolved
+        for config in resolved {
+            Task {
+                await DatabaseAgentConnectionRegistry.shared.upsert(config)
+            }
+        }
+    }
+
+    /// 等待后台初始配置加载结束（已完成时立即返回），供测试与自动连接前对齐。
+    public func waitForInitialConfigLoad() async {
+        if let initialLoadTask {
+            await initialLoadTask.value
+        }
+    }
+
+    /// 先等已存配置后台恢复完成，再按「上次连接」记录尝试自动重连。
+    public func autoConnectAfterInitialLoadIfNeeded() async {
+        await waitForInitialConfigLoad()
+        autoConnectIfNeeded()
     }
 
     deinit {
@@ -150,7 +206,8 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
         updated.append(config)
         // 先持久化成功再更新内存列表：Keychain 写入失败时抛出，
         // 配置不会出现在列表里，表单据此保留用户输入并报错（#569）。
-        try DatabaseConnectionStore.saveConfigs(updated, keychain: keychain)
+        try DatabaseConnectionStore.saveConfigs(updated, keychain: keychain, defaults: defaults)
+        initialLoadGeneration += 1
         configs = updated
         Task {
             await DatabaseAgentConnectionRegistry.shared.upsert(config)
@@ -169,7 +226,8 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
         var newConfigs = configs
         newConfigs[index] = updated
         // 持久化成功才提交内存改动，失败时抛出并保留原配置（#569）。
-        try DatabaseConnectionStore.saveConfigs(newConfigs, keychain: keychain)
+        try DatabaseConnectionStore.saveConfigs(newConfigs, keychain: keychain, defaults: defaults)
+        initialLoadGeneration += 1
         configs = newConfigs
         Task { await DatabaseAgentConnectionRegistry.shared.upsert(updated) }
 
@@ -192,7 +250,8 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
         var newConfigs = configs
         newConfigs.removeAll { $0.id == config.id }
         DatabaseConnectionStore.deletePassword(for: config.id, keychain: keychain)
-        try DatabaseConnectionStore.saveConfigs(newConfigs, keychain: keychain)
+        try DatabaseConnectionStore.saveConfigs(newConfigs, keychain: keychain, defaults: defaults)
+        initialLoadGeneration += 1
         configs = newConfigs
         Task {
             await DatabaseAgentConnectionRegistry.shared.remove(id: config.id)
@@ -204,7 +263,7 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
     public func autoConnectIfNeeded() {
         guard !didAutoConnect, !isConnected else { return }
         didAutoConnect = true
-        guard let lastID = DatabaseConnectionStore.lastSelectedConfigID,
+        guard let lastID = DatabaseConnectionStore.lastSelectedConfigID(in: defaults),
               let config = configs.first(where: { $0.id == lastID }) else { return }
         Task { await connect(config: config) }
     }
@@ -254,7 +313,7 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
                 schemaCache.invalidate(configId: previousConfigId)
             }
             // 记住这次连接，下次自动重连
-            DatabaseConnectionStore.lastSelectedConfigID = config.id
+            DatabaseConnectionStore.setLastSelectedConfigID(config.id, in: defaults)
             
             // 根据类型设置默认查询/命令
             switch config.type {
@@ -323,7 +382,7 @@ public class DatabaseViewModel: ObservableObject, SuperLog {
         schemaChangeManager = nil
         schemaCache.invalidate(configId: config.id)
         // 显式断开后，下次不再自动重连这个连接
-        DatabaseConnectionStore.lastSelectedConfigID = nil
+        DatabaseConnectionStore.setLastSelectedConfigID(nil, in: defaults)
     }
 
     /// 开始一次新的连接代际，使此前所有在途异步操作失效。

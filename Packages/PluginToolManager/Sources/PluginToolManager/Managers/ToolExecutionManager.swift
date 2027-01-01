@@ -38,7 +38,7 @@ final class ToolExecutionManager {
     private var executionMetadata: [String: ExecutionMetadata] = [:]
     private var runningJobIDs: Set<String> = []
     private var jobRecordStore: ToolJobRecordStore?
-    private var persistenceTask: Task<Void, Never>?
+    private let persistenceCoordinator = ToolJobPersistenceCoordinator()
     /// 退出流程已开始：不再接收新 Job，也不再 enqueue 新的持久化写入。
     private var isShuttingDown = false
     private var cancelRequestedJobIDs: Set<String> = []
@@ -634,53 +634,33 @@ final class ToolExecutionManager {
 
     private func persist(_ job: ToolJob, result: ToolCallResult? = nil) {
         guard let store = jobRecordStore, !isShuttingDown else { return }
-        let argumentsJSON = job.toolCall.arguments
-        let record = ToolJobRecord(
-            id: job.id,
-            toolCallID: job.toolCall.id,
-            conversationID: job.conversationID,
-            turnID: job.turnID,
-            toolName: job.toolCall.name,
-            argumentsJSON: argumentsJSON,
-            argumentsHash: ToolJobRecord.makeArgumentsHash(argumentsJSON),
-            status: job.status,
-            createdAt: job.createdAt,
-            startedAt: job.startedAt,
-            updatedAt: job.updatedAt,
-            latestOutput: ToolJobRecordStore.boundedOutput(job.latestOutput),
-            outputByteCount: job.outputByteCount,
-            processID: nil,
-            cancelRequested: cancelRequestedJobIDs.contains(job.id),
-            completedAt: job.completedAt,
+        let snapshot = ToolJobPersistenceCoordinator.Snapshot(
+            job: job,
             result: result ?? resultsByID[job.id],
-            errorMessage: job.errorMessage
+            cancelRequested: cancelRequestedJobIDs.contains(job.id)
         )
-
-        // Preserve lifecycle ordering even though each database write is
-        // asynchronous from the MainActor control plane.
-        //
-        // 链以 detached Task 运行：只等待前序写入与 store actor，绝不回跳
-        // MainActor。这样退出时才能在 MainActor 上同步阻塞等待整条链落盘
-        // 而不死锁（#1164）。
-        let previous = persistenceTask
-        persistenceTask = Task.detached {
-            await previous?.value
-            await store.upsert(record)
+        // 同一 Job 的连续输出/进度快照合并为最新一份，单 worker 把一批不同 Job 合成一次批量 upsert，
+        // 避免每个输出块都新建一条 Task 并对同一行做 N 次 SwiftData fetch+save。
+        persistenceCoordinator.enqueue(snapshot) { records in
+            await store.upsert(records)
         }
     }
 
-    /// 退出前停止接收新 Job，并同步等待有序持久化链全部落盘。
+    /// 退出前停止接收新 Job，异步等待已入队快照全部落盘（不阻塞 MainActor）。
+    func drainPersistenceAsync() async {
+        isShuttingDown = true
+        await persistenceCoordinator.drain()
+    }
+
+    /// 同步等待持久化落盘的兼容入口（供未走 `AsyncSuperPlugin` 的调用方与测试使用）。
     ///
-    /// 终态快照经 `persist` 排在链尾。若释放 manager 前不等待这条链，快速
-    /// 重启会把仍为 `running` 的旧快照恢复成 `failed`，丢掉已成功的结果
-    /// （#1164）。链运行在 detached Task / store actor 上，永不占用 MainActor，
-    /// 故此处阻塞等待不会死锁；与 MessageManager 的退出 flush 同一思路（#152）。
+    /// worker 与 store actor 都不回跳 MainActor，故此处阻塞等待不会死锁（#1164）。
     func drainPersistenceOnShutdown() {
         isShuttingDown = true
-        guard let task = persistenceTask else { return }
+        let coordinator = persistenceCoordinator
         let semaphore = DispatchSemaphore(value: 0)
         Task.detached {
-            await task.value
+            await coordinator.drain()
             semaphore.signal()
         }
         semaphore.wait()

@@ -216,13 +216,6 @@ struct SettingsLayoutConformanceTests {
             detailPadding: nil
         ),
         AuditedPage(
-            viewTypeNames: ["ACPSettingsView"],
-            path: "Packages/PluginACP/Sources/PluginACP/Views/ACPSettingsView.swift",
-            relatedPaths: [],
-            kind: .singleColumn,
-            detailPadding: nil
-        ),
-        AuditedPage(
             viewTypeNames: ["MailSettingsView"],
             path: "Packages/PluginMail/Sources/PluginMail/Views/MailSettingsView.swift",
             relatedPaths: [],

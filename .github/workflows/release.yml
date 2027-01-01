@@ -74,8 +74,6 @@ jobs:
       TARGET_ARCH: ${{ matrix.arch }}
       DERIVED_DATA_PATH: DerivedData/${{ matrix.arch }}
       SOURCE_PACKAGES_PATH: SourcePackages/${{ matrix.arch }}
-      ACP_CACHE_PATH: build/ci-acp-cache/${{ matrix.arch }}
-      ACP_SCRATCH_ROOT: build/ci-acp/${{ matrix.arch }}
       ARCHIVE_DIR: temp
     steps:
       - name: Checkout the prepared source SHA
@@ -105,28 +103,17 @@ jobs:
         id: cache-key
         run: |
           set -euo pipefail
-          python3 .github/scripts/verify-package-locks.py \
-            Lumi.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved \
-            Packages/FactoryLumiACP/Package.resolved
           expected_main=$(python3 -c 'import json; print(json.load(open("release-input/release-metadata.json"))["lock_hashes"]["main"])')
-          expected_acp=$(python3 -c 'import json; print(json.load(open("release-input/release-metadata.json"))["lock_hashes"]["acp"])')
           actual_main=$(shasum -a 256 Lumi.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved | awk '{print $1}')
-          actual_acp=$(shasum -a 256 Packages/FactoryLumiACP/Package.resolved | awk '{print $1}')
-          test "${expected_main}" = "${actual_main}" && test "${expected_acp}" = "${actual_acp}"
+          test "${expected_main}" = "${actual_main}"
           toolchain="$(xcodebuild -version | shasum -a 256 | cut -c1-16)-sdk$(xcrun --sdk macosx --show-sdk-version)"
-          echo "value=release-spm-v3-${toolchain}-${TARGET_ARCH}-${expected_main}-${expected_acp}" >> "$GITHUB_OUTPUT"
+          echo "value=release-spm-v3-${toolchain}-${TARGET_ARCH}-${expected_main}" >> "$GITHUB_OUTPUT"
       - name: Restore exact Xcode package cache
         id: xcode-cache
         uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ${{ env.SOURCE_PACKAGES_PATH }}
           key: ${{ steps.cache-key.outputs.value }}-xcode
-      - name: Restore exact ACP dependency cache
-        id: acp-cache
-        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
-        with:
-          path: ${{ env.ACP_CACHE_PATH }}
-          key: ${{ steps.cache-key.outputs.value }}-acp
       - name: Strictly resolve locked dependencies
         run: |
           set -euo pipefail
@@ -137,24 +124,12 @@ jobs:
             .github/scripts/resolve-ci-packages.sh Lumi.xcodeproj Lumi "${SOURCE_PACKAGES_PATH}" \
               --derived-data-path "${DERIVED_DATA_PATH}"
           fi
-          before=$(shasum -a 256 Packages/FactoryLumiACP/Package.resolved | awk '{print $1}')
-          mkdir -p "${ACP_CACHE_PATH}" "${ACP_SCRATCH_ROOT}/resolve"
-          xcrun swift package --package-path Packages/FactoryLumiACP --cache-path "${ACP_CACHE_PATH}" \
-            --scratch-path "${ACP_SCRATCH_ROOT}/resolve" --force-resolved-versions resolve
-          after=$(shasum -a 256 Packages/FactoryLumiACP/Package.resolved | awk '{print $1}')
-          test "${before}" = "${after}"
       - name: Save complete Xcode package cache
         if: steps.xcode-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ${{ env.SOURCE_PACKAGES_PATH }}
           key: ${{ steps.xcode-cache.outputs.cache-primary-key }}
-      - name: Save complete ACP dependency cache
-        if: steps.acp-cache.outputs.cache-hit != 'true'
-        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
-        with:
-          path: ${{ env.ACP_CACHE_PATH }}
-          key: ${{ steps.acp-cache.outputs.cache-primary-key }}
       - name: Archive exactly one architecture
         env:
           DEVELOPMENT_TEAM: Y6HZ9JJYV6
@@ -273,7 +248,6 @@ jobs:
             rm -rf "${signed_app}"; ditto "${source_app}" "${signed_app}"
             .github/scripts/sign_app.sh "${signed_app}" "${SIGNING_IDENTITY}" "${ENTITLEMENTS_PATH}"
             test "$(lipo -archs "${signed_app}/Contents/MacOS/Lumi" | xargs)" = "${arch}"
-            test "$(lipo -archs "${signed_app}/Contents/MacOS/lumi-acp" | xargs)" = "${arch}"
           done
       - name: Create uniquely named DMGs
         if: steps.recovery.outputs.reuse != 'true'

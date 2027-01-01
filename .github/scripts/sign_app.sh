@@ -129,8 +129,8 @@ fi
 
 # 4. Sign bare executables in Contents/MacOS
 # These are standalone executables copied into the app after the target that
-# builds them has finished (for example, the embedded lumi-acp runtime).
-# They are not bundles, so the component scan above does not find them.
+# builds them has finished. They are not bundles, so the component scan above
+# does not find them.
 echo "🔍 Signing bare executables..."
 MACOS_DIR="$APP_PATH/Contents/MacOS"
 MAIN_EXECUTABLE=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$APP_PATH/Contents/Info.plist" 2>/dev/null || true)
@@ -216,21 +216,3 @@ done
 # 7. Verify Signature
 echo "✅ Verifying signature..."
 codesign --verify --deep --strict --verbose=2 "$APP_PATH"
-
-# Verify the embedded ACP runtime explicitly. A top-level app verification can
-# otherwise miss a bare executable that was not included in the app's code
-# signature hierarchy.
-ACP_HELPER="$MACOS_DIR/lumi-acp"
-if [ -f "$ACP_HELPER" ]; then
-    codesign --verify --strict --verbose=2 "$ACP_HELPER"
-    ACP_SIGNATURE=$(codesign -d --verbose=4 "$ACP_HELPER" 2>&1)
-    if ! grep -q 'flags=.*runtime' <<< "$ACP_SIGNATURE"; then
-        echo "❌ Embedded ACP helper is missing the hardened runtime"
-        exit 1
-    fi
-    if ! grep -q '^Timestamp=' <<< "$ACP_SIGNATURE"; then
-        echo "❌ Embedded ACP helper is missing a secure timestamp"
-        exit 1
-    fi
-    echo "✅ Embedded ACP helper has a hardened runtime and secure timestamp"
-fi

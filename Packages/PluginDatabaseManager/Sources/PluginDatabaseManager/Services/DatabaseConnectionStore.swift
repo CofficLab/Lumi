@@ -8,7 +8,8 @@ import KitKeychain
 /// - 密码按连接 ID 单独存入系统 Keychain（KitKeychain），避免明文落盘；
 /// - 上次成功连接的配置 ID 存入 `UserDefaults`，下次打开时自动重连。
 enum DatabaseConnectionStore {
-    private static let configsKey = "DatabaseManager.savedConfigs"
+    static let configsStorageKey = "DatabaseManager.savedConfigs"
+    private static var configsKey: String { configsStorageKey }
     private static let lastSelectedKey = "DatabaseManager.lastSelectedConfigID"
     /// 默认 Keychain 存储；内部暴露以便视图模型注入与测试替换后端。
     static let keychain = KeychainStore(
@@ -27,13 +28,34 @@ enum DatabaseConnectionStore {
     // MARK: - Configs
 
     /// 读取已保存的配置，并从 Keychain 回填密码。
-    static func loadConfigs(keychain: KeychainStore = keychain) -> [DatabaseConfig] {
-        guard let data = UserDefaults.standard.data(forKey: configsKey),
+    /// `allowInteraction == false` 时不会触发任何 Keychain 解锁/授权弹窗（供后台预热使用）。
+    static func loadConfigs(
+        keychain: KeychainStore = keychain,
+        allowInteraction: Bool = true,
+        defaults: UserDefaults = .standard
+    ) -> [DatabaseConfig] {
+        loadConfigs(
+            data: defaults.data(forKey: configsKey),
+            keychain: keychain,
+            allowInteraction: allowInteraction
+        )
+    }
+
+    static func loadConfigs(
+        data: Data?,
+        keychain: KeychainStore,
+        allowInteraction: Bool
+    ) -> [DatabaseConfig] {
+        guard let data,
               var decoded = try? JSONDecoder().decode([DatabaseConfig].self, from: data) else {
             return []
         }
         for index in decoded.indices {
-            decoded[index].password = password(for: decoded[index].id, keychain: keychain)
+            decoded[index].password = password(
+                for: decoded[index].id,
+                keychain: keychain,
+                allowInteraction: allowInteraction
+            )
         }
         return decoded
     }
@@ -43,7 +65,11 @@ enum DatabaseConnectionStore {
     /// 密码写入失败必须向上抛出，且**不得**把脱敏配置落盘——否则界面会把
     /// 「密码已丢失」的配置呈现为保存成功，重启后凭据无法恢复（#569）。
     /// 因此先完成全部 Keychain 写入，最后才写 UserDefaults。
-    static func saveConfigs(_ configs: [DatabaseConfig], keychain: KeychainStore = keychain) throws {
+    static func saveConfigs(
+        _ configs: [DatabaseConfig],
+        keychain: KeychainStore = keychain,
+        defaults: UserDefaults = .standard
+    ) throws {
         var sanitized = configs
         for index in sanitized.indices {
             if let password = configs[index].password, !password.isEmpty {
@@ -52,7 +78,7 @@ enum DatabaseConnectionStore {
             sanitized[index].password = nil
         }
         let data = try JSONEncoder().encode(sanitized)
-        UserDefaults.standard.set(data, forKey: configsKey)
+        defaults.set(data, forKey: configsKey)
     }
 
     /// 删除配置对应的 Keychain 密码。
@@ -61,31 +87,43 @@ enum DatabaseConnectionStore {
     }
 
     /// 清空已保存的配置与「上次选中」记录（仅供测试隔离使用）。
-    static func resetSavedConfigs() {
-        UserDefaults.standard.removeObject(forKey: configsKey)
-        UserDefaults.standard.removeObject(forKey: lastSelectedKey)
+    static func resetSavedConfigs(in defaults: UserDefaults = .standard) {
+        defaults.removeObject(forKey: configsKey)
+        defaults.removeObject(forKey: lastSelectedKey)
     }
 
     // MARK: - Last Selected
 
     /// 上次成功连接的配置 ID；显式断开后应置 nil（不再自动重连）。
     static var lastSelectedConfigID: UUID? {
-        get {
-            UserDefaults.standard.string(forKey: lastSelectedKey).flatMap(UUID.init(uuidString:))
-        }
-        set {
-            if let newValue {
-                UserDefaults.standard.set(newValue.uuidString, forKey: lastSelectedKey)
-            } else {
-                UserDefaults.standard.removeObject(forKey: lastSelectedKey)
-            }
+        get { lastSelectedConfigID(in: .standard) }
+        set { setLastSelectedConfigID(newValue, in: .standard) }
+    }
+
+    static func lastSelectedConfigID(in defaults: UserDefaults) -> UUID? {
+        defaults.string(forKey: lastSelectedKey).flatMap(UUID.init(uuidString:))
+    }
+
+    static func setLastSelectedConfigID(_ newValue: UUID?, in defaults: UserDefaults) {
+        if let newValue {
+            defaults.set(newValue.uuidString, forKey: lastSelectedKey)
+        } else {
+            defaults.removeObject(forKey: lastSelectedKey)
         }
     }
 
     // MARK: - Helpers
 
-    private static func password(for configID: UUID, keychain: KeychainStore = keychain) -> String? {
-        keychain.string(forKey: passwordKey(for: configID))
+    private static func password(
+        for configID: UUID,
+        keychain: KeychainStore = keychain,
+        allowInteraction: Bool = true
+    ) -> String? {
+        let key = passwordKey(for: configID)
+        if allowInteraction {
+            return keychain.string(forKey: key)
+        }
+        return keychain.stringWithoutPrompt(forKey: key)
     }
 
     private static func passwordKey(for configID: UUID) -> String {

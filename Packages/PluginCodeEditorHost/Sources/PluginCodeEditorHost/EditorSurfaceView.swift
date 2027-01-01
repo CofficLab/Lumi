@@ -1,6 +1,7 @@
 import EditorService
 import EditorSource
 import LumiUI
+import ProviderEditor
 import SwiftUI
 
 /// Host-owned standard source editor surface.
@@ -9,6 +10,7 @@ import SwiftUI
 /// concrete `EditorService` and `EditorSource` types behind the host boundary.
 struct EditorSurfaceView: View {
     @ObservedObject var state: EditorState
+    @ObservedObject private var fileSurfaceRegistry: EditorFileSurfaceRegistry
 
     private let adapter = SourceEditorAdapter()
 
@@ -17,13 +19,19 @@ struct EditorSurfaceView: View {
     @State private var scrollCoordinator: ScrollCoordinator?
     @State private var contextMenuCoordinator: ContextMenuCoordinator?
 
-    init(state: EditorState) {
+    init(state: EditorState, fileSurfaceRegistry: EditorFileSurfaceRegistry = .shared) {
         _state = ObservedObject(wrappedValue: state)
+        _fileSurfaceRegistry = ObservedObject(wrappedValue: fileSurfaceRegistry)
     }
 
     var body: some View {
         Group {
-            if let content = state.content,
+            if let currentFileURL = state.currentFileURL,
+               let surfaceProvider = fileSurfaceRegistry.provider(for: currentFileURL) {
+                surfaceProvider.makeView(for: currentFileURL)
+                    .id(currentFileURL)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            } else if let content = state.content,
                textCoordinator != nil,
                cursorCoordinator != nil,
                scrollCoordinator != nil,
@@ -36,7 +44,8 @@ struct EditorSurfaceView: View {
                         completionTriggerCharacters: state.lspClient.completionTriggerCharacters()
                     ),
                     state: sourceEditorBinding,
-                    coordinators: activeCoordinators
+                    coordinators: activeCoordinators,
+                    jumpToDefinitionDelegate: state.jumpDelegate
                 )
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else if state.isFileLoadInProgress {
@@ -55,10 +64,9 @@ struct EditorSurfaceView: View {
 
     private func initializeCoordinators() {
         if textCoordinator == nil {
-            let coordinator = EditorCoordinator(state: state)
-            coordinator.jumpDelegate = state.jumpDelegate
-            textCoordinator = coordinator
+            textCoordinator = EditorCoordinator(state: state)
         }
+        textCoordinator?.jumpDelegate = state.jumpDelegate
         if cursorCoordinator == nil { cursorCoordinator = CursorCoordinator(state: state) }
         if scrollCoordinator == nil { scrollCoordinator = ScrollCoordinator(state: state) }
         if contextMenuCoordinator == nil { contextMenuCoordinator = ContextMenuCoordinator(state: state) }

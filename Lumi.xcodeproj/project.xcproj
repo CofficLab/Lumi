@@ -58,6 +58,9 @@
       "kind": "local",
       "path": "Packages/KitBootstrapEnvironment",
     }, {
+      "kind": "local",
+      "path": "Packages/KitDatabaseViewer",
+    }, {
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiProviders.git",
       "version": {
@@ -67,7 +70,31 @@
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiUI.git",
       "version": {
-        "up-to-next-major-version": "1.18.1",
+        "up-to-next-major-version": "1.24.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginIconMaterial.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginIconCatppuccin.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginIconSeti.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/lumi-softworks/LumiPluginIconTabler.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
       },
     }, {
       "kind": "local",
@@ -283,11 +310,8 @@
       "kind": "remote",
       "repository": "https://github.com/lumi-softworks/LumiThemePack.git",
       "version": {
-        "up-to-next-major-version": "1.2.0",
+        "up-to-next-major-version": "1.3.0",
       },
-    }, {
-      "kind": "local",
-      "path": "Packages/PluginACP",
     }, {
       "kind": "local",
       "path": "Packages/PluginActivityHeatmap",
@@ -366,6 +390,9 @@
     }, {
       "kind": "local",
       "path": "Packages/PluginDatabaseManager",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginDatabasePreview",
     }, {
       "kind": "local",
       "path": "Packages/PluginDeveloperMode",
@@ -486,6 +513,9 @@
     }, {
       "kind": "local",
       "path": "Packages/PluginLLMProviderOpenRouter",
+    }, {
+      "kind": "local",
+      "path": "Packages/PluginLLMProviderQoder",
     }, {
       "kind": "local",
       "path": "Packages/PluginLLMProviderStepFun",
@@ -709,22 +739,6 @@
       ],
     }, {
       "kind": "folder",
-      "path": "LumiACPApp",
-      "target-membership": [
-        "LumiACP",
-      ],
-      "membership-exceptions": [
-        {
-          "target": "LumiACP",
-          "exclusions": [
-            "LumiACP-Debug.xcconfig",
-            "LumiACP-Info.plist",
-            "LumiACP-Release.xcconfig",
-          ],
-        },
-      ],
-    }, {
-      "kind": "folder",
       "path": "Packages/PluginRClick/FinderExtension",
       "target-membership": [
         "LumiFinder",
@@ -741,7 +755,6 @@
     { "kind": "folder", "path": "LumiUITests", "target-membership": [ "LumiUITests" ] },
     { "kind": "folder", "path": "LumiAppTests", "target-membership": [ "LumiAppTests" ] },
     { "path": "<PRODUCTS>/Lumi.app", "id": "F53C49142F1A42EC00929321", "type": "wrapper.application", "index": false },
-    { "path": "<PRODUCTS>/LumiACP.app", "id": "AC0000000000000000000002", "type": "wrapper.application", "index": false },
     { "path": "<PRODUCTS>/LumiFinder.appex", "id": "LF000000000000000001", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Lumi/copy/Embed PlugIns", "header-preservation": "remove-on-copy" } ] },
     { "path": "<PRODUCTS>/LumiUITests.xctest", "id": "UT0000000000000000000002", "type": "wrapper.cfbundle", "index": false },
     { "path": "<PRODUCTS>/LumiAppTests.xctest", "id": "UT0000000000000000000003", "type": "wrapper.cfbundle", "index": false },
@@ -752,8 +765,6 @@
     { "path": "LumiApp/Config/Lumi-Release.xcconfig", "index": true },
     { "path": "Packages/PluginRClick/FinderExtension/LumiFinder-Debug.xcconfig", "index": true },
     { "path": "Packages/PluginRClick/FinderExtension/LumiFinder-Release.xcconfig", "index": true },
-    { "path": "LumiACPApp/LumiACP-Debug.xcconfig", "index": true },
-    { "path": "LumiACPApp/LumiACP-Release.xcconfig", "index": true },
   ],
   "targets": [
     {
@@ -766,7 +777,6 @@
         { "name": "Release", "file": "Lumi-Release.xcconfig" },
       ],
       "dependencies": [
-        "LumiACP",
         "LumiFinder",
       ],
       "build-phases": [
@@ -868,53 +878,6 @@
             "/bin/chmod 755 \"${DEST}\"",
             "",
             "/usr/bin/strip -rST \"${DEST}\"",
-            "",
-            "if [[ \"${CODE_SIGNING_ALLOWED:-NO}\" == \"YES\" ]]; then",
-            "  SIGN_IDENTITY=\"${EXPANDED_CODE_SIGN_IDENTITY:-}\"",
-            "  if [[ -z \"${SIGN_IDENTITY}\" ]]; then",
-            "    SIGN_IDENTITY=\"${CODE_SIGN_IDENTITY:-}\"",
-            "  fi",
-            "  if [[ -n \"${SIGN_IDENTITY}\" ]]; then",
-            "    /usr/bin/codesign --force --sign \"${SIGN_IDENTITY}\" --timestamp=none \"${DEST}\"",
-            "  fi",
-            "fi",
-            "",
-          ],
-        }, {
-          "kind": "script",
-          "name": "Embed ACP Helper",
-          "log-environment-variables": true,
-          "input-paths": [
-            "$(BUILT_PRODUCTS_DIR)/LumiACP.app/Contents/MacOS/LumiACP",
-          ],
-          "output-paths": [
-            "$(TARGET_BUILD_DIR)/$(EXECUTABLE_FOLDER_PATH)/lumi-acp",
-          ],
-          "run-on-every-build": true,
-          "shell": "/bin/zsh",
-          "script": [
-            "set -euo pipefail",
-            "",
-            "SOURCE=\"${BUILT_PRODUCTS_DIR}/LumiACP.app/Contents/MacOS/LumiACP\"",
-            "ACP_RESOURCES=\"${BUILT_PRODUCTS_DIR}/LumiACP.app/Contents/Resources\"",
-            "DEST=\"${TARGET_BUILD_DIR}/${EXECUTABLE_FOLDER_PATH}/lumi-acp\"",
-            "DEST_RESOURCES=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"",
-            "",
-            "if [[ ! -x \"${SOURCE}\" ]]; then",
-            "  echo \"error: LumiACP target did not produce ${SOURCE}\" >&2",
-            "  exit 1",
-            "fi",
-            "",
-            "/bin/mkdir -p \"$(/usr/bin/dirname \"${DEST}\")\" \"${DEST_RESOURCES}\"",
-            "/bin/cp -f \"${SOURCE}\" \"${DEST}\"",
-            "/bin/chmod 755 \"${DEST}\"",
-            "",
-            "# The embedded executable uses Bundle.main, so carry SwiftPM resource bundles",
-            "# into Lumi.app alongside the helper binary.",
-            "for BUNDLE in \"${ACP_RESOURCES}\"/*.bundle; do",
-            "  [[ -d \"${BUNDLE}\" ]] || continue",
-            "  /usr/bin/ditto \"${BUNDLE}\" \"${DEST_RESOURCES}/$(/usr/bin/basename \"${BUNDLE}\")\"",
-            "done",
             "",
             "if [[ \"${CODE_SIGNING_ALLOWED:-NO}\" == \"YES\" ]]; then",
             "  SIGN_IDENTITY=\"${EXPANDED_CODE_SIGN_IDENTITY:-}\"",
@@ -1287,12 +1250,24 @@
           "product-name": "LumiThemePack",
           "build-phase": { "build-phase": "frameworks" },
         }, {
-          "package": "LumiUI",
-          "product-name": "LumiUI",
+          "package": "LumiPluginIconMaterial",
+          "product-name": "PluginIconMaterial",
           "build-phase": { "build-phase": "frameworks" },
         }, {
-          "package": "PluginACP",
-          "product-name": "PluginACP",
+          "package": "LumiPluginIconCatppuccin",
+          "product-name": "PluginIconCatppuccin",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginIconSeti",
+          "product-name": "PluginIconSeti",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginIconTabler",
+          "product-name": "PluginIconTabler",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiUI",
+          "product-name": "LumiUI",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "PluginActivityHeatmap",
@@ -1439,6 +1414,14 @@
           "product-name": "PluginEditorPreview",
           "build-phase": { "build-phase": "frameworks" },
         }, {
+          "package": "PluginDatabasePreview",
+          "product-name": "PluginDatabasePreview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "KitDatabaseViewer",
+          "product-name": "KitDatabaseViewer",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "PluginFileLog",
           "product-name": "PluginFileLog",
           "build-phase": { "build-phase": "frameworks" },
@@ -1561,6 +1544,10 @@
         }, {
           "package": "PluginLLMProviderOpenRouter",
           "product-name": "PluginLLMProviderOpenRouter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderQoder",
+          "product-name": "PluginLLMProviderQoder",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "PluginLLMProviderStepFun",
@@ -1830,70 +1817,6 @@
           "package": "ProviderWebServer",
           "product-name": "ProviderWebServer",
           "build-phase": { "build-phase": "frameworks" },
-        },
-      ],
-    }, {
-      "name": "LumiACP",
-      "id": "AC0000000000000000000009",
-      "product": "LumiACP.app",
-      "product-type": "application",
-      "specialized-configurations": [
-        { "name": "Debug", "file": "LumiACP-Debug.xcconfig" },
-        { "name": "Release", "file": "LumiACP-Release.xcconfig" },
-      ],
-      "build-phases": [
-        "compile-sources",
-        "frameworks",
-        "resources",
-        {
-          "kind": "script",
-          "name": "Build ACP Executable",
-          "log-environment-variables": true,
-          "input-paths": [
-            "$(SRCROOT)/.github/scripts/build-acp-helper.sh",
-            "$(SRCROOT)/Packages/FactoryLumiACP/Package.swift",
-            "$(SRCROOT)/Packages/FactoryLumiACP/Package.resolved",
-          ],
-          "run-on-every-build": true,
-          "shell": "/bin/zsh",
-          "script": [
-            "set -euo pipefail",
-            "",
-            "ACP_ARCH=\"${CURRENT_ARCH:-}\"",
-            "case \"${ACP_ARCH}\" in",
-            "  arm64|x86_64) ;;",
-            "  *)",
-            "    ACP_ARCH=\"$(printf '%s\\n' \"${ARCHS:-}\" | awk '{$1=$1; print}')\"",
-            "    case \"${ACP_ARCH}\" in",
-            "      arm64|x86_64) ;;",
-            "      *)",
-            "        echo \"error: Build ACP Executable requires exactly one target architecture; got CURRENT_ARCH='${CURRENT_ARCH:-}' ARCHS='${ARCHS:-}'\" >&2",
-            "        exit 1",
-            "        ;;",
-            "    esac",
-            "    ;;",
-            "esac",
-            "",
-            "BUILD_CONFIG=\"debug\"",
-            "if [[ \"${CONFIGURATION}\" == \"Release\" ]]; then",
-            "  BUILD_CONFIG=\"release\"",
-            "fi",
-            "",
-            "DEST=\"${TARGET_BUILD_DIR}/${EXECUTABLE_PATH}\"",
-            "DEST_DIR=\"$(/usr/bin/dirname \"${DEST}\")\"",
-            "RESOURCES=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"",
-            "SCRATCH_ROOT=\"${ACP_SCRATCH_ROOT:-${SRCROOT}/build/acp}\"",
-            "CACHE_PATH=\"${ACP_CACHE_PATH:-${SRCROOT}/build/acp-cache}\"",
-            "",
-            "\"${SRCROOT}/.github/scripts/build-acp-helper.sh\" \"${ACP_ARCH}\" \"${DEST_DIR}\" \\",
-            "  --config \"${BUILD_CONFIG}\" \\",
-            "  --scratch-path \"${SCRATCH_ROOT}/${ACP_ARCH}\" \\",
-            "  --cache-path \"${CACHE_PATH}\" \\",
-            "  --source-dir \"${SRCROOT}/Packages/FactoryLumiACP\" \\",
-            "  --resources-dir \"${RESOURCES}\" \\",
-            "  --output-name \"$(/usr/bin/basename \"${DEST}\")\"",
-            "",
-          ],
         },
       ],
     }, {
@@ -2314,12 +2237,24 @@
           "product-name": "LumiThemePack",
           "build-phase": { "build-phase": "frameworks" },
         }, {
-          "package": "LumiUI",
-          "product-name": "LumiUI",
+          "package": "LumiPluginIconMaterial",
+          "product-name": "PluginIconMaterial",
           "build-phase": { "build-phase": "frameworks" },
         }, {
-          "package": "PluginACP",
-          "product-name": "PluginACP",
+          "package": "LumiPluginIconCatppuccin",
+          "product-name": "PluginIconCatppuccin",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginIconSeti",
+          "product-name": "PluginIconSeti",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiPluginIconTabler",
+          "product-name": "PluginIconTabler",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "LumiUI",
+          "product-name": "LumiUI",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "PluginActivityHeatmap",
@@ -2466,6 +2401,14 @@
           "product-name": "PluginEditorPreview",
           "build-phase": { "build-phase": "frameworks" },
         }, {
+          "package": "PluginDatabasePreview",
+          "product-name": "PluginDatabasePreview",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "KitDatabaseViewer",
+          "product-name": "KitDatabaseViewer",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "PluginFileLog",
           "product-name": "PluginFileLog",
           "build-phase": { "build-phase": "frameworks" },
@@ -2588,6 +2531,10 @@
         }, {
           "package": "PluginLLMProviderOpenRouter",
           "product-name": "PluginLLMProviderOpenRouter",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "PluginLLMProviderQoder",
+          "product-name": "PluginLLMProviderQoder",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "PluginLLMProviderStepFun",

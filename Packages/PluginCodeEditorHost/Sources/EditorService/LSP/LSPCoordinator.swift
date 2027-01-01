@@ -22,6 +22,10 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
     private let requestDocumentSymbolsOperation: @Sendable (_ uri: String) async -> [DocumentSymbol]
     private let requestDefinitionOperation: @Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?
     private let openDocumentOperation: @Sendable (_ uri: String, _ languageId: String, _ text: String, _ version: Int) async -> Void
+    private let requestDeclarationOperation: @Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?
+    private let requestTypeDefinitionOperation: @Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?
+    private let requestImplementationOperation: @Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?
+    private let closeDocumentOperation: @MainActor (_ uri: String) -> Void
     
     /// LSP 请求防抖器 — 避免快速连续请求导致主线程阻塞
     private let debouncer = LSPDebouncer()
@@ -57,8 +61,18 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
 
     public init(
         lspService: LSPService = .shared,
-        documentSymbolsPreflight: @escaping @MainActor (_ uri: String) -> EditorLanguageFeatureError? = { uri in
-            LSPService.shared._editorExtensionRegistry?
+        documentSymbolsPreflight: (@MainActor (_ uri: String) -> EditorLanguageFeatureError?)? = nil,
+        requestDocumentSymbolsOperation: (@Sendable (_ uri: String) async -> [DocumentSymbol])? = nil,
+        requestDefinitionOperation: (@Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?)? = nil,
+        openDocumentOperation: (@Sendable (_ uri: String, _ languageId: String, _ text: String, _ version: Int) async -> Void)? = nil,
+        requestDeclarationOperation: (@Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?)? = nil,
+        requestTypeDefinitionOperation: (@Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?)? = nil,
+        requestImplementationOperation: (@Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?)? = nil,
+        closeDocumentOperation: (@MainActor (_ uri: String) -> Void)? = nil
+    ) {
+        self.lspService = lspService
+        self.documentSymbolsPreflight = documentSymbolsPreflight ?? { uri in
+            lspService._editorExtensionRegistry?
                 .semanticCapability(for: uri)?
                 .preflightError(
                     uri: uri,
@@ -66,13 +80,7 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
                     symbolName: nil,
                     strength: .soft
                 )
-        },
-        requestDocumentSymbolsOperation: (@Sendable (_ uri: String) async -> [DocumentSymbol])? = nil,
-        requestDefinitionOperation: (@Sendable (_ uri: String, _ line: Int, _ character: Int) async -> Location?)? = nil,
-        openDocumentOperation: (@Sendable (_ uri: String, _ languageId: String, _ text: String, _ version: Int) async -> Void)? = nil
-    ) {
-        self.lspService = lspService
-        self.documentSymbolsPreflight = documentSymbolsPreflight
+        }
         self.requestDocumentSymbolsOperation = requestDocumentSymbolsOperation ?? { [lspService] uri in
             await lspService.requestDocumentSymbols(uri: uri)
         }
@@ -81,6 +89,21 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
         }
         self.openDocumentOperation = openDocumentOperation ?? { [lspService] uri, languageId, text, version in
             await lspService.openDocument(uri: uri, languageId: languageId, text: text, version: version)
+        }
+        self.requestDeclarationOperation = requestDeclarationOperation ?? { [lspService] uri, line, character in
+            let response = await lspService.requestDeclaration(uri: uri, line: line, character: character)
+            return lspService.parseLocationResponse(response)
+        }
+        self.requestTypeDefinitionOperation = requestTypeDefinitionOperation ?? { [lspService] uri, line, character in
+            let response = await lspService.requestTypeDefinition(uri: uri, line: line, character: character)
+            return lspService.parseLocationResponse(response)
+        }
+        self.requestImplementationOperation = requestImplementationOperation ?? { [lspService] uri, line, character in
+            let response = await lspService.requestImplementation(uri: uri, line: line, character: character)
+            return lspService.parseLocationResponse(response)
+        }
+        self.closeDocumentOperation = closeDocumentOperation ?? { [lspService] uri in
+            lspService.closeDocument(uri: uri)
         }
     }
     
@@ -96,32 +119,37 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
 
     /// 打开文件时调用
     public func openFile(uri: String, languageId: String, content: String, version: Int = 0) async {
-        fileSessionGeneration.invalidate()
+        let generation = fileSessionGeneration.next()
+        activeOpenTask?.cancel()
         await debouncer.cancelAll()
+        guard fileSessionGeneration.isCurrent(generation), !Task.isCancelled else { return }
         self.fileURI = uri
         self.languageId = languageId
         self.version = version
 
+        let openDocumentOperation = self.openDocumentOperation
         let openTask = Task {
-            await self.openDocumentOperation(uri, languageId, content, version)
+            await openDocumentOperation(uri, languageId, content, version)
         }
         activeOpenTask = openTask
         await openTask.value
     }
-    
+
     /// 关闭文件时调用
     public func closeFile() {
-        guard let uri = fileURI else { return }
+        let uri = fileURI
         fileSessionGeneration.invalidate()
         activeOpenTask?.cancel()
         activeOpenTask = nil
+        fileURI = nil
+        version = 0
         Task {
             await self.debouncer.cancelAll()
         }
-        lspService.closeDocument(uri: uri)
-        fileURI = nil
-        version = 0
-        logger.info("\(Self.t)LSP: 已关闭文件")
+        if let uri {
+            closeDocumentOperation(uri)
+            logger.info("\(Self.t)LSP: 已关闭文件")
+        }
     }
     
     /// 文档内容变更
@@ -244,11 +272,13 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
 
     /// 请求定义位置
     public func requestDefinition(line: Int, character: Int) async -> Location? {
-        await activeOpenTask?.value
         guard let uri = fileURI else { return nil }
         let context = cursorRequestContext(uri: uri, line: line, character: character)
+        let openTask = activeOpenTask
+        await openTask?.value
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
         let result = await requestDefinitionOperation(uri, line, character)
-        guard isCurrent(context, line: line, character: character) else { return nil }
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
         return result
     }
 
@@ -256,8 +286,11 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
     public func requestReferences(line: Int, character: Int) async -> [Location] {
         guard let uri = fileURI else { return [] }
         let context = cursorRequestContext(uri: uri, line: line, character: character)
+        let openTask = activeOpenTask
+        await openTask?.value
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return [] }
         let result = await lspService.requestReferences(uri: uri, line: line, character: character)
-        guard isCurrent(context, line: line, character: character) else { return [] }
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return [] }
         return result
     }
 
@@ -331,27 +364,36 @@ public class LSPCoordinator: ObservableObject, SuperLog, SuperEditorLSPClient {
     public func requestDeclaration(line: Int, character: Int) async -> Location? {
         guard let uri = fileURI else { return nil }
         let context = cursorRequestContext(uri: uri, line: line, character: character)
-        let response = await lspService.requestDeclaration(uri: uri, line: line, character: character)
-        guard isCurrent(context, line: line, character: character) else { return nil }
-        return lspService.parseLocationResponse(response)
+        let openTask = activeOpenTask
+        await openTask?.value
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
+        let result = await requestDeclarationOperation(uri, line, character)
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
+        return result
     }
 
     /// 请求类型定义位置
     public func requestTypeDefinition(line: Int, character: Int) async -> Location? {
         guard let uri = fileURI else { return nil }
         let context = cursorRequestContext(uri: uri, line: line, character: character)
-        let response = await lspService.requestTypeDefinition(uri: uri, line: line, character: character)
-        guard isCurrent(context, line: line, character: character) else { return nil }
-        return lspService.parseLocationResponse(response)
+        let openTask = activeOpenTask
+        await openTask?.value
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
+        let result = await requestTypeDefinitionOperation(uri, line, character)
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
+        return result
     }
 
     /// 请求实现位置
     public func requestImplementation(line: Int, character: Int) async -> Location? {
         guard let uri = fileURI else { return nil }
         let context = cursorRequestContext(uri: uri, line: line, character: character)
-        let response = await lspService.requestImplementation(uri: uri, line: line, character: character)
-        guard isCurrent(context, line: line, character: character) else { return nil }
-        return lspService.parseLocationResponse(response)
+        let openTask = activeOpenTask
+        await openTask?.value
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
+        let result = await requestImplementationOperation(uri, line, character)
+        guard isCurrent(context, line: line, character: character), !Task.isCancelled else { return nil }
+        return result
     }
 
     public func completionTriggerCharacters() -> Set<String> {

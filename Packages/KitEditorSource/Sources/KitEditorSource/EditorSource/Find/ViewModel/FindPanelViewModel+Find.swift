@@ -15,45 +15,12 @@ extension FindPanelViewModel {
     func find() {
         // Don't find if target isn't ready or the query is empty
         guard let target = target, !findText.isEmpty else {
-            self.findMatches = []
+            if !findMatches.isEmpty { self.findMatches = [] }
             return
         }
 
-        // Set case sensitivity based on matchCase property
-        var findOptions: NSRegularExpression.Options = matchCase ? [] : [.caseInsensitive]
-
-        // Add multiline options for regular expressions
-        if findMethod == .regularExpression {
-            findOptions.insert(.dotMatchesLineSeparators)
-            findOptions.insert(.anchorsMatchLines)
-        }
-
-        let pattern: String
-
-        switch findMethod {
-        case .contains:
-            // Simple substring match, escape special characters
-            pattern = NSRegularExpression.escapedPattern(for: findText)
-
-        case .matchesWord:
-            // Match whole words only using word boundaries
-            pattern = "\\b" + NSRegularExpression.escapedPattern(for: findText) + "\\b"
-
-        case .startsWith:
-            // Match at the start of a line or after a word boundary
-            pattern = "(?:^|\\b)" + NSRegularExpression.escapedPattern(for: findText)
-
-        case .endsWith:
-            // Match at the end of a line or before a word boundary
-            pattern = NSRegularExpression.escapedPattern(for: findText) + "(?:$|\\b)"
-
-        case .regularExpression:
-            // Use the pattern directly without additional escaping
-            pattern = findText
-        }
-
-        guard let regex = try? NSRegularExpression(pattern: pattern, options: findOptions) else {
-            self.findMatches = []
+        guard let regex = compiledFindRegex() else {
+            if !findMatches.isEmpty { self.findMatches = [] }
             self.currentFindMatchIndex = nil
             return
         }
@@ -71,6 +38,39 @@ extension FindPanelViewModel {
         if isFocused {
             addMatchEmphases(flashCurrent: false)
         }
+    }
+
+    /// 按 `(findText, findMethod, matchCase)` 复用已编译正则，避免连续输入或光标移动反复编译。
+    private func compiledFindRegex() -> NSRegularExpression? {
+        let key = FindRegexCacheKey(findText: findText, findMethod: findMethod, matchCase: matchCase)
+        if cachedRegexKey == key {
+            return cachedRegex
+        }
+
+        var findOptions: NSRegularExpression.Options = matchCase ? [] : [.caseInsensitive]
+        if findMethod == .regularExpression {
+            findOptions.insert(.dotMatchesLineSeparators)
+            findOptions.insert(.anchorsMatchLines)
+        }
+
+        let pattern: String
+        switch findMethod {
+        case .contains:
+            pattern = NSRegularExpression.escapedPattern(for: findText)
+        case .matchesWord:
+            pattern = "\\b" + NSRegularExpression.escapedPattern(for: findText) + "\\b"
+        case .startsWith:
+            pattern = "(?:^|\\b)" + NSRegularExpression.escapedPattern(for: findText)
+        case .endsWith:
+            pattern = NSRegularExpression.escapedPattern(for: findText) + "(?:$|\\b)"
+        case .regularExpression:
+            pattern = findText
+        }
+
+        let regex = try? NSRegularExpression(pattern: pattern, options: findOptions)
+        cachedRegexKey = key
+        cachedRegex = regex
+        return regex
     }
 
     // MARK: - Get Nearest Emphasis Index

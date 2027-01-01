@@ -21,7 +21,8 @@ public struct EditorCommandShortcut: Equatable, Sendable {
     public let modifiers: [Modifier]
 
     public var displayText: String {
-        modifiers.map(\.symbol).joined() + key.uppercased()
+        let keyText = key == "\u{F70F}" ? "F12" : key.uppercased()
+        return modifiers.map(\.symbol).joined() + keyText
     }
 
     public init(key: String, modifiers: [Modifier]) {

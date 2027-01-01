@@ -207,39 +207,22 @@ public final class NetworkProvider: NetworkProviding {
                 // （OpenAICompatibleProviderAdapter.parseStreamChunk → extractSSEData
                 // → JSONSerialization）对多行 JSON 解析失败并丢弃 —— 流式正文全部丢失，
                 // 最终 assistant 消息落库为空，尽管 wire 上能看到完整内容。
-                var eventBuffer = Data()
-                var lastBytes: [UInt8] = []
+                receivedBody.reserveCapacity(64 * 1024)
+                var framer = SSEEventFramer()
                 for try await byte in bytes {
                     try Task.checkCancellation()
                     receivedBody.append(byte)
-                    eventBuffer.append(byte)
-                    lastBytes.append(byte)
-                    if lastBytes.count > 4 {
-                        lastBytes.removeFirst(lastBytes.count - 4)
-                    }
-
-                    let hitLF = lastBytes.suffix(2).elementsEqual([0x0A, 0x0A])
-                    let hitCR = lastBytes.suffix(2).elementsEqual([0x0D, 0x0D])
-                    let hitCRLF = lastBytes.count >= 4 && lastBytes.suffix(4).elementsEqual([0x0D, 0x0A, 0x0D, 0x0A])
-
-                    if hitLF || hitCR || hitCRLF {
-                        let delimiterLength = hitCRLF ? 4 : 2
-                        let eventData = eventBuffer.dropLast(delimiterLength)
-                        eventBuffer.removeAll(keepingCapacity: true)
-                        lastBytes.removeAll(keepingCapacity: true)
-
-                        guard !eventData.isEmpty else { continue }
-                        let shouldContinue = await onChunk(Data(eventData))
-                        if !shouldContinue {
-                            // 提前停止读取仍然是一次已结束的 HTTP exchange，不能跳过收口。
-                            exchangeStore?.finishRecord(recordID, response: response, body: receivedBody)
-                            return
-                        }
+                    guard let eventData = framer.process(byte: byte) else { continue }
+                    let shouldContinue = await onChunk(eventData)
+                    if !shouldContinue {
+                        // 提前停止读取仍然是一次已结束的 HTTP exchange，不能跳过收口。
+                        exchangeStore?.finishRecord(recordID, response: response, body: receivedBody)
+                        return
                     }
                 }
                 // 流结束前未以空行结尾的剩余内容也要回调，避免丢最后一个事件。
-                if !eventBuffer.isEmpty {
-                    let shouldContinue = await onChunk(eventBuffer)
+                if let tail = framer.flushTail() {
+                    let shouldContinue = await onChunk(tail)
                     if !shouldContinue {
                         exchangeStore?.finishRecord(recordID, response: response, body: receivedBody)
                         return
@@ -321,41 +304,16 @@ public final class NetworkProvider: NetworkProviding {
         from data: Data,
         onChunk: @Sendable @escaping (Data) async -> Bool
     ) async -> Bool {
-        var eventBuffer = Data()
-        var lastBytes: [UInt8] = []
-
+        var framer = SSEEventFramer(initialCapacity: min(data.count, 65_536))
         for byte in data {
-            eventBuffer.append(byte)
-            lastBytes.append(byte)
-            if lastBytes.count > 4 {
-                lastBytes.removeFirst(lastBytes.count - 4)
-            }
-
-            let hitLF = lastBytes.suffix(2).elementsEqual([0x0A, 0x0A])
-            let hitCR = lastBytes.suffix(2).elementsEqual([0x0D, 0x0D])
-            let hitCRLF = lastBytes.count >= 4 && lastBytes.suffix(4).elementsEqual([0x0D, 0x0A, 0x0D, 0x0A])
-
-            if hitLF || hitCR || hitCRLF {
-                let delimiterLength = hitCRLF ? 4 : 2
-                guard eventBuffer.count >= delimiterLength else {
-                    eventBuffer.removeAll(keepingCapacity: true)
-                    lastBytes.removeAll(keepingCapacity: true)
-                    continue
-                }
-
-                let eventData = eventBuffer.dropLast(delimiterLength)
-                eventBuffer.removeAll(keepingCapacity: true)
-                lastBytes.removeAll(keepingCapacity: true)
-
-                guard !eventData.isEmpty else { continue }
-                let shouldContinue = await onChunk(Data(eventData))
-                if !shouldContinue { return false }
-            }
+            guard let eventData = framer.process(byte: byte) else { continue }
+            let shouldContinue = await onChunk(eventData)
+            if !shouldContinue { return false }
         }
 
         // 流结束前未以空行结尾的剩余内容也要回调，避免丢最后一个事件。
-        if !eventBuffer.isEmpty {
-            let shouldContinue = await onChunk(eventBuffer)
+        if let tail = framer.flushTail() {
+            let shouldContinue = await onChunk(tail)
             if !shouldContinue { return false }
         }
         return true

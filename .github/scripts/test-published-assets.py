@@ -20,7 +20,7 @@ def main() -> int:
             "build_floor": "0", "tag": "v6.1.0", "channel": "stable",
             "download_root": public.as_uri(), "r2_prefix": "lumi", "previous_tag": "6.0.0",
             "is_prerelease": False, "xcode_version": "Xcode 26.3 Build version TEST",
-            "lock_hashes": {"main": "1" * 64, "acp": "2" * 64},
+            "lock_hashes": {"main": "1" * 64},
             "dmg_filenames": {a: f"Lumi_6.1.0_20260921190000_{a}.dmg" for a in ("arm64", "x86_64")},
             "dsym_filenames": {a: f"Lumi_6.1.0_20260921190000_{a}_dSYMs.zip" for a in ("arm64", "x86_64")},
             "state_filename": "release-state-20260921190000.json",

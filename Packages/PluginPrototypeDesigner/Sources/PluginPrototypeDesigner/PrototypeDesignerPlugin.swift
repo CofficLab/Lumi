@@ -129,6 +129,34 @@ public final class PrototypeDesignerPlugin: SuperPlugin, SuperLog {
         projectObserver = nil
     }
 
+    // MARK: - Chat Toolbar
+
+    private var chatToolbarItemID: String { "\(id).toolbar" }
+
+    /// 注册 Chat Toolbar 原型入口：当前项目没有原型时由视图渲染 `EmptyView`。
+    private func registerChatToolbar(kernel: KernelCoreContainer) {
+        guard let chat = kernel.resolveProvider((any ChatSectionProviding).self) else {
+            Self.logger.error("\(Self.t)ChatSectionProviding is not registered; skip prototype chat toolbar")
+            return
+        }
+        chat.removeBarItem(id: chatToolbarItemID)
+        chat.addBarItems([
+            ChatSectionBarItem(
+                id: chatToolbarItemID,
+                order: order,
+                placement: .toolbarTrailing
+            ) { [workspace] in
+                PrototypeChatToolbarButtonContainer(workspace: workspace)
+            },
+        ])
+    }
+
+    /// `chat.addBarItems` 写的贡献不归内核归属管理，禁用 / 卸载时必须显式撤回。
+    private func removeChatToolbarItem(kernel: KernelCoreContainer) {
+        kernel.resolveProvider((any ChatSectionProviding).self)?
+            .removeBarItem(id: chatToolbarItemID)
+    }
+
     public func onBoot(kernel: KernelCoreContainer) throws {
         PrototypeDesignerRuntime.configure(kernel: kernel)
         startProjectObserver(kernel: kernel)
@@ -263,6 +291,8 @@ public final class PrototypeDesignerPlugin: SuperPlugin, SuperLog {
                     }
             )
         }
+
+        registerChatToolbar(kernel: kernel)
     }
 
     public func onReady(kernel: KernelCoreContainer) throws {
@@ -277,12 +307,14 @@ public final class PrototypeDesignerPlugin: SuperPlugin, SuperLog {
         registerAgentTools(kernel: kernel)
         registerSkillContributor(kernel: kernel)
         registerRuleContributor(kernel: kernel)
+        registerChatToolbar(kernel: kernel)
     }
 
     public func onShutdown(kernel: KernelCoreContainer) throws {
         removeAgentTools(kernel: kernel)
         removeSkillContributor(kernel: kernel)
         removeRuleContributor(kernel: kernel)
+        removeChatToolbarItem(kernel: kernel)
 
         kernel.resolveProvider((any RailViewProviding).self)?
             .removeTabs(ids: [Self.railTabID])
@@ -316,6 +348,7 @@ public final class PrototypeDesignerPlugin: SuperPlugin, SuperLog {
         removeAgentTools(kernel: kernel)
         removeSkillContributor(kernel: kernel)
         removeRuleContributor(kernel: kernel)
+        removeChatToolbarItem(kernel: kernel)
         stopProjectObserver()
     }
 

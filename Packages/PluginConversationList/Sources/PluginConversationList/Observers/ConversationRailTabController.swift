@@ -28,7 +28,6 @@ final class ConversationRailTabController {
     private let order: Int
     private let context: ConversationListContext
     private let attentionStore: ConversationAttentionStore
-    private let sortStabilizer: ConversationSortStabilizer
     private let chatsViewModel: ConversationListViewModel
     private let projectViewModel: ConversationListViewModel
     /// 标签标题（会直接成为 Rail 按钮 tooltip）的本地化解析。
@@ -45,7 +44,6 @@ final class ConversationRailTabController {
     init(
         context: ConversationListContext,
         attentionStore: ConversationAttentionStore,
-        sortStabilizer: ConversationSortStabilizer,
         chatsViewModel: ConversationListViewModel,
         projectViewModel: ConversationListViewModel,
         order: Int,
@@ -54,7 +52,6 @@ final class ConversationRailTabController {
     ) {
         self.context = context
         self.attentionStore = attentionStore
-        self.sortStabilizer = sortStabilizer
         self.chatsViewModel = chatsViewModel
         self.projectViewModel = projectViewModel
         self.order = order

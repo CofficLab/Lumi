@@ -35,6 +35,7 @@ let package = Package(
             dependencies: [
                 "PluginAgentTurnNotification",
                 .product(name: "KernelCore", package: "LumiKernel"),
+                .product(name: "ProviderAgentLoop", package: "LumiProviderAgentLoop"),
                 .product(name: "ProviderConversation", package: "LumiProviders"),
                 .product(name: "ProviderLifecycleHooks", package: "LumiProviderLifecycleHooks"),
             ],

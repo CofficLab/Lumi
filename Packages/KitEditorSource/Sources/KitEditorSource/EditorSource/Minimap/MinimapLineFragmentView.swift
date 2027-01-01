@@ -16,15 +16,18 @@ import EditorTextView
 /// Runs are calculated when the view's fragment is set, and cached until invalidated, and all whitespace
 /// characters are ignored.
 final class MinimapLineFragmentView: LineFragmentView {
-    /// A run represents a position, length, and color that we can draw.
-    /// ``MinimapLineFragmentView`` class will calculate cache these when a new line fragment is set.
+    /// A cached drawing run with its frame and CGColor resolved once so draw passes stay allocation-light.
     struct Run {
-        let color: NSColor
-        let range: NSRange
+        let rect: CGRect
+        let cgColor: CGColor
     }
 
+    /// A 140pt-wide minimap shows at most ~90 non-overlapping 1.5pt runs horizontally; 256 also covers a full
+    /// 256-character preview fragment without dropping any run while bounding direct callers on huge fragments.
+    static let maxDrawingRuns = 256
+
     private weak var textStorage: NSTextStorage?
-    private var drawingRuns: [Run] = []
+    private(set) var drawingRuns: [Run] = []
 
     init(textStorage: NSTextStorage?) {
         self.textStorage = textStorage
@@ -45,6 +48,7 @@ final class MinimapLineFragmentView: LineFragmentView {
     /// - Parameter newFragment: The new fragment to use.
     override func setLineFragment(_ newFragment: LineFragment, fragmentRange: NSRange, renderer: LineFragmentRenderer) {
         super.setLineFragment(newFragment, fragmentRange: fragmentRange, renderer: renderer)
+        drawingRuns.removeAll(keepingCapacity: true)
         guard let textStorage else { return }
         let fragmentRange = newFragment.documentRange
 
@@ -77,7 +81,8 @@ final class MinimapLineFragmentView: LineFragmentView {
         textStorage: NSTextStorage,
         fragmentRange: NSRange
     ) {
-        while position < max {
+        let nsString = textStorage.string as NSString
+        while position < max, drawingRuns.count < Self.maxDrawingRuns {
             var longestRange: NSRange = .notFound
             defer { position = longestRange.max }
 
@@ -94,7 +99,8 @@ final class MinimapLineFragmentView: LineFragmentView {
             // characters
             var range: NSRange = .notFound
             for idx in longestRange.location..<longestRange.max {
-                let char = (textStorage.string as NSString).character(at: idx)
+                guard drawingRuns.count < Self.maxDrawingRuns else { break }
+                let char = nsString.character(at: idx)
                 if let scalar = UnicodeScalar(char), CharacterSet.whitespacesAndNewlines.contains(scalar) {
                     // Whitespace
                     if range != .notFound {
@@ -122,13 +128,18 @@ final class MinimapLineFragmentView: LineFragmentView {
     ///   - color: The color of the run, will have opacity applied by this method.
     ///   - range: The range, relative to the document. Will be normalized to the fragment by this method.
     private func appendDrawingRun(color: NSColor, range: NSRange, fragmentRange: NSRange) {
+        guard drawingRuns.count < Self.maxDrawingRuns else { return }
+        let relativeLocation = CGFloat(range.location - fragmentRange.location)
+        let rect = CGRect(
+            x: 8 + (relativeLocation * 1.5),
+            y: 0.25,
+            width: CGFloat(range.length) * 1.5,
+            height: 2.0
+        ).pixelAligned
         drawingRuns.append(
             Run(
-                color: color.withAlphaComponent(0.4),
-                range: NSRange(
-                    location: range.location - fragmentRange.location,
-                    length: range.length
-                )
+                rect: rect,
+                cgColor: color.withAlphaComponent(0.4).cgColor
             )
         )
     }
@@ -138,15 +149,9 @@ final class MinimapLineFragmentView: LineFragmentView {
         guard let context = NSGraphicsContext.current?.cgContext else { return }
 
         context.saveGState()
-        for run in drawingRuns {
-            let rect = CGRect(
-                x: 8 + (CGFloat(run.range.location) * 1.5),
-                y: 0.25,
-                width: CGFloat(run.range.length) * 1.5,
-                height: 2.0
-            )
-            context.setFillColor(run.color.cgColor)
-            context.fill(rect.pixelAligned)
+        for run in drawingRuns where run.rect.intersects(dirtyRect) {
+            context.setFillColor(run.cgColor)
+            context.fill(run.rect)
         }
 
         context.restoreGState()

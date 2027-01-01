@@ -34,7 +34,7 @@ Lumi 插件：会话列表（Rail 侧栏 + 标题栏按钮 + 统计面板），�
 | `ConversationStatsViewModel` | 统计面板数据：每日计数序列、清理阈值 |
 | `ConversationAttentionStore` | 「需要关注」标记：后台回合结束时标记，选中时标记已读 |
 | `ConversationAttentionScanner` | 纯函数式扫描：把「running → 非 running」的边缘识别为回合结束 |
-| `ConversationSortStabilizer` | 粘性排序：防止高频消息导致列表跳动 |
+| `ConversationStableOrder` | 稳定顺序：已显示对话相对位置固定，仅新建对话插入顶部，切换项目作用域时重建基准 |
 | `ConversationRailTabController` | 动态注册 / 注销 Rail 标签页 |
 | `GetRecentConversationsTool` | Agent 工具 `get_recent_conversations` |
 | `ConversationListAccessibility` / `ConversationRowTitle` | 列表行的可访问性与空标题兜底 |
@@ -49,7 +49,7 @@ Sources/PluginConversationList/
 │   ├── ConversationListQueryCapability.swift  # 工具所需的查询能力边界
 │   ├── ConversationStatsCapability.swift      # 统计面板所需能力边界
 │   └── ConversationStopCapability.swift       # 停止回合所需能力边界
-├── Helpers/                              # 排序稳定器、相对时间、通知名
+├── Helpers/                              # 稳定顺序、相对时间、通知名
 ├── Models/                               # 关注扫描 / 关注存储 / 分页游标
 ├── Observers/                            # 上下文观察者、Rail 标签控制器
 ├── Support/                              # 可访问性、行标题、本地化
@@ -60,6 +60,12 @@ Sources/PluginConversationList/
 ```
 
 ### 能力要点
+
+- **稳定顺序**：已显示对话的相对位置一旦排定就不再改变——新消息、后台回合开始/结束、
+  点击查看都不会让行移动；只有**新建对话**会插入到顶部（多个新建按最新在前）。
+  切换项目作用域时按存储层顺序重建基准；分页游标始终跟随存储层 `lastMessageAt` 顺序。
+- **行状态与未读指示**：运行中显示蓝色呼吸点；回合结束时未选中对话标记 `needsAttention`
+  显示未读绿点（失败/待授权/挂起显示对应状态图标），选中后清除。
 
 - **关注（attention）标记**：回合结束时，若该会话未被选中则标记「需要关注」，
   选中则标记已读。除了 500ms 轮询 `AgentLoop` 状态，还订阅 `AgentLoopEvent`
@@ -122,10 +128,9 @@ import PluginConversationList
 // 宿主装配插件：注册 Rail 标签页、标题栏按钮与 Agent 工具
 try kernel.registerPlugin(ConversationListPlugin())
 
-// 插件自带两个公开成员，宿主可直接读取：
+// 插件公开关注标记存储，宿主可直接读取：
 // let plugin = ConversationListPlugin()
 // plugin.attentionStore   // 关注标记存储
-// plugin.sortStabilizer   // 粘性排序稳定器
 ```
 
 ## Testing

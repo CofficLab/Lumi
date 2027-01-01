@@ -157,8 +157,7 @@ struct ConversationListStopIntentTests {
         let viewModel = ConversationListViewModel(
             context: context,
             attentionStore: ConversationAttentionStore(),
-            sortStabilizer: ConversationSortStabilizer(),
-            scope: .all
+                scope: .all
         )
         defer { viewModel.cancel() }
 
@@ -186,8 +185,7 @@ struct ConversationListStopIntentTests {
         let viewModel = ConversationListViewModel(
             context: context,
             attentionStore: ConversationAttentionStore(),
-            sortStabilizer: ConversationSortStabilizer(),
-            scope: .all
+                scope: .all
         )
         defer { viewModel.cancel() }
 

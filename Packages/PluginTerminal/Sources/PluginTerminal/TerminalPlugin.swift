@@ -33,7 +33,7 @@ public final class TerminalPlugin: SuperPlugin, SuperLog {
         policy: .disabledByDefault
     )
     private let projectObserver = TerminalV2ProjectObserver(project: nil)
-    /// 底部面板宿主（PanelBottom）引用；缺失时（如 headless ACP）降级为仅 ActivityBar 入口。
+    /// 底部面板宿主（PanelBottom）引用；缺失时（如 headless 进程）降级为仅 ActivityBar 入口。
     private var panelBottom: (any PanelBottomProviding)?
 
     public init() {}

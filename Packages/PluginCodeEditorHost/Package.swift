@@ -53,6 +53,7 @@ let package = Package(
                 .product(name: "KernelCore", package: "LumiKernel"),
                 .product(name: "ProviderEditor", package: "ProviderEditor"),
                 .product(name: "ProviderStorage", package: "LumiProviders"),
+                .product(name: "ProviderProject", package: "LumiProviders"),
                 "EditorService",
                 .product(name: "EditorSource", package: "KitEditorSource"),
                 .product(name: "EditorLanguageRuntime", package: "KitEditorLanguageRuntime"),
@@ -71,6 +72,8 @@ let package = Package(
                 .product(name: "EditorLanguageRuntime", package: "KitEditorLanguageRuntime"),
                 .product(name: "EditorTextView", package: "KitEditorTextView"),
                 .product(name: "LanguageServerProtocol", package: "LanguageServerProtocol"),
+                .product(name: "JSONRPC", package: "JSONRPC"),
+                .product(name: "LanguageClient", package: "LanguageClient"),
                 .product(name: "SwiftTreeSitter", package: "SwiftTreeSitter"),
             ],
             path: "Tests/EditorServiceTests"
@@ -81,6 +84,7 @@ let package = Package(
                 "PluginCodeEditorHost",
                 .product(name: "KernelCore", package: "LumiKernel"),
                 .product(name: "ProviderEditor", package: "ProviderEditor"),
+                .product(name: "ProviderProject", package: "LumiProviders"),
                 "EditorService",
             ]
         ),

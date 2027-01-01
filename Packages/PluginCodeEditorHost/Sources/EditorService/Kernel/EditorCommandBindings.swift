@@ -115,6 +115,11 @@ public enum EditorCommandBindings {
     public static let workspaceSymbols = EditorCommandBinding(key: "o", modifiers: [.command, .shift])
     public static let callHierarchy = EditorCommandBinding(key: "h", modifiers: [.command, .option])
 
+    public static let goBack = EditorCommandBinding(key: "-", modifiers: [.control])
+    public static let goForward = EditorCommandBinding(key: "-", modifiers: [.control, .shift])
+    public static let goToDefinition = EditorCommandBinding(key: "\u{F70F}", modifiers: [])
+    public static let goToImplementation = EditorCommandBinding(key: "\u{F70F}", modifiers: [.command])
+
     // MARK: - Line Editing (Phase 9)
 
     public static let deleteLine = EditorCommandBinding(key: "k", modifiers: [.command, .shift])

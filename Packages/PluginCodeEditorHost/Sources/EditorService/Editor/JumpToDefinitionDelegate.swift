@@ -30,13 +30,37 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
     public weak var lspClient: (any SuperEditorLSPClient)?
     public var lspClientProvider: (() -> (any SuperEditorLSPClient)?)?
     weak var textViewController: TextViewController?
+    public var textStorageProvider: (() -> NSTextStorage?)?
     public var semanticCapabilityProvider: (() -> (any SuperEditorSemanticCapability)?)?
     public var currentFileURLProvider: (() -> URL?)?
     public var onOpenExternalDefinition: ((URL, CursorPosition) -> Void)?
+    public var onLocationJump: (@MainActor (URL?, CursorPosition) -> Bool)?
+    public var onNavigationShortcut: (@MainActor (JumpToNavigationShortcut) -> Bool)?
     public var allowsLocalFallbackProvider: (() -> Bool)?
     private let requestGeneration = RequestGeneration()
 
     public init() {}
+
+    @MainActor
+    private func resolvedTextStorage(fallback: NSTextStorage? = nil) -> NSTextStorage? {
+        textStorage ?? fallback ?? textViewController?.textView?.textStorage ?? textStorageProvider?()
+    }
+
+    private func isRequestCurrent(_ generation: UInt64, fileURLAtStart: URL?) -> Bool {
+        requestGeneration.isCurrent(generation)
+            && !Task.isCancelled
+            && currentFileURLProvider?()?.standardizedFileURL == fileURLAtStart
+    }
+
+    private static func lookupRange(for range: NSRange, in content: String) -> NSRange? {
+        let length = (content as NSString).length
+        guard range.location >= 0, range.location <= length else { return nil }
+        if range.length > 0, range.length <= length - range.location {
+            return range
+        }
+        let wordRange = CursorPosition.wordRange(at: range.location, in: content)
+        return wordRange.length > 0 ? wordRange : NSRange(location: range.location, length: 0)
+    }
 
     private var activeTreeSitterClient: TreeSitterClient? {
         textViewController?.treeSitterClient ?? treeSitterClient
@@ -47,22 +71,11 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
     /// 查询定义链接 - 当用户 Cmd+Click 时，引擎调用此方法查找目标
     @MainActor
     public func queryLinks(forRange range: NSRange, textView: TextViewController) async -> [JumpToDefinitionLink]? {
-        guard let textStorage = textStorage else { return nil }
+        guard let textStorage = resolvedTextStorage(fallback: textView.textView?.textStorage) else { return nil }
+        if self.textStorage == nil { self.textStorage = textStorage }
         let generation = requestGeneration.next()
-        
+        let fileURLAtStart = currentFileURLProvider?()?.standardizedFileURL
         let content = textStorage.string
-        guard let word = Self.substringIfValid(in: content, range: range) else {
-            return nil
-        }
-        
-        // 过滤无效输入
-        guard !word.isEmpty, word.rangeOfCharacter(from: .alphanumerics) != nil else {
-            return nil
-        }
-        
-        if Self.verbose {
-            logger.debug("\(self.t)跳转到定义: '\(word)' 位置=\(range.location)")
-        }
 
         if let includeLink = findXCConfigIncludeLink(forRange: range, content: content) {
             return [includeLink]
@@ -72,60 +85,95 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
             return [packageLink]
         }
 
+        guard let lookupRange = Self.lookupRange(for: range, in: content),
+              let word = Self.substringIfValid(in: content, range: lookupRange),
+              !word.isEmpty,
+              word.rangeOfCharacter(from: .alphanumerics) != nil else {
+            return nil
+        }
+
+        if Self.verbose {
+            logger.debug("\(self.t)跳转到定义: '\(word)' 位置=\(lookupRange.location)")
+        }
+
         // 0. 优先：通过 LSP 查询定义（支持跨文件）
         if let link = await findDefinitionViaLSP(
             word: word,
-            cursorRange: range,
+            cursorRange: lookupRange,
             content: content
         ) {
-            guard requestGeneration.isCurrent(generation) else { return nil }
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return nil }
             if Self.verbose {
                 logger.debug("\(self.t)LSP 匹配: '\(word)'")
             }
             return [link]
         }
 
+        guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return nil }
+
         // LSP 未命中时仍尝试同文件 AST（索引或 build context 未就绪时常见）。
         if let definitionRange = await findDefinitionViaAST(
             word: word,
-            cursorRange: range,
+            cursorRange: lookupRange,
             content: content
         ) {
-            guard requestGeneration.isCurrent(generation) else { return nil }
-            let position = CursorPosition(range: definitionRange)
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return nil }
+            let position = Self.caretPosition(at: definitionRange.location, in: content)
             if Self.verbose {
                 logger.debug("\(self.t)AST 匹配: '\(word)' -> \(definitionRange.location)")
             }
             return [createLink(for: word, targetRange: position, content: content)]
         }
-        
+
+        guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return nil }
+
         // 回退：通过正则匹配（LSP/AST 均未命中时）
         if let fallbackRange = findDefinitionViaRegex(
             word: word,
-            cursorRange: range,
+            cursorRange: lookupRange,
             content: content
         ) {
-            guard requestGeneration.isCurrent(generation) else { return nil }
-            let position = CursorPosition(range: fallbackRange)
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return nil }
+            let position = Self.caretPosition(at: fallbackRange.location, in: content)
             if Self.verbose {
                 logger.debug("\(self.t)正则匹配: '\(word)' -> \(fallbackRange.location)")
             }
             return [createLink(for: word, targetRange: position, content: content)]
         }
-        
+
         if Self.verbose {
             logger.debug("\(self.t)未找到定义: '\(word)'")
         }
         return nil
     }
-    
-    /// 打开链接（本地跳转由引擎自动处理，这里仅记录日志）
+
     public func openLink(link: JumpToDefinitionLink) {
         if Self.verbose {
             logger.debug("\(self.t)打开链接: \(link.label) -> \(link.url?.absoluteString ?? "本地")")
         }
+        if let onLocationJump {
+            let url = link.url
+            let targetRange = link.targetRange
+            Task { @MainActor in
+                _ = onLocationJump(url, targetRange)
+            }
+            return
+        }
         guard let url = link.url else { return }
         onOpenExternalDefinition?(url, link.targetRange)
+    }
+
+    @MainActor
+    public func openLocalLink(link: JumpToDefinitionLink, textView: TextViewController) -> Bool {
+        if let onLocationJump {
+            return onLocationJump(nil, link.targetRange)
+        }
+        return false
+    }
+
+    @MainActor
+    public func handleNavigationShortcut(_ shortcut: JumpToNavigationShortcut, textView: TextViewController) -> Bool {
+        onNavigationShortcut?(shortcut) ?? false
     }
     
     /// 右键菜单可直接调用此方法复用完整跳转流程
@@ -160,30 +208,36 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
         fallbackToAST: Bool,
         fallbackToRegex: Bool
     ) async {
-        guard let ts = textStorage, let controller = textViewController else { return }
+        guard let ts = resolvedTextStorage() else { return }
+        if self.textStorage == nil { self.textStorage = ts }
         let generation = requestGeneration.next()
+        let fileURLAtStart = currentFileURLProvider?()?.standardizedFileURL
         let content = ts.string
-        guard let word = Self.substringIfValid(in: content, range: range) else {
-            return
-        }
-        if let preflightMessage = navigationPreflightFailureMessage(kind: kind, symbolName: word) {
-            guard requestGeneration.isCurrent(generation) else { return }
-            NSSound.beep()
-            alert_warning(preflightMessage, duration: 2.4)
-            return
-        }
 
         if kind == .definition,
            let includeLink = findXCConfigIncludeLink(forRange: range, content: content) {
-            guard requestGeneration.isCurrent(generation) else { return }
-            openNavigationLink(includeLink, textStorage: ts, controller: controller)
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
+            openNavigationLink(includeLink, textStorage: ts)
             return
         }
 
         if kind == .definition,
            let packageLink = findSwiftPackageDependencyLink(forRange: range, content: content) {
-            guard requestGeneration.isCurrent(generation) else { return }
-            openNavigationLink(packageLink, textStorage: ts, controller: controller)
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
+            openNavigationLink(packageLink, textStorage: ts)
+            return
+        }
+
+        guard let lookupRange = Self.lookupRange(for: range, in: content),
+              let word = Self.substringIfValid(in: content, range: lookupRange),
+              !word.isEmpty else {
+            return
+        }
+
+        if let preflightMessage = navigationPreflightFailureMessage(kind: kind, symbolName: word) {
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
+            NSSound.beep()
+            alert_warning(preflightMessage, duration: 2.4)
             return
         }
 
@@ -191,41 +245,47 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
         if let link = await findLocationViaLSP(
             kind: kind,
             word: word,
-            cursorRange: range,
+            cursorRange: lookupRange,
             content: content
         ) {
-            guard requestGeneration.isCurrent(generation) else { return }
-            openNavigationLink(link, textStorage: ts, controller: controller)
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
+            openNavigationLink(link, textStorage: ts)
             return
         }
+
+        guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
 
         // 2. 回退：通过 AST（仅 Definition 支持；LSP 未就绪时仍可同文件跳转）
         if fallbackToAST,
            let definitionRange = await findDefinitionViaAST(
                word: word,
-               cursorRange: range,
+               cursorRange: lookupRange,
                content: content
            ) {
-            guard requestGeneration.isCurrent(generation) else { return }
-            let position = CursorPosition(range: definitionRange)
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
+            let position = Self.caretPosition(at: definitionRange.location, in: content)
             let link = createLink(for: word, targetRange: position, content: content)
-            openNavigationLink(link, textStorage: ts, controller: controller)
+            openNavigationLink(link, textStorage: ts)
             return
         }
+
+        guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
 
         // 3. 回退：通过正则（仅 Definition 支持）
         if fallbackToRegex,
            let fallbackRange = findDefinitionViaRegex(
                word: word,
-               cursorRange: range,
+               cursorRange: lookupRange,
                content: content
            ) {
-            guard requestGeneration.isCurrent(generation) else { return }
-            let position = CursorPosition(range: fallbackRange)
+            guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
+            let position = Self.caretPosition(at: fallbackRange.location, in: content)
             let link = createLink(for: word, targetRange: position, content: content)
-            openNavigationLink(link, textStorage: ts, controller: controller)
+            openNavigationLink(link, textStorage: ts)
             return
         }
+
+        guard isRequestCurrent(generation, fileURLAtStart: fileURLAtStart) else { return }
 
         // 未找到目标
         NSSound.beep()
@@ -240,25 +300,24 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
 
     /// 打开导航链接（同文件 / 跨文件）
     @MainActor
-    private func openNavigationLink(_ link: JumpToDefinitionLink, textStorage: NSTextStorage, controller: TextViewController) {
+    private func openNavigationLink(_ link: JumpToDefinitionLink, textStorage: NSTextStorage) {
+        if let onLocationJump {
+            _ = onLocationJump(link.url, link.targetRange)
+            return
+        }
         if let url = link.url {
             guard url.isFileURL else {
                 NSWorkspace.shared.open(url)
                 return
             }
-            // 跨文件跳转
             onOpenExternalDefinition?(url, link.targetRange)
-        } else {
-            // 同文件跳转
-            let targetNSRange = link.targetRange.range
-            var selectionRange = targetNSRange
-            if targetNSRange.length == 0,
-               let swiftRange = Range(targetNSRange, in: textStorage.string) {
-                let lineRange = textStorage.string.lineRange(for: swiftRange)
-                selectionRange = NSRange(lineRange, in: textStorage.string)
-            }
-            controller.textView.selectionManager.setSelectedRange(selectionRange)
-            controller.textView.scrollSelectionToVisible()
+            return
+        }
+        guard let targetNSRange = CursorPosition.resolvedNSRange(for: link.targetRange, in: textStorage.string) else { return }
+        let caret = NSRange(location: targetNSRange.location, length: 0)
+        if let textView = textViewController?.textView {
+            textView.selectionManager.setSelectedRanges([caret])
+            textView.scrollSelectionToVisible()
         }
     }
 
@@ -471,6 +530,11 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
                 line: lspPosition.line,
                 character: lspPosition.character
             )
+        }
+
+        guard !Task.isCancelled,
+              currentFileURL?.standardizedFileURL == currentFileURLProvider?()?.standardizedFileURL else {
+            return nil
         }
 
         guard let location else {
@@ -735,7 +799,11 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
         for regex in regexes {
             if let match = regex.firstMatch(in: content, options: [], range: searchRange),
                match.range.length > 0 {
-                return match.range
+                let wordRange = nsContent.range(of: word, options: .literal, range: match.range)
+                if wordRange.location != NSNotFound {
+                    return NSRange(location: wordRange.location, length: 0)
+                }
+                return NSRange(location: match.range.location, length: 0)
             }
         }
 
@@ -766,6 +834,12 @@ public final class EditorJumpToDefinitionDelegate: ObservableObject, JumpToDefin
             image: Image(systemName: "arrow.right.square.fill"),
             imageColor: Color(NSColor.systemBlue)
         )
+    }
+
+    private static func caretPosition(at location: Int, in content: String) -> CursorPosition {
+        let length = (content as NSString).length
+        let caret = NSRange(location: min(max(location, 0), length), length: 0)
+        return CursorPosition.resolvedCursorPosition(CursorPosition(range: caret), in: content) ?? CursorPosition(range: caret)
     }
 
     private static func lspPosition(utf16Offset: Int, in text: String) -> Position? {

@@ -105,7 +105,7 @@ public struct AskUserTool: SuperAgentTool, @unchecked Sendable {
             )
         }
 
-        // mode=choice 必须带 options，且标签互异：重复标签会让 ACP 用标签构造
+        // mode=choice 必须带 options，且标签互异：重复标签会让调用方用标签构造
         // optionId/answers 字典时触发 Dictionary(uniqueKeysWithValues:) 陷阱崩溃（#221）。
         let options = Self.resolvedOptions(arguments, mode: mode)
         if mode == "choice" {

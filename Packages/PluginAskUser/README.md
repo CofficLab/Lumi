@@ -51,7 +51,7 @@ Sources/PluginAskUser/
 - **三种交互模式**：`mode` 是**必填**参数，LLM 必须先声明意图：
   - `yes_no`：是非题，固定渲染「是 / 否」两个选项，不接受 `options`；
   - `choice`：固定选项集，必须传非空 `options`，且标签必须互异
-    （重复标签会让 ACP 用标签构造字典时崩溃）；
+    （重复标签会让调用方用标签构造字典时崩溃）；
   - `free_text`：开放式问题，不接受 `options`，用户自由输入。
 - **挂起语义**：工具覆写 `executeResult`，返回
   `ToolCallResult(awaitingUserResponse: true, interactionState: .waiting)`，

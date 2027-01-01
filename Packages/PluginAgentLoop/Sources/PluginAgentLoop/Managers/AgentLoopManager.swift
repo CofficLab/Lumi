@@ -71,7 +71,7 @@ public final class AgentLoopManager: AgentLoopProviding, SuperLog {
     var completionWaiters: [UUID: [CompletionWaiter]] = [:]
     private var agentLoopObservers: [UUID: (AgentLoopEvent) -> Void] = [:]
 
-    /// 自动回复被抑制的会话（外部控制器托管回合，如 ACP）。
+    /// 自动回复被抑制的会话（外部控制器托管回合）。
     private var autoReplySuppressed: Set<UUID> = []
 
     // MARK: - Init

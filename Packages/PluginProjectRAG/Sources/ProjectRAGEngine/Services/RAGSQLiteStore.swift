@@ -58,6 +58,10 @@ final class RAGSQLiteStore: @unchecked Sendable {
     /// 整轮失败。所有触碰 `db` 的入口都必须先拿这把锁，用跨项目互斥
     /// 换掉连接级事务冲突。
     private let lock = NSRecursiveLock()
+    /// 事务嵌套深度：仅由持有 `lock` 的代码读写，保证组合批量方法复用已开启的事务。
+    private var transactionDepth = 0
+    private var cachedVectorInsertStmt: OpaquePointer?
+    private var cachedUpsertFileStateStmt: OpaquePointer?
     private var sqliteVecPathLoaded: String?
     private static let vecTableName = "rag_vec_chunks"
     package(set) public var runtimeInfo: RAGRuntimeInfo = RAGRuntimeInfo(
@@ -72,9 +76,32 @@ final class RAGSQLiteStore: @unchecked Sendable {
     }
 
     deinit {
+        finalizeCachedStatements()
         if let db {
             sqlite3_close(db)
         }
+    }
+
+    func journalModeForTesting() -> String? {
+        lock.lock()
+        defer { lock.unlock() }
+        guard let db else { return nil }
+        var statement: OpaquePointer?
+        guard sqlite3_prepare_v2(db, "PRAGMA journal_mode;", -1, &statement, nil) == SQLITE_OK else {
+            return nil
+        }
+        defer { sqlite3_finalize(statement) }
+        guard sqlite3_step(statement) == SQLITE_ROW, let text = sqlite3_column_text(statement, 0) else {
+            return nil
+        }
+        return String(cString: text)
+    }
+
+    func totalChangesForTesting() -> Int {
+        lock.lock()
+        defer { lock.unlock() }
+        guard let db else { return 0 }
+        return Int(sqlite3_total_changes(db))
     }
 
     func migrate() throws {
@@ -139,8 +166,7 @@ final class RAGSQLiteStore: @unchecked Sendable {
         guard chunks.count == embeddings.count else {
             throw RAGError.dbError("replaceFileChunks 参数异常：chunks/embeddings 数量不一致")
         }
-        try execute("BEGIN TRANSACTION;")
-        do {
+        try runInTransaction {
             try deleteChunks(projectPath: projectPath, filePath: filePath)
 
             let insertSQL = RAGSQL.insertChunk
@@ -193,11 +219,6 @@ final class RAGSQLiteStore: @unchecked Sendable {
                 modifiedTime: modifiedTime,
                 contentHash: contentHash
             )
-
-            try execute("COMMIT;")
-        } catch {
-            try? execute("ROLLBACK;")
-            throw error
         }
     }
 
@@ -561,7 +582,53 @@ final class RAGSQLiteStore: @unchecked Sendable {
             sqlite3_close(pointer)
             throw RAGError.dbError(message)
         }
+        // 默认 DELETE + FULL 每次 autocommit 都建回滚日志、双写并 fsync 主库。
+        // WAL + NORMAL 让提交只追加 WAL，消除后台索引/向量回灌的 pwrite/fsync 风暴。
+        sqlite3_exec(
+            pointer,
+            "PRAGMA journal_mode=WAL; PRAGMA synchronous=NORMAL; PRAGMA temp_store=MEMORY; PRAGMA cache_size=-8192;",
+            nil,
+            nil,
+            nil
+        )
+        sqlite3_busy_timeout(pointer, 5_000)
         db = pointer
+    }
+
+    /// 可重入事务：外层负责 BEGIN/COMMIT，内层调用共享同一事务与连接锁。
+    private func runInTransaction(_ body: () throws -> Void) throws {
+        lock.lock()
+        defer { lock.unlock() }
+        let isOutermost = transactionDepth == 0
+        if isOutermost {
+            try execute("BEGIN IMMEDIATE TRANSACTION;")
+        }
+        transactionDepth += 1
+        do {
+            try body()
+            transactionDepth -= 1
+            if isOutermost {
+                try execute("COMMIT;")
+            }
+        } catch {
+            transactionDepth -= 1
+            if isOutermost {
+                transactionDepth = 0
+                try? execute("ROLLBACK;")
+            }
+            throw error
+        }
+    }
+
+    private func finalizeCachedStatements() {
+        if let cachedVectorInsertStmt {
+            sqlite3_finalize(cachedVectorInsertStmt)
+            self.cachedVectorInsertStmt = nil
+        }
+        if let cachedUpsertFileStateStmt {
+            sqlite3_finalize(cachedUpsertFileStateStmt)
+            self.cachedUpsertFileStateStmt = nil
+        }
     }
 
     private func addChunkLineRangeColumnsIfNeeded() throws {
@@ -616,12 +683,22 @@ final class RAGSQLiteStore: @unchecked Sendable {
         modifiedTime: Double,
         contentHash: String
     ) throws {
-        let sql = RAGSQL.upsertFileState
-        var statement: OpaquePointer?
-        guard sqlite3_prepare_v2(db, sql, -1, &statement, nil) == SQLITE_OK else {
-            throw dbError("prepare upsertFileState failed")
+        lock.lock()
+        defer { lock.unlock() }
+        if cachedUpsertFileStateStmt == nil {
+            var statement: OpaquePointer?
+            guard sqlite3_prepare_v2(db, RAGSQL.upsertFileState, -1, &statement, nil) == SQLITE_OK else {
+                throw dbError("prepare upsertFileState failed")
+            }
+            cachedUpsertFileStateStmt = statement
         }
-        defer { sqlite3_finalize(statement) }
+        guard let statement = cachedUpsertFileStateStmt else {
+            throw dbError("upsertFileState statement unavailable")
+        }
+        defer {
+            sqlite3_reset(statement)
+            sqlite3_clear_bindings(statement)
+        }
 
         sqlite3_bind_text(statement, 1, (projectPath as NSString).utf8String, -1, nil)
         sqlite3_bind_text(statement, 2, (filePath as NSString).utf8String, -1, nil)
@@ -631,6 +708,41 @@ final class RAGSQLiteStore: @unchecked Sendable {
 
         guard sqlite3_step(statement) == SQLITE_DONE else {
             throw dbError("upsertFileState failed")
+        }
+    }
+
+    func removeFileIndexesBatch(projectPath: String, filePaths: [String]) throws {
+        guard !filePaths.isEmpty else { return }
+        let batchSize = 200
+        for start in stride(from: 0, to: filePaths.count, by: batchSize) {
+            let end = min(start + batchSize, filePaths.count)
+            try runInTransaction {
+                for filePath in filePaths[start..<end] {
+                    try deleteChunks(projectPath: projectPath, filePath: filePath)
+                    try deleteFileState(projectPath: projectPath, filePath: filePath)
+                }
+            }
+        }
+    }
+
+    func upsertFileStatesBatch(
+        projectPath: String,
+        updates: [(filePath: String, modifiedTime: Double, contentHash: String)]
+    ) throws {
+        guard !updates.isEmpty else { return }
+        let batchSize = 200
+        for start in stride(from: 0, to: updates.count, by: batchSize) {
+            let end = min(start + batchSize, updates.count)
+            try runInTransaction {
+                for update in updates[start..<end] {
+                    try upsertFileState(
+                        projectPath: projectPath,
+                        filePath: update.filePath,
+                        modifiedTime: update.modifiedTime,
+                        contentHash: update.contentHash
+                    )
+                }
+            }
         }
     }
 
@@ -790,30 +902,42 @@ final class RAGSQLiteStore: @unchecked Sendable {
 
     private func deleteVectorRows(rowIDs: [Int64]) throws {
         guard !rowIDs.isEmpty, runtimeInfo.vectorBackend == .sqliteVec else { return }
-        let placeholders = Array(repeating: "?", count: rowIDs.count).joined(separator: ", ")
-        let sql = "DELETE FROM \(Self.vecTableName) WHERE rowid IN (\(placeholders));"
+        // vec0 的 `WHERE rowid IN (...)` 会走 vec0Filter_fullscan；逐个点删 rowid 走主键查找。
+        let sql = "DELETE FROM \(Self.vecTableName) WHERE rowid = ?;"
         var statement: OpaquePointer?
         guard sqlite3_prepare_v2(db, sql, -1, &statement, nil) == SQLITE_OK else {
             throw dbError("prepare deleteVectorRows failed")
         }
         defer { sqlite3_finalize(statement) }
 
-        for (index, id) in rowIDs.enumerated() {
-            sqlite3_bind_int64(statement, Int32(index + 1), id)
-        }
-        guard sqlite3_step(statement) == SQLITE_DONE else {
-            throw dbError("deleteVectorRows failed")
+        for id in rowIDs {
+            sqlite3_reset(statement)
+            sqlite3_clear_bindings(statement)
+            sqlite3_bind_int64(statement, 1, id)
+            guard sqlite3_step(statement) == SQLITE_DONE else {
+                throw dbError("deleteVectorRows failed")
+            }
         }
     }
 
     private func upsertVectorIndex(rowID: Int64, embedding: [Float]) throws {
         guard runtimeInfo.vectorBackend == .sqliteVec else { return }
-        let sql = RAGSQL.upsertVectorIndex
-        var statement: OpaquePointer?
-        guard sqlite3_prepare_v2(db, sql, -1, &statement, nil) == SQLITE_OK else {
-            throw dbError("prepare upsertVectorIndex failed")
+        lock.lock()
+        defer { lock.unlock() }
+        if cachedVectorInsertStmt == nil {
+            var statement: OpaquePointer?
+            guard sqlite3_prepare_v2(db, RAGSQL.upsertVectorIndex, -1, &statement, nil) == SQLITE_OK else {
+                throw dbError("prepare upsertVectorIndex failed")
+            }
+            cachedVectorInsertStmt = statement
         }
-        defer { sqlite3_finalize(statement) }
+        guard let statement = cachedVectorInsertStmt else {
+            throw dbError("upsertVectorIndex statement unavailable")
+        }
+        defer {
+            sqlite3_reset(statement)
+            sqlite3_clear_bindings(statement)
+        }
 
         sqlite3_bind_int64(statement, 1, rowID)
         let data = embedding.toData()
@@ -838,12 +962,15 @@ final class RAGSQLiteStore: @unchecked Sendable {
             }
         }
 
-        try execute(RAGSQL.dropVectorTable)
-        try execute(RAGSQL.createVectorTable(dimension: dimension))
-        try rebuildVectorTableFromChunks(dimension: dimension)
-        try setMetaValue(key: "vector_dimension", value: String(dimension))
-        if let model {
-            try setMetaValue(key: "embedding_model", value: model)
+        try runInTransaction {
+            finalizeCachedStatements()
+            try execute(RAGSQL.dropVectorTable)
+            try execute(RAGSQL.createVectorTable(dimension: dimension))
+            try rebuildVectorTableFromChunks(dimension: dimension)
+            try setMetaValue(key: "vector_dimension", value: String(dimension))
+            if let model {
+                try setMetaValue(key: "embedding_model", value: model)
+            }
         }
     }
 

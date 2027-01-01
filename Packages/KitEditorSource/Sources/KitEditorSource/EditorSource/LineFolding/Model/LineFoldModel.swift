@@ -35,22 +35,32 @@ class LineFoldModel: NSObject, NSTextStorageDelegate, ObservableObject {
     init(controller: TextViewController, foldView: NSView) {
         self.controller = controller
         self.foldView = foldView
-        (textChangedStream, textChangedStreamContinuation) = AsyncStream<Void>.makeStream()
-        self.calculator = LineFoldCalculator(
+        (textChangedStream, textChangedStreamContinuation) = AsyncStream<Void>.makeStream(
+            bufferingPolicy: .bufferingNewest(1)
+        )
+        let calculator = LineFoldCalculator(
             foldProvider: controller.foldProvider,
             controller: controller,
             textChangedStream: textChangedStream
         )
+        self.calculator = calculator
         super.init()
         controller.textView.addStorageDelegate(self)
 
-        cacheListenTask = Task { @MainActor [weak foldView] in
-            for await newFolds in await calculator.valueStream {
-                foldCache = newFolds
+        cacheListenTask = Task { @MainActor [weak self, weak foldView] in
+            let values = await calculator.valueStream
+            for await newFolds in values {
+                guard let self else { return }
+                self.foldCache = newFolds
                 foldView?.needsDisplay = true
             }
         }
         textChangedStreamContinuation.yield(Void())
+    }
+
+    deinit {
+        cacheListenTask?.cancel()
+        textChangedStreamContinuation.finish()
     }
 
     func getFolds(in range: Range<Int>) -> [FoldRange] {

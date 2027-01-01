@@ -33,8 +33,6 @@ public final class ConversationListPlugin: SuperPlugin, SuperLog {
 
     /// 关注点存储：回合结束时未选中对话被标记。
     public let attentionStore = ConversationAttentionStore()
-    /// 粘性排序稳定器：防止高频消息导致列表跳动。
-    public let sortStabilizer = ConversationSortStabilizer()
 
     private var context: ConversationListContext?
     private var contextObserver: ConversationListContextObserver?
@@ -85,13 +83,11 @@ public final class ConversationListPlugin: SuperPlugin, SuperLog {
         let railChatsViewModel = ConversationListViewModel(
             context: context,
             attentionStore: attentionStore,
-            sortStabilizer: sortStabilizer,
             scope: .all
         )
         let railProjectViewModel = ConversationListViewModel(
             context: context,
             attentionStore: attentionStore,
-            sortStabilizer: sortStabilizer,
             scope: .currentProject
         )
         self.railChatsViewModel = railChatsViewModel
@@ -101,7 +97,6 @@ public final class ConversationListPlugin: SuperPlugin, SuperLog {
         let controller = ConversationRailTabController(
             context: context,
             attentionStore: attentionStore,
-            sortStabilizer: sortStabilizer,
             chatsViewModel: railChatsViewModel,
             projectViewModel: railProjectViewModel,
             order: order,
@@ -118,13 +113,11 @@ public final class ConversationListPlugin: SuperPlugin, SuperLog {
         let popoverAllViewModel = ConversationListViewModel(
             context: context,
             attentionStore: attentionStore,
-            sortStabilizer: sortStabilizer,
             scope: .all
         )
         let popoverCurrentViewModel = ConversationListViewModel(
             context: context,
             attentionStore: attentionStore,
-            sortStabilizer: sortStabilizer,
             scope: .currentProject
         )
         self.toolbarViewModel = toolbarViewModel

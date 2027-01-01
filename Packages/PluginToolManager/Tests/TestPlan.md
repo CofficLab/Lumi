@@ -2,10 +2,10 @@
 
 ## 包概述
 
-PluginToolManager 的实现包，包含 14 个主要类型；当前测试覆盖 194 条用例。
+PluginToolManager 的实现包，包含 14 个主要类型；当前测试覆盖 203 条用例。
 
 平台: macOS 14+, iOS 17+
-测试文件: 20 个，用例总数: 198
+测试文件: 21 个，用例总数: 203
 
 核心组件（源码目录）:
 - `Capabilities/`
@@ -45,7 +45,8 @@ PluginToolManager 的实现包，包含 14 个主要类型；当前测试覆盖 
 - **ShellCommandRisk**（10 条）：由 `readOnlyCommandsStayLow`、`networkExfiltrationAndDownloadExecuteAreHigh`、`shellToolUsesChainAwareRisk` 等用例锁定；改动风险评估时优先跑 `ShellCommandRiskTests`。
 - **ToolJobPersistence**（3 条）：由 `executionLifecycleIsPersisted`、`unfinishedJobsAreSettledAfterRestart`、`deletingConversationCancelsJobsAndClearsRecords` 等用例锁定；改动该模块时优先跑对应测试文件。
 - **ToolJob 关闭落盘**（3 条，**#1164**）：由 `shutdownDrainPersistsTerminalStateBeforeRestart`、`shutdownRejectsNewJobSubmission`、`drainWithNoPendingWritesIsSafe` 锁定；改动 `ToolExecutionManager` 的持久化链或 `PluginToolManager.onShutdown` 时优先跑 `ToolJobShutdownDrainTests`。两条易错约定：
-  - **退出前必须等待有序持久化链落盘**：终态快照经 `persistenceTask`（detached 串行链）异步写库；`onShutdown` 若在链未排空时就释放 manager，快速重启会把已成功的 Job 恢复成 failed，丢掉结果。`drainPersistenceOnShutdown()` 用 detached + 信号量同步等待链尾，且该链不回跳 MainActor，故无死锁。
+  - **退出前必须等待有序持久化落盘**：快照经 `ToolJobPersistenceCoordinator` 合并同 Job 中间态后由单个 detached worker 严格 FIFO 写库（`makeArgumentsHash` 与 `boundedOutput` 也在 worker 线程构造，不占 MainActor）；退出时 `PluginToolManager.onShutdownAsync` 调用 `await drainPersistenceAsync()` 异步等待落盘，`onShutdown` 兼容回退 `drainPersistenceOnShutdown()`（detached 等待 + 信号量）。两条路径都不回跳 MainActor，故无死锁且不会在未排空时释放 manager（#1164）。
+- **持久化合并**（4 条）：由 `sameJobBurstCoalescesToLatestSnapshotOffMain`、`distinctJobsAllPersistedSequentially`、`terminalSnapshotPreservesResultAndBoundsOutput`、`asyncDrainPersistsTerminalStateAndBlocksFurtherWrites` 锁定；改动 `ToolJobPersistenceCoordinator` 或 `persist` 时优先跑 `ToolJobPersistenceCoalescingTests`。
   - **关闭期间拒收新 Job**：`isShuttingDown` 置位后 `submit` 直接返回 `[]`、`persist` 直接 return，避免退出竞态里再排入永不落盘的写入。
   - **变异验证**：M1 把 `drainPersistenceOnShutdown` 改为不等待（no-op）→ `shutdownDrainPersistsTerminalStateBeforeRestart` 变红；M2 去掉 `submit` 的 `isShuttingDown` 守卫 → `shutdownRejectsNewJobSubmission` 变红。
 - **后台任务**（12 条）：由 `taskFinishesExactlyOnceOnProcessExit`、`explicitStopTerminatesProcessAndEmitsOnce`、`deletingConversationStopsItsBackgroundTasks` 等用例锁定；改动 `BackgroundTaskRegistry` 时优先跑 `BackgroundTaskRegistryTests`。进程内任务（#1313 后台子代理）经 `adoptInProcess`/`appendOutput`/`finishInProcess` 复用同一套恰好一次守卫。三条易错约定：
@@ -61,7 +62,7 @@ PluginToolManager 的实现包，包含 14 个主要类型；当前测试覆盖 
   - **通知写成 `role == .user` 的消息**：Lumi 没有「只给模型看」的标志位，只有反向的 timeline-event 机制。user 消息会触发 `MessageObserver` 起回合，从而唤醒模型。
   - **忙时必须入队而不是直接插入**：回合正在跑时插入消息不会起新回合（`MessageObserver` 因 `isRunning` 直接返回），通知就丢了。忙时入队，由 `turnFinished` 钩子排空。
   - **排空必须延后到回合真正空闲**：`turnFinished` 触发时上一个 `runTurn` 还在退栈，直接起会被判定为并发回合而失败。
-  - **抑制期间暂存而非丢弃**：`isAutoReplySuppressed`（ACP 托管回合）时插入的消息会被 `MessageObserver` 丢弃，因此改为暂存，抑制解除后再投递。
+  - **抑制期间暂存而非丢弃**：`isAutoReplySuppressed`（外部控制器托管回合）时插入的消息会被 `MessageObserver` 丢弃，因此改为暂存，抑制解除后再投递。
 - **卡片与停止**（11 条）：由 `stopsRunningTask`、`missingPayloadDecodesToNil`、`unknownStatusDecodesToNil` 等用例锁定；改动 `StopBackgroundTaskTool` / `BackgroundTaskCardRenderer` 时优先跑 `BackgroundTaskCardAndStopToolTests`。三条易错约定：
   - **停止语义复用进程树终止**：后台命令常带子进程（编译器、测试 runner），只杀直接子进程会留下孤儿。因此 `stop` 走 KitShell 的 SIGTERM → 宽限 → SIGKILL。
   - **停止已结束的任务不算失败**：任务已经自然结束时再调 stop 会返回真实状态（「already completed」），而不是抛一个误导性的错误。
@@ -277,27 +278,32 @@ PluginToolManager 的实现包，包含 14 个主要类型；当前测试覆盖 
 | 196 | 工具参数安全 | read_file limit 超上限钳到 2000，行截断附精确续读偏移（**#1320**） | 2,500 行短行文本文件 | limit=5000 调用 execute | 含第 2000 行、不含第 2001 行，含 continue with offset=2001 | P0 | ✅ 已覆盖 | `readFileClampsLimitTo2000AndHintsNextOffset` |
 | 197 | 工具参数安全 | read_file 字符预算截断附精确续读偏移，续读无缺口无重复（**#1320**） | 2,500 行 ×约 80 字符文件（默认窗口输出超 100k 字符） | 默认调用 execute 后按提示 offset 续读 | 截断行含 offset=N，第 N-1 行为最后输出行，续读首行为第 N 行 | P0 | ✅ 已覆盖 | `readFileCharBudgetTruncationHintsLosslessContinuation` |
 | 198 | 工具参数安全 | read_file schema 的 limit maximum 与实现上限一致（**#1320**） | — | 读取 inputSchema | maximum=2000、minimum=1 | P1 | ✅ 已覆盖 | `readFileSchemaMaximumMatchesLimitCap` |
+| 199 | ToolJob持久化合并 | 慢写未完成时同 Job 199 个中间快照合并为最新一份且不并发写、不丢最新状态 | 首个 upsert 被门闩挂起 | 连续 enqueue 199 份快照后放行并 drain | 仅 2 次 upsert（首+尾），终值 chunk-199、cancelRequested=true、upsert 不在主线程、maxConcurrent==1 | P0 | ✅ 已覆盖 | `sameJobBurstCoalescesToLatestSnapshotOffMain` |
+| 200 | ToolJob持久化合并 | 不同 Job 快照在串行落盘中不得丢失或乱序并发 | 12 个不同 Job ID 各一份快照 | 连续 enqueue 后 drain | 12 条全部落盘、maxConcurrent==1、upsert 不在主线程 | P0 | ✅ 已覆盖 | `distinctJobsAllPersistedSequentially` |
+| 201 | ToolJob持久化合并 | 终态快照合并后 result 不得丢失且超长输出截断到 64KB | 80KB 输出 + completed result | makeRecord | status=completed、result.content=="done"、latestOutput 不超过 64KB、参数哈希一致 | P1 | ✅ 已覆盖 | `terminalSnapshotPreservesResultAndBoundsOutput` |
+| 202 | ToolJob持久化合并 | 异步 drainPersistenceAsync 必须等待终态落盘且排空后不得接收新 Job | 注册 150 块输出工具并 submit | waitForJobResult 后 await drainPersistenceAsync，再 submit | 库内记录 completed 且 result=="done"，后续 submit 返回空 | P0 | ✅ 已覆盖 | `asyncDrainPersistsTerminalStateAndBlocksFurtherWrites` |
+| 203 | ToolJob持久化合并 | 在途慢写期间积压的不同 Job 合并为一次批量 upsert 且保持 FIFO 顺序 | 首个 upsert 被门闩挂起 | 再 enqueue 20 个不同 Job 后放行并 drain | 共 2 次批量 upsert：第 1 批仅 job-0，第 2 批按序含 job-1..job-20 | P1 | ✅ 已覆盖 | `pendingDistinctJobsMergeIntoSingleBatchUpsert` |
 
-> 说明：全部 **198 条场景**已在本包 `swift test` 中实跑通过。
+> 说明：全部 **203 条场景**已在本包 `swift test` 中实跑通过。
 > 用例名与描述取自 `Tests/` 下的真实 `@Test` 声明，改动测试时须同步本表。
 
 ## 覆盖率统计
 
-- P0: 已覆盖 65 / 65
-- P1: 已覆盖 119 / 119
+- P0: 已覆盖 68 / 68
+- P1: 已覆盖 121 / 121
 - P2: 已覆盖 14 / 14
-- **合计: 198 / 198**（仅表示清单场景，非源码覆盖率）
+- **合计: 203 / 203**（仅表示清单场景，非源码覆盖率）
 
 ## 优先级说明
 
-- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（65 条）
-- **P1**: 其余功能性用例（119 条）
+- **P0**: 描述/名称含崩溃、泄漏、截断、丢失、竞态、超时、必须、不得、重试等失效类信号的用例（68 条）
+- **P1**: 其余功能性用例（121 条）
 - **P2**: 稳定常量、占位、文案、空集合等边界用例（14 条）
 
 ## 跨平台说明
 
 - Package 声明: macOS 14+, iOS 17+
-- 194 条用例位于 `Tests/`，需在目标平台执行 `swift test`
+- 203 条用例位于 `Tests/`，需在目标平台执行 `swift test`
 
 ## 测试执行
 
